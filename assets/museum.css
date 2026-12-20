@@ -134,7 +134,8 @@ body:has(#english:target) .kx-header .kx-en,body:has(#english:target) .kx-footer
 }
 #indexPane #tally{white-space:nowrap}
 @media(max-width:405px){
- #ppp-study .room .turn{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"play . angle" "track track track";gap:7px;align-items:center;padding:8px 6% 6px}
+ /* The original viewer groups .turn with ID selectors in :is(). */
+ #ppp-study .room .turn{display:grid!important;grid-template-columns:auto 1fr auto;grid-template-areas:"play . angle" "track track track";gap:7px;align-items:center;padding:8px 6% 6px}
  #ppp-study .room .turn #play{grid-area:play;min-height:36px;padding-inline:14px}
  #ppp-study .room .turn #readout{grid-area:angle;font-size:17px;width:4em}
  #ppp-study .room .turn .track{grid-area:track;width:100%}
