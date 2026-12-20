@@ -141,7 +141,10 @@ body:has(#english:target) .kx-header .kx-en,body:has(#english:target) .kx-footer
  #ppp-study .room .turn #angles button{font-size:12px;min-width:0;min-height:30px;padding-inline:2px}
  #indexPane .tools>div button{padding-inline:1px;font-size:12px}
 }
-@media(max-width:352px){
+@media(max-width:370px){
+ #ppp-study .panel #focusGroup{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 6px}
+ #ppp-study .panel #focusGroup button{min-width:0;white-space:normal;line-height:1.2}
+ #ppp-study .panel #focusGroup button span:last-child{font-size:11px;max-width:100%;overflow-wrap:anywhere}
  #indexPane .tools>div button:nth-child(n+4){flex-basis:40%}
  .kx-header nav{gap:7px;flex-wrap:wrap;justify-content:flex-end}
  .kx-recent>a{flex-direction:column;justify-content:center;text-align:center;padding:6px 4px}
