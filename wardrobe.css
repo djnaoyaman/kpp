@@ -206,3 +206,45 @@ body{margin:0;background:#ffb7dc}
 #ppp-study #movie a:hover{background:#ffe54e}
 #ppp-study #movie small{display:block;margin-top:14px;font-size:.83rem}
 @media(max-width:730px){#ppp-study #movie{grid-template-columns:minmax(0,1fr);gap:22px;padding-inline:6vw}#ppp-study #movie p{font-size:.93rem}}
+
+/* Shared wayfinding. Keep long titles legible at narrow widths. */
+#ppp-study .lookNav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px var(--space) 0;line-height:1.4;font-size:.94rem;font-weight:800}
+#ppp-study .lookNav:has(+ main #indexPane:not([hidden])){display:none}
+#ppp-study .lookNav nav:first-child{min-width:0}
+#ppp-study .lookNav ol{display:flex;list-style:none;padding:0;margin:0;align-items:center}
+#ppp-study .lookNav li{display:flex;align-items:center;min-width:0}
+#ppp-study .lookNav li:not(:last-child){flex:none}
+#ppp-study .lookNav li+li:before{content:"";display:block;width:.46em;height:.46em;border:solid var(--ink);border-width:2px 2px 0 0;transform:rotate(45deg);margin:0 1em 0 .8em;flex:none}
+#ppp-study .lookNav [aria-current]{overflow-wrap:anywhere;font-weight:900}
+#ppp-study .lookNav a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;white-space:nowrap;text-decoration-thickness:1px}
+#ppp-study .lookNav nav:last-child{display:flex;align-items:center;flex:none;gap:12px}
+#ppp-study .lookNav a[rel]{border:var(--line);border-radius:30px;background:var(--paper);box-shadow:2px 2px var(--ink);padding-inline:16px;text-decoration:none}
+#ppp-study .lookNav a[rel=next]{background:var(--ice)}
+#ppp-study .lookCount{font:900 .9rem/1.3 var(--latin);letter-spacing:.04em}
+#ppp-study .lookNav a:hover{color:#880044}
+#ppp-study .lookNav a[rel]:is(:hover,:focus-visible){background:var(--lemon);color:var(--ink)}
+#ppp-study #indexPane:focus{outline:none}
+#ppp-study main #indexPane + section{padding-top:12px;padding-inline:var(--space)}
+@media(min-width:671px){
+ #ppp-study main #indexPane + section:not(:has(#shapes[open])) .room{height:clamp(425px,100svh - 150px,900px);min-height:0}
+}
+@media(max-width:920px){
+ #ppp-study .lookNav{font-size:.875rem}
+ #ppp-study .lookNav a[rel]{padding-inline:11px}
+ #ppp-study .lookNav nav:last-child{gap:8px}
+}
+@media(max-width:720px){
+ #ppp-study .lookNav{font-size:.8125rem;gap:8px;padding:6px 4vw 0}
+ #ppp-study .lookNav li+li:before{margin:0 .65em 0 .48em}
+ #ppp-study .lookNav a[rel]{padding:0;min-width:39px;min-height:39px}
+ #ppp-study .lookNav a[rel] span,#ppp-study .lookCount{display:none}
+ #ppp-study main #indexPane + section{padding-top:9px;padding-inline:4.5vw}
+}
+@media(max-width:370px){
+ #ppp-study .lookNav{font-size:.75rem;gap:5px;padding-inline:3vw}
+ #ppp-study .lookNav nav:last-child{gap:6px}
+ #ppp-study .lookNav li+li:before{margin:0 .5em 0 .28em}
+}
+@media(max-width:670px){
+ #ppp-study main #indexPane + section:not(:has(#shapes[open])) #studio{height:clamp(285px,min(110cqw,100svh - 308px),570px)}
+}

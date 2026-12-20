@@ -1,0 +1,1608 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OEDOEDO | きゃりーぱみゅぱみゅ衣装研究</title>
+<meta name="theme-color" content="#dfe4ee">
+<meta name="description" content="きゃりーぱみゅぱみゅが「OEDOEDO」を披露した2024年5月12日のごぶごぶフェスの衣装を3Dで展示。白いフリル帽とチュールのドレス、厚底靴、白いマイクを紹介します。">
+<link rel="icon" type="image/svg+xml" href="../eye.svg">
+</head><body><style>
+#ppp-study{
+ --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
+ --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
+ container-type:inline-size;color-scheme:light;display:block;margin:0 auto;max-width:1400px;color:var(--ink);font:16px/1.5 'Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans CJK JP',Meiryo,sans-serif;letter-spacing:.01em;isolation:isolate;--latin:'Arial Black',Arial,sans-serif;
+ & *{box-sizing:border-box}
+ & [hidden]{display:none!important}
+ & :is(a,button){color:inherit;font:inherit;letter-spacing:inherit;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+ & button{border:none;background:none;padding:0;cursor:pointer;line-height:1.25}
+ & a{text-underline-offset:4px}
+ & :focus-visible{outline:3px solid #6816fc;outline-offset:2px}
+ & svg{display:block;overflow:visible;max-width:none}
+ & .world{
+  --pad:clamp(19px,3.5cqw,49px);--gap:clamp(21px,3cqw,42px);
+  background:radial-gradient(circle at 6px 6px,#fff8 1.6px, transparent 1.95px) 0 0/17px 17px,#ffb7dc;
+  position:relative;overflow:clip;box-shadow:inset 0 0 0 1px #c7418629;
+ }
+ & :is(.top,.brand,#catalog,#play,#save,.lab,.tag,#links,.indextop,.measure,.turn,#toggle){display:flex;align-items:center}
+ & .top{background:#fffdf1;position:relative;min-height:clamp(73px,8cqw,104px);justify-content:space-between;padding:6px var(--pad) 7px;gap:9px;border-bottom:var(--edge);margin-bottom:12px}
+ & .top:after{content:"";position:absolute;top:100%;left:0;right:0;border-block:var(--edge);height:9px;background:repeating-linear-gradient(-53deg,var(--pink) 0 12px,#fffaf2 12px 24px)}
+ & .brand{gap:clamp(12px,1.63cqw,26px)}
+ & .brand .wordmark{width:clamp(78px,11.2cqw,148px);transform:rotate(-3deg)}
+ & .brand div{display:grid;gap:5px}
+ & .brand b{font-size:clamp(13px,1.61cqw,21px);line-height:1.2;letter-spacing:.045em;font-weight:900;-webkit-text-stroke:.35px}
+ & .brand small{font:1000 clamp(10px,1.03cqw,14px)/1 var(--latin);letter-spacing:.23em;color:var(--berry)}
+ & #catalog {font-size:clamp(13px,1.38cqw,18px);gap:10px;font-weight:900;white-space:nowrap;border:var(--line);border-radius:40px;padding:0 clamp(15px,2.1cqw,30px);background:var(--lemon);min-height:44px;box-shadow:3px 3px var(--ink)}
+ & .gridicon{display:block;width:6px;height:6px;margin:0 8px 8px 0;box-shadow:8px 0,0 8px,8px 8px;background:currentColor;border-radius:1.5px}
+ & #oedoedo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(275px,1fr);grid-template-rows:auto 1fr;grid-template-areas:'room title' 'room panel';gap:0 var(--gap);align-items:stretch;padding:var(--gap) var(--pad) calc(var(--gap) + 8px)}
+ & .room{grid-area:room;min-width:0;display:flex;flex-direction:column;position:relative;align-self:start;width:100%;height:100%;max-height:914px;min-height:clamp(542px,63.7cqw,880px);background:white;border:var(--edge);border-radius:clamp(22px,3.3cqw,42px);box-shadow:5px 6px var(--ink);overflow:hidden}
+ & #studio{position:relative;isolation:isolate;background:var(--board,var(--ice));flex:1;overflow:hidden;width:100%;color:var(--ink)}
+ & #studio.night{color:white}
+ & #dress{position:absolute;display:block;inset:1.4% 0 5.3%;width:100%;height:93.3%;max-width:none;max-height:none;z-index:1;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+ & #dress:active{cursor:grabbing}
+ & #studio.cropped #dress{inset:0;height:100%}
+ & .shadow{position:absolute;bottom:6.3%;left:26%;width:48%;height:4%;background:radial-gradient(ellipse,#48124a3d,transparent 68%);filter:blur(2px)}
+ & #studio.cropped :is(.tip,.viewTag,.shadow),& #studio.clear .shadow{display:none}
+ & #paper{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,#ffffff98 0%,#ffffff27 54%,transparent 54.3%),radial-gradient(ellipse at 50% 47%,#ffffff15 62%,transparent 62.3%);pointer-events:none}
+ & #paper:after{content:'';position:absolute;inset:0;background:radial-gradient(white 1.55px,transparent 1.85px) 0 0/11px 11px;mask-image:radial-gradient(ellipse,#0000 47%,#0009 90%);z-index:-1}
+ & .night #paper{opacity:.88}
+ & #paper svg{position:absolute}
+ & #paper :is(.wings,.cherry,.shoot,.lips){pointer-events:none}
+ & .wings{width:22%;right:3.5%;bottom:16%;transform:rotate(-16deg)}
+ & .cherry{width:15.7%;right:7%;top:17%;transform:rotate(4deg)}
+ & .shoot{width:19%;left:5%;top:23%;transform:rotate(-12deg)}
+ & .lips{width:15.4%;bottom:23%;left:8%;transform:rotate(13deg)}
+ & .spark{width:5.6%}
+ & .s0{left:21%;top:11%}
+ & .s1{right:22%;top:30%;width:4%}
+ & .s2{left:9%;top:46%;width:6%}
+ & .s3{left:20%;top:39%;width:3.6%}
+ & .s4{right:11%;top:40%;width:6.5%}
+ & .s5{right:14%;bottom:37%;width:4%}
+ & .s6{left:23%;bottom:15%;width:5.4%}
+ & .s7{right:23%;bottom:9%;width:3%}
+ & .gaze{transform:translateX(var(--look,0px))}
+ & .viewTag,& .tip{pointer-events:none;position:absolute;font:bold 13px/1 var(--latin);user-select:none}
+ & .viewTag{top:4.2%;left:5%;font:1000 italic clamp(16px,2.37cqw,32px)/1 var(--latin);letter-spacing:-.065em;transform:rotate(-8deg);color:var(--ink);-webkit-text-stroke:4px white;paint-order:stroke fill}
+ & #toggle{position:absolute;z-index:3;right:3.7%;top:3.1%;border:1.6px solid var(--ink);background:#fffcf3;border-radius:999px;gap:4px;min-height:32px;font-size:12px;font-weight:800;color:var(--ink);padding:4px 10px}
+ & #toggle[aria-pressed=false]{background:#ffffffbc}
+ & #toggle[aria-pressed=false] svg{filter:grayscale(1)}
+ & .twinkle{width:16px}
+ & .tip{bottom:1.8%;left:50%;width:max-content;transform:translateX(-50%);font:700 12px/1.35 'Hiragino Sans','Noto Sans CJK JP',sans-serif;letter-spacing:.03em}
+ & .tip b{font:bold 18px/1 Arial;vertical-align:-1px}
+ & .turn{gap:4%;border-top:var(--edge);padding:9px 4.6% 10px;background:var(--paper)}
+ & #play{gap:7px;background:var(--lemon);min-height:42px;font-size:clamp(13px,1.4cqw,17px);font-weight:900;white-space:nowrap;padding:0 .9em;border:var(--line);border-radius:30px;box-shadow:2px 2px var(--ink)}
+ & #play i{display:block;width:0;height:0;border-style:solid;border-color:transparent transparent transparent var(--ink);border-width:6px 0 6px 10px}
+ & #play[aria-pressed=true] i{border:none;border-inline:4px solid;height:13px;width:11px}
+ & .track{min-width:0;flex:1}
+ & #angle{width:100%;margin:0;display:block;height:28px;cursor:ew-resize;appearance:none;background:transparent;accent-color:var(--pink)}
+ & #angle::-webkit-slider-runnable-track{height:4px;background:var(--ink);border-radius:4px}
+ & #angle::-webkit-slider-thumb{appearance:none;width:20px;height:20px;margin-top:-8px;background:radial-gradient(white 0 18%,var(--pink) 20%);border:2px solid var(--ink);border-radius:50%;box-shadow:1px 1px var(--ink)}
+ & #angle::-moz-range-track{height:4px;background:var(--ink)}
+ & #angle::-moz-range-thumb{width:16px;height:16px;background:var(--pink);border:2px solid var(--ink);border-radius:50%}
+ & #angles{display:flex;justify-content:space-between;align-items:center;margin:-3px -5px 0}
+ & #angles button{font-size:12px;min-height:26px;font-weight:700;min-width:30px}
+ & #readout{font:bold clamp(15px,1.8cqw,24px)/1 var(--latin);font-variant-numeric:tabular-nums;text-align:right;width:2.15em}
+ & .heading{grid-area:title;display:grid;place-items:center;align-content:center;gap:clamp(7px,1cqw,13px);padding:4px 0 clamp(16px,2.05cqw,27px)}
+ & .tag{font:1000 clamp(11px,1.25cqw,16px)/1 var(--latin);gap:.75em;letter-spacing:.08em}
+ & .tag i{width:.5em;height:.5em;background:var(--ink);transform:rotate(45deg)}
+ & .tag b{color:white;background:var(--ink);padding:7px 10px 6px;letter-spacing:.08em;border-radius:5px;transform:rotate(-4deg);margin-right:4px}
+ & .heading h2{margin:0;width:100%;padding:0;border:none;transform:rotate(-2.8deg)}
+ & h2 svg{width:100%}
+ & .credits{font-size:clamp(13px,1.5cqw,19px);font-weight:900;line-height:1.3;letter-spacing:.045em}
+ & .credits span{font-size:.84em;padding-right:11px;font-weight:700}
+ & .panel{grid-area:panel;display:flex;flex-direction:column;justify-content:center;background:var(--paper);border:var(--edge);border-radius:clamp(18px,2.4cqw,32px);box-shadow:5px 6px var(--ink);padding:clamp(18px,2.3cqw,32px) clamp(15px,2.25cqw,30px);min-width:0}
+ & .controls{display:grid;gap:clamp(15px,1.85cqw,25px);width:100%}
+ & .lab{font-weight:900;font-size:clamp(14px,1.55cqw,19px);gap:8px;margin:0 0 10px;letter-spacing:.035em}
+ & .lab:before,& #shapes summary:before{content:'';background:var(--pink);width:10px;height:10px;border-radius:50%;border:1.7px solid var(--ink);flex-shrink:0}
+ & #swatchLbl:before{background:var(--ice)}
+ & #shapes summary:before{background:var(--purple)}
+ & #bgName{margin-left:auto;font-weight:600;font-size:13px}
+ & #focusGroup{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2.45%}
+ & #focusGroup button{font-size:clamp(12px,1.3cqw,17px);white-space:nowrap;font-weight:800;display:grid;justify-items:center;align-content:start;gap:7px}
+ & .mini{display:grid;place-items:center;width:100%;aspect-ratio:.97;overflow:hidden;border-radius:24%;background:#ffecf3;border:1.7px solid var(--ink)}
+ & .mini canvas{display:block;width:100%;height:auto}
+ & #focusGroup button:nth-child(2) .mini{background:#e2d8ff}
+ & #focusGroup button:nth-child(3) .mini{background:#b0f5fe}
+ & #focusGroup button:nth-child(4) .mini{background:#ffd7eb}
+ & #focusGroup button:nth-child(5) .mini{background:#c2ffdc}
+ & #focusGroup button[aria-pressed=true] .mini{background:var(--lemon);box-shadow:2px 2px var(--ink);border:2.2px solid var(--ink)}
+ & #focusGroup button[aria-pressed=true]{color:var(--berry)}
+ & #shapes{border-block:2px dashed #ecd7e0;font-size:14px}
+ & #shapes summary{min-height:48px;display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none;letter-spacing:.035em;font-size:clamp(14px,1.55cqw,19px);font-weight:900}
+ & #shapes summary::-webkit-details-marker{display:none}
+ & #shapes summary i{margin-left:auto;position:relative;width:23px;height:23px;background:#ebd5ff;border:1.7px solid var(--ink);border-radius:50%}
+ & #shapes summary i:before,& #shapes summary i:after{position:absolute;content:'';inset:calc(50% - 1px) 4px;background:var(--ink);border-radius:1px}
+ & #shapes summary i:after{transform:rotate(90deg)}
+ & #shapes[open] summary i:after{display:none}
+ & .fine{display:grid;grid-template-columns:max-content minmax(44px,1fr) 3.1em;gap:2px 9px;align-items:center}
+ & .fine input{width:100%;height:34px;margin:0;accent-color:#e82285;cursor:ew-resize}
+ & .fine output{text-align:right;white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
+ & .measure{flex-wrap:wrap;justify-content:space-between;gap:8px;padding:6px 0 10px}
+ & .measure a,& #resetFit{font-size:13px;text-decoration:underline;text-underline-offset:3px}
+ & #resetFit{min-height:34px}
+ & #colors{display:flex;justify-content:space-between;gap:1%;margin:-3px -4px}
+ & #colors button{flex:1;display:grid;place-items:center;min-height:44px;min-width:0}
+ & #colors b{display:block;position:relative;width:clamp(28px,3.88cqw,50px);aspect-ratio:1;border-radius:50%;border:2px solid var(--ink)}
+ & #colors button[aria-pressed=true] b{outline:2px solid var(--ink);outline-offset:2px}
+ & #colors button[aria-pressed=true] b:after{position:absolute;content:'';width:37%;height:20%;border:solid var(--ink);border-width:0 0 3px 3px;left:50%;top:46%;transform:translate(-50%,-50%) rotate(-45deg)}
+ & #colors button:nth-child(5) b:after{border-color:white}
+ & #save{margin-top:3px;background:var(--pink);justify-content:center;gap:10px;border:var(--edge);border-radius:42px;min-height:clamp(50px,5.3cqw,68px);letter-spacing:.055em;font-size:clamp(16px,1.82cqw,23px);font-weight:900;box-shadow:3px 4px var(--ink),inset 0 4px #ffffff55;width:100%}
+ & #save i{position:relative;display:block;width:18px;height:7px;border:solid;border-width:0 2.5px 2.5px;border-radius:0 0 3px 3px;margin:11px 0 0 0}
+ & #save i:after,& #save i:before{content:'';position:absolute;width:8px;height:8px;border:solid;border-width:0 2.5px 2.5px 0;left:50%;top:-11px;transform:translateX(-50%) rotate(45deg)}
+ & #save i:before{height:12px;width:2.5px;background:currentColor;transform:translateX(-50%);border:none;top:-13px}
+ & #save small{font:900 11px/1 var(--latin);letter-spacing:.03em;background:var(--paper);border-radius:4px;border:1.6px solid var(--ink);padding:3px 5px}
+ & .modelnote{font-size:clamp(12px,1.15cqw,15px);color:#644962;margin:16px 0 0;line-height:1.6;letter-spacing:.01em}
+ & #links{justify-content:flex-start;position:relative;padding:18px var(--pad);margin-top:12px;border-top:var(--edge);font-size:clamp(12px,1.3cqw,17px);font-weight:700;background:var(--lemon);flex-wrap:wrap;gap:10px 2.4em}
+ & #links:before{content:'';position:absolute;bottom:100%;left:0;right:0;height:14px;border-bottom:var(--edge);background:conic-gradient(var(--ink) 25%,#fff8f5 0 50%,var(--ink) 0 75%,#fff8f5 0) 0 0/28px 28px}
+ & #links a{text-decoration:none}
+ & #links a{text-decoration:underline;text-decoration-thickness:1.5px}
+ & #links span{margin-left:auto;font-size:.92em}
+ & #indexPane,& #prints{margin:var(--gap) var(--pad) calc(var(--gap) + 8px);padding:var(--gap);background:var(--paper);border:var(--edge);border-radius:24px;box-shadow:5px 6px var(--ink)}
+ & .indextop{margin-bottom:20px;font-size:clamp(17px,2cqw,26px);justify-content:space-between}
+ & .indextop span,& #closePrint{font-size:14px;font-weight:700}
+ & #closePrint{padding:8px 14px;border-radius:32px;border:var(--line);background:var(--lemon)}
+ & #saveHint{margin-bottom:12px;font-size:14px}
+ & .printbox{width:min(460px,100%);background:var(--check);margin:auto}
+ & #exportImg{width:100%;display:block;max-height:none}
+ & :is(#play,#catalog,#save,.mini,#colors b){transition:transform .14s ease}
+ & :is(#play,#catalog,#save):active{transform:translate(2px,2px);box-shadow:1px 1px var(--ink)}
+ @media (hover:hover){
+  & :is(#play,#catalog,#save):hover:not(:active){transform:translate(-1px,-2px)}
+  & #focusGroup button:hover .mini,& #colors button:hover b{transform:translateY(-2.5px)}
+  & #links a:hover,& #angles button:hover,& #shapes summary:hover{color:var(--berry);text-decoration:underline}
+  & #toggle:hover{background:var(--lemon)}
+ }
+ @media (prefers-reduced-motion:reduce){& *{transition:none!important}}
+ @container (max-width:830px){
+  & .world{--pad:2.7cqw;--gap:2.7cqw}
+  & .turn{gap:3%;padding-inline:3.3%}
+  & #play{padding:0 .69em}
+  & #readout{font-size:14px}
+  & #links{gap:10px 1.5em}
+  & .modelnote{margin-top:14px}
+  & #toggle{font-size:11px;padding:4px 7px;min-height:30px}
+  & .viewTag{top:5.4%}
+ }
+ @container (min-width:671px){
+  & #oedoedo:has(#shapes[open]) .room{position:sticky;top:8px;height:clamp(542px,63.7cqw,880px)}
+ }
+ @container (max-width:670px){
+  & .world{--pad:clamp(12px,4.35cqw,28px);--gap:clamp(15px,4.55cqw,25px)}
+  & .top{min-height:63px;margin-bottom:9px}
+  & .top:after{height:7px}
+  & .brand{gap:8px}
+  & .brand .wordmark{width:clamp(56px,16cqw,83px)}
+  & .brand b{font-size:clamp(11px,3.05cqw,16px);letter-spacing:-.035em}
+  & .brand small{font-size:10px;letter-spacing:.12em}
+  & #catalog{font-size:13px;padding-inline:11px;min-height:38px;gap:7px;box-shadow:2px 2px var(--ink)}
+  & #oedoedo{grid-template-columns:100%;grid-template-rows:auto auto auto;grid-template-areas:"title" "room" "panel";row-gap:var(--gap)}
+  & .heading{gap:6px;padding:0}
+  & .tag{font-size:11px}
+  & .tag b{padding:5px 8px}
+  & .heading h2{width:min(78cqw,354px)}
+  & .credits{font-size:12px}
+  & .room{height:auto;min-height:0}
+  & .room,& .panel{box-shadow:3px 4px var(--ink)}
+  & #studio{flex:none;height:clamp(365px,110cqw,570px)}
+  & .tip{font-size:11px;bottom:1.4%}
+  & .viewTag{font-size:clamp(17px,4.9cqw,25px);top:5%}
+  & .turn{padding:6px 4% 8px}
+  & .panel{padding:clamp(17px,5cqw,32px)}
+  & .controls{gap:18px}
+  & #focusGroup button{font-size:clamp(12px,3.3cqw,16px)}
+  & #colors b{width:clamp(28px,8.85cqw,45px)}
+  & #links{gap:11px 4cqw;justify-content:center;padding:15px 3cqw}
+  & #links span{margin:0;text-align:center;flex-basis:100%}
+  & #oedoedo:has(#shapes[open]) .room{position:sticky;z-index:4;top:3px}
+  & #oedoedo:has(#shapes[open]) #studio{height:clamp(242px,68cqw,315px)}
+  & #oedoedo:has(#shapes[open]) .tip{display:none}
+ }
+ @container (max-width:375px){
+  & .gridicon{display:none}
+  & .brand div{gap:4px}
+  & .brand b{font-size:10.6px}
+  & .brand small{font-size:9.6px}
+  & .top{gap:5px}
+  & #catalog{font-size:12px;padding-inline:9px}
+  & #angles button{font-size:11px;min-width:24px}
+  & #play{font-size:12px;padding-inline:.54em}
+  & #readout{font-size:13px}
+  & #links{gap:10px}
+  & .panel{padding-inline:14px}
+  & .turn{padding-inline:3.4%}
+ }
+}
+
+#ppp-study #propsLabel{margin:0 0 7px;min-height:30px}
+#ppp-study #propsLabel:before{background:#ffae24}
+#ppp-study #propRow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.3%}
+#ppp-study #propRow button{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.6px solid var(--ink);border-radius:15px;background:#fde2f3;position:relative;min-width:0;padding:4px 0 6px;gap:3px;line-height:1.35;font-size:clamp(12px,1.25cqw,15px);font-weight:800;white-space:nowrap}
+#ppp-study #propRow button:nth-child(2){background:#ccf8fc}
+#ppp-study #propRow button:nth-child(3){background:#e1d5ff}
+#ppp-study #propRow button:nth-child(4){background:white}
+#ppp-study #propRow button[aria-pressed=true]{background:var(--lemon);box-shadow:2px 2px var(--ink);border:2px solid var(--ink)}
+#ppp-study #propRow button:hover{transform:translateY(-1px)}
+#ppp-study #propRow canvas{display:block;height:clamp(31px,4.1cqw,48px);max-width:100%;object-fit:contain}
+#ppp-study #propRow button i{height:clamp(31px,4.1cqw,48px);display:grid;place-items:center}
+#ppp-study #propRow button i:after{content:"";width:1.52em;height:1.52em;border:2px solid #644962;border-radius:50%;background:linear-gradient(-45deg,transparent calc(50% - 1px),#644962 0 calc(50% + 1px),transparent 0)}
+#ppp-study #solo{margin-left:auto;background:white;border:1.6px solid var(--ink);font-size:13px;font-weight:700;min-height:31px;border-radius:20px;padding:4px 12px;box-shadow:1px 1px var(--ink)}
+#ppp-study #solo:hover,#ppp-study #solo[aria-pressed=true]{background:var(--ice)}
+#ppp-study #solo:disabled{opacity:.49;cursor:default}
+#ppp-study #propChange{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ppp-study #studio.alone .shadow{display:none}
+#ppp-study #studio[data-prop="1"] #paper :is(.s1,.s3,.s5,.s6,.s7),#ppp-study #studio[data-prop="2"] #paper :is(.s1,.s3,.s5,.s6,.s7),#ppp-study #studio[data-prop="3"] #paper :is(.s1,.s3,.s5,.s6,.s7){display:none}
+#ppp-study #studio[data-prop="1"] .cherry{right:2.5%;width:13.5%}
+#ppp-study #studio[data-prop="1"] .wings{right:1.7%;width:17%}
+#ppp-study #studio[data-prop="1"] .shoot{left:1.5%;width:15.5%}
+#ppp-study #studio[data-prop="1"] .lips{left:4%;width:13.4%}
+#ppp-study #studio:is([data-prop="2"],[data-prop="3"]) #paper :is(.wings,.lips,.s2,.s4){display:none}
+#ppp-study #studio:is([data-prop="2"],[data-prop="3"]) #paper .shoot{top:15%;left:2%;width:14%}
+#ppp-study #studio:is([data-prop="2"],[data-prop="3"]) #paper .cherry{top:14%;right:3%;width:14%}
+#ppp-study .controls{gap:13px}
+#ppp-study .modelnote{margin-top:14px}
+#ppp-study #shapes{margin:0}
+#ppp-study #focusGroup .mini{aspect-ratio:1.16}
+#ppp-study #shapes summary{min-height:43px}
+#ppp-study .panel{padding-block:20px}
+#ppp-study .room{height:100%}
+@container(max-width:790px){
+ #ppp-study #propRow{grid-template-columns:1fr 1fr 1.22fr .82fr;gap:2%}
+ #ppp-study #propRow button{font-size:12px}
+ #ppp-study #solo{font-size:12px}
+ #ppp-study #propRow canvas,#ppp-study #propRow button i{height:37px}
+}
+@container(max-width:670px){
+ #ppp-study .room{height:auto}
+ #ppp-study #propRow canvas,#ppp-study #propRow button i{height:clamp(38px,11cqw,56px)}
+ #ppp-study #propRow button{font-size:clamp(12px,3.4cqw,16px)}
+ #ppp-study .controls{gap:17px}
+}
+
+#ppp-study #saveDirect{display:inline-block;border:var(--line);background:var(--lemon);padding:10px 14px;border-radius:28px;box-shadow:2px 2px var(--ink);font-size:14px;font-weight:800;text-decoration:none;margin:0 0 16px}
+</style>
+<link rel="stylesheet" href="../wardrobe.css">
+<style>
+#ppp-study.monster .heading .tag:after{content:"OEDOEDO"}
+#ppp-study.monster #propRow{grid-template-columns:repeat(3,minmax(0,1fr))}
+#ppp-study.monster .top:after{background:repeating-linear-gradient(-53deg,#91adbd 0 11px,#fffaf2 11px 22px)}
+#ppp-study.monster .world{background:radial-gradient(circle at 6px 6px,#fff8 1.7px,transparent 2px) 0 0/17px 17px,#dfe4ee}
+#ppp-study.monster #portraitLink{background:#dfe4ee}
+#ppp-study.monster{--lemon:#fff0a4;--ice:#c0d3ee;--ink:#222849;--paper:#fff9ef;--berry:#ac222e}
+#ppp-study.monster #propRow button:nth-child(1){background:#ffd5d3}
+#ppp-study.monster #propRow button:nth-child(2){background:#d6e5fa}
+#ppp-study.monster #propRow button:nth-child(3){background:#e4e7f0}
+#ppp-study.monster #propRow button[aria-pressed=true]{background:var(--lemon)}
+</style>
+<div id="ppp-study" class="monster" lang="ja">
+<div class="world"><header class="top">
+ <h1 class="brand" aria-label="KPP きゃりーぱみゅぱみゅ衣装研究"><svg viewBox="0 0 223 122" class="wordmark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(2 6)" stroke="#34183e" stroke-width="20" fill="#34183e" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45 56) rotate(-9)"><path d="M-31 29V-27Q-31-41-17-41Q-4-41-4-27V-14L10-34Q20-47 30-38Q40-29 30-17L16-1L33 22Q42 37 25 42Q14 46 7 34L-4 15V29Q-4 43-18 43Q-31 43-31 29Z" fill-rule="evenodd"/></g><g transform="translate(112 48) rotate(5)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g><g transform="translate(176 54) rotate(-3)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g></g><g transform="translate(0 0)" stroke="#fffdf0" stroke-width="15" fill="#fffdf0" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45 56) rotate(-9)"><path d="M-31 29V-27Q-31-41-17-41Q-4-41-4-27V-14L10-34Q20-47 30-38Q40-29 30-17L16-1L33 22Q42 37 25 42Q14 46 7 34L-4 15V29Q-4 43-18 43Q-31 43-31 29Z" fill-rule="evenodd"/></g><g transform="translate(112 48) rotate(5)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g><g transform="translate(176 54) rotate(-3)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g></g><g transform="translate(0 0)" stroke="#34183e" stroke-width="5" fill="#34183e" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45 56) rotate(-9)"><path d="M-31 29V-27Q-31-41-17-41Q-4-41-4-27V-14L10-34Q20-47 30-38Q40-29 30-17L16-1L33 22Q42 37 25 42Q14 46 7 34L-4 15V29Q-4 43-18 43Q-31 43-31 29Z" fill-rule="evenodd"/></g><g transform="translate(112 48) rotate(5)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g><g transform="translate(176 54) rotate(-3)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g></g><g transform="translate(0 0)" stroke="none" stroke-width="0" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45 56) rotate(-9)"><path d="M-31 29V-27Q-31-41-17-41Q-4-41-4-27V-14L10-34Q20-47 30-38Q40-29 30-17L16-1L33 22Q42 37 25 42Q14 46 7 34L-4 15V29Q-4 43-18 43Q-31 43-31 29Z" fill-rule="evenodd" fill="#ff53a6" stroke="#34183e" stroke-width="4.3"/><path stroke="#fff" stroke-width="4.5" opacity=".93" fill="none" d="M-21-20Q-21-32-10-32"/><circle cx="-21" cy="-12" r="2.6" stroke="none" fill="#fff"/></g><g transform="translate(112 48) rotate(5)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd" fill="#fff168" stroke="#34183e" stroke-width="4.3"/><path stroke="#fff" stroke-width="4.5" opacity=".93" fill="none" d="M-21-20Q-21-32-10-32"/><circle cx="-21" cy="-12" r="2.6" stroke="none" fill="#fff"/></g><g transform="translate(176 54) rotate(-3)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd" fill="#64eff2" stroke="#34183e" stroke-width="4.3"/><path stroke="#fff" stroke-width="4.5" opacity=".93" fill="none" d="M-21-20Q-21-32-10-32"/><circle cx="-21" cy="-12" r="2.6" stroke="none" fill="#fff"/></g></g></svg><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>COSTUME ARCHIVE</small></div></h1>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+</header>
+<div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../index.html">トップ</a></li><li><a href="#indexPane" id="openIndex" aria-controls="indexPane">衣装一覧</a></li><li aria-current="page">OEDOEDO</li></ol></nav><nav aria-label="衣装を順に見る"><a rel="prev" href="../isshindoutai/index.html" aria-label="前の衣装「一心同体」" title="前の衣装「一心同体」">前<span>の衣装</span></a><span class="lookCount">26 / 32</span><a rel="next" href="../kuru-kuru-harajuku/index.html" aria-label="次の衣装「KURU KURU HARAJUKU」" title="次の衣装「KURU KURU HARAJUKU」">次<span>の衣装</span></a></nav></div>
+<main><section id="indexPane" hidden aria-label="衣装一覧">
+ <div class="indextop"><strong>衣装一覧</strong><span>全 32 着</span></div>
+<div class="pair"><a href="../index.html"><img src="../pon.webp" width="480" height="480" alt="" loading="lazy"><span><b>PONPONPON</b><small>2011　/　ミュージックビデオ</small></span></a>
+<a href="../tsukematsukeru/index.html"><img src="../tsukematsukeru.webp" width="480" height="480" alt="" loading="lazy"><span><b>つけまつける</b><small>2012　/　ミュージックビデオ</small></span></a>
+<a href="../candy-candy/index.html"><img src="../candy-candy.webp" width="480" height="480" alt="" loading="lazy"><span><b>CANDY CANDY</b><small>2012　/　ミュージックビデオ</small></span></a>
+<a href="../fashion-monster/index.html"><img src="../monster.webp" width="480" height="480" alt="" loading="lazy"><span><b>ファッションモンスター</b><small>2012　/　ミュージックビデオ</small></span></a>
+<a href="../kimi-100/index.html"><img src="../kimi-100.webp" width="480" height="480" alt="" loading="lazy"><span><b>キミに100パーセント</b><small>2016　/　日本武道館公演</small></span></a>
+<a href="../furisodation/index.html"><img src="../furisodation.webp" width="480" height="480" alt="" loading="lazy"><span><b>ふりそでーしょん</b><small>2013　/　ミュージックビデオ</small></span></a>
+<a href="../ninjari-ban-ban/index.html"><img src="../ninjari-ban-ban.webp" width="480" height="480" alt="" loading="lazy"><span><b>にんじゃりばんばん</b><small>2013　/　ミュージックビデオ</small></span></a>
+<a href="../invader-invader/index.html"><img src="../invader-invader.webp" width="480" height="480" alt="" loading="lazy"><span><b>インベーダーインベーダー</b><small>2013　/　ミュージックビデオ</small></span></a>
+<a href="../mottai-nightland/index.html"><img src="../mottai-nightland.webp" width="480" height="480" alt="" loading="lazy"><span><b>もったいないとらんど</b><small>2013　/　ミュージックビデオ</small></span></a>
+<a href="../yume-no-hajima-ring-ring/index.html"><img src="../yume-no-hajima-ring-ring.webp" width="480" height="480" alt="" loading="lazy"><span><b>ゆめのはじまりんりん</b><small>2014　/　ミュージックビデオ</small></span></a>
+<a href="../family-party/index.html"><img src="../family-party.webp" width="480" height="480" alt="" loading="lazy"><span><b>ファミリーパーティー</b><small>2014　/　ミュージックビデオ</small></span></a>
+<a href="../kira-kira-killer/index.html"><img src="../kira-kira-killer.webp" width="480" height="480" alt="" loading="lazy"><span><b>きらきらキラー</b><small>2014　/　ミュージックビデオ</small></span></a>
+<a href="../mondai-girl/index.html"><img src="../mondai-girl.webp" width="480" height="480" alt="" loading="lazy"><span><b>もんだいガール</b><small>2015　/　ミュージックビデオ</small></span></a>
+<a href="../crazy-party-night/index.html"><img src="../crazy-party-night.webp" width="480" height="480" alt="" loading="lazy"><span><b>Crazy Party Night 〜ぱんぷきんの逆襲〜</b><small>2015　/　ミュージックビデオ</small></span></a>
+<a href="../sai-and-kou/index.html"><img src="../sai-and-kou.webp" width="480" height="480" alt="" loading="lazy"><span><b>最&amp;高</b><small>2016　/　ミュージックビデオ</small></span></a>
+<a href="../harajuku-iyahoi/index.html"><img src="../harajuku-iyahoi.webp" width="480" height="480" alt="" loading="lazy"><span><b>原宿いやほい</b><small>2017　/　ミュージックビデオ</small></span></a>
+<a href="../easta/index.html"><img src="../easta.webp" width="480" height="480" alt="" loading="lazy"><span><b>良すた</b><small>2017　/　ミュージックビデオ</small></span></a>
+<a href="../kimi-no-mikata/index.html"><img src="../kimi-no-mikata.webp" width="480" height="480" alt="" loading="lazy"><span><b>きみのみかた</b><small>2018　/　ミュージックビデオ</small></span></a>
+<a href="../kimi-ga-iine-kuretara/index.html"><img src="../kimi-ga-iine-kuretara.webp" width="480" height="480" alt="" loading="lazy"><span><b>きみがいいねくれたら</b><small>2019　/　ミュージックビデオ</small></span></a>
+<a href="../kamaitachi/index.html"><img src="../kamaitachi.webp" width="480" height="480" alt="" loading="lazy"><span><b>かまいたち</b><small>2020　/　ミュージックビデオ</small></span></a>
+<a href="../ninjari-steve-aoki-remix/index.html"><img src="../ninjari-steve-aoki-remix.webp" width="480" height="480" alt="" loading="lazy"><span><b>にんじゃりばんばん Steve Aoki Remix</b><small>2021　/　JAPAN JAM 2021</small></span></a>
+<a href="../gum-gum-girl/index.html"><img src="../gum-gum-girl.webp" width="480" height="480" alt="" loading="lazy"><span><b>ガムガムガール</b><small>2021　/　ミュージックビデオ</small></span></a>
+<a href="../genten-kaihi/index.html"><img src="../genten-kaihi.webp" width="480" height="480" alt="" loading="lazy"><span><b>原点回避</b><small>2021　/　ミュージックビデオ</small></span></a>
+<a href="../maybe-baby/index.html"><img src="../maybe-baby.webp" width="480" height="480" alt="" loading="lazy"><span><b>メイビーベイビー</b><small>2022　/　ロサンゼルス公演</small></span></a>
+<a href="../isshindoutai/index.html"><img src="../isshindoutai.webp" width="480" height="480" alt="" loading="lazy"><span><b>一心同体</b><small>2022　/　ミュージックビデオ</small></span></a>
+<a href="../oedoedo/index.html" id="currentLook" aria-current="page"><img src="../oedoedo.webp" width="480" height="480" alt="" loading="lazy"><span><b>OEDOEDO</b><small>2024　/　ごぶごぶフェス</small></span></a>
+<a href="../kuru-kuru-harajuku/index.html"><img src="../kuru-kuru-harajuku.webp" width="480" height="480" alt="" loading="lazy"><span><b>KURU KURU HARAJUKU</b><small>2025　/　ASOBIEXPO 2025</small></span></a>
+<a href="../dreamin-dreamin/index.html"><img src="../dreamin-dreamin.webp" width="480" height="480" alt="" loading="lazy"><span><b>dreamin dreamin</b><small>2025　/　LINE CUBE SHIBUYA 公演</small></span></a>
+<a href="../genjitsu-tohi/index.html"><img src="../genjitsu-tohi.webp" width="480" height="480" alt="" loading="lazy"><span><b>現実逃避</b><small>2025　/　ZEROTOKYO 公演</small></span></a>
+<a href="../focus-focus/index.html"><img src="../focus-focus.webp" width="480" height="480" alt="" loading="lazy"><span><b>Focus Focus</b><small>2026　/　ミュージックビデオ</small></span></a>
+<a href="../tsukihime/index.html"><img src="../tsukihime.webp" width="480" height="480" alt="" loading="lazy"><span><b>月姫</b><small>2026　/　ミュージックビデオ</small></span></a>
+<a href="../pang-pang-pang/index.html"><img src="../pang-pang-pang.webp" width="480" height="480" alt="" loading="lazy"><span><b>Pang Pang Pang</b><small>2026　/　宮古島での初披露</small></span></a>
+</div>
+</section>
+<section id="oedoedo" aria-label="OEDOEDOを披露した公演の衣装">
+ <div class="heading">
+  <div class="tag"><b>2024</b>LIVE</div>
+<h2 aria-label="OEDOEDO"><svg class="wordmark" viewBox="0 0 462 108" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g font-size="62" font-family="Arial Black,Hiragino Maru Gothic ProN,Noto Sans CJK JP,sans-serif" font-weight="1000" text-anchor="middle" stroke-linejoin="round"><text x="39" y="84" transform="rotate(-3 39 60)" fill="#526780" stroke="#34183e" stroke-width="14">O</text><text x="103" y="84" transform="rotate(2 103 60)" fill="#576482" stroke="#34183e" stroke-width="14">E</text><text x="167" y="84" transform="rotate(-1 167 60)" fill="#806c88" stroke="#34183e" stroke-width="14">D</text><text x="231" y="84" transform="rotate(-3 231 60)" fill="#536981" stroke="#34183e" stroke-width="14">O</text><text x="295" y="84" transform="rotate(2 295 60)" fill="#526780" stroke="#34183e" stroke-width="14">E</text><text x="359" y="84" transform="rotate(-1 359 60)" fill="#576482" stroke="#34183e" stroke-width="14">D</text><text x="423" y="84" transform="rotate(-3 423 60)" fill="#806c88" stroke="#34183e" stroke-width="14">O</text><text x="39" y="79" transform="rotate(-3 39 60)" fill="#526780" stroke="#fffdf3" stroke-width="8">O</text><text x="103" y="79" transform="rotate(2 103 60)" fill="#576482" stroke="#fffdf3" stroke-width="8">E</text><text x="167" y="79" transform="rotate(-1 167 60)" fill="#806c88" stroke="#fffdf3" stroke-width="8">D</text><text x="231" y="79" transform="rotate(-3 231 60)" fill="#536981" stroke="#fffdf3" stroke-width="8">O</text><text x="295" y="79" transform="rotate(2 295 60)" fill="#526780" stroke="#fffdf3" stroke-width="8">E</text><text x="359" y="79" transform="rotate(-1 359 60)" fill="#576482" stroke="#fffdf3" stroke-width="8">D</text><text x="423" y="79" transform="rotate(-3 423 60)" fill="#806c88" stroke="#fffdf3" stroke-width="8">O</text><text x="39" y="79" transform="rotate(-3 39 60)" fill="#526780" stroke="#526780" stroke-width="1">O</text><text x="103" y="79" transform="rotate(2 103 60)" fill="#576482" stroke="#576482" stroke-width="1">E</text><text x="167" y="79" transform="rotate(-1 167 60)" fill="#806c88" stroke="#806c88" stroke-width="1">D</text><text x="231" y="79" transform="rotate(-3 231 60)" fill="#536981" stroke="#536981" stroke-width="1">O</text><text x="295" y="79" transform="rotate(2 295 60)" fill="#526780" stroke="#526780" stroke-width="1">E</text><text x="359" y="79" transform="rotate(-1 359 60)" fill="#576482" stroke="#576482" stroke-width="1">D</text><text x="423" y="79" transform="rotate(-3 423 60)" fill="#806c88" stroke="#806c88" stroke-width="1">O</text></g></svg></h2>
+<div class="credits"><span>衣装の見どころ</span>「OEDOEDO」を披露したごぶごぶフェスの衣装。白いフリル帽と、足首まで垂れる淡いチュールを回転して見られます。</div>
+ </div>
+ <div class="room">
+  <div id="studio">
+   <div id="paper" aria-hidden="true" hidden><svg viewBox="0 0 196 110" class="wings" xmlns="http://www.w3.org/2000/svg" stroke="#36183c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 46Q95 122 181 46 Q95 97 14 46Z" fill="#301931"/><path d="M25 59L13 75M45 70L37 90M70 76L65 99M95 80V105M120 77L125 99M146 68L154 90M165 56L180 75" stroke-width="7"/><path fill="#ff64a9" d="M95 51 Q50 20 78 12 Q90 8 95 20 Q104 5 118 13 Q138 26 95 51Z"/></svg><svg viewBox="0 0 142 108" class="lips" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g stroke="#34183e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 40C25 32 46-3 68 21C81-4 109 26 136 30Q122 45 108 66C94 94 38 95 22 62Z" fill="#ff3981"/><path d="M15 41Q40 43 51 37Q66 31 76 35Q90 34 117 34Q85 76 48 58Q30 52 15 41" fill="#34183e"/><path d="M38 40Q59 32 74 35L101 34L93 53L86 43L52 45L44 56Z" fill="white" stroke-width="2.5"/><path d="M53 61C65 50 87 47 94 51C112 65 98 99 85 101C64 106 71 74 53 61Z" fill="#ff93be"/><path d="M78 61q7 6 7 16" fill="none"/></g><path d="M39 27q10-9 16-5M30 58L38 66" stroke="#ffe4f5" stroke-width="5" fill="none" stroke-linecap="round"/></svg><svg viewBox="0 0 135 131" class="cherry" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g stroke="#34183e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path fill="none" d="M35 79Q86 58 91 7Q98 42 100 86"/><path d="M91 12Q73 0 41 19Q60 40 91 12Z" fill="#a5f761"/><path d="M89 14Q117 4 126 40Q104 44 89 14Z" fill="#8dffb2"/><path d="M62 19L91 12L110 26" fill="none" stroke-width="2.4"/><circle cx="35" cy="82" r="30" fill="#ff377f"/><circle cx="99" cy="95" r="30" fill="#ff377f"/></g><g transform="translate(35 82) rotate(-12) scale(0.525)" stroke="#34183e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(-58)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(-30)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(0)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(30)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(58)" d="M 0 -38 L0 -52" stroke-width="5"/><circle r="40" fill="white"/><path d="M-36 2Q-23 37 14 28Q-4 46-24 28Q-35 19-36 2" fill="#e1d9ff" stroke="none"/><g transform="translate(3 0)"><g class="gaze"><circle r="26" fill="#81f4ed"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(0)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(24)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(48)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(72)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(96)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(120)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(144)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(168)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(192)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(216)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(240)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(264)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(288)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(312)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(336)" opacity=".38"/><circle r="15.5" fill="#34183e"/><g fill="white" stroke="none"><circle cx="-9" cy="-10" r="7"/><circle cx="8" cy="7" r="3.2"/></g></g></g></g><g transform="translate(99 95) rotate(16) scale(0.525)" stroke="#34183e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(-58)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(-30)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(0)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(30)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(58)" d="M 0 -38 L0 -52" stroke-width="5"/><circle r="40" fill="white"/><path d="M-36 2Q-23 37 14 28Q-4 46-24 28Q-35 19-36 2" fill="#e1d9ff" stroke="none"/><g transform="translate(-2 0)"><g class="gaze"><circle r="26" fill="#ffe554"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(0)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(24)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(48)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(72)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(96)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(120)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(144)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(168)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(192)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(216)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(240)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(264)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(288)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(312)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(336)" opacity=".38"/><circle r="15.5" fill="#34183e"/><g fill="white" stroke="none"><circle cx="-9" cy="-10" r="7"/><circle cx="8" cy="7" r="3.2"/></g></g></g></g></svg><svg viewBox="0 0 150 117" class="shoot" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g stroke="#34183e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M76 8C47 39 70 95 124 76A52 52 0 1 1 76 8Z" fill="#ffec5e"/><path d="M21 48Q22 34 34 26" stroke="white" stroke-width="6" fill="none"/></g><polygon transform="translate(106 42) rotate(-18)" points="0.0,-30.0 9.0,-12.4 28.5,-9.3 14.6,4.7 17.6,24.3 0.0,15.3 -17.6,24.3 -14.6,4.7 -28.5,-9.3 -9.0,-12.4" fill="#ff629c" stroke="#34183e" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><polygon transform="translate(137 13) rotate(25)" points="0.0,-11.0 3.3,-4.5 10.5,-3.4 5.3,1.7 6.5,8.9 0.0,5.6 -6.5,8.9 -5.3,1.7 -10.5,-3.4 -3.3,-4.5" fill="#9ffaf5" stroke="#34183e" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff36a" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s3" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fa77c7" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s4" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s5" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#ffff70" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s6" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s7" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+   <div class="viewTag" id="rotationLabel">360°</div>
+   <button id="toggle" type="button" aria-pressed="false" aria-label="背景の飾りを切り替える"><svg viewBox="0 0 50 50" class="twinkle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><polygon transform="translate(25 25) rotate(12)" points="0.0,-23.0 6.9,-9.5 21.9,-7.1 11.2,3.6 13.5,18.6 0.0,11.7 -13.5,18.6 -11.2,3.6 -21.9,-7.1 -6.9,-9.5" fill="#ffed68" stroke="#34183e" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"/></svg><span>飾り OFF</span></button>
+   <div class="shadow"></div>
+   <canvas id="dress" style="background:url(../oedoedo.webp) center/contain no-repeat" width="780" height="780" role="img" aria-label="OEDOEDOを披露した公演衣装の全身マネキン。左右にドラッグして回転"></canvas>
+   <div class="tip" id="tip">左右にドラッグして回転</div>
+  </div>
+  <div class="turn">
+   <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
+   <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
+   <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
+  </div>
+ </div>
+ <div class="panel">
+
+  <div class="controls">
+   <div class="group">
+    <div class="lab" id="zoomLbl">見る部分</div>
+    <div id="focusGroup" role="group" aria-labelledby="zoomLbl"><button aria-pressed="true" data-focus="0"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>全身</span></button><button aria-pressed="false" data-focus="3"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>帽子と髪</span></button><button aria-pressed="false" data-focus="1"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>上半身</span></button><button aria-pressed="false" data-focus="2"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>スカート</span></button><button aria-pressed="false" data-focus="4"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>足元</span></button></div>
+   </div>
+   <div class="prop-zone">
+    <div class="lab" id="propsLabel">マイク・靴<button id="solo" type="button" aria-pressed="false" aria-controls="studio">マイクだけ見る</button></div>
+    <div id="propRow" role="group" aria-label="マイクと靴の表示を選ぶ">
+     <button type="button" data-prop="1" aria-pressed="true"><canvas width="150" height="114" aria-hidden="true"></canvas><span>マイク</span></button>
+     <button type="button" data-prop="2" aria-pressed="false"><canvas width="150" height="114" aria-hidden="true"></canvas><span>靴</span></button>
+     <button type="button" data-prop="0" aria-pressed="false"><i aria-hidden="true"></i><span>なし</span></button>
+    </div>
+    <span id="propChange" role="status"></span>
+   </div>
+   <details id="shapes"><summary><span>シルエットを調整</span><i aria-hidden="true"></i></summary>
+   <div class="fine">
+    <label for="headFit">頭の大きさ</label><input id="headFit" type="range" min="-7" max="7" step="1" value="0"><output for="headFit" id="headFitValue">標準</output>
+    <label for="lengthFit">編み髪の長さ</label><input id="lengthFit" type="range" min="-14" max="14" step="1" value="0"><output for="lengthFit" id="lengthFitValue">標準</output>
+    <label for="shoulderFit">肩幅</label><input id="shoulderFit" type="range" min="-9" max="9" step="1" value="0"><output for="shoulderFit" id="shoulderFitValue">標準</output>
+    <label for="waistFit">腰の位置</label><input id="waistFit" type="range" min="-10" max="10" step="1" value="0"><output for="waistFit" id="waistFitValue">標準</output>
+    <label for="volumeFit">ドレスの裾幅</label><input id="volumeFit" type="range" min="-13" max="13" step="1" value="0"><output for="volumeFit" id="volumeFitValue">標準</output>
+    <label for="legFit">ふくらはぎの幅</label><input id="legFit" type="range" min="-14" max="18" step="1" value="0"><output for="legFit" id="legFitValue">標準</output>
+   </div>
+   <div class="measure"><a href="https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg" target="_blank" rel="noopener noreferrer">全身の資料を見る</a><button type="button" id="resetFit">標準に戻す</button></div>
+   </details>
+   <div class="group">
+    <div class="lab" id="swatchLbl">背景 <span id="bgName" aria-live="polite">淡い藤色</span></div>
+    <div id="colors" role="group" aria-labelledby="swatchLbl"></div>
+   </div>
+   <button type="button" id="save"><i aria-hidden="true"></i><span>画像を保存</span><small>PNG</small></button>
+  </div>
+<p class="modelnote"><span id="pieceText" aria-live="polite">「OEDOEDO」を披露した公演の、マイクを添えた衣装。写真が撮られた瞬間の曲は確認できていません。</span> <a id="pieceSrc" href="https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg" target="_blank" rel="noopener noreferrer">帽子から厚底までの当日写真｜THE FIRST TIMES</a></p>
+ </div>
+</section>
+<div id="prints" hidden>
+ <div class="indextop"><b>保存用の画像</b><button type="button" id="closePrint">閉じる</button></div>
+ <div id="saveHint" role="status"></div>
+ <a id="saveDirect" download="oedoedo.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
+</div>
+</main><div id="links"><a href="https://www.thefirsttimes.jp/report/0000422324/" target="_blank" rel="noopener noreferrer">公演の記事</a><a href="https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg" target="_blank" rel="noopener noreferrer">全身の資料</a><a class="other" href="../isshindoutai/index.html"><small>前の衣装</small>一心同体</a><a class="other" href="../kuru-kuru-harajuku/index.html"><small>次の衣装</small>KURU KURU HARAJUKU</a><span>非公式の衣装研究</span></div>
+<!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">LIVE</b><h2 id="mvTitle">2024年5月12日、ごぶごぶフェス</h2></div><div><p>4曲目に観客と動きを合わせた「OEDOEDO」。同じステージの写真から衣装を再現しました。撮影曲は不明です。公式MVが見つからないため、埋め込みはありません。歌詞映像とダンス練習映像は別資料です。</p><a target="_blank" rel="noopener noreferrer" href="https://www.thefirsttimes.jp/report/0000422324/">公演レポートで衣装を見る ↗</a></div></section><!--endmovie-->
+<article id="field" aria-labelledby="noteTitle">
+  <div class="paperLabel">COSTUME NOTES</div>
+  <div id="folio">
+    <div id="detailPhoto">
+<button id="portraitLink" aria-label="上半身を拡大する" type="button"><canvas id="closeup" width="650" height="514" aria-label="淡い青の小さな花飾り。透ける布が胸の下から縦に落ち、前身頃には布が弧を描く重なりがあります。"></canvas></button><b>淡い青の小さな花飾り。透ける布が胸の下から縦に落ち、前身頃には布が弧を描く重なりがあります。</b>
+    </div>
+    <div class="text">
+<h2 id="noteTitle">白いフリル帽から、青みを帯びた薄布の裾へ</h2>
+<p>2024年5月12日の「ごぶごぶフェスティバル2024」で、きゃりーぱみゅぱみゅは4曲目に「OEDOEDO」を披露しました。ぴあの公演記事には、客席に動きをレクチャーしてから歌ったとあります。この展示は、THE FIRST TIMESが同じ出演枠のレポートに掲載した白い衣装をもとにしています。</p>
+<p>白いフリル帽は大きく張り出し、縁の薄布が波打って顔の周りに重なります。茶色の前髪を眉の高さにそろえ、胸の左右に細い三つ編みを下ろします。編み束の途中には、小さな淡色の点飾りが見えます。</p>
+<p>白い短い袖は丸くふくらみ、縁にひだが重なります。胸元には淡青の花。淡青白のドレスに、足首まで落ちる薄い布を合わせています。胸の下から縦に落ちるひだの間に、弧を描く重なりが見え、膝の辺りでは内側の濃い色が透けます。</p>
+<p>足元は濃紺に見える厚底で、履き口に淡い紫や桃色のひだがあります。写真に写る白いハンドマイクも、靴とは別に回転して見られます。</p>
+<div class="detailLinks"><button data-show="3" data-yaw="18">帽子と編み髪を見る</button><button data-show="1" data-yaw="12">胸元と袖を見る</button><button data-show="2" data-yaw="20">スカートを見る</button><button data-show="4" data-yaw="25">靴を見る</button></div>
+    </div>
+  </div>
+</article>
+<section id="sources">
+<div><h2>資料と再現範囲</h2><p>THE FIRST TIMESの同じ出演枠にある当日の全身写真と寄り、ぴあの公演記事と曲順を参照しました。掲載写真の瞬間に歌っていた曲と、この曲専用の衣装かどうかは未確認です。背面、帽子の内部、チュール状の布の正確な材質と重ね順、透けて見える内側の構造、靴底とマイクの細部は写真に基づく推定です。腕を下ろした無地のマネキンで展示しています。</p></div>
+<ul>
+<li><a href="https://www.thefirsttimes.jp/report/0000422324/" target="_blank" rel="noopener noreferrer">同じ出演枠の写真と公演レポート｜THE FIRST TIMES</a></li>
+<li><a href="https://lp.p.pia.jp/article/news/368644/index.html" target="_blank" rel="noopener noreferrer">4曲目と客席への振り付けのレクチャー｜ぴあ</a></li>
+<li><a href="https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg" target="_blank" rel="noopener noreferrer">帽子から厚底までの当日写真｜THE FIRST TIMES</a></li>
+<li><a href="https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230002.jpg" target="_blank" rel="noopener noreferrer">帽子・胸元・白いマイクの当日写真｜THE FIRST TIMES</a></li>
+</ul>
+</section>
+<footer><b>きゃりーぱみゅぱみゅ衣装研究</b><a href="#ppp-study">ページの先頭へ</a></footer>
+</div>
+</div>
+<script>
+(()=>{
+"use strict";
+function makeCostume(lite){
+ const C=false,lav=0xb6a6ef,red=0xb51c42;
+ const {sin,cos,PI,max,min,exp,pow,abs,hypot}=Math,TAU=2*PI;
+ const sat=x=>max(0,min(x,1)),bell=(x,w)=>exp(-(x*x)/(w*w)), lerp=(a,b,t)=>a+(b-a)*t;
+ const verts=[],faces=[], groups=[];
+ let part='base',layer=0;
+ function fit(p){
+   const x=p[0],y=p[1],z=p[2],s=x<0?-1:1;
+   if(part==='head'){
+    p[0]=.94*x;p[1]=-42.2+(y+42.79)*.922;
+    p[2]=z*.935;
+   }else if(part==='neck'){
+    const w=.848+.09*sat((y+38)/4);
+    p[0]=w*x;p[2]=z*w;
+   }else if(part==='arm'){
+    const a=sat((y+21)/42);
+    p[0]=x*.827-s*(.71+3.76*a)+s*(1+6*a);
+    p[1]=-20.95+(y+17.41)*1.08;
+    p[2]=z*.817+.8*a;
+   }else if(part==='hand'){
+    p[0]=s*38.26+.865*(x-s*43.07)-s*.185*(y-19.5);
+    p[1]=18.93+.948*(y-19.5)+s*.19*(x-s*43.07);
+    p[2]=4.35+.9*(z-4.31);
+   }else if(part==='leg'){
+    const h=sat((y-25)/55),m=10+2.82*h;
+    const slim=.804+.023*bell(y-53,7)-.03*bell(y-77,6);
+    const w=(.893-.068*bell(y-49,12)-.047*bell(y-64,10))*slim;
+    const axis=8.56+.28*h-.54*bell(y-48,15);
+    p[0]=s*axis+(x-s*m)*w;
+    const cz=.98*bell(y-55,7)-.96*bell(y-70,8);
+    p[2]=cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7));
+    p[1]=y-2.4*bell(y-45,14);
+   }
+   return p;
+ }
+
+ function grid(n,m,make,material,mode=0,shine=.12){
+  const f=(a,t)=>fit(make(a,t));
+  const offset=verts.length/9,first=faces.length;
+  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
+   let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
+   let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
+   let nx=dy*ez-dz*ey,ny=dz*ex-dx*ez,nz=dx*ey-dy*ex,len=hypot(nx,ny,nz)||1;
+   verts.push(p[0],p[1],p[2],nx/len,ny/len,nz/len,p[3]??u,p[4]??t,p[5]??1);
+   if(j&&i){let v=offset+j*(n+1)+i;faces.push(v-n-2,v-n-1,v,v-n-2,v,v-1)}
+  }
+  groups.push({part,layer,first,end:faces.length,material,mode,shine,offset,last:verts.length/9});
+ }
+ function lathe(section,material,shine=.15,mode=0){
+  grid(64,section.length-1,(a,t)=>{
+   let p=t*(section.length-1),k=min(section.length-2,Math.floor(p)),f=p-k;
+   let [x,y,z,o]=section[k].map((v,i)=>lerp(v,section[k+1][i],f));
+   return [x*sin(a),y,(z??x)*cos(a),a/TAU,t,o??1];
+  },material,mode,shine);
+ }
+ const cream=0xfff6e3,gold=0xd39a4a,white=0xfffbfb,pink=0xff568e;
+  // Smooth section lofts for the exhibition mannequin and accessories
+ const porcelain=0xf3eee9, optic=0xfffbfd;
+ function interp(seq,t){
+  let j=t*(seq.length-1),i=min(seq.length-2,Math.floor(j)),u=j-i;
+  const a=seq[max(0,i-1)],b=seq[i],c=seq[i+1],d=seq[min(seq.length-1,i+2)];
+  return b.map((v,k)=>v+.5*u*(c[k]-a[k]+u*(2*a[k]-5*v+4*c[k]-d[k]+u*(3*(v-c[k])+d[k]-a[k]))));
+ }
+ let mirror=1;
+ function shape(seq,color,spec=.12,n=36,k=3,transform=null){
+  grid(n,(seq.length-1)*k,(a,t)=>{
+   a*=mirror;
+   let [y,x,z,rx,rz,ao]=interp(seq,t);
+   let q=[x+rx*sin(a),y,z+rz*cos(a)];
+   if(transform)q=transform(...q,a,t);
+   return [q[0],q[1],q[2],a/TAU,part==="leg"?y:t,ao??1]
+  },color,0,spec)
+ }
+ function oval(x,y,z,rx,ry,rz,col,spec=.14,n=24,transform=null){
+  grid(n,Math.max(8,Math.round(n/2)),(a,t)=>{
+   a*=mirror;let b=PI*(.0005+.999*t), q=[x+rx*sin(b)*sin(a),y-ry*cos(b),z+rz*sin(b)*cos(a)];
+   return transform?transform(...q):q
+  },col,0,spec)
+ }
+ function cord(A,B,r,col,spec=.14){
+  const U=B[0]-A[0],V=B[1]-A[1],Z=B[2]-A[2],d=hypot(U,V,Z)||1,p=hypot(U,V)||1;
+  grid(10,2,(a,t)=>{
+   const u=cos(a)*r,v=sin(a)*r;
+   return [A[0]+U*t+V*u/p+U*Z*v/(p*d),A[1]+V*t-U*u/p+V*Z*v/(p*d),A[2]+Z*t-v*p/d];
+  },col,0,spec)
+ }
+ part='neck';shape([[-51,0,-1,4,4,.76],[-44,0,-.8,4.75,4.9,.71],[-40,0,-.4,4.94,5.55,.93],[-37,0,-.25,6.4,6.22,1],[-33,0,0,8.2,7.1,.87],[-29,0,0,8.5,7.3,.69]],porcelain,.08,48);
+ part='head';shape([[-68.9,0,-1.05,.06,.08],[-68.27,0,-.9,3.54,4.1],[-66.2,0,-.96,6.38,7.27],[-63,0,-1,8.09,9.13],[-59,0,-1,8.93,10.32],[-55.25,0,-.6,8.8,10.18],[-51.48,0,-.03,8.04,9.46],[-48,0,.88,6.98,8.27],[-45.44,0,2.61,5.58,6.12],[-43.48,0,4.2,3.3,4.2],[-42.79,0,5.6,.16,.35]],porcelain,.095,58,4);
+ mirror=1;layer=0;part="base";
+ const norm=v=>{let s=hypot(...v)||1;return v.map(x=>x/s)};
+ const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+ const sub=(a,b)=>a.map((v,i)=>v-b[i]), add=(a,b,s=1)=>a.map((v,i)=>v+b[i]*s);
+ // surface of revolution about an arbitrary line; sections are measured along that axis.
+ function turned(A,D,profile,col,spec=.24,mode=0,div=28){
+  const K=norm(D),I=norm(cross(K,abs(K[2])>.91?[0,1,0]:[0,0,1])),J=cross(I,K);
+  grid(div,profile.length-1,(a,t)=>{
+   const u=t*(profile.length-1),j=min(profile.length-2,Math.floor(u)),v=u-j;
+   const y=lerp(profile[j][0],profile[j+1][0],v),r=lerp(profile[j][1],profile[j+1][1],v);
+   const p=add(add(add(A,K,y),I,r*sin(a)),J,r*cos(a));
+   return [...p,a/TAU,y,1];
+  },col,mode,spec);
+ }
+ function tube(A,B,r,c,spec=.22,mode=0,div=24){
+  const M=sub(B,A),h=hypot(...M),b=min(.12*r,.2*h);
+  turned(A,M,[[0,.002],[0,r-b],[b,r],[h-b,r],[h,r-b],[h,.002]],c,spec,mode,div);
+ }
+ function shaft(x,y0,y1,z,r,col,spec=.22,mode=0){tube([x,y0,z],[x,y1,z],r,col,spec,mode)}
+ function ring(cx,cy,cz,R,w,color,depth=1){
+  grid(80,18,(a,t)=>{
+   let q=t*TAU,r=R+w*cos(q);
+   return [cx+r*cos(a),cy+r*sin(a),cz+depth*w*sin(q),a/TAU,t,.91+.09*cos(q)];
+  },color,0,.245);
+ }
+ function pad(cx,cy,cz,w,h,d,c,warp=0){
+  const round=n=>Math.sign(n)*pow(abs(n),.34);
+  grid(36,20,(a,t)=>{
+   let q=(t-.5)*PI, x=round(sin(a)*cos(q)),z=round(cos(a)*cos(q));
+   return [cx+x*w,cy+round(sin(q))*h-warp*x*x,cz+z*d*(1-.22*abs(warp)*(1-x*x))];
+  },c,0,.16)
+ }
+// Loft along an anatomical centerline, preserving the sleeve's softly gathered edges.
+function oedoLoft(rows,a,t,fold=0,lift=0){
+ const [x,y,z,rx,rz]=interp(rows,t);
+ const K=norm(sub(interp(rows,min(1,t+.0005)).slice(0,3),interp(rows,max(0,t-.0005)).slice(0,3)));
+ const X=norm(cross(K,[0,0,1])),B=cross(X,K);
+ const ripple=fold*(.52*sin(7*a+4*t)+.29*cos(12*a-3*t)+.17*sin(21*a+2*t))*(.32+.68*t);
+ return [...add(add([x,y,z],X,(rx+lift+ripple)*sin(a)),B,(rz+lift+ripple)*cos(a)),a/TAU,t,.98+.07*ripple];
+}
+function oedoThread(path,radius,color,steps=60){
+ grid(11,steps,(a,t)=>{
+  const p=path(t),K=norm(sub(path(min(1,t+.0004)),path(max(0,t-.0004))));
+  const X=norm(cross(K,abs(K[2])>.88?[0,1,0]:[0,0,1])),B=cross(X,K);
+  const r=radius(t);
+  return add(add(p,X,sin(a)*r),B,cos(a)*r);
+ },color,0,.31);
+}
+
+{
+part='bodice';
+const chest=[
+ [-41.63,4.6,4.91,-.41],[-40.89,5.1,5.23,-.39],[-38.57,9.3,6.1,-.28],
+ [-36.25,14.26,7.77,-.31],[-30.10,14.39,9.1,.00],[-24,13.45,9.63,.33],
+ [-18.65,13.10,9.77,.32],[-11.4,13.33,9.1,.19],[-4,13.99,9.04,.08],[2.5,15.22,9.63,.15]
+];
+const fabric=(a,t,lift=0)=>{
+ const [y,rx,rz,z]=interp(chest,t),c=cos(a),s=sin(a);
+ const f=(.22*cos(a*16+3*t)+.15*sin(a*28-6*t))*(.25+.75*sin(PI*t));
+ return [(rx+f+lift)*s,y+.38*bell(t,.22)*cos(5*a),z+(rz+f+lift)*c,a/TAU,t,.97+.07*f];
+};
+grid(122,59,(a,t)=>fabric(a,t),0xf5f0ec,0,.14);
+grid(110,8,(a,t)=>fabric(a,.015+.038*t,.105+.13*sin(PI*t)),0xfbf7f4,0,.22);
+
+part='chestbow';
+for(const side of [-1,1]){
+ grid(25,36,(a,t)=>{
+  const u=a/PI-1,span=sin(PI*t),fold=.31*cos(5*u-2*t);
+  return [side*(.55+3.60*span+.51*t+u*(.26+.56*span)),
+   -40.2-1.22*span+1.75*t+u*(.18+1.59*span),5.02+2.2*span+.32*t+fold,a/TAU,t,.98];
+ },0xf6e7eb,40,.16);
+ grid(27,33,(a,t)=>{
+  const u=a/PI-1;
+  return [side*(.52+2.4*t+(1.08+.43*t)*u),-39.83+9.70*t+.79*u*t,
+   5.42+4.61*t+.45*sin(5*u+3*t)+.44*sin(PI*t),a/TAU,t,.98+.053*cos(5*u-3*t)];
+ },0xf6e8ee,41,.18);
+}
+// Rolled spiral petals in the small cool-blue rose at the chest.
+const rose=[.95,-25.75,10.70];
+oval(...rose,2.61,2.52,.65,0x9cafc2,.43,31);
+for(let j=0;j<9;j++){
+ const u=j/8,phase=j*1.433,r=.48+1.88*u;
+ grid(20,28,(a,t)=>{
+  const breadth=a/PI-1,b=phase+(t-.53)*(2.09-.57*u),m=r+.34*sin(PI*t)+(.30+.21*u)*breadth;
+  const x=rose[0]+1.06*m*sin(b),y=rose[1]-m*cos(b);
+  return [x,y,rose[2]+1.23-.83*u+.32*sin(PI*t)+.38*breadth+.14*cos(4*b),a/TAU,t,.97+.082*breadth];
+ },[0xe6e9f3,0xc4d3df,0xd4deeb][j%3],34,.45);
+}
+oval(.9,-25.8,12.23,.39,.39,.22,0xe1e9f2,.56,16);
+
+for(const side of [-1,1]){
+ layer=4;part='arm';
+ const bent=side===1?1:0;
+ const arms=[
+  [side*14.4,-34,-.43,4.2,4.6],[side*17.4,-30.4,-.34,4.37,4.31],
+  [side*21.0,-24.9,-.01,3.92,3.81],[side*24.7,-18.32,.58,3.29,3.30],
+  [side*27.5,-11.3,1.14,3.06,3.17],[side*29.1,-4.55,1.88+.34*bent,2.73,2.89],
+  [side*30.95,1.59,2.66+.68*bent,2.19,2.26],[side*31.51,4.05,3.01+.78*bent,1.95,1.93]
+ ];
+ grid(55,50,(a,t)=>oedoLoft(arms,a,t),porcelain,0,.10);
+ const hand=(x,y,z)=>[side*(31.47+x+.13*y),3.36+y-.16*x,3.05+.78*bent+z+.07*y];
+ mirror=side;
+ shape([[-.91,0,0,1.87,1.88],[1.24,0,0,2.04,1.65],[3.45,0,.10,2.63,1.56],[6.16,.09,.16,2.48,1.30],[7.14,.06,.11,1.97,.92]],porcelain,.10,35,3,hand);
+ for(let i=0;i<4;i++){
+  const x=-1.66+i*1.15,w=[.64,.69,.66,.55][i],end=[9.65,11.42,10.75,9.54][i],c=bent*(.43+.11*i);
+  shape([[5.87,x,.1,w*1.14,.89],[7.32,x,.10,w,.68],[end-.67,x-.10,-.17-c,w*.78,.55],[end,x-.19,-.47-c,.04,.07]],porcelain,.09,15,3,hand);
+ }
+ shape([[3.21,-1.65,.2,.81,.91],[4.67,-2.60,.14,.87,.95],[6.52,-3.24,-.17,.73,.76],[7.61,-3.19,-.49,.06,.066]],porcelain,.10,17,3,hand);
+ mirror=1;
+ layer=0;part='sleeve';
+ const puff=[
+  [side*12.05,-36.72,-.51,4.86,5.10],[side*15.6,-35.55,-.64,6.22,6.44],
+  [side*19.1,-33.20,-.43,7.16,7.31],[side*21.9,-29.86,-.16,7.22,7.07],
+  [side*23.34,-25.84,.26,6.50,6.64],[side*24.30,-22.30,.69,4.71,4.87],
+  [side*24.80,-20.88,.79,4.27,4.31]
+ ];
+ grid(103,43,(a,t)=>oedoLoft(puff,a,t,1),0xf2eced,0,.18);
+ grid(112,12,(a,t)=>oedoLoft(puff,a,.958+.04*t,.53,.13+.14*sin(PI*t)),0xf9f4ed,0,.22);
+ for(let j=0;j<3;j++){
+  const start=.29+.255*j;
+  grid(136,27,(a,t)=>{
+   const b=a+.028*sin(PI*t)*sin(a*6),turn=(.055+.105*t)*(.8+.2*cos(8*a+j));
+   const rad=t*(.70+.15*j)+sin(PI*t)*(1.07+.16*j)+(.34*sin(11*a-3*j)+.22*cos(17*a+4*t))*sin(PI*.83*t);
+   const p=oedoLoft(puff,b,min(1,start+turn),1.11,rad);
+   p[1]+=.73*sin(9*a+j)*t+.42*sin(19*a-j)*t*t;
+   return p;
+  },j===1?0xf5eef0:0xfff8f6,40,.23);
+  grid(137,6,(a,t)=>{
+   const q=.94+.06*t,turn=(.055+.105*q)*(.8+.2*cos(8*a+j));
+   const rad=q*(.70+.15*j)+sin(PI*q)*(1.07+.16*j)+(.34*sin(11*a-3*j)+.22*cos(17*a+4*q))*sin(PI*.83*q);
+   const p=oedoLoft(puff,a,min(1,start+turn),1.11,rad+.068*sin(PI*t));
+   p[1]+=.73*sin(9*a+j)*q+.42*sin(19*a-j)*q*q;
+   return p;
+  },0xfff8fa,40,.15);
+ }
+}
+layer=0;
+}
+
+{
+layer=0;part='skirt';
+const skirtSeam=(a,t,lift=0)=>{
+ const c=cos(a),s=sin(a),front=(.5+.5*c)**1.8;
+ const y=-31.1+5.09*front+75.2*t+(6.4*front-3.7*abs(s))*t**5+1.21*sin(5*a)*t**4;
+ const drape=(.57*sin(12*a+.73*t)+.37*cos(19*a-2.3*t))*sin(PI*.72*t)+.28*cos(20*a)*bell(t,.24);
+ const bellShape=.79*sin(PI*.67*t);
+ const x=12.1+9.53*bellShape+2.0*t,z=9.65+5.73*bellShape+2.20*t;
+ return [(x+drape+lift)*s,y,.07+(z+drape*.75+lift)*c,a/TAU,t,.975+.124*drape];
+};
+grid(138,66,skirtSeam,0xd8e4e8,0,.13);
+grid(139,9,(a,t)=>skirtSeam(a,.013+.022*t,.085+.096*sin(PI*t)),0xe8edf1,0,.17);
+
+// A short inner binding can be read through the long veil near the knees.
+const frontFade=a=>(.5+.5*cos(a))**1.7;
+const inner=(a,t)=>{
+ const c=cos(a),s=sin(a),edge=.57*sin(PI*t)+.49*t;
+ return [(15.4+3.5*edge)*s,36+14.9*t+(3.07*abs(s)-2.43*frontFade(a))*t**4+.71*cos(7*a)*t,.10+(12.7+1.4*edge)*c,a/TAU,t,.98];
+};
+grid(102,31,inner,0x464957,0,.12);
+grid(104,10,(a,t)=>inner(a,.954+.046*t),0x414453,0,.14);
+
+const veil=(a,t,lift=0,twist=0)=>{
+ const c=cos(a),s=sin(a),front=(.5+.5*c)**1.6,w=pow(t,.55);
+ const sways=.74*sin(6*a-1.1*t)+.43*sin(13*a+2.2*t)+.30*cos(20*a-4*t)+.25*cos(27*a+2*t);
+ const started=.30*sin(22*a)+.25*cos(36*a);
+ const x=12.7+10.48*w+1.45*sin(PI*t)-1.64*t**4;
+ const z=10.1+7.75*w-1.31*t**3+1.02*sin(PI*t);
+ const off=.48*sin(PI*t)+.54*t*sin(a*.5)**2;
+ const fold=(sways*w+started*(1-t)+.23*sin(t*5.6+a*33)*sin(PI*t))*1.09;
+ const hem=t**12*(.88*cos(5*a+.23)+.61*sin(9*a-.35)+.26*cos(17*a+2*t));
+ return [off+(x+fold+lift)*s,-31.72+5.34*front+122.4*t+hem+twist*sin(a)*t*t,
+   .25+1.52*t*t+(z+fold*.85+lift)*c,a/TAU,t,1+.085*fold];
+};
+grid(176,87,(a,t)=>veil(a,t,.34),0xeaf1f6,39,.15);
+grid(176,12,(a,t)=>veil(a,.991+.009*t,.39+.04*sin(PI*t)),0xf4f5fa,40,.17);
+grid(163,7,(a,t)=>veil(a,.996+.004*t,.49),0xf8f6f7,40,.16);
+
+// Two suspended folds follow the front drape with different sag and softer edges.
+for(const [side,scale,span,level] of [[1,.94,1.48,.053],[-1,1.14,1.34,.119]]){
+ grid(126,30,(a,t)=>{
+  const w=a/PI-1,b=side*(.25+span*w+.10*t),dip=max(0,1-w*w)**1.55;
+  const q=.35+level+.16*scale*dip+.116*t+.047*sin(PI*t)*dip-.033*w;
+  const lift=.54+1.28*sin(PI*t)*dip+.38*cos(t*18+5*b);
+  return veil(b,q,lift,1.30*side);
+ },scale>1?0xe4eff6:0xf5f7fa,41,.15);
+}
+// A second narrow layer descends along each side from the upper edge.
+for(const side of [-1,1]){
+ grid(62,71,(a,t)=>{
+  const u=a/PI-1,arc=side*(1.17+.28*sin(PI*t)+u*(.285+.19*t));
+  return veil(arc,.903*t+.073*t*t*u,.75+.58*sin(PI*t)*(1-u*u)+.19*sin(8*u-3*t),1.75*side);
+ },0xf4f6fa,41,.15);
+}
+
+part='calf';
+for(const side of [-1,1]){
+ const rows=[
+  [43,side*7.05,.26,5.35,5.16],[52.2,side*7.56,.21,4.95,4.89],
+  [60.7,side*8.15,.97,3.84,4.07],[65.8,side*8.52,.32,3.60,3.69],
+  [73.9,side*8.78,-.32,3.63,3.78],[82.5,side*8.93,-.24,3.16,3.51],
+  [89.6,side*9.20,.13,2.69,2.78],[94.7,side*9.28,.07,2.89,2.74]
+ ];
+ shape(rows,porcelain,.10,61,6);
+}
+}
+
+{
+ layer=0;mirror=1;part='wig';
+ const chestnut=0x8e5d43, ochre=0xa87954, caramel=0xb98a65, root=0x785037;
+ const random=i=>{const n=sin(i*127.1+74.7)*43758.5453;return n-Math.floor(n)};
+ const hairRibs=(a,t)=>1+.018*cos(33*a+2*t)+.012*sin(58*a-1.3*t)+.006*cos(81*a+t);
+ // Crown and rear hair are shaped separately from the asymmetric sweep over the forehead.
+ grid(111,46,(a,t)=>{
+  const rear=sat((.63-cos(a))/1.63)**.78, q=lerp(.009,1.15+1.07*rear,t);
+  const r=sin(q)*hairRibs(a,t);
+  return [9.1*r*sin(a),-54.4-14.35*cos(q)+.36*t**6*sin(7*a),
+   -.85+10.44*r*cos(a),a/TAU+.025*sin(2*a)*t,t,.969+.047*cos(33*a+2*t)-.067*t**9];
+ },chestnut,5,.35);
+ for(let j=0;j<6;j++){
+  const center=.95+j*(TAU-1.9)/5;
+  grid(35,28,(a,t)=>{
+   const u=a/TAU-.5,b=center+.29*u+.11*sin(PI*t-.58)+.16*t;
+   const extent=1.34+.79*sat((.55-cos(center))/1.55);
+   const q=.57+(extent-.57+.009*cos(25*u))*t;
+   const r=sin(q)*hairRibs(b,t);
+   return [9.18*r*sin(b),-54.75-14.19*cos(q),-.87+10.62*r*cos(b),b/TAU,t,.97+.08*cos(34*b+4*t)];
+  },j%3===1?ochre:chestnut,5,.33);
+ }
+ const sweep=(u,t,lift=0)=>{
+  const a=lerp(-1.35,1.35,u)+.13*(1-t)*sin(PI*u);
+  const end=1.39+.14*abs(2*u-1)**2+.018*sin(57*u)+.007*cos(93*u);
+  const q=lerp(.40,end,t);
+  const fullness=.31*sin(PI*t)+.26*sin(PI*u)+.13*sin(48*u-3.1*t);
+  const r=sin(q)*hairRibs(a,t);
+  return [(9.13+lift+fullness)*r*sin(a),-54.8-14.0*cos(q),
+   -.58+(10.8+lift+fullness)*r*cos(a),2.27*u+.032*t,t,.974+.058*cos(u*47-3.1*t)-.095*t**14];
+ };
+ grid(110,39,(a,t)=>sweep(a/TAU,t,.15),ochre,5,.36);
+ for(let i=0;i<15;i++){
+  const u=(i+.65)/16;
+  grid(6,22,(a,t)=>sweep(u+.021*(a/TAU-.5)+.005*sin(t*5+i),.16+.797*t,.32+.05*sin(PI*t)),i%5===0?chestnut:caramel,5,.31);
+ }
+ // Three interlaced angular strands share each braid, with visible rope ends.
+ part='hairlength';
+ for(const side of [-1,1]){
+  const shoulder=[
+   [-58.5,7.3,.7,.78],[-55.3,8.90,1.70,1.11],[-50.5,9.21,2.81,1.28],[-45.0,9.21,4.64,1.39],
+   [-40.0,8.76,7.14,1.40],[-35.4,8.71,9.35,1.34],[-30.85,8.23,10.91,1.23],
+   [-26.31,8.43,10.67,1.10],[-21.40,8.13,10.87,.88],[-16.44,7.35,11.43,.70]
+  ];
+  for(let k=0;k<3;k++){
+   grid(39,132,(a,t)=>{
+    const [y,x,z,thick]=interp(shoulder,t);
+    const beat=TAU*(.34+5.37*t+.23*t*t)+k*TAU/3+side*.23;
+    const axis=cos(beat),face=sin(beat);
+    const strand=thick*(.70+.16*face);
+    const radial=1+.042*cos(17*a+1.53*beat)+.021*sin(32*a-.7*beat);
+    return [side*(x+thick*.72*axis)+strand*radial*sin(a),
+     y+(.43*sin(a+beat)+.15*cos(2*beat))*sin(PI*t),
+     z+.84*thick*face+strand*.72*radial*cos(a),a/TAU+.035*beat,t,
+     .94+.07*cos(17*a+1.53*beat)+.065*face];
+   },[chestnut,ochre,0xab7751][k],5,.31);
+  }
+  for(let i=0;i<10;i++){
+   const t=.21+i*.072,[y,x,z,r]=interp(shoulder,t),phi=.86+TAU*.37*i;
+   oval(side*x+.87*r*sin(phi),y,z+.89*r*cos(phi),.20+(i%3)*.05,.22,.30,0xf0e9eb,.61,14);
+  }
+  const [y,x,z,r]=shoulder.at(-1);
+  for(let wrap=0;wrap<3;wrap++){
+   grid(36,8,(a,t)=>[side*x+(r+.37+.10*sin(PI*t))*sin(a),y-.31+.367*wrap+.24*t,
+    z+(r+.29+.11*sin(PI*t))*cos(a),a/TAU,t,.98],0x5e473e,0,.30);
+  }
+  grid(52,39,(a,t)=>{
+   const fan=(.72+.46*sin(PI*t))*(1-t**3.6)+.018;
+   const s=sin(a),c=cos(a),strand=1+.094*cos(14*a+.92*t)+.055*sin(23*a-3*t);
+   return [side*(x+.22*t)+1.35*fan*strand*s,y+.38+7.0*t+.42*t**6*cos(11*a),
+    z+.82*t+.93*fan*strand*c,a/TAU,t,.93+.09*cos(14*a+.92*t)];
+  },root,5,.30);
+  for(let i=0;i<9;i++){
+   const a=TAU*i/9, h=.32*random(i+side*7);
+   grid(11,22,(b,t)=>{
+    const fan=(.72+.46*sin(PI*t))*(1-t**3.5),r=.21*(1-.90*t*t);
+    return [side*(x+.22*t)+1.44*fan*sin(a)+r*sin(b),y+.5+6.45*t+h*t,
+     z+.83*t+1.09*fan*cos(a)+r*cos(b),b/TAU,t,.98];
+   },i%3===1?ochre:chestnut,5,.33);
+  }
+ }
+
+ // The gathered bonnet sits behind the face opening. Each veil ring is a different cut.
+ part='wig';
+ const cap=(a,t)=>{
+  const b=lerp(.012,1.02+1.33*(.5-.5*cos(a))**.66,t),rib=.14*cos(17*a+3*t)+.13*sin(29*a-8*t);
+  return [(10.54+rib)*sin(b)*sin(a),-54.45-14.75*cos(b),-1.2+(11.88+rib-2.68*max(0,cos(a))**2)*sin(b)*cos(a),a/TAU,t,.97+.11*rib];
+ };
+ grid(97,39,cap,0xf0eff3,0,.17);
+ for(let j=0;j<4;j++){
+  const ruffle=(a,t,lift=0)=>{
+   const phase=j*.854,k=cos(a),s=sin(a);
+   const rim=.21*cos(7*a+phase)+.16*sin(12*a-phase)+.12*cos(17*a+1.1*phase);
+   const r=(9.35+2.04*j)+(7.4-1.05*j)*sin(PI*.66*t)+rim*(2.1+5.2*t)+lift;
+   const y=-55.75+(12.5+1.23*j)*(.24-.85*k)-t*(4.0+1.25*j)-2.4*sin(PI*t)+3.2*rim*t;
+   const z=-1.43+(8.4+.92*j)*k+(3.72-1.2*j)*t*k+1.55*max(k,0)*sin(PI*t)+.64*sin(8*a+2.9*t+j);
+   return [r*s*(.91+.09*abs(k)),y,z,a/TAU,t,.99+.10*rim];
+  };
+  grid(145,34,ruffle,j%2?0xf5edf4:0xf6f4fa,40,.18);
+  grid(145,6,(a,t)=>ruffle(a,.971+.029*t,.08+.07*sin(PI*t)),0xfff7fb,40,.20);
+ }
+ for(const side of [-1,1]){
+  for(let j=0;j<3;j++){
+   grid(37,30,(a,t)=>{
+    const u=a/PI-1,p=sin(PI*t),w=2.1+.81*p+.18*j;
+    return [side*(8.8+2.14*j+1.61*t+(4.1+.49*j)*p+u*w),
+     -64.8+j*4.12+(12.2+.23*j)*t+1.34*cos(4*u+3*t)*p+1.14*u,
+     6.9-.62*j+3.47*p+.52*sin(9*u-6*t)+.54*u,a/TAU,t,.97+.075*cos(4*u-3*t)];
+   },0xfaeff6,40,.19);
+  }
+ }
+}
+
+{
+layer=2;part='shoes';
+for(const side of [-1,1]){
+ const yaw=side*.103,K=cos(yaw),S=sin(yaw);
+ const shoe=(x,y,z)=>[side*9.27+K*x+S*z,y,.12+K*z-S*x];
+ const outline=a=>{
+  const c=cos(a),s=sin(a);
+  return [(4.65+.91*(.5+.5*c)-.48*bell(c+.99,.31))*s*(.91+.09*abs(s)**.60),
+   3.53+(c<0?9.10:10.33)*Math.sign(c)*abs(c)**.82];
+ };
+ const platform=(a,t,lift=0)=>{
+  const [x,z]=outline(a),[y,r]=interp([[92.60,.923],[93.10,.99],[94.10,1.027],[97.1,1.051],[99.37,1.045],[100.71,1.005],[101.08,.949]],t);
+  return [...shoe(x*(r+.065*lift),y-.30*cos(a)-.18*max(0,cos(a))**5,z*(r+.043*lift)),a/TAU,t,.98];
+ };
+ grid(112,52,platform,0x1b1c2a,0,.44);
+ grid(112,7,(a,t)=>platform(a,.092+.055*t,.084+.06*sin(PI*t)),0x302d3e,0,.44);
+ grid(112,9,(a,t)=>platform(a,.892+.026*t,.082+.05*sin(PI*t)),0x10121c,0,.32);
+ grid(108,13,(a,t)=>{
+  const [x,z]=outline(a),r=.948*(1-t)+.005*t;
+  return shoe(x*r,101.08-.31*cos(a)*(1-t),z*r);
+ },0x131420,0,.19);
+ const upper=(a,t,lift=0)=>{
+  const [x,z]=outline(a),rt=t**1.18,f=max(0,cos(a));
+  const y=lerp(92.91-.54*f**4,86.88+3.27*f,t)+.78*sin(PI*t)*f;
+  return [...shoe(lerp(x*.978,(3.21+lift)*sin(a),rt),y-.28*lift,lerp(z*.975,(3.66+lift)*cos(a),rt)),a/TAU,t,.95+.11*f];
+ };
+ grid(107,54,(a,t)=>upper(TAU-a,t),0x202236,0,.49);
+ for(const q of [.12,.85,.944])grid(100,6,(a,t)=>upper(TAU-a,q+.023*t,.105+.066*sin(PI*t)),q>.7?0x393750:0x292a3e,0,.36);
+
+ // Corset-like dark lacing and lilac stocking ruffles are visible below the dress hem.
+ const placket=(a,t,lift=0)=>{
+  const u=a/PI-1,y=88.24+5.27*t+.26*u*u;
+  return shoe(u*(1.43+.41*t),y,4.04+5.08*t+.29*(1-u*u)+lift);
+ };
+ grid(28,36,placket,0x2a283c,0,.43);
+ for(let i=0;i<5;i++){
+  for(const s of [-1,1]){
+   const t=.07+i*.173,p=placket(PI*(1+.68*s),t,.07);
+   oval(...p,.135,.151,.18,0xb7adcc,.68,12);
+   if(i===4)continue;
+   const q=placket(PI*(1-.68*s),t+.173,.10);
+   oedoThread(v=>p.map((x,k)=>lerp(x,q[k],v)+(k===2?.19*sin(PI*v):0)),v=>.10,i%2?0x525369:0x7e6186,16);
+  }
+ }
+ const knot=placket(PI,.05,.34);
+ for(const s of [-1,1]){
+  oedoThread(t=>[knot[0]+s*1.43*sin(PI*t),knot[1]-.66*sin(TAU*t),knot[2]+.28*sin(PI*t)],t=>.138,0x1d1f34,28);
+  oedoThread(t=>[knot[0]+s*(.08+1.16*t),knot[1]+1.73*t,knot[2]+.71*t],t=>.111,0x292938,21);
+ }
+ oval(...knot,.37,.27,.30,0x25263a,.42,18);
+ const anklet=(a,t,lift=0)=>{
+  const r=2.85+.33*sin(PI*t)+.145*cos(11*a+4*t);
+  return [...shoe((r+lift)*sin(a),85.05+3.92*t+.42*cos(6*a-.96*t),-.27+(r+.18+lift)*cos(a)),a/TAU,t,.99+.11*cos(11*a+4*t)];
+ };
+ grid(86,27,anklet,0xd4a5cc,0,.18);
+ for(let j=0;j<2;j++){
+  grid(114,22,(a,t)=>{
+   const q=anklet(a,.15+.34*j+.47*t,1.19*sin(PI*.78*t)+.20*t*cos(a*13+3*j));
+   q[1]-=.63*t+.49*t*cos(9*a+2*j);
+   return q;
+  },j?0xdfb7d6:0xf4d7e7,40,.24);
+ }
+}
+layer=1;part='microphone';
+const micTop=[28.1,2.18,7.7],micBase=[33.3,19.05,4.3],axis=norm(sub(micBase,micTop)),length=hypot(...sub(micBase,micTop));
+turned(micTop,axis,[[0,.025],[.11,1.12],[.35,1.69],[.86,1.91],[1.48,1.97],[2.52,1.91],[3.45,1.68],[3.67,1.49]],0xf7f2f7,.40,33,58);
+turned(micTop,axis,[[3.57,1.48],[3.73,1.60],[4.18,1.61],[4.35,1.46],[6.03,1.34],[length-.42,1.105],[length-.14,1.06],[length,.035]],0xfff9f3,.41,0,48);
+turned(micTop,axis,[[3.87,1.598],[4.02,1.624],[4.17,1.61]],0xada2ae,.53,0,46);
+turned(micTop,axis,[[4.2,1.46],[4.29,1.505],[4.64,1.43]],0x4d4751,.42,0,39);
+turned(micTop,axis,[[length-.74,1.139],[length-.65,1.17],[length-.47,1.134]],0xd6cdd7,.44,0,38);
+layer=0;
+}
+
+ return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
+}
+
+function framing(W,H,focus,item,only){
+ const origin=[0,0,0],shifts=[];
+ if(only){
+  if(item===2){
+   shifts[2]=[0,-92.8,-4];
+   return {dy:0,scale:Math.min(H/26,W/44),shifts};
+  }
+  shifts[1]=[-30.7, -10.65, -6];
+  return {dy:0,scale:Math.min(H/25,W/24),shifts};
+ }
+ shifts[0]=shifts[2]=shifts[4]=origin;
+ if(item===1&&(focus===0||focus===1))shifts[1]=origin;
+ const [dy,h,w]=[[-10.3, 201, 102], [28, 69, 81], [-32, 126, 73], [46.0, 88, 66], [-88, 45, 48]][focus];
+ return {dy,scale:Math.min(H/h,W/w),shifts};
+}
+function focusPart(focus,part,layer){
+ switch(focus){
+  case 1: return ['bodice','chestbow','sleeve','arm','neck','head','wig','hairlength','microphone'].includes(part);
+  case 2: return ['skirt','calf'].includes(part);
+  case 3: return ['head','wig','hairlength'].includes(part);
+  case 4: return layer===2||part==='calf'||part==='skirt';
+  default: return true;
+ }
+}
+function packetTint(col,accent,amount){
+  const base=1-amount;
+  const r=(col>>>16)*base+(accent>>>16)*amount;
+  const g=(col>>8&255)*base+(accent>>8&255)*amount;
+  const b=(col&255)*base+(accent&255)*amount;
+  return (r<<16)|(g<<8)|b;
+}
+function packetOval(x,y,rx,ry){
+  return (x/rx)*(x/rx)+(y/ry)*(y/ry);
+}
+function packetInk(col,u,t,pattern){
+  if(Math.abs(t)>.83){
+    if(Math.abs(t)>.951)col=packetTint(col,0xfae8d3,.27);
+    return col;
+  }
+  let wave=t+.17*u+.082*Math.sin(u*3.4);
+  if(pattern==0){
+    if(wave<-.38)col=0xffe2db;
+    if(wave>.48)col=packetTint(col,0xd94a68,.58);
+    if(packetOval(u+.17,t-.04,.61,.5)<1.)col=0xffefdf;
+    let x=(u+.14)+.34*(t-.035),y=(t-.035)-.32*(u+.14);
+    if(packetOval(x*(1.+1.1*Math.max(y,0.)),y,.27,.29)<1.){
+      col=y<-.13?0xf26b7a:0xe44357;
+      if(packetOval(x*.95,y+.035,.22,.24)<1. && Math.cos(59.*x)*Math.sin(71.*y+13.*x)>.48)col=0xffd6a0;
+    }
+    if(packetOval(x+.095,y+.258,.112,.049)<1. || packetOval(x-.092,y+.259,.102,.037)<1.)col=0x5c9572;
+    if(packetOval(u-.46,t+.3,.13,.11)<1. || packetOval(u+.52,t-.51,.097,.086)<1.)col=0xf59eac;
+  }else if(pattern==1){
+    if(wave<-.44)col=0xfff3cf;
+    if(wave>.49)col=0xe6ac4f;
+    let x=(u-.02)+.61*(t-.045),y=(t-.045)-.61*(u-.02);
+    if(Math.abs(x+.105)<.42 && Math.abs(y-.12)<.17)col=0xb9793e;
+    if(Math.abs(x+.105)<.39 && Math.abs(y-.08)<.122)col=0xf6d195;
+    if(Math.abs(x-.05)<.42 && Math.abs(y+.087)<.17)col=0xb6753b;
+    if(Math.abs(x-.05)<.39 && Math.abs(y+.119)<.145){
+      col=0xffdc97;
+      if(Math.cos(47.*x)*Math.cos(48.*y)>.12)col=0xe7b96b;
+    }
+    if(Math.abs(x+.105)<.39 && Math.abs(y-.238)<.027)col=0xffe1ae;
+  }else if(pattern==2){
+    if(wave>.36)col=packetTint(col,0xbc796c,.33);
+    if(wave<-.53)col=0xfff1db;
+    let z=packetOval(u+.06,t-.06,.48,.36);
+    if(z<1.)col=0xbb754c;
+    if(z<.84)col=0xd89b63;
+    if(z<.76 && (packetOval(u+.24,t+.04,.075,.062)<1. || packetOval(u-.11,t+.105,.06,.048)<1. || packetOval(u-.04,t-.21,.096,.051)<1. || packetOval(u+.34,t-.18,.046,.047)<1. || packetOval(u-.24,t-.024,.055,.066)<1.))col=0x754541;
+    if(packetOval(u-.51,t-.35,.066,.048)<1. || packetOval(u+.58,t+.29,.04,.045)<1.)col=0x985d47;
+  }else if(pattern==3){
+    if(wave<-.45)col=0xdef0da;
+    if(wave>.5)col=0x72b8aa;
+    if(packetOval(u+.02,t+.03,.53,.42)<1.)col=0xe9f0d8;
+    let x=u+.15*t,y=t-.09*u;
+    if(packetOval(x+.15,y+.039,.25,.25)<1. && packetOval(x+.19,y+.078,.179,.158)>.72)col=0x76ae9b;
+    if(packetOval(x-.16,y-.061,.23,.21)<1. && packetOval(x-.128,y-.03,.143,.126)>.68)col=0x98c7a8;
+    if(packetOval(u-.49,t+.45,.073,.063)<1. || packetOval(u+.59,t-.36,.069,.055)<1.)col=0xffffff;
+  }else if(pattern==4){
+    if(wave<-.39)col=packetTint(col,0xffd8cc,.51);
+    if(wave>.41)col=packetTint(col,0xda7d86,.40);
+    if(packetOval(u-.025,t+.022,.60,.41)<1.)col=0xfff4db;
+    let x=u+.4*t,y=t-.4*u;
+    if(packetOval(x+.07,y-.072,.415,.208)<1.)col=0xc5825e;
+    if(packetOval(x+.07,y-.037,.393,.138)<1.)col=0xf3c99e;
+    if(packetOval(x+.07,y+.081,.402,.165)<1.)col=0xe29d7f;
+    if(packetOval(x+.07,y+.115,.381,.133)<1.)col=0xffd8b2;
+    if(Math.abs(x+.07)<.338 && Math.abs(y-.052)<.045)col=0xffedcf;
+  }else{
+    if(wave<-.45)col=0xe4b9a5;
+    if(wave>.46)col=packetTint(col,0x75463f,.46);
+    let x=u+.37*t,y=t-.37*u;
+    if(Math.abs(x)<.465 && Math.abs(y)<.282)col=0xf1d9b8;
+    if(Math.abs(x+.032)<.399 && Math.abs(y-.025)<.226)col=0x754236;
+    if(Math.abs(x+.032)<.365 && Math.abs(y-.012)<.18){
+      col=0xa1624c;
+      if(Math.abs(x+.03)<.024 || Math.abs(y-.015)<.024)col=0x754236;
+      if(Math.abs(x+.017)<.007 || Math.abs(y-.027)<.008)col=0xbf896b;
+    }
+  }
+  return col;
+}
+function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
+ const {sin,cos,min,max,abs,PI,floor,ceil}=Math;
+ const {v,f,groups}=model;
+ const yaw=deg*PI/180, co=cos(yaw),si=sin(yaw),pitch=.079,cp=cos(pitch),sp=sin(pitch);
+ const {scale:S,dy,shifts}=framing(W,H,focus,item,only),y0=H/2+S*dy;
+ const count=v.length/9, d=model.screen||(model.screen=new Float32Array(count*7));
+ let depth=(model.depth?.length===W*H)?model.depth:(model.depth=new Float32Array(W*H));
+ depth.fill(-1e8);pixels.fill(0);
+ for(let pass=0;pass<3;pass++)for(const {offset,last,first,end,material,mode,shine,layer,part} of groups){
+  const gauze=mode>=39;if(gauze!==(pass>0))continue;
+  if(!shifts[layer]||!focusPart(focus,part,layer))continue;
+  const [ox,oy,oz]=shifts[layer];
+  for(let n=offset;n<last;n++){
+    const i=n*9,o=n*7,x=v[i]+ox,y=v[i+1]+oy,z=v[i+2]+oz,qx=x*co+z*si,qz=z*co-x*si;
+    let nx=v[i+3]*co+v[i+5]*si,rz=v[i+5]*co-v[i+3]*si,ny=v[i+4]*cp+sp*rz,nz=rz*cp-sp*v[i+4];
+    if((mode===34||mode>=39)&&nz<0){nx=-nx;ny=-ny;nz=-nz;}
+    const key=-.481*nx-.596*ny+.643*nz,fill=.82*nx-.34*ny+.39*nz;
+    const light=.66+.336*max(0,key)+.15*max(0,fill)+.068*max(0,-ny)+.045*max(0,-key)+.09*(1-abs(nz))**3;
+    const spec=shine*(max(0,-.265*nx-.33*ny+.906*nz)**21+.48*max(0,.58*nx-.14*ny+.801*nz)**34)+.044*(1-abs(nz))**4+(mode===34?.127*max(0,.54*nx-.59*ny+.60*nz)**12:0);
+    d[o]=W*.5+S*qx;d[o+1]=y0+S*(y*cp+sp*qz);d[o+2]=qz*cp-sp*y;
+    d[o+3]=v[i+6];d[o+4]=v[i+7];d[o+5]=light*v[i+8];d[o+6]=spec*205*v[i+8];
+  }
+  for(let i=first;i<end;i+=3){
+    const a=f[i]*7,b=f[i+1]*7,c=f[i+2]*7,ax=d[a],ay=d[a+1],bx=d[b],by=d[b+1],cx=d[c],cy=d[c+1],ux=bx-ax,uy=by-ay,vx=cx-ax,vy=cy-ay;
+    const det=ux*vy-vx*uy;if(abs(det)<.000001||(gauze&&((pass===1)!==(det<0))))continue;
+    const xmin=max(0,ceil(min(ax,bx,cx))),xmax=min(W-1,floor(max(ax,bx,cx))),ymin=max(0,ceil(min(ay,by,cy))),ymax=min(H-1,floor(max(ay,by,cy)));
+    if(xmin>xmax||ymin>ymax)continue;
+    const db=vy/det,dc=-uy/det,eb=-vx/det,ec=ux/det;
+    for(let y=ymin;y<=ymax;y++){
+      let B=(xmin-ax)*db+(y-ay)*eb,C=(xmin-ax)*dc+(y-ay)*ec,k=y*W+xmin;
+      for(let x=xmin;x<=xmax;x++,B+=db,C+=dc,k++){
+       if(B<-.00001||C<-.00001||B+C>1.00001)continue;
+       const A=1-B-C,z=d[a+2]*A+d[b+2]*B+d[c+2]*C;
+       if(z<=depth[k])continue;
+       if(!gauze)depth[k]=z;
+       let u=d[a+3]*A+d[b+3]*B+d[c+3]*C,t=d[a+4]*A+d[b+4]*B+d[c+4]*C;
+       let col=material,L=d[a+5]*A+d[b+5]*B+d[c+5]*C,gloss=d[a+6]*A+d[b+6]*B+d[c+6]*C;
+
+       if(mode===33){L*=.93+.13*sin(638*u)*sin(26*t);gloss*=.52;}
+       if(mode===9){const g=sin(279*u)*sin(132*t);L*=.89+.27*g;gloss+=134*max(0,g-.48)}
+       if(mode===11){
+        const pattern=floor((u+1.5)/3);u-=3*pattern;
+        col=packetInk(col,u,t,pattern);
+        if(abs(t)>.83)L*=.91+.076*cos(86*u+4*t);
+       }
+       if(mode===13)L*=.91+.083*cos(1220*u+76*t)*cos(1220*u-76*t);
+       if(mode===12){if(t>.88)col=t>.94?0xb96323:0xe19a43;else L*=.979+.03*cos(143*u)*sin(t*62)}
+       if(mode===5){L*=.982+.045*cos(u*207.3451+t*.67)+.036*sin(u*628.31)+.043*sin(u*131.94+t*.41);gloss+=14*max(0,1-abs(t-.47)*9)}
+       const hash=(Math.imul((u*3570)|0,31337)^Math.imul((t*2070)|0,17331))>>>0;
+       let grain=((hash&63)-31)*.14;
+       grain*=.68;
+       const j=k*4;
+       if(gauze){
+        const thread=sin(1360*u+3.2*t)*sin(290*t+2.5*u);
+        const alpha=(mode===39?.335:mode===40?.50:.19)+.043*thread;
+        const prior=pixels[j+3]/255*(1-alpha),sum=alpha+prior;
+        const r=Math.max(0,Math.min(255,(col>>>16)*L+gloss+grain));
+        const g=Math.max(0,Math.min(255,(col>>8&255)*L+gloss+grain));
+        const b=Math.max(0,Math.min(255,(col&255)*L+gloss+grain+max(0,1-L)*15));
+        pixels[j]=(r*alpha+pixels[j]*prior)/sum;
+        pixels[j+1]=(g*alpha+pixels[j+1]*prior)/sum;
+        pixels[j+2]=(b*alpha+pixels[j+2]*prior)/sum;
+        pixels[j+3]=sum*255;continue;
+       }
+       pixels[j]=(col>>>16)*L+gloss+grain;
+       pixels[j+1]=(col>>8&255)*L+gloss+grain;
+       pixels[j+2]=(col&255)*L+gloss+grain+max(0,1-L)*15;
+       pixels[j+3]=255;
+      }
+    }
+  }
+ }
+}
+function refit(model,head,hair,shoulder,waist,width,leg=0){
+ const v=model.v,base=model.original||(model.original=v.slice()),clamp=t=>Math.max(0,Math.min(1,t));
+ for(const {offset,last,part} of model.groups){
+  for(let k=offset*9;k<last*9;k+=9){
+   const x=base[k],y=base[k+1],z=base[k+2];
+   const side=Math.sign(x);
+   let sx=1,sy=1,sz=1,dx=0,dy=0;
+   if(['head','wig','hairlength'].includes(part)){
+    sx=sy=sz=1+.01*head;
+    dy=54*(sy-1);
+    if(part==='hairlength')dy+=.24*hair*clamp((y+60)/24);
+   }else if(part==='sleeve'||part==='arm'||part==='microphone'){
+    dx=.135*shoulder*side;
+   }else if(part==='bodice'||part==='chestbow'){
+    sx=1+.008*shoulder*clamp((-y-24)/10);
+    dy=-waist*.31*clamp((y+24)/24);
+   }else if(part==='skirt'){
+    const flare=clamp((y-1)/54);
+    sx=sz=1+.011*width*flare;
+    dy=-waist*.31*(1-clamp((y-2)/32));
+   }else if(part==='calf'){
+    const lower=clamp((y-61)/12)*clamp((85-y)/9);
+    sx=1+.011*leg*lower;
+    sz=1+.010*leg*lower;
+    dx=-side*9.3*.011*leg*lower;
+   }
+   v[k]=x*sx+dx;v[k+1]=y*sy+dy;v[k+2]=z*sz;
+   const nx=base[k+3]/sx,ny=base[k+4]/sy,nz=base[k+5]/sz,len=Math.hypot(nx,ny,nz)||1;
+   v[k+3]=nx/len;v[k+4]=ny/len;v[k+5]=nz/len;
+  }
+ }
+ model.version=(model.version||0)+1;
+}
+function createGL(model){
+ const source=document.createElement('canvas');
+ const g=source.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:true,preserveDrawingBuffer:true});
+ if(!g)return null;
+ const vert=`#version 300 es
+ precision highp float;
+ layout(location=0) in vec3 pos;
+ layout(location=1) in vec3 norm;
+ layout(location=2) in vec3 texAO;
+ uniform vec4 size;
+ uniform vec2 yaw;
+ uniform vec3 translation;
+ out vec3 uv;
+ out vec3 n;
+ vec3 turn(vec3 p){
+   float z=p.z*yaw.x-p.x*yaw.y;
+   return vec3(p.x*yaw.x+p.z*yaw.y, .996881*p.y+.078918*z,.996881*z-.078918*p.y);
+ }
+ void main(){
+   vec3 pt=turn(pos+translation);
+   gl_Position=vec4(pt.x*2.*size.z/size.x,-(pt.y+size.w)*2.*size.z/size.y,-pt.z*.0098,1.);
+   uv=texAO;n=turn(norm);
+ }`;
+ const frag=`#version 300 es
+ precision highp float;
+ in vec3 uv;
+ in vec3 n;
+
+ uniform vec3 albedo;
+ uniform int style;
+ uniform float shine;
+ out vec4 color;
+ float pos(float x){return max(0.,x);}
+vec3 packetRGB(uint c){
+  return vec3(float(c>>16),float((c>>8)&255u),float(c&255u))/255.;
+}
+uint packetTint(uint col,uint accent,float amount){
+  vec3 c=mix(packetRGB(col),packetRGB(accent),amount)*255.;
+  return (uint(c.r)<<16)|(uint(c.g)<<8)|uint(c.b);
+}
+float packetOval(float x,float y,float rx,float ry){
+  return (x/rx)*(x/rx)+(y/ry)*(y/ry);
+}
+uint packetInk(uint col,float u,float t,int pattern){
+  if(abs(t)>.83){
+    if(abs(t)>.951)col=packetTint(col,0xfae8d3u,.27);
+    return col;
+  }
+  float wave=t+.17*u+.082*sin(u*3.4);
+  if(pattern==0){
+    if(wave<-.38)col=0xffe2dbu;
+    if(wave>.48)col=packetTint(col,0xd94a68u,.58);
+    if(packetOval(u+.17,t-.04,.61,.5)<1.)col=0xffefdfu;
+    float x=(u+.14)+.34*(t-.035),y=(t-.035)-.32*(u+.14);
+    if(packetOval(x*(1.+1.1*max(y,0.)),y,.27,.29)<1.){
+      col=y<-.13?0xf26b7au:0xe44357u;
+      if(packetOval(x*.95,y+.035,.22,.24)<1. && cos(59.*x)*sin(71.*y+13.*x)>.48)col=0xffd6a0u;
+    }
+    if(packetOval(x+.095,y+.258,.112,.049)<1. || packetOval(x-.092,y+.259,.102,.037)<1.)col=0x5c9572u;
+    if(packetOval(u-.46,t+.3,.13,.11)<1. || packetOval(u+.52,t-.51,.097,.086)<1.)col=0xf59eacu;
+  }else if(pattern==1){
+    if(wave<-.44)col=0xfff3cfu;
+    if(wave>.49)col=0xe6ac4fu;
+    float x=(u-.02)+.61*(t-.045),y=(t-.045)-.61*(u-.02);
+    if(abs(x+.105)<.42 && abs(y-.12)<.17)col=0xb9793eu;
+    if(abs(x+.105)<.39 && abs(y-.08)<.122)col=0xf6d195u;
+    if(abs(x-.05)<.42 && abs(y+.087)<.17)col=0xb6753bu;
+    if(abs(x-.05)<.39 && abs(y+.119)<.145){
+      col=0xffdc97u;
+      if(cos(47.*x)*cos(48.*y)>.12)col=0xe7b96bu;
+    }
+    if(abs(x+.105)<.39 && abs(y-.238)<.027)col=0xffe1aeu;
+  }else if(pattern==2){
+    if(wave>.36)col=packetTint(col,0xbc796cu,.33);
+    if(wave<-.53)col=0xfff1dbu;
+    float z=packetOval(u+.06,t-.06,.48,.36);
+    if(z<1.)col=0xbb754cu;
+    if(z<.84)col=0xd89b63u;
+    if(z<.76 && (packetOval(u+.24,t+.04,.075,.062)<1. || packetOval(u-.11,t+.105,.06,.048)<1. || packetOval(u-.04,t-.21,.096,.051)<1. || packetOval(u+.34,t-.18,.046,.047)<1. || packetOval(u-.24,t-.024,.055,.066)<1.))col=0x754541u;
+    if(packetOval(u-.51,t-.35,.066,.048)<1. || packetOval(u+.58,t+.29,.04,.045)<1.)col=0x985d47u;
+  }else if(pattern==3){
+    if(wave<-.45)col=0xdef0dau;
+    if(wave>.5)col=0x72b8aau;
+    if(packetOval(u+.02,t+.03,.53,.42)<1.)col=0xe9f0d8u;
+    float x=u+.15*t,y=t-.09*u;
+    if(packetOval(x+.15,y+.039,.25,.25)<1. && packetOval(x+.19,y+.078,.179,.158)>.72)col=0x76ae9bu;
+    if(packetOval(x-.16,y-.061,.23,.21)<1. && packetOval(x-.128,y-.03,.143,.126)>.68)col=0x98c7a8u;
+    if(packetOval(u-.49,t+.45,.073,.063)<1. || packetOval(u+.59,t-.36,.069,.055)<1.)col=0xffffffu;
+  }else if(pattern==4){
+    if(wave<-.39)col=packetTint(col,0xffd8ccu,.51);
+    if(wave>.41)col=packetTint(col,0xda7d86u,.40);
+    if(packetOval(u-.025,t+.022,.60,.41)<1.)col=0xfff4dbu;
+    float x=u+.4*t,y=t-.4*u;
+    if(packetOval(x+.07,y-.072,.415,.208)<1.)col=0xc5825eu;
+    if(packetOval(x+.07,y-.037,.393,.138)<1.)col=0xf3c99eu;
+    if(packetOval(x+.07,y+.081,.402,.165)<1.)col=0xe29d7fu;
+    if(packetOval(x+.07,y+.115,.381,.133)<1.)col=0xffd8b2u;
+    if(abs(x+.07)<.338 && abs(y-.052)<.045)col=0xffedcfu;
+  }else{
+    if(wave<-.45)col=0xe4b9a5u;
+    if(wave>.46)col=packetTint(col,0x75463fu,.46);
+    float x=u+.37*t,y=t-.37*u;
+    if(abs(x)<.465 && abs(y)<.282)col=0xf1d9b8u;
+    if(abs(x+.032)<.399 && abs(y-.025)<.226)col=0x754236u;
+    if(abs(x+.032)<.365 && abs(y-.012)<.18){
+      col=0xa1624cu;
+      if(abs(x+.03)<.024 || abs(y-.015)<.024)col=0x754236u;
+      if(abs(x+.017)<.007 || abs(y-.027)<.008)col=0xbf896bu;
+    }
+  }
+  return col;
+}
+
+ void main(){
+    vec3 N=normalize(n);if((style==34||style>=39)&&N.z<0.)N=-N;
+    float key=dot(N,vec3(-.481,-.596,.643));
+    float fill=dot(N,vec3(.82,-.34,.39));
+    float rim=pos(1.-abs(N.z));
+    float L=(.66+.336*pos(key)+.15*pos(fill)+.068*pos(-N.y)+.045*pos(-key)+.09*rim*rim*rim)*uv.z;
+    float gloss=(shine*(pow(pos(dot(N,vec3(-.265,-.33,.906))),21.)+.48*pow(pos(dot(N,vec3(.58,-.14,.801))),34.))+.044*pow(rim,4.))*.804*uv.z;
+    if(style==34)gloss+=.102*pow(pos(dot(N,vec3(.54,-.59,.60))),12.);
+    vec3 col=albedo;
+    float u=uv.x,t=uv.y;
+
+    if(style==33){L*=.93+.13*sin(638.*u)*sin(26.*t);gloss*=.52;}
+    if(style==9){float g=sin(279.*u)*sin(132.*t);L*=.89+.27*g;gloss+=.525*max(0.,g-.48);}
+    if(style==11){
+      int pattern=int(floor((u+1.5)/3.));u-=3.*float(pattern);
+      uint rgb=(uint(albedo.r*255.+.5)<<16)|(uint(albedo.g*255.+.5)<<8)|uint(albedo.b*255.+.5);
+      col=packetRGB(packetInk(rgb,u,t,pattern));
+      if(abs(t)>.83)L*=.91+.076*cos(86.*u+4.*t);
+    }
+    if(style==13)L*=.91+.083*cos(1220.*u+76.*t)*cos(1220.*u-76.*t);
+    if(style==12){if(t>.88)col=(t>.94?vec3(185,99,35):vec3(225,154,67))/255.;else L*=.979+.03*cos(143.*u)*sin(t*62.);}
+    if(style==5){L*=.982+.045*cos(u*207.3451+t*.67)+.036*sin(u*628.31)+.043*sin(u*131.94+t*.41);gloss+=.055*max(0.,1.-abs(t-.47)*9.);}
+    vec2 h=fract(floor(uv.xy*vec2(3570.,2070.))*vec2(.1031,.1137));
+    float grain=(fract(13.41*(h.x+h.y)*(h.x+.17))-.5)*.027;
+    float alpha=style<39?1.:(style==39?.335:style==40?.50:.19)
+       +.043*sin(1360.*u+3.2*t)*sin(290.*t+2.5*u);
+    color=vec4(clamp(col*L+vec3(gloss+grain)+vec3(0.,0.,pos(1.-L)*.059),0.,1.),alpha);
+ }`;
+ const prog=g.createProgram();
+ for (const [type,src] of [[g.VERTEX_SHADER,vert],[g.FRAGMENT_SHADER,frag]]){
+  const sh=g.createShader(type);g.shaderSource(sh,src);g.compileShader(sh);
+  if(!g.getShaderParameter(sh,g.COMPILE_STATUS))throw new Error(g.getShaderInfoLog(sh));
+  g.attachShader(prog,sh);g.deleteShader(sh);
+ }
+ g.linkProgram(prog);if(!g.getProgramParameter(prog,g.LINK_STATUS))throw new Error(g.getProgramInfoLog(prog));
+ g.useProgram(prog);
+ const posBuffer=g.createBuffer();let drawnVersion=model.version||0;g.bindBuffer(g.ARRAY_BUFFER,posBuffer);g.bufferData(g.ARRAY_BUFFER,model.v,g.DYNAMIC_DRAW);
+ for(let i=0;i<3;i++){g.enableVertexAttribArray(i);g.vertexAttribPointer(i,3,g.FLOAT,false,36,12*i)}
+ g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,g.createBuffer());
+ const buckets=new Map();
+ for(const group of model.groups){
+  const key=[group.part,group.layer,group.material,group.mode,group.shine].join('/');
+  if(!buckets.has(key))buckets.set(key,{ranges:[],...group});
+  buckets.get(key).ranges.push([group.first,group.end]);
+ }
+ const ordered=new Uint32Array(model.f.length),batches=[];
+ let cursor=0;
+ for(const group of buckets.values()){
+  const first=cursor;
+  for(const [start,end] of group.ranges){
+   ordered.set(model.f.subarray(start,end),cursor);
+   cursor+=end-start;
+  }
+  batches.push({...group,first,end:cursor});
+ }
+ g.bufferData(g.ELEMENT_ARRAY_BUFFER,ordered,g.STATIC_DRAW);
+ g.enable(g.DEPTH_TEST);g.depthFunc(g.LEQUAL);g.clearColor(0,0,0,0);
+ const props={};for(const k of ['yaw','style','shine','albedo','size','translation'])props[k]=g.getUniformLocation(prog,k);
+ if(g.getError()!==g.NO_ERROR)throw new Error('3D texture');
+ return (W,H,deg,foc,item=0,only=false)=>{
+  if(g.isContextLost())throw new Error('WebGL context');
+  if(source.width!==W||source.height!==H){source.width=W;source.height=H}
+  const {scale:S,dy,shifts}=framing(W,H,foc,item,only);
+  if((model.version||0)!==drawnVersion){g.bindBuffer(g.ARRAY_BUFFER,posBuffer);g.bufferSubData(g.ARRAY_BUFFER,0,model.v);drawnVersion=model.version||0}g.viewport(0,0,W,H);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
+  g.uniform4f(props.size,W,H,S,dy);
+  g.uniform2f(props.yaw,Math.cos(deg*Math.PI/180),Math.sin(deg*Math.PI/180));
+  let prevLayer=-1;
+  for(let pass=0;pass<3;pass++){
+   if(pass===1){
+    g.enable(g.BLEND);g.blendFuncSeparate(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA,g.ONE,g.ONE_MINUS_SRC_ALPHA);
+    g.depthMask(false);g.enable(g.CULL_FACE);g.frontFace(g.CW);g.cullFace(g.FRONT);
+   }else if(pass===2)g.cullFace(g.BACK);
+   for(const {first,end,material,mode,shine,layer,part} of batches){
+    if((mode>=39)!==(pass>0))continue;
+   if(!shifts[layer]||!focusPart(foc,part,layer))continue;
+   if(prevLayer!==layer){g.uniform3fv(props.translation,shifts[layer]);prevLayer=layer}
+   g.uniform1i(props.style,mode);g.uniform1f(props.shine,shine);
+   g.uniform3f(props.albedo,(material>>16)/255,(material>>8&255)/255,(material&255)/255);
+   g.drawElements(g.TRIANGLES,end-first,g.UNSIGNED_INT,first*4);
+  }
+  }
+  g.depthMask(true);g.disable(g.CULL_FACE);g.disable(g.BLEND);
+  if(g.getError()!==g.NO_ERROR)throw new Error('3D frame');
+  return source;
+ };
+}
+function run(){
+ const root=document.getElementById('ppp-study'),$=id=>root.querySelector('#'+id);
+ const dress=$('dress'),studio=$('studio'),slider=$('angle'),play=$('play'),save=$('save'),catalog=$('catalog');
+ const choices=[['淡い藤色','#dfe4ee'],['水色','#d6eafa'],['グレー','#d5d4dc'],['白','#ffffff'],['黒','#201e29'],['透明',null]];
+ let item=1,accessoryOn=true,solo=false,sweet=false,deg=0,foc=0,bg=0,turning=false,drag=null,frame=0,last=0,round=false,startedAt=0,active=true;
+ const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const mesh=makeCostume(false),fast=makeCostume(true);
+ const buffer=document.createElement('canvas'),buf=buffer.getContext('2d');
+ let gl=null;
+ try{gl=createGL(mesh)}catch(_){}
+ function raster(w,h,view,part,moving,prop=0,alone=false){
+  if(gl){try{return gl(w,h,view,part,prop,alone)}catch(_){gl=null}}
+  if(buffer.width!==w||buffer.height!==h){buffer.width=w;buffer.height=h}
+  const img=buf.createImageData(w,h);paint(moving?fast:mesh,img.data,w,h,view,part,prop,alone);buf.putImageData(img,0,0);return buffer;
+ }
+ function draw(live=false){
+  if($('oedoedo').hidden)return;
+  const bounds=dress.getBoundingClientRect(),ww=bounds.width||420,hh=bounds.height||420;
+  const mul=Math.min(live&&!gl?1:Math.max(1.75,window.devicePixelRatio||1),(live&&!gl?620:live?1220:1600)/Math.max(ww,hh));
+  const w=Math.max(1,Math.round(ww*mul)),h=Math.max(1,Math.round(hh*mul));
+  if(dress.width!==w||dress.height!==h){dress.width=w;dress.height=h}
+  const ctx=dress.getContext('2d');ctx.clearRect(0,0,w,h);
+  ctx.drawImage(raster(w,h,deg,foc,live,item,solo),0,0);
+  const display=Math.round(deg);
+  const theta=deg*Math.PI/180;
+  if(!reduce)root.style.setProperty('--look',(5.7*Math.sin(theta)).toFixed(2)+'px');
+  slider.value=String(display);$('readout').textContent=display+'°';
+  slider.setAttribute('aria-valuetext',display+'度'+(display%360===0?' 正面':display===180?' 背面':''));
+ }
+ function setPlay(on,one=false){
+  turning=on;round=one;last=0;startedAt=performance.now()+(one?1750:0);
+  play.setAttribute('aria-pressed',String(on));play.setAttribute('aria-label',on?'自動回転を止める':'自動回転を始める');play.querySelector('span').textContent=on?'一時停止':'自動回転';
+  if(frame){cancelAnimationFrame(frame);frame=0}
+  if(on&&active)frame=requestAnimationFrame(spin);
+ }
+ function spin(now){
+  frame=0;
+  if(!turning||!active||!root.isConnected)return;
+  if(now>=startedAt){
+   const delta=last?Math.min(140,now-last):0;last=now;
+   deg+=delta*.018;
+   if(deg>=360){
+     deg%=360;
+     if(round){deg=0;setPlay(false);draw();return}
+   }
+   draw(true);
+  }
+  frame=requestAnimationFrame(spin);
+ }
+ function move(d,live=false){setPlay(false);deg=d;draw(live)}
+ play.addEventListener('click',()=>{setPlay(!turning);if(!turning)draw()});
+ slider.addEventListener('input',()=>move(+slider.value,true));
+ slider.addEventListener('change',()=>move(+slider.value));
+ for(const btn of root.querySelectorAll('[data-deg]'))btn.addEventListener('click',()=>move(+btn.dataset.deg));
+ dress.addEventListener('pointerdown',e=>{
+   if(drag||e.button!==0)return;
+   setPlay(false);drag={id:e.pointerId,x:e.clientX,start:deg};
+   if(dress.setPointerCapture)dress.setPointerCapture(e.pointerId);
+ });
+ let dragFrame=0;
+ dress.addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  deg=((drag.start+(e.clientX-drag.x)*310/(dress.getBoundingClientRect().width||320))%360+360)%360;
+  if(!dragFrame)dragFrame=requestAnimationFrame(()=>{dragFrame=0;if(drag)draw(true)});
+ });
+ function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
+ for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
+ const propLabel=['なし',"マイク",'靴'],propFiles=['plain',"white-microphone",'shoes'];
+ const notes=[["白いフリル帽と三つ編みから、裾が透ける淡青白のドレスへ。足元を濃紺の厚底で締めています。", "https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg", "帽子から厚底までの当日写真｜THE FIRST TIMES"], ["白いパフ袖に薄いひだが重なり、胸の中央には淡青の小さな花飾りが付きます。", "https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230002.jpg", "帽子・胸元・白いマイクの当日写真｜THE FIRST TIMES"], ["縦に落ちるひだの間に、前身頃を弧を描いて渡る折り重なりがあります。長い薄布の内側が透けて見えます。", "https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg", "帽子から厚底までの当日写真｜THE FIRST TIMES"], ["顔を取り囲む白いフリル帽と、そろえた茶色の前髪。左右の三つ編みには小さな淡色の飾りがあります。", "https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230002.jpg", "帽子・胸元・白いマイクの当日写真｜THE FIRST TIMES"], ["淡い紫や桃色のひだから、濃紺に見える厚底靴へ。靴底の側面には丸みがあります。", "https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg", "帽子から厚底までの当日写真｜THE FIRST TIMES"], ["濃紺の厚底靴と、淡い紫や桃色の履き口飾り。ひもの通し方と側面の縫い目は写真をもとに補いました。", "https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg", "帽子から厚底までの当日写真｜THE FIRST TIMES"], ["写真に写る白いハンドマイク。先端の網目やリングの細部は推定です。", "https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230002.jpg", "帽子・胸元・白いマイクの当日写真｜THE FIRST TIMES"], ["「OEDOEDO」を披露した公演の、マイクを添えた衣装。写真が撮られた瞬間の曲は確認できていません。", "https://www.thefirsttimes.jp/admin/wp-content/uploads/5024/05/20240512_ks_230001.jpg", "帽子から厚底までの当日写真｜THE FIRST TIMES"]];
+ const initialLabel=dress.getAttribute('aria-label');
+ const focusLabel=['全身','上半身','スカート','帽子と編み髪','靴'];
+ const refreshControls=()=>{
+  for(const b of root.querySelectorAll('button[data-prop]')){
+   const selected=+b.dataset.prop;
+   b.setAttribute('aria-pressed',String(solo?selected===item:selected===(accessoryOn?1:0)));
+  }
+  for(const b of root.querySelectorAll('[data-focus]'))b.setAttribute('aria-pressed',String(!solo&&+b.dataset.focus===foc));
+  $('solo').disabled=!solo&&!accessoryOn;
+  $('solo').textContent=solo?'全身に戻る':'マイクだけ見る';
+  $('solo').setAttribute('aria-pressed',String(solo));
+  studio.classList.toggle('cropped',!!foc);
+  studio.classList.toggle('alone',solo);
+  const hasAccessory=item===1&&foc===0;
+  const [caption,href,label]=notes[solo?(item===2?5:6):foc||(hasAccessory?7:0)];
+  $('pieceText').textContent=caption;
+  Object.assign($('pieceSrc'),{href,textContent:label,target:href.startsWith('#')?'_self':'_blank',rel:'noopener noreferrer'});
+  const view=solo?propLabel[item]+'の単体表示':focusLabel[foc]+(hasAccessory?'（'+propLabel[1]+'付き）':'')+'の表示';
+  $('propChange').textContent=view;
+  dress.setAttribute('aria-label',foc||solo||hasAccessory?view+'。左右にドラッグして回転':initialLabel);
+  paper();
+ };
+ function showProp(next,just,nextFocus=0){
+  if(turning||next!==item||just!==solo)deg=just&&next===1?12:0;
+  setPlay(false);foc=nextFocus;
+  item=next;solo=just;
+  if(solo)$('shapes').open=false;
+  $('prints').hidden=true;
+  refreshControls();draw();miniatures();
+  if(root.clientWidth<=670 && studio.getBoundingClientRect().top<0)studio.scrollIntoView({block:'start',behavior:reduce?'instant':'smooth'});
+ }
+ for(const b of root.querySelectorAll('button[data-prop]'))b.addEventListener('click',()=>{
+  const next=+b.dataset.prop;
+  if(next===2){showProp(next,true);return}
+  accessoryOn=next===1;
+  showProp(next,false,0);
+ });
+ $('solo').addEventListener('click',()=>showProp(accessoryOn?1:0,!solo));
+ function propPlates(){
+  for(const b of root.querySelectorAll('button[data-prop]')){
+    const thumb=b.querySelector('canvas');if(!thumb)continue;
+    const c=thumb.getContext('2d'),i=+b.dataset.prop;
+    c.clearRect(0,0,150,114);c.save();c.translate(75,57);
+    const plate=raster(i===1?150:154,126,i===2?25:12,0,false,i,true);
+    c.drawImage(plate,-plate.width/2,-63);c.restore();
+  }
+ }
+
+ for(const b of root.querySelectorAll('[data-focus]'))b.addEventListener('click',()=>{
+  setPlay(false);foc=+b.dataset.focus;
+  solo=false;item=accessoryOn?1:0;refreshControls();draw();
+  if(root.clientWidth<=670 && studio.getBoundingClientRect().top<0)studio.scrollIntoView({block:'start',behavior:reduce?'instant':'smooth'});
+ });
+ function paper(){
+  const on=sweet&&!foc&&!solo&&bg!==5;
+  $('paper').hidden=!on;
+  $('toggle').hidden=!!foc||solo||bg===5;
+  $('toggle').setAttribute('aria-pressed',String(on));
+  $('toggle').querySelector('span').textContent='飾り '+(on?'ON':'OFF');
+  studio.classList.toggle('candied',on);
+ }
+ $('toggle').addEventListener('click',()=>{sweet=!sweet;paper()});
+ function background(i){
+  bg=i;paper();
+  studio.style.setProperty('--board',choices[i][1]||'var(--check)');
+  studio.classList.toggle('night',i===4);studio.classList.toggle('clear',i===5);
+  $('bgName').textContent=choices[i][0];
+  Array.from($('colors').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+ }
+ choices.forEach(([name,col],i)=>{
+  const b=document.createElement('button'),fill=document.createElement('b');
+  b.type='button';b.setAttribute('aria-label','背景を'+name+'にする');b.title=name;
+  fill.style.background=col||'var(--check)';b.appendChild(fill);b.addEventListener('click',()=>{
+   background(i);
+   if(root.clientWidth<=670 && studio.getBoundingClientRect().bottom<80)studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  });$('colors').appendChild(b);
+ });
+ background(0);
+ const sliders=['headFit','lengthFit','shoulderFit','waistFit','volumeFit','legFit'].map($);
+ let fitFrame=0;
+ function updateShape(preview){
+  if(fitFrame)cancelAnimationFrame(fitFrame);
+  fitFrame=0;
+  const params=sliders.map(el=>+el.value);
+  sliders.forEach((el,i)=>{
+   const n=params[i],label=!n?'標準':i===3?(n>0?'上 ':'下 ')+Math.abs(n):(n>0?'+':'')+n+'%';
+   $(el.id+'Value').textContent=label;el.setAttribute('aria-valuetext',label);
+  });
+  refit(fast,...params);refit(mesh,...params);draw(preview);if(!preview){miniatures();stamp()}
+ }
+ $('shapes').addEventListener('toggle',()=>{if($('shapes').open){setPlay(false);if(solo){solo=false;item=accessoryOn?1:0;refreshControls()}draw()}});
+ for(const el of sliders){
+  el.addEventListener('input',()=>{setPlay(false);if(!fitFrame)fitFrame=requestAnimationFrame(()=>updateShape(true))});
+  el.addEventListener('change',()=>updateShape(false));
+ }
+ $('resetFit').addEventListener('click',()=>{setPlay(false);sliders.forEach(el=>el.value='0');updateShape(false)});
+
+ function indexView(show){
+  setPlay(false);$('field').hidden=show;$('sources').hidden=show;$('noteLink').hidden=show;$('citeLink').hidden=show;
+  $('indexPane').hidden=!show;$('oedoedo').hidden=show;$('prints').hidden=true;catalog.setAttribute('aria-expanded',String(show));
+  $('navText').textContent=show?'衣装に戻る':'衣装一覧';
+  $('links').hidden=show;
+  if(!show)draw();
+ }
+  catalog.addEventListener('click',()=>indexView($('indexPane').hidden));
+ $('currentLook').addEventListener('click',e=>{e.preventDefault();indexView(false);move(0);if(foc||solo)root.querySelector('[data-focus="0"]').click();slider.focus({preventScroll:true})});
+ $('closePrint').addEventListener('click',()=>{$('prints').hidden=true;$('exportImg').removeAttribute('src');save.focus()});
+ // Use the same vector stickers on the display and the exported print.
+ const stickers=Array.from($('paper').querySelectorAll('svg'),el=>{
+  const img=new Image(),svg=el.cloneNode(true),box=el.viewBox.baseVal;
+  svg.setAttribute('width','720');svg.setAttribute('height',Math.round(720*box.height/box.width));
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(svg));
+  return {el,img,ratio:box.height/box.width};
+ });
+ function drawPaper(ctx,n){
+   ctx.save();
+   const cx=n*.5,cy=n*.48;
+   const grad=ctx.createRadialGradient(cx,cy,0,cx,cy,n*.5);
+   grad.addColorStop(0,'#ffffff66');grad.addColorStop(1,'#ffffff00');
+   ctx.fillStyle=grad;ctx.fillRect(0,0,n,n);
+   ctx.fillStyle='#ffffff21';ctx.beginPath();ctx.arc(cx,cy,.39*n,0,Math.PI*2);ctx.fill();
+   ctx.fillStyle='#ffffff';
+   for(let y=12;y<n;y+=34)for(let x=12;x<n;x+=34){
+    ctx.globalAlpha=.52*Math.min(1,Math.max(0,(Math.hypot(x-n/2,y-n/2)/n-.33)*4));
+    ctx.beginPath();ctx.arc(x,y,4.2,0,Math.PI*2);ctx.fill();
+   }
+   ctx.globalAlpha=1;
+   const pose=[[.855,.74,.208,-16],[.15,.705,.146,13],[.85,.235,.148,4],[.14,.268,.183,-12],[.228,.14,.052,0],[.748,.329,.042,0],[.115,.49,.061,0],[.204,.414,.041,0],[.86,.438,.069,0],[.83,.62,.044,0],[.25,.83,.058,0],[.754,.9,.04,0]];
+   stickers.forEach(({img,ratio},i)=>{
+    if(!img.complete||!img.naturalWidth||!pose[i])return;
+    let [x,y,k,a]=pose[i];let w=k*n,h=w*ratio;
+    ctx.save();ctx.translate(x*n,y*n);ctx.rotate(a*Math.PI/180);
+    if(i<4){ctx.shadowColor='#54295344';ctx.shadowOffsetX=3;ctx.shadowOffsetY=6}
+    ctx.drawImage(img,-w/2,-h/2,w,h);ctx.restore();
+   });
+   ctx.restore();
+ }
+
+ let printObject=null;
+ function savePhoto(){
+  setPlay(false);draw();
+  const pic=document.createElement('canvas'),edge=1600;
+  const w=pic.width=edge,h=pic.height=edge,ctx=pic.getContext('2d');
+  if(choices[bg][1]){
+    ctx.fillStyle=choices[bg][1];ctx.fillRect(0,0,w,h);if(!$('paper').hidden)drawPaper(ctx,w);
+    if(foc===0&&!solo){
+     ctx.save();ctx.translate(w/2,h*.917);ctx.scale(1,.078);
+     const soft=ctx.createRadialGradient(0,0,0,0,0,w*.169);
+     soft.addColorStop(0,'rgba(33,30,55,.20)');soft.addColorStop(1,'rgba(33,30,55,0)');
+     ctx.fillStyle=soft;ctx.fillRect(-w*.3,-w*.3,w*.6,w*.6);ctx.restore();
+    }
+  }
+  const height=!solo&&foc===0?Math.round(h*.93):h,y=!solo&&foc===0?Math.round(.035*h):0;
+  ctx.drawImage(raster(w,height,deg,foc,false,item,solo),0,y);
+  const url=pic.toDataURL('image/png'),file='oedoedo-3d-study-'+(solo?propFiles[item]:foc===0?'full-'+propFiles[item]:['full','bodice','tulle-dress','bonnet-and-braids','feet'][foc])+'-'+String(Math.round(deg)).padStart(3,'0')+'deg-'+['lavender','light-blue','gray','white','black','transparent'][bg]+($('paper').hidden?'':'-pop')+'.png';
+  $('exportImg').alt=$('propChange').textContent+'、'+Math.round(deg)+'度';$('exportImg').src=url;$('prints').hidden=false;
+  $('saveHint').textContent='1,600 × 1,600 px　／　'+Math.round(deg)+'°　／　'+choices[bg][0]+'　 ダウンロードできない場合は、下の画像を長押し、または右クリックして保存してください。';
+  const a=$('saveDirect');a.href=url;a.download=file;
+  try{
+   const input=atob(url.split(',')[1]),bytes=new Uint8Array(input.length);
+   for(let i=0;i<input.length;i++)bytes[i]=input.charCodeAt(i);
+   const obj=URL.createObjectURL(new Blob([bytes],{type:'image/png'}));
+   if(printObject)URL.revokeObjectURL(printObject);
+   printObject=obj;
+   a.href=obj;
+  }catch(_){}
+  try{a.click()}catch(_){}
+  $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
+ }
+ save.addEventListener('click',savePhoto);
+ function details(part,angle){
+  if($('oedoedo').hidden)indexView(false);
+  $('shapes').open=false;
+  $('prints').hidden=true;
+  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
+  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  slider.focus({preventScroll:true});
+ }
+ $('portraitLink').addEventListener('click',()=>details('1',19));
+ for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ function stamp(){
+   const pic=$('closeup'),c=pic.getContext('2d');
+   c.clearRect(0,0,pic.width,pic.height);
+   c.drawImage(raster(650,514,19,1,false),0,0);
+ }
+ if('IntersectionObserver' in window){
+   const io=new IntersectionObserver(([a])=>{if(a.isIntersecting){io.disconnect();stamp()}},{rootMargin:'200px'});
+   io.observe($('closeup'));
+ }else stamp();
+ function miniatures(){
+  for(const btn of root.querySelectorAll('[data-focus]')){
+   const c=btn.querySelector('canvas'),ctx=c.getContext('2d'),item=+btn.dataset.focus;
+   const w=240,h=193;
+   ctx.clearRect(0,0,c.width,c.height);
+   const t=raster(w,h,item===4?48:0,item,true,accessoryOn?1:0);
+   ctx.drawImage(t,0,0,c.width,c.height);
+  }
+ }
+ refreshControls();draw();dress.style.background="";requestAnimationFrame(()=>{miniatures();propPlates()});
+ if(window.ResizeObserver)new ResizeObserver(()=>{if(!drag)draw(turning&&performance.now()>startedAt)}).observe(dress);
+ else window.addEventListener('resize',()=>draw(turning&&performance.now()>startedAt));
+ if(window.IntersectionObserver)new IntersectionObserver(([entry])=>{
+   active=entry.isIntersecting;
+   if(active&&turning&&!frame){last=0;frame=requestAnimationFrame(spin)}
+ },{threshold:0}).observe(studio);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run,{once:true});else run();
+})();
+</script><script data-catalog-navigation>
+document.addEventListener('DOMContentLoaded',()=>{
+ const pane=document.getElementById('indexPane'), button=document.getElementById('catalog');
+ const entry=document.getElementById('openIndex'), card=document.getElementById('currentLook');
+ let restoring=false;
+ function setList(show){
+   if(show===pane.hidden){
+     restoring=true;
+     try{button.click()}finally{restoring=false}
+   }
+ }
+ function remember(){
+   if(restoring||location.protocol==='about:')return;
+   const hash=pane.hidden?'':'#indexPane';
+   if(location.hash!==hash)history.pushState(null,'',location.pathname+location.search+hash);
+ }
+ function restore(){setList(location.hash==='#indexPane')}
+ function toTop(){window.scrollTo({top:0,behavior:'instant'})}
+ button.addEventListener('click',()=>{if(!restoring){remember();toTop()}});
+ card.addEventListener('click',()=>{remember();toTop()});
+ entry.addEventListener('click',event=>{
+   if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+   event.preventDefault();setList(true);remember();toTop();
+   pane.tabIndex=-1;pane.focus({preventScroll:true});
+ });
+ window.addEventListener('popstate',restore);
+ if(location.hash==='#indexPane'){restore();toTop()}
+});
+</script></body></html>
