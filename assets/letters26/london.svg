@@ -1,0 +1,16 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1110" height="232" viewBox="0 0 1110 232">
+<title>LONDON</title>
+<defs>
+<linearGradient id="p" x2="0" y2="1"><stop stop-color="#ffafd8"/><stop offset=".45" stop-color="#f52386"/><stop offset=".78" stop-color="#d2147d"/><stop offset="1" stop-color="#9d1974"/></linearGradient>
+<linearGradient id="l" x2=".13" y2="1"><stop stop-color="#fffbd3"/><stop offset=".43" stop-color="#ffd120"/><stop offset="1" stop-color="#ff8350"/></linearGradient>
+<g id="letters" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M137 51L118 166L211 164M318 49C244 39 223 164 299 166C371 168 388 51 318 49ZM423 163L431 48L515 165L535 49M587 159L596 48C724 32 706 184 587 159ZM788 47C708 42 703 168 766 168C845 167 859 56 788 47ZM893 167L910 49L981 160L1005 50"/>
+</g>
+<path id="star" d="M0 -44 Q5 -5 38 0Q5 5 0 44Q-5 5 -38 0Q-5 -5 0 -44Z" fill="url(#l)" stroke="#521431" stroke-width="4"/>
+</defs>
+<g transform="rotate(-1.8 555 116)">
+<use xlink:href="#star" transform="translate(1035 131) scale(.9)"/><use xlink:href="#star" transform="translate(69 96) scale(.83)"/>
+<use xlink:href="#letters" stroke="#411536" stroke-width="60" transform="translate(3 8)"/>
+<use xlink:href="#letters" stroke="#4d1532" stroke-width="58"/><use xlink:href="#letters" stroke="white" stroke-width="49"/><use xlink:href="#letters" stroke="url(#p)" stroke-width="39"/>
+<path d="M134 47L130 76M310 43Q286 45 274 69M423 69L427 44L441 64M592 75L594 42L618 43M781 41Q758 43 743 64M899 62L904 41L918 64M998 46L992 68" stroke="#fff1e5" stroke-linecap="round" stroke-width="8" fill="none"/>
+</g></svg>

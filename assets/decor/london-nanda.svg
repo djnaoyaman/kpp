@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="256" viewBox="0 0 1024 256">
+<defs>
+<linearGradient id="a" x2=".2" y2="1"><stop stop-color="#ffe5eb"/><stop offset=".5" stop-color="#ff70ab"/><stop offset="1" stop-color="#f01580"/></linearGradient>
+<linearGradient id="y" x2=".25" y2="1"><stop stop-color="#ffe882"/><stop offset="1" stop-color="#ffa31f"/></linearGradient>
+<linearGradient id="b" x2="0" y2="1"><stop stop-color="#96fcff"/><stop offset="1" stop-color="#1487d5"/></linearGradient>
+</defs>
+<g stroke="#48193a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(128 132) rotate(-17)"><path d="M-62 -92L73 -92V89H-62Q-80 89 -80 73V-77Q-80 -92 -62 -92Z" fill="url(#a)"/><path d="M73 64H-63C-84 64 -82 90 -58 90H73Z" fill="#fffaf1"/><path d="M-55 -89V64"/><path d="M12 -70L25 -26L58 -23L30 0L40 36L6 17L-28 36L-16 0L-46 -23L-7 -26Z" stroke-width="5" fill="url(#y)"/><path d="M24 79V113L39 101L55 113V79Z" stroke-width="5" fill="url(#b)"/></g>
+<g transform="translate(384 135) rotate(12)"><g fill="url(#y)"><circle cx="-64" cy="-63" r="46"/><circle cx="64" cy="-63" r="46"/><ellipse rx="97" ry="86"/></g><ellipse cy="34" rx="57" ry="44" fill="#fff4d1" stroke-width="5"/><g fill="#4e1737" stroke="none"><circle cx="-39" cy="-13" r="10"/><circle cx="39" cy="-13" r="10"/><ellipse cy="19" rx="17" ry="11"/></g><path d="M0 27V43Q-15 60 -27 42M0 43Q15 60 27 42" fill="none" stroke-width="5"/></g>
+<g transform="translate(640 128) rotate(-14)"><path d="M0 -96Q65 -87 100 -12L80 69H-84L-93 -12Q-70 -87 0 -96Z" fill="url(#b)"/><g stroke-width="5" fill="none"><ellipse rx="45" ry="82" cy="-12"/><path d="M-86 -32H87M-88 21H82M0 -92V65"/></g><path fill="url(#y)" d="M-96 42H98V89H-96Z"/><g fill="#f23481" stroke-width="4"><circle cx="-55" cy="66" r="10"/><circle cy="66" r="10"/><circle cx="55" cy="66" r="10"/></g></g>
+<g transform="translate(896 119) rotate(14)"><path fill="url(#a)" d="M-14 -6L-84 -66C-113 -84 -124 71 -88 74L5 34L85 75C118 92 119 -93 75 -67L14 -9Z"/><path fill="none" stroke-width="5" d="M0 11L-55 -12M7 16L59 29M0 8L67 -19M0 19L-60 36"/><rect x="-26" y="-18" width="52" height="64" rx="15" fill="url(#y)"/></g>
+</g></svg>

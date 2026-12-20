@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="256" viewBox="0 0 1024 256">
+<defs>
+  <radialGradient id="grape" cx=".34" cy=".23" r=".8"><stop stop-color="#efcfff"/><stop offset=".65" stop-color="#b079fc"/><stop offset="1" stop-color="#6920ca"/></radialGradient>
+  <radialGradient id="orange" cx=".27" cy=".27" r=".8"><stop stop-color="#ffea61"/><stop offset="1" stop-color="#ff8618"/></radialGradient>
+  <radialGradient id="peach" cx=".27" cy=".2" r=".8"><stop stop-color="#ffdabb"/><stop offset="1" stop-color="#ff5d91"/></radialGradient>
+  <g id="berry"><circle r="37" fill="url(#grape)"/><circle cx="-9" cy="-15" r="8" fill="#fff" stroke="none"/></g>
+  <path id="leaf" d="M0 0Q-6-63 89-49Q62 13 0 0Z" fill="#5bde91"/>
+  <g id="orb"><circle r="52"/><ellipse cx="-11" cy="-22" rx="13" ry="9" fill="#fff" stroke="none"/></g>
+</defs>
+<g stroke="#411b4a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <g transform="translate(121 121) rotate(11)">
+  <use xlink:href="#leaf" transform="translate(0 -45)"/><path d="M-26-102Q-1-96 2-47" fill="none"/>
+  <use xlink:href="#berry" x="1" y="81"/><use xlink:href="#berry" x="-34" y="25"/><use xlink:href="#berry" x="35" y="25"/>
+  <use xlink:href="#berry" x="-67" y="-32"/><use xlink:href="#berry" x="66" y="-32"/><use xlink:href="#berry" y="-31"/>
+ </g>
+ <g transform="translate(382 144) rotate(-13)">
+  <use xlink:href="#leaf" transform="translate(5 -55) rotate(9)"/>
+  <path d="M3 90C-152 31-95-128-1-69C86-120 161 14 3 90Z" fill="url(#peach)"/>
+  <path d="M-2-68Q37-20 7 48" fill="none" stroke="#c7496c" stroke-width="5"/>
+  <path d="M-67-31Q-61-48 -46-53" fill="none" stroke="#fff"/>
+ </g>
+ <g transform="translate(642 129) rotate(-14)">
+  <circle r="100" fill="url(#orange)"/><circle r="83" fill="#fff3ce" stroke-width="4"/>
+  <g fill="#ff993a" stroke="none">
+   <path id="slice" d="M8-17L36-58Q39-66 28-69A74 74 0 0 0-27-69Q-38-65-32-57L-5-17Q2-8 8-17Z"/>
+   <use xlink:href="#slice" transform="rotate(60)"/><use xlink:href="#slice" transform="rotate(120)"/>
+   <use xlink:href="#slice" transform="rotate(180)"/><use xlink:href="#slice" transform="rotate(240)"/><use xlink:href="#slice" transform="rotate(300)"/>
+  </g>
+ </g>
+ <g transform="translate(895 131) rotate(23)"><use xlink:href="#orb" fill="url(#orange)" x="52" y="39"/><use xlink:href="#orb" fill="url(#peach)" y="-53"/><use xlink:href="#orb" fill="url(#grape)" x="-47" y="39"/></g>
+</g></svg>

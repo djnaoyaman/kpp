@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1150" height="232" viewBox="0 0 1150 232" font-family="'Yu Mincho','Hiragino Mincho ProN',Mincho,serif">
+<title>第64回NHK紅白歌合戦</title>
+<defs>
+<linearGradient id="red" x2=".1" y2="1"><stop stop-color="#ff7c38"/><stop offset=".45" stop-color="#fe2244"/><stop offset="1" stop-color="#bf154b"/></linearGradient>
+<linearGradient id="brocade" x2=".2" y2="1"><stop stop-color="#fffbdc"/><stop offset=".56" stop-color="#ffc552"/><stop offset="1" stop-color="#ffab36"/></linearGradient>
+<path id="petal" d="M0 0Q-25-20-9-36Q0-43 9-36Q25-20 0 0" stroke="#5c2034" stroke-width="2" fill="#fff5e5"/>
+<g id="flower"><use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(72)"/><use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/><use xlink:href="#petal" transform="rotate(288)"/><circle r="7" fill="#ffad25" stroke="#73313c" stroke-width="2"/></g>
+<g id="title" font-size="154" font-weight="900" stroke-linejoin="round" stroke-linecap="round">
+<text transform="rotate(-7 220 144)" x="184" y="170" fill="url(#red)">紅</text>
+<text transform="rotate(5 433 137)" x="344" y="170" fill="#fffefa">白</text>
+<text transform="rotate(-4 586 126)" x="508" y="170" fill="url(#brocade)">歌</text>
+<text x="663" y="172" fill="url(#brocade)">合</text>
+<text transform="rotate(5 917 112)" x="823" y="170" fill="url(#brocade)">戦</text></g>
+</defs>
+<path d="M94 108Q480 198 1061 123M93 121Q480 211 1061 136" stroke="#a83741" stroke-width="5" fill="none"/>
+<circle cx="117" cy="95" r="59" stroke="#3e1b35" stroke-width="6" fill="url(#red)"/>
+<g font-family="'Arial Black',Arial,sans-serif" font-weight="bold" fill="white" text-anchor="middle" transform="rotate(-10 117 95)"><text x="117" y="84" font-size="29">NHK</text><text x="117" y="130" font-size="51">64</text></g>
+<g paint-order="stroke">
+<use xlink:href="#title" stroke="#412036" stroke-width="26" transform="translate(3 7)"/>
+<use xlink:href="#title" stroke="#412036" stroke-width="26"/>
+<use xlink:href="#title" stroke="#ffefcf" stroke-width="20"/>
+<use xlink:href="#title" stroke="#482035" stroke-width="9"/></g>
+<use xlink:href="#flower" transform="translate(1019 70) rotate(12) scale(1.14)"/><use xlink:href="#flower" transform="translate(1070 133) rotate(-20) scale(.75)"/><use xlink:href="#flower" transform="translate(992 166) rotate(-22) scale(.59)"/><use xlink:href="#flower" transform="translate(100 162) scale(.76)"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1110 232" width="1110" height="232">
+<title>アイスの実</title>
+<defs>
+  <linearGradient id="juice" x2="0" y2="1"><stop stop-color="#fdd2ff"/><stop offset=".27" stop-color="#ff72ac"/><stop offset=".67" stop-color="#e53c92"/><stop offset="1" stop-color="#b935c9"/></linearGradient>
+  <linearGradient id="juice2" x2="0" y2="1"><stop stop-color="#b5fcff"/><stop offset=".52" stop-color="#2edce6"/><stop offset="1" stop-color="#398dde"/></linearGradient>
+  <radialGradient id="ball" cx=".37" cy=".27" r=".77"><stop stop-color="#fff2b9"/><stop offset=".67" stop-color="#ffac31"/><stop offset="1" stop-color="#ff7834"/></radialGradient>
+  <g id="word" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M99 70Q171 58 237 65Q227 97 202 113M164 103Q166 146 136 175"/>
+    <path d="M288 128Q355 100 394 49M351 98L353 176"/>
+    <path d="M485 65L585 61Q564 131 477 173M553 123L612 174"/>
+    <path d="M746 75C743 113 716 182 685 151C658 122 695 68 743 72C801 72 821 144 763 167"/>
+    <path d="M922 37L922 49M857 74L858 60L989 60L988 74M883 98H961M882 125H964M925 86C922 127 917 156 861 184M847 150L995 150M930 153Q961 175 986 185"/>
+  </g>
+  <g id="fruit" stroke="#542049" stroke-width="3"><circle r="22" fill="url(#ball)"/><path d="M-3-21Q-8-40 18-41Q21-22-3-21Z" fill="#72dc74"/><ellipse cx="-7" cy="-8" rx="6" ry="4" stroke="none" fill="white"/></g>
+</defs>
+<g transform="rotate(-2,550,116)">
+  <use xlink:href="#word" stroke="#612960" stroke-width="44" transform="translate(1,7)"/>
+  <use xlink:href="#word" stroke="#491b49" stroke-width="44"/>
+  <use xlink:href="#word" stroke="#fff8ff" stroke-width="36"/>
+  <use xlink:href="#word" stroke="url(#juice)" stroke-width="25"/>
+  <path d="M746 75C743 113 716 182 685 151C658 122 695 68 743 72C801 72 821 144 763 167" stroke="url(#juice2)" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <path d="M100 66L124 63M165 100L165 111M385 55L396 43M485 60L513 59M687 115L696 102M857 55H886M847 145H865" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <use xlink:href="#fruit" transform="translate(63,146) rotate(-30) scale(1.12)"/>
+  <use xlink:href="#fruit" transform="translate(1042,108) rotate(27) scale(1.23)"/>
+</g></svg>

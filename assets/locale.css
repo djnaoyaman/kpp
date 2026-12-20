@@ -19,7 +19,9 @@ html[lang=en] #ppp-study .brand small{letter-spacing:.08em}
  #ppp-study .top nav a#lookLang{min-height:35px;padding:5px 8px;font-size:12px}
  #ppp-study .top #catalog{min-height:36px;padding-inline:12px}
  #ppp-study .top a.brand{min-width:0}
- #ppp-study .top a.brand b{line-height:1.25}
+ #ppp-study .top a.brand b{line-height:1.25;text-wrap:balance}
+ html[lang=ja] #ppp-study .top a.brand b{word-break:keep-all;white-space:normal}
+ html[lang=ja] #ppp-study .top a.brand b span{white-space:nowrap}
  #ppp-study .top a.brand small{display:none}
  html[lang=en] #ppp-study :is(#propsLabel,#zoomLbl,.lab){font-size:14px;line-height:1.3;gap:6px;flex-wrap:wrap}
  html[lang=en] #ppp-study .lookNav nav a{letter-spacing:0}

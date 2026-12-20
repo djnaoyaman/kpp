@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if(a.querySelector('img')){
           set(a.querySelector('b'),'Special collection')
           set(a.querySelector('small'),'Stage, screen and special occasions')
-        }else set(a,a.closest('.lookNav')?'More':'Special collection')
+        }else set(a,a.closest('.lookNav ol')?'Special':a.closest('.lookNav')?'Index':'Special collection')
       }else if (related[key] && !a.getAttribute('href').startsWith('#')) {
         const [song,garment]=related[key]
         url.searchParams.set('lang','en')
@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
   put('#links > span','Independent fan archive')
   const take=one('.take')
   if(take && eng(take.textContent)){
-    const type=/MV|VIDEO/.test(take.textContent)?'VIDEO':/認証式|開会式|会見|授賞式/.test(take.textContent)?'EVENT':'LIVE'
+    const type=slug==='icenomi-mi'?'AD':slug==='kohaku-hime'?'TV':/MV|VIDEO/.test(take.textContent)?'VIDEO':/認証式|開会式|会見|授賞式/.test(take.textContent)?'EVENT':'LIVE'
     plain(take,type+' / SPECIAL')
   }
   label('.heading h2',title)

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="256" viewBox="0 0 1024 256">
+<defs>
+<linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffe689"/><stop offset="1" stop-color="#efa647"/></linearGradient>
+<linearGradient id="r" x2=".1" y2="1"><stop stop-color="#ff8262"/><stop offset=".54" stop-color="#fc3453"/><stop offset="1" stop-color="#b91b43"/></linearGradient>
+<path id="petal" d="M0-8C-125-105 115-149 0-8Z" fill="url(#r)"/>
+<path id="petal2" d="M0-8C-125-105 115-149 0-8Z" fill="#fff6e1"/>
+<g id="f"><use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(72)"/><use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/><use xlink:href="#petal" transform="rotate(288)"/></g>
+<g id="w"><use xlink:href="#petal2"/><use xlink:href="#petal2" transform="rotate(72)"/><use xlink:href="#petal2" transform="rotate(144)"/><use xlink:href="#petal2" transform="rotate(216)"/><use xlink:href="#petal2" transform="rotate(288)"/></g>
+<g id="芯" stroke-width="5"><circle r="26" fill="url(#g)"/><path d="M0 0V-38M0 0L-38-12M0 0L38-12M0 0L-22 31M0 0L22 31"/><circle r="9" fill="white"/></g>
+</defs>
+<g stroke="#412039" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(128 126) rotate(-14)"><use xlink:href="#f"/><use xlink:href="#芯"/></g>
+<g transform="translate(384 137) rotate(10)"><path d="M0 59L-111-29Q0-163 111-29Z" fill="url(#r)"/><path d="M0 59L-79-59Q0-119 79-59Z" fill="#fff4d4"/><path d="M0 59L-38-86Q0-100 38-86Z" fill="url(#r)"/><path d="M0 59L-54 16Q0-47 54 16Z" fill="url(#g)"/><circle cy="59" r="10" fill="#fffdf5"/></g>
+<g transform="translate(640 134) rotate(21)"><use xlink:href="#w"/><use xlink:href="#芯"/></g>
+<g transform="translate(896 129) rotate(-18)"><circle cy="-21" r="76" fill="url(#r)"/><path d="M-108 68Q-119 28-78 25Q-56-9-22 14Q8-35 43 10Q92 1 97 36Q117 42 106 66H-108Z" fill="#fff9eb"/><path d="M-63 46H-13M-14 38H58M-88 84H26" stroke-width="9"/></g></g>
+</svg>

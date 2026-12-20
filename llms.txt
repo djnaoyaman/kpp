@@ -1,6 +1,6 @@
 # きゃりーぱみゅぱみゅ衣装研究
 
-> きゃりーぱみゅぱみゅの衣装54着を360°で。シングル編32着と衣装別冊22着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
+> きゃりーぱみゅぱみゅの衣装57着を360°で。シングル編32着と衣装別冊25着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
 
 - [English guide and index](https://djnaoyaman.github.io/kpp/en/)
 - [全衣装を探す](https://djnaoyaman.github.io/kpp/#indexPane)
@@ -74,6 +74,9 @@
 - [渋谷区新成人を祝う会｜ユニコーンの振り袖](https://djnaoyaman.github.io/kpp/shibuya-furisode/)　2013年 会見
 - [渋谷区新成人を祝う会｜同じ柄のステージドレス](https://djnaoyaman.github.io/kpp/shibuya-stage/)　2013年 舞台
 - [UMA 105 日本武道館｜開幕のピンクのドレス](https://djnaoyaman.github.io/kpp/budokan-uma/)　2022年 舞台
+- [なんだこれくしょん ロンドン公演｜おなかのモンスター](https://djnaoyaman.github.io/kpp/london-nanda/)　2014年 舞台
+- [第64回NHK紅白歌合戦｜悪いお姫様の赤い着物](https://djnaoyaman.github.io/kpp/kohaku-hime/)　2013年 テレビ
+- [アイスの実｜「み」篇の妖精のドレス](https://djnaoyaman.github.io/kpp/icenomi-mi/)　2013年 広告
 
 ## 資料について
 
