@@ -1,0 +1,18 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=process.argv[2]||path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(d=>d.isDirectory()?walk(path.join(p,d.name)):[path.join(p,d.name)]);
+const htmls=walk(root).filter(x=>x.endsWith('.html'));let looks=0,videos=0,images=0,art=0;
+const sitemap=read('sitemap.xml'),dict=JSON.parse(read('assets/readings.js').replace(/^window.KPP_READINGS=/,'').replace(/;\s*$/,''));
+assert(Object.keys(dict).length>1000,'ruby dictionary incomplete');assert(read('assets/enhance.js').includes("AudioContext"));assert(read('assets/film22.js').includes('onAutoplayBlocked'));assert(read('assets/film22.js').includes('player.unMute()'));
+for(const file of htmls){const s=fs.readFileSync(file,'utf8'),name=path.relative(root,file);
+ const need=(x,label)=>assert(x,name+' '+label);
+ need(/<title>[^<]+<\/title>/.test(s),'title');need(/name="description" content="[^"]+"/.test(s),'description');
+ for(const k of ['og:title','og:description','og:image','og:image:alt','og:image:width','og:image:height','twitter:card','twitter:image','twitter:image:alt'])need(new RegExp('(?:property|name)="'+k+'" content="[^"]+"').test(s),k);
+ need(/rel="canonical"/.test(s),'canonical');need(/rel="apple-touch-icon"/.test(s),'touch icon');need(/rel="icon"/.test(s),'favicon');need(/assets\/readings\.js\?v=31/.test(s),'readings');need(/assets\/enhance\.js\?v=31/.test(s),'enhance');
+ if(s.includes('id="lookEnglish"')){looks++;need(s.includes('きゃりーぱみゅぱみゅ「'),'artist in title');need(/class="costume-photo"><img src="https:\/\/djnaoyaman.github.io\/kpp\/[^"]+" alt="きゃりーぱみゅぱみゅ/.test(s),'research image');const pic=s.match(/class="costume-photo"><img src="([^"]+)"/)[1];need(sitemap.includes('<image:loc>'+pic+'</image:loc>'),'image sitemap');images++;
+  need(/class="songMark"[\s\S]*?<img[^>]+width="\d+" height="\d+"/.test(s),'title art dimensions');art++;need(s.includes('"@type":"ImageObject"'),'image schema')}
+ if(/id="movie"/.test(s)&&/<iframe/.test(s)){videos++;need(/film22\.js\?v=31/.test(s),'audio player');need(/id="filmSound"/.test(s),'gesture fallback')}
+}
+assert.equal(looks,57);assert.equal(images,57);assert.equal(art,57);console.log({pages:htmls.length,looks,images,art,videos,readings:Object.keys(dict).length});
+
