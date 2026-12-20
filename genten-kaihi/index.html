@@ -1,0 +1,1497 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原点回避 | きゃりーぱみゅぱみゅ衣装研究</title>
+<meta name="theme-color" content="#d7eff4">
+<meta name="description" content="きゃりーぱみゅぱみゅ「原点回避」の2021年のMVから、走る場面の衣装を3Dで鑑賞。赤いパフ袖、水色のスカート、白い腰帯と靴を紹介します。">
+<link rel="icon" type="image/svg+xml" href="../eye.svg">
+</head><body><style>
+#ppp-study{
+ --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
+ --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
+ container-type:inline-size;color-scheme:light;display:block;margin:0 auto;max-width:1400px;color:var(--ink);font:16px/1.5 'Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans CJK JP',Meiryo,sans-serif;letter-spacing:.01em;isolation:isolate;--latin:'Arial Black',Arial,sans-serif;
+ & *{box-sizing:border-box}
+ & [hidden]{display:none!important}
+ & :is(a,button){color:inherit;font:inherit;letter-spacing:inherit;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+ & button{border:none;background:none;padding:0;cursor:pointer;line-height:1.25}
+ & a{text-underline-offset:4px}
+ & :focus-visible{outline:3px solid #6816fc;outline-offset:2px}
+ & svg{display:block;overflow:visible;max-width:none}
+ & .world{
+  --pad:clamp(19px,3.5cqw,49px);--gap:clamp(21px,3cqw,42px);
+  background:radial-gradient(circle at 6px 6px,#fff8 1.6px, transparent 1.95px) 0 0/17px 17px,#ffb7dc;
+  position:relative;overflow:clip;box-shadow:inset 0 0 0 1px #c7418629;
+ }
+ & :is(.top,.brand,#catalog,#play,#save,.lab,.tag,#links,.indextop,.measure,.turn,#toggle){display:flex;align-items:center}
+ & .top{background:#fffdf1;position:relative;min-height:clamp(73px,8cqw,104px);justify-content:space-between;padding:6px var(--pad) 7px;gap:9px;border-bottom:var(--edge);margin-bottom:12px}
+ & .top:after{content:"";position:absolute;top:100%;left:0;right:0;border-block:var(--edge);height:9px;background:repeating-linear-gradient(-53deg,var(--pink) 0 12px,#fffaf2 12px 24px)}
+ & .brand{gap:clamp(12px,1.63cqw,26px)}
+ & .brand .wordmark{width:clamp(78px,11.2cqw,148px);transform:rotate(-3deg)}
+ & .brand div{display:grid;gap:5px}
+ & .brand b{font-size:clamp(13px,1.61cqw,21px);line-height:1.2;letter-spacing:.045em;font-weight:900;-webkit-text-stroke:.35px}
+ & .brand small{font:1000 clamp(10px,1.03cqw,14px)/1 var(--latin);letter-spacing:.23em;color:var(--berry)}
+ & #catalog {font-size:clamp(13px,1.38cqw,18px);gap:10px;font-weight:900;white-space:nowrap;border:var(--line);border-radius:40px;padding:0 clamp(15px,2.1cqw,30px);background:var(--lemon);min-height:44px;box-shadow:3px 3px var(--ink)}
+ & .gridicon{display:block;width:6px;height:6px;margin:0 8px 8px 0;box-shadow:8px 0,0 8px,8px 8px;background:currentColor;border-radius:1.5px}
+ & #genten-kaihi{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(275px,1fr);grid-template-rows:auto 1fr;grid-template-areas:'room title' 'room panel';gap:0 var(--gap);align-items:stretch;padding:var(--gap) var(--pad) calc(var(--gap) + 8px)}
+ & .room{grid-area:room;min-width:0;display:flex;flex-direction:column;position:relative;align-self:start;width:100%;height:100%;max-height:914px;min-height:clamp(542px,63.7cqw,880px);background:white;border:var(--edge);border-radius:clamp(22px,3.3cqw,42px);box-shadow:5px 6px var(--ink);overflow:hidden}
+ & #studio{position:relative;isolation:isolate;background:var(--board,var(--ice));flex:1;overflow:hidden;width:100%;color:var(--ink)}
+ & #studio.night{color:white}
+ & #dress{position:absolute;display:block;inset:1.4% 0 5.3%;width:100%;height:93.3%;max-width:none;max-height:none;z-index:1;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+ & #dress:active{cursor:grabbing}
+ & #studio.cropped #dress{inset:0;height:100%}
+ & .shadow{position:absolute;bottom:6.3%;left:26%;width:48%;height:4%;background:radial-gradient(ellipse,#48124a3d,transparent 68%);filter:blur(2px)}
+ & #studio.cropped :is(.tip,.viewTag,.shadow),& #studio.clear .shadow{display:none}
+ & #paper{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,#ffffff98 0%,#ffffff27 54%,transparent 54.3%),radial-gradient(ellipse at 50% 47%,#ffffff15 62%,transparent 62.3%);pointer-events:none}
+ & #paper:after{content:'';position:absolute;inset:0;background:radial-gradient(white 1.55px,transparent 1.85px) 0 0/11px 11px;mask-image:radial-gradient(ellipse,#0000 47%,#0009 90%);z-index:-1}
+ & .night #paper{opacity:.88}
+ & #paper svg{position:absolute}
+ & #paper :is(.wings,.cherry,.shoot,.lips){pointer-events:none}
+ & .wings{width:22%;right:3.5%;bottom:16%;transform:rotate(-16deg)}
+ & .cherry{width:15.7%;right:7%;top:17%;transform:rotate(4deg)}
+ & .shoot{width:19%;left:5%;top:23%;transform:rotate(-12deg)}
+ & .lips{width:15.4%;bottom:23%;left:8%;transform:rotate(13deg)}
+ & .spark{width:5.6%}
+ & .s0{left:21%;top:11%}
+ & .s1{right:22%;top:30%;width:4%}
+ & .s2{left:9%;top:46%;width:6%}
+ & .s3{left:20%;top:39%;width:3.6%}
+ & .s4{right:11%;top:40%;width:6.5%}
+ & .s5{right:14%;bottom:37%;width:4%}
+ & .s6{left:23%;bottom:15%;width:5.4%}
+ & .s7{right:23%;bottom:9%;width:3%}
+ & .gaze{transform:translateX(var(--look,0px))}
+ & .viewTag,& .tip{pointer-events:none;position:absolute;font:bold 13px/1 var(--latin);user-select:none}
+ & .viewTag{top:4.2%;left:5%;font:1000 italic clamp(16px,2.37cqw,32px)/1 var(--latin);letter-spacing:-.065em;transform:rotate(-8deg);color:var(--ink);-webkit-text-stroke:4px white;paint-order:stroke fill}
+ & #toggle{position:absolute;z-index:3;right:3.7%;top:3.1%;border:1.6px solid var(--ink);background:#fffcf3;border-radius:999px;gap:4px;min-height:32px;font-size:12px;font-weight:800;color:var(--ink);padding:4px 10px}
+ & #toggle[aria-pressed=false]{background:#ffffffbc}
+ & #toggle[aria-pressed=false] svg{filter:grayscale(1)}
+ & .twinkle{width:16px}
+ & .tip{bottom:1.8%;left:50%;width:max-content;transform:translateX(-50%);font:700 12px/1.35 'Hiragino Sans','Noto Sans CJK JP',sans-serif;letter-spacing:.03em}
+ & .tip b{font:bold 18px/1 Arial;vertical-align:-1px}
+ & .turn{gap:4%;border-top:var(--edge);padding:9px 4.6% 10px;background:var(--paper)}
+ & #play{gap:7px;background:var(--lemon);min-height:42px;font-size:clamp(13px,1.4cqw,17px);font-weight:900;white-space:nowrap;padding:0 .9em;border:var(--line);border-radius:30px;box-shadow:2px 2px var(--ink)}
+ & #play i{display:block;width:0;height:0;border-style:solid;border-color:transparent transparent transparent var(--ink);border-width:6px 0 6px 10px}
+ & #play[aria-pressed=true] i{border:none;border-inline:4px solid;height:13px;width:11px}
+ & .track{min-width:0;flex:1}
+ & #angle{width:100%;margin:0;display:block;height:28px;cursor:ew-resize;appearance:none;background:transparent;accent-color:var(--pink)}
+ & #angle::-webkit-slider-runnable-track{height:4px;background:var(--ink);border-radius:4px}
+ & #angle::-webkit-slider-thumb{appearance:none;width:20px;height:20px;margin-top:-8px;background:radial-gradient(white 0 18%,var(--pink) 20%);border:2px solid var(--ink);border-radius:50%;box-shadow:1px 1px var(--ink)}
+ & #angle::-moz-range-track{height:4px;background:var(--ink)}
+ & #angle::-moz-range-thumb{width:16px;height:16px;background:var(--pink);border:2px solid var(--ink);border-radius:50%}
+ & #angles{display:flex;justify-content:space-between;align-items:center;margin:-3px -5px 0}
+ & #angles button{font-size:12px;min-height:26px;font-weight:700;min-width:30px}
+ & #readout{font:bold clamp(15px,1.8cqw,24px)/1 var(--latin);font-variant-numeric:tabular-nums;text-align:right;width:2.15em}
+ & .heading{grid-area:title;display:grid;place-items:center;align-content:center;gap:clamp(7px,1cqw,13px);padding:4px 0 clamp(16px,2.05cqw,27px)}
+ & .tag{font:1000 clamp(11px,1.25cqw,16px)/1 var(--latin);gap:.75em;letter-spacing:.08em}
+ & .tag i{width:.5em;height:.5em;background:var(--ink);transform:rotate(45deg)}
+ & .tag b{color:white;background:var(--ink);padding:7px 10px 6px;letter-spacing:.08em;border-radius:5px;transform:rotate(-4deg);margin-right:4px}
+ & .heading h2{margin:0;width:100%;padding:0;border:none;transform:rotate(-2.8deg)}
+ & h2 svg{width:100%}
+ & .credits{font-size:clamp(13px,1.5cqw,19px);font-weight:900;line-height:1.3;letter-spacing:.045em}
+ & .credits span{font-size:.84em;padding-right:11px;font-weight:700}
+ & .panel{grid-area:panel;display:flex;flex-direction:column;justify-content:center;background:var(--paper);border:var(--edge);border-radius:clamp(18px,2.4cqw,32px);box-shadow:5px 6px var(--ink);padding:clamp(18px,2.3cqw,32px) clamp(15px,2.25cqw,30px);min-width:0}
+ & .controls{display:grid;gap:clamp(15px,1.85cqw,25px);width:100%}
+ & .lab{font-weight:900;font-size:clamp(14px,1.55cqw,19px);gap:8px;margin:0 0 10px;letter-spacing:.035em}
+ & .lab:before,& #shapes summary:before{content:'';background:var(--pink);width:10px;height:10px;border-radius:50%;border:1.7px solid var(--ink);flex-shrink:0}
+ & #swatchLbl:before{background:var(--ice)}
+ & #shapes summary:before{background:var(--purple)}
+ & #bgName{margin-left:auto;font-weight:600;font-size:13px}
+ & #focusGroup{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2.45%}
+ & #focusGroup button{font-size:clamp(12px,1.3cqw,17px);white-space:nowrap;font-weight:800;display:grid;justify-items:center;align-content:start;gap:7px}
+ & .mini{display:grid;place-items:center;width:100%;aspect-ratio:.97;overflow:hidden;border-radius:24%;background:#ffecf3;border:1.7px solid var(--ink)}
+ & .mini canvas{display:block;width:100%;height:auto}
+ & #focusGroup button:nth-child(2) .mini{background:#e2d8ff}
+ & #focusGroup button:nth-child(3) .mini{background:#b0f5fe}
+ & #focusGroup button:nth-child(4) .mini{background:#ffd7eb}
+ & #focusGroup button:nth-child(5) .mini{background:#c2ffdc}
+ & #focusGroup button[aria-pressed=true] .mini{background:var(--lemon);box-shadow:2px 2px var(--ink);border:2.2px solid var(--ink)}
+ & #focusGroup button[aria-pressed=true]{color:var(--berry)}
+ & #shapes{border-block:2px dashed #ecd7e0;font-size:14px}
+ & #shapes summary{min-height:48px;display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none;letter-spacing:.035em;font-size:clamp(14px,1.55cqw,19px);font-weight:900}
+ & #shapes summary::-webkit-details-marker{display:none}
+ & #shapes summary i{margin-left:auto;position:relative;width:23px;height:23px;background:#ebd5ff;border:1.7px solid var(--ink);border-radius:50%}
+ & #shapes summary i:before,& #shapes summary i:after{position:absolute;content:'';inset:calc(50% - 1px) 4px;background:var(--ink);border-radius:1px}
+ & #shapes summary i:after{transform:rotate(90deg)}
+ & #shapes[open] summary i:after{display:none}
+ & .fine{display:grid;grid-template-columns:max-content minmax(44px,1fr) 3.1em;gap:2px 9px;align-items:center}
+ & .fine input{width:100%;height:34px;margin:0;accent-color:#e82285;cursor:ew-resize}
+ & .fine output{text-align:right;white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
+ & .measure{flex-wrap:wrap;justify-content:space-between;gap:8px;padding:6px 0 10px}
+ & .measure a,& #resetFit{font-size:13px;text-decoration:underline;text-underline-offset:3px}
+ & #resetFit{min-height:34px}
+ & #colors{display:flex;justify-content:space-between;gap:1%;margin:-3px -4px}
+ & #colors button{flex:1;display:grid;place-items:center;min-height:44px;min-width:0}
+ & #colors b{display:block;position:relative;width:clamp(28px,3.88cqw,50px);aspect-ratio:1;border-radius:50%;border:2px solid var(--ink)}
+ & #colors button[aria-pressed=true] b{outline:2px solid var(--ink);outline-offset:2px}
+ & #colors button[aria-pressed=true] b:after{position:absolute;content:'';width:37%;height:20%;border:solid var(--ink);border-width:0 0 3px 3px;left:50%;top:46%;transform:translate(-50%,-50%) rotate(-45deg)}
+ & #colors button:nth-child(5) b:after{border-color:white}
+ & #save{margin-top:3px;background:var(--pink);justify-content:center;gap:10px;border:var(--edge);border-radius:42px;min-height:clamp(50px,5.3cqw,68px);letter-spacing:.055em;font-size:clamp(16px,1.82cqw,23px);font-weight:900;box-shadow:3px 4px var(--ink),inset 0 4px #ffffff55;width:100%}
+ & #save i{position:relative;display:block;width:18px;height:7px;border:solid;border-width:0 2.5px 2.5px;border-radius:0 0 3px 3px;margin:11px 0 0 0}
+ & #save i:after,& #save i:before{content:'';position:absolute;width:8px;height:8px;border:solid;border-width:0 2.5px 2.5px 0;left:50%;top:-11px;transform:translateX(-50%) rotate(45deg)}
+ & #save i:before{height:12px;width:2.5px;background:currentColor;transform:translateX(-50%);border:none;top:-13px}
+ & #save small{font:900 11px/1 var(--latin);letter-spacing:.03em;background:var(--paper);border-radius:4px;border:1.6px solid var(--ink);padding:3px 5px}
+ & .modelnote{font-size:clamp(12px,1.15cqw,15px);color:#644962;margin:16px 0 0;line-height:1.6;letter-spacing:.01em}
+ & #links{justify-content:flex-start;position:relative;padding:18px var(--pad);margin-top:12px;border-top:var(--edge);font-size:clamp(12px,1.3cqw,17px);font-weight:700;background:var(--lemon);flex-wrap:wrap;gap:10px 2.4em}
+ & #links:before{content:'';position:absolute;bottom:100%;left:0;right:0;height:14px;border-bottom:var(--edge);background:conic-gradient(var(--ink) 25%,#fff8f5 0 50%,var(--ink) 0 75%,#fff8f5 0) 0 0/28px 28px}
+ & #links a{text-decoration:none}
+ & #links a{text-decoration:underline;text-decoration-thickness:1.5px}
+ & #links span{margin-left:auto;font-size:.92em}
+ & #indexPane,& #prints{margin:var(--gap) var(--pad) calc(var(--gap) + 8px);padding:var(--gap);background:var(--paper);border:var(--edge);border-radius:24px;box-shadow:5px 6px var(--ink)}
+ & .indextop{margin-bottom:20px;font-size:clamp(17px,2cqw,26px);justify-content:space-between}
+ & .indextop span,& #closePrint{font-size:14px;font-weight:700}
+ & #closePrint{padding:8px 14px;border-radius:32px;border:var(--line);background:var(--lemon)}
+ & #saveHint{margin-bottom:12px;font-size:14px}
+ & .printbox{width:min(460px,100%);background:var(--check);margin:auto}
+ & #exportImg{width:100%;display:block;max-height:none}
+ & :is(#play,#catalog,#save,.mini,#colors b){transition:transform .14s ease}
+ & :is(#play,#catalog,#save):active{transform:translate(2px,2px);box-shadow:1px 1px var(--ink)}
+ @media (hover:hover){
+  & :is(#play,#catalog,#save):hover:not(:active){transform:translate(-1px,-2px)}
+  & #focusGroup button:hover .mini,& #colors button:hover b{transform:translateY(-2.5px)}
+  & #links a:hover,& #angles button:hover,& #shapes summary:hover{color:var(--berry);text-decoration:underline}
+  & #toggle:hover{background:var(--lemon)}
+ }
+ @media (prefers-reduced-motion:reduce){& *{transition:none!important}}
+ @container (max-width:830px){
+  & .world{--pad:2.7cqw;--gap:2.7cqw}
+  & .turn{gap:3%;padding-inline:3.3%}
+  & #play{padding:0 .69em}
+  & #readout{font-size:14px}
+  & #links{gap:10px 1.5em}
+  & .modelnote{margin-top:14px}
+  & #toggle{font-size:11px;padding:4px 7px;min-height:30px}
+  & .viewTag{top:5.4%}
+ }
+ @container (min-width:671px){
+  & #genten-kaihi:has(#shapes[open]) .room{position:sticky;top:8px;height:clamp(542px,63.7cqw,880px)}
+ }
+ @container (max-width:670px){
+  & .world{--pad:clamp(12px,4.35cqw,28px);--gap:clamp(15px,4.55cqw,25px)}
+  & .top{min-height:63px;margin-bottom:9px}
+  & .top:after{height:7px}
+  & .brand{gap:8px}
+  & .brand .wordmark{width:clamp(56px,16cqw,83px)}
+  & .brand b{font-size:clamp(11px,3.05cqw,16px);letter-spacing:-.035em}
+  & .brand small{font-size:10px;letter-spacing:.12em}
+  & #catalog{font-size:13px;padding-inline:11px;min-height:38px;gap:7px;box-shadow:2px 2px var(--ink)}
+  & #genten-kaihi{grid-template-columns:100%;grid-template-rows:auto auto auto;grid-template-areas:"title" "room" "panel";row-gap:var(--gap)}
+  & .heading{gap:6px;padding:0}
+  & .tag{font-size:11px}
+  & .tag b{padding:5px 8px}
+  & .heading h2{width:min(78cqw,354px)}
+  & .credits{font-size:12px}
+  & .room{height:auto;min-height:0}
+  & .room,& .panel{box-shadow:3px 4px var(--ink)}
+  & #studio{flex:none;height:clamp(365px,110cqw,570px)}
+  & .tip{font-size:11px;bottom:1.4%}
+  & .viewTag{font-size:clamp(17px,4.9cqw,25px);top:5%}
+  & .turn{padding:6px 4% 8px}
+  & .panel{padding:clamp(17px,5cqw,32px)}
+  & .controls{gap:18px}
+  & #focusGroup button{font-size:clamp(12px,3.3cqw,16px)}
+  & #colors b{width:clamp(28px,8.85cqw,45px)}
+  & #links{gap:11px 4cqw;justify-content:center;padding:15px 3cqw}
+  & #links span{margin:0;text-align:center;flex-basis:100%}
+  & #genten-kaihi:has(#shapes[open]) .room{position:sticky;z-index:4;top:3px}
+  & #genten-kaihi:has(#shapes[open]) #studio{height:clamp(242px,68cqw,315px)}
+  & #genten-kaihi:has(#shapes[open]) .tip{display:none}
+ }
+ @container (max-width:375px){
+  & .gridicon{display:none}
+  & .brand div{gap:4px}
+  & .brand b{font-size:10.6px}
+  & .brand small{font-size:9.6px}
+  & .top{gap:5px}
+  & #catalog{font-size:12px;padding-inline:9px}
+  & #angles button{font-size:11px;min-width:24px}
+  & #play{font-size:12px;padding-inline:.54em}
+  & #readout{font-size:13px}
+  & #links{gap:10px}
+  & .panel{padding-inline:14px}
+  & .turn{padding-inline:3.4%}
+ }
+}
+
+#ppp-study #propsLabel{margin:0 0 7px;min-height:30px}
+#ppp-study #propsLabel:before{background:#ffae24}
+#ppp-study #propRow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.3%}
+#ppp-study #propRow button{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.6px solid var(--ink);border-radius:15px;background:#fde2f3;position:relative;min-width:0;padding:4px 0 6px;gap:3px;line-height:1.35;font-size:clamp(12px,1.25cqw,15px);font-weight:800;white-space:nowrap}
+#ppp-study #propRow button:nth-child(2){background:#ccf8fc}
+#ppp-study #propRow button:nth-child(3){background:#e1d5ff}
+#ppp-study #propRow button:nth-child(4){background:white}
+#ppp-study #propRow button[aria-pressed=true]{background:var(--lemon);box-shadow:2px 2px var(--ink);border:2px solid var(--ink)}
+#ppp-study #propRow button:hover{transform:translateY(-1px)}
+#ppp-study #propRow canvas{display:block;height:clamp(31px,4.1cqw,48px);max-width:100%;object-fit:contain}
+#ppp-study #propRow button i{height:clamp(31px,4.1cqw,48px);display:grid;place-items:center}
+#ppp-study #propRow button i:after{content:"";width:1.52em;height:1.52em;border:2px solid #644962;border-radius:50%;background:linear-gradient(-45deg,transparent calc(50% - 1px),#644962 0 calc(50% + 1px),transparent 0)}
+#ppp-study #solo{margin-left:auto;background:white;border:1.6px solid var(--ink);font-size:13px;font-weight:700;min-height:31px;border-radius:20px;padding:4px 12px;box-shadow:1px 1px var(--ink)}
+#ppp-study #solo:hover,#ppp-study #solo[aria-pressed=true]{background:var(--ice)}
+#ppp-study #solo:disabled{opacity:.49;cursor:default}
+#ppp-study #propChange{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ppp-study #studio.alone .shadow{display:none}
+#ppp-study #studio[data-prop="1"] #paper :is(.s1,.s3,.s5,.s6,.s7),#ppp-study #studio[data-prop="2"] #paper :is(.s1,.s3,.s5,.s6,.s7),#ppp-study #studio[data-prop="3"] #paper :is(.s1,.s3,.s5,.s6,.s7){display:none}
+#ppp-study #studio[data-prop="1"] .cherry{right:2.5%;width:13.5%}
+#ppp-study #studio[data-prop="1"] .wings{right:1.7%;width:17%}
+#ppp-study #studio[data-prop="1"] .shoot{left:1.5%;width:15.5%}
+#ppp-study #studio[data-prop="1"] .lips{left:4%;width:13.4%}
+#ppp-study #studio:is([data-prop="2"],[data-prop="3"]) #paper :is(.wings,.lips,.s2,.s4){display:none}
+#ppp-study #studio:is([data-prop="2"],[data-prop="3"]) #paper .shoot{top:15%;left:2%;width:14%}
+#ppp-study #studio:is([data-prop="2"],[data-prop="3"]) #paper .cherry{top:14%;right:3%;width:14%}
+#ppp-study .controls{gap:13px}
+#ppp-study .modelnote{margin-top:14px}
+#ppp-study #shapes{margin:0}
+#ppp-study #focusGroup .mini{aspect-ratio:1.16}
+#ppp-study #shapes summary{min-height:43px}
+#ppp-study .panel{padding-block:20px}
+#ppp-study .room{height:100%}
+@container(max-width:790px){
+ #ppp-study #propRow{grid-template-columns:1fr 1fr 1.22fr .82fr;gap:2%}
+ #ppp-study #propRow button{font-size:12px}
+ #ppp-study #solo{font-size:12px}
+ #ppp-study #propRow canvas,#ppp-study #propRow button i{height:37px}
+}
+@container(max-width:670px){
+ #ppp-study .room{height:auto}
+ #ppp-study #propRow canvas,#ppp-study #propRow button i{height:clamp(38px,11cqw,56px)}
+ #ppp-study #propRow button{font-size:clamp(12px,3.4cqw,16px)}
+ #ppp-study .controls{gap:17px}
+}
+
+#ppp-study #saveDirect{display:inline-block;border:var(--line);background:var(--lemon);padding:10px 14px;border-radius:28px;box-shadow:2px 2px var(--ink);font-size:14px;font-weight:800;text-decoration:none;margin:0 0 16px}
+</style>
+<link rel="stylesheet" href="../wardrobe.css">
+<style>
+#ppp-study.monster .heading .tag:after{content:"原点回避"}
+#ppp-study.monster #propRow{grid-template-columns:repeat(3,minmax(0,1fr))}
+#ppp-study.monster .top:after{background:repeating-linear-gradient(-53deg,#e4444e 0 11px,#fffaf2 11px 22px)}
+#ppp-study.monster .world{background:radial-gradient(circle at 6px 6px,#fff8 1.7px,transparent 2px) 0 0/17px 17px,#d7eff4}
+#ppp-study.monster #portraitLink{background:#d7eff4}
+#ppp-study.monster{--lemon:#f5efcf;--ice:#c6eff3;--ink:#302443;--paper:#fff9fa;--berry:#a33d72}
+#ppp-study.monster #propRow button:nth-child(1){background:#f9dbda}
+#ppp-study.monster #propRow button:nth-child(2){background:#d0eee4}
+#ppp-study.monster #propRow button:nth-child(3){background:#e4e7f0}
+#ppp-study.monster #propRow button[aria-pressed=true]{background:var(--lemon)}
+</style>
+<div id="ppp-study" class="monster" lang="ja">
+<div class="world"><header class="top">
+ <h1 class="brand" aria-label="KPP きゃりーぱみゅぱみゅ衣装研究"><svg viewBox="0 0 223 122" class="wordmark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(2 6)" stroke="#34183e" stroke-width="20" fill="#34183e" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45 56) rotate(-9)"><path d="M-31 29V-27Q-31-41-17-41Q-4-41-4-27V-14L10-34Q20-47 30-38Q40-29 30-17L16-1L33 22Q42 37 25 42Q14 46 7 34L-4 15V29Q-4 43-18 43Q-31 43-31 29Z" fill-rule="evenodd"/></g><g transform="translate(112 48) rotate(5)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g><g transform="translate(176 54) rotate(-3)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g></g><g transform="translate(0 0)" stroke="#fffdf0" stroke-width="15" fill="#fffdf0" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45 56) rotate(-9)"><path d="M-31 29V-27Q-31-41-17-41Q-4-41-4-27V-14L10-34Q20-47 30-38Q40-29 30-17L16-1L33 22Q42 37 25 42Q14 46 7 34L-4 15V29Q-4 43-18 43Q-31 43-31 29Z" fill-rule="evenodd"/></g><g transform="translate(112 48) rotate(5)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g><g transform="translate(176 54) rotate(-3)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g></g><g transform="translate(0 0)" stroke="#34183e" stroke-width="5" fill="#34183e" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45 56) rotate(-9)"><path d="M-31 29V-27Q-31-41-17-41Q-4-41-4-27V-14L10-34Q20-47 30-38Q40-29 30-17L16-1L33 22Q42 37 25 42Q14 46 7 34L-4 15V29Q-4 43-18 43Q-31 43-31 29Z" fill-rule="evenodd"/></g><g transform="translate(112 48) rotate(5)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g><g transform="translate(176 54) rotate(-3)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd"/></g></g><g transform="translate(0 0)" stroke="none" stroke-width="0" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45 56) rotate(-9)"><path d="M-31 29V-27Q-31-41-17-41Q-4-41-4-27V-14L10-34Q20-47 30-38Q40-29 30-17L16-1L33 22Q42 37 25 42Q14 46 7 34L-4 15V29Q-4 43-18 43Q-31 43-31 29Z" fill-rule="evenodd" fill="#ff53a6" stroke="#34183e" stroke-width="4.3"/><path stroke="#fff" stroke-width="4.5" opacity=".93" fill="none" d="M-21-20Q-21-32-10-32"/><circle cx="-21" cy="-12" r="2.6" stroke="none" fill="#fff"/></g><g transform="translate(112 48) rotate(5)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd" fill="#fff168" stroke="#34183e" stroke-width="4.3"/><path stroke="#fff" stroke-width="4.5" opacity=".93" fill="none" d="M-21-20Q-21-32-10-32"/><circle cx="-21" cy="-12" r="2.6" stroke="none" fill="#fff"/></g><g transform="translate(176 54) rotate(-3)"><path d="M-29 30V-20Q-29-39-12-40Q31-45 31-12Q31 15-1 14V30Q-1 43-14 43Q-29 43-29 30ZM-3-19V-5C12-4 11-22-3-19Z" fill-rule="evenodd" fill="#64eff2" stroke="#34183e" stroke-width="4.3"/><path stroke="#fff" stroke-width="4.5" opacity=".93" fill="none" d="M-21-20Q-21-32-10-32"/><circle cx="-21" cy="-12" r="2.6" stroke="none" fill="#fff"/></g></g></svg><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>COSTUME ARCHIVE</small></div></h1>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+</header>
+<main><section id="indexPane" hidden aria-label="衣装一覧">
+ <div class="indextop"><strong>衣装一覧</strong><span>全 17 着</span></div>
+<div class="pair"><a href="../index.html"><img src="../pon.webp" width="480" height="480" alt="" loading="lazy"><span><b>PONPONPON</b><small>2011　/　ミュージックビデオ</small></span></a>
+<a href="../tsukematsukeru/index.html"><img src="../tsukematsukeru.webp" width="480" height="480" alt="" loading="lazy"><span><b>つけまつける</b><small>2012　/　ミュージックビデオ</small></span></a>
+<a href="../candy-candy/index.html"><img src="../candy-candy.webp" width="480" height="480" alt="" loading="lazy"><span><b>CANDY CANDY</b><small>2012　/　ミュージックビデオ</small></span></a>
+<a href="../fashion-monster/index.html"><img src="../monster.webp" width="480" height="480" alt="" loading="lazy"><span><b>ファッションモンスター</b><small>2012　/　ミュージックビデオ</small></span></a>
+<a href="../kimi-100/index.html"><img src="../kimi-100.webp" width="480" height="480" alt="" loading="lazy"><span><b>キミに100パーセント</b><small>2016　/　日本武道館公演</small></span></a>
+<a href="../furisodation/index.html"><img src="../furisodation.webp" width="480" height="480" alt="" loading="lazy"><span><b>ふりそでーしょん</b><small>2013　/　ミュージックビデオ</small></span></a>
+<a href="../ninjari-ban-ban/index.html"><img src="../ninjari-ban-ban.webp" width="480" height="480" alt="" loading="lazy"><span><b>にんじゃりばんばん</b><small>2013　/　ミュージックビデオ</small></span></a>
+<a href="../invader-invader/index.html"><img src="../invader-invader.webp" width="480" height="480" alt="" loading="lazy"><span><b>インベーダーインベーダー</b><small>2013　/　ミュージックビデオ</small></span></a>
+<a href="../mottai-nightland/index.html"><img src="../mottai-nightland.webp" width="480" height="480" alt="" loading="lazy"><span><b>もったいないとらんど</b><small>2013　/　ミュージックビデオ</small></span></a>
+<a href="../yume-no-hajima-ring-ring/index.html"><img src="../yume-no-hajima-ring-ring.webp" width="480" height="480" alt="" loading="lazy"><span><b>ゆめのはじまりんりん</b><small>2014　/　ミュージックビデオ</small></span></a>
+<a href="../family-party/index.html"><img src="../family-party.webp" width="480" height="480" alt="" loading="lazy"><span><b>ファミリーパーティー</b><small>2014　/　ミュージックビデオ</small></span></a>
+<a href="../kira-kira-killer/index.html"><img src="../kira-kira-killer.webp" width="480" height="480" alt="" loading="lazy"><span><b>きらきらキラー</b><small>2014　/　ミュージックビデオ</small></span></a>
+<a href="../crazy-party-night/index.html"><img src="../crazy-party-night.webp" width="480" height="480" alt="" loading="lazy"><span><b>Crazy Party Night 〜ぱんぷきんの逆襲〜</b><small>2015　/　ミュージックビデオ</small></span></a>
+<a href="../sai-and-kou/index.html"><img src="../sai-and-kou.webp" width="480" height="480" alt="" loading="lazy"><span><b>最&amp;高</b><small>2016　/　ミュージックビデオ</small></span></a>
+<a href="../genten-kaihi/index.html" id="currentLook" aria-current="page"><img src="../genten-kaihi.webp" width="480" height="480" alt="" loading="lazy"><span><b>原点回避</b><small>2021　/　ミュージックビデオ</small></span></a>
+<a href="../dreamin-dreamin/index.html"><img src="../dreamin-dreamin.webp" width="480" height="480" alt="" loading="lazy"><span><b>dreamin dreamin</b><small>2025　/　LINE CUBE SHIBUYA 公演</small></span></a>
+<a href="../genjitsu-tohi/index.html"><img src="../genjitsu-tohi.webp" width="480" height="480" alt="" loading="lazy"><span><b>現実逃避</b><small>2025　/　ZEROTOKYO 公演</small></span></a>
+</div>
+</section>
+<section id="genten-kaihi" aria-label="原点回避の衣装">
+ <div class="heading">
+  <div class="tag"><b>2021</b>MUSIC VIDEO</div>
+<h2 aria-label="原点回避"><svg class="wordmark" viewBox="0 0 270 108" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g font-size="62" font-family="Arial Black,Hiragino Maru Gothic ProN,Noto Sans CJK JP,sans-serif" font-weight="1000" text-anchor="middle" stroke-linejoin="round"><text x="39" y="84" transform="rotate(-3 39 60)" fill="#b92737" stroke="#34183e" stroke-width="14">原</text><text x="103" y="84" transform="rotate(2 103 60)" fill="#d44449" stroke="#34183e" stroke-width="14">点</text><text x="167" y="84" transform="rotate(-1 167 60)" fill="#286d86" stroke="#34183e" stroke-width="14">回</text><text x="231" y="84" transform="rotate(-3 231 60)" fill="#3e8398" stroke="#34183e" stroke-width="14">避</text><text x="39" y="79" transform="rotate(-3 39 60)" fill="#b92737" stroke="#fffdf3" stroke-width="8">原</text><text x="103" y="79" transform="rotate(2 103 60)" fill="#d44449" stroke="#fffdf3" stroke-width="8">点</text><text x="167" y="79" transform="rotate(-1 167 60)" fill="#286d86" stroke="#fffdf3" stroke-width="8">回</text><text x="231" y="79" transform="rotate(-3 231 60)" fill="#3e8398" stroke="#fffdf3" stroke-width="8">避</text><text x="39" y="79" transform="rotate(-3 39 60)" fill="#b92737" stroke="#b92737" stroke-width="1">原</text><text x="103" y="79" transform="rotate(2 103 60)" fill="#d44449" stroke="#d44449" stroke-width="1">点</text><text x="167" y="79" transform="rotate(-1 167 60)" fill="#286d86" stroke="#286d86" stroke-width="1">回</text><text x="231" y="79" transform="rotate(-3 231 60)" fill="#3e8398" stroke="#3e8398" stroke-width="1">避</text></g></svg></h2>
+<div class="credits"><span>衣装の見どころ</span>赤いパフ袖、白い幅広の腰帯、水色のスカート。走る場面の三色を、回して眺められます。</div>
+ </div>
+ <div class="room">
+  <div id="studio">
+   <div id="paper" aria-hidden="true" hidden><svg viewBox="0 0 196 110" class="wings" xmlns="http://www.w3.org/2000/svg" stroke="#36183c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 46Q95 122 181 46 Q95 97 14 46Z" fill="#301931"/><path d="M25 59L13 75M45 70L37 90M70 76L65 99M95 80V105M120 77L125 99M146 68L154 90M165 56L180 75" stroke-width="7"/><path fill="#ff64a9" d="M95 51 Q50 20 78 12 Q90 8 95 20 Q104 5 118 13 Q138 26 95 51Z"/></svg><svg viewBox="0 0 142 108" class="lips" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g stroke="#34183e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 40C25 32 46-3 68 21C81-4 109 26 136 30Q122 45 108 66C94 94 38 95 22 62Z" fill="#ff3981"/><path d="M15 41Q40 43 51 37Q66 31 76 35Q90 34 117 34Q85 76 48 58Q30 52 15 41" fill="#34183e"/><path d="M38 40Q59 32 74 35L101 34L93 53L86 43L52 45L44 56Z" fill="white" stroke-width="2.5"/><path d="M53 61C65 50 87 47 94 51C112 65 98 99 85 101C64 106 71 74 53 61Z" fill="#ff93be"/><path d="M78 61q7 6 7 16" fill="none"/></g><path d="M39 27q10-9 16-5M30 58L38 66" stroke="#ffe4f5" stroke-width="5" fill="none" stroke-linecap="round"/></svg><svg viewBox="0 0 135 131" class="cherry" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g stroke="#34183e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path fill="none" d="M35 79Q86 58 91 7Q98 42 100 86"/><path d="M91 12Q73 0 41 19Q60 40 91 12Z" fill="#a5f761"/><path d="M89 14Q117 4 126 40Q104 44 89 14Z" fill="#8dffb2"/><path d="M62 19L91 12L110 26" fill="none" stroke-width="2.4"/><circle cx="35" cy="82" r="30" fill="#ff377f"/><circle cx="99" cy="95" r="30" fill="#ff377f"/></g><g transform="translate(35 82) rotate(-12) scale(0.525)" stroke="#34183e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(-58)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(-30)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(0)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(30)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(58)" d="M 0 -38 L0 -52" stroke-width="5"/><circle r="40" fill="white"/><path d="M-36 2Q-23 37 14 28Q-4 46-24 28Q-35 19-36 2" fill="#e1d9ff" stroke="none"/><g transform="translate(3 0)"><g class="gaze"><circle r="26" fill="#81f4ed"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(0)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(24)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(48)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(72)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(96)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(120)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(144)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(168)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(192)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(216)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(240)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(264)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(288)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(312)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(336)" opacity=".38"/><circle r="15.5" fill="#34183e"/><g fill="white" stroke="none"><circle cx="-9" cy="-10" r="7"/><circle cx="8" cy="7" r="3.2"/></g></g></g></g><g transform="translate(99 95) rotate(16) scale(0.525)" stroke="#34183e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(-58)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(-30)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(0)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(30)" d="M 0 -38 L0 -52" stroke-width="5"/><path transform="rotate(58)" d="M 0 -38 L0 -52" stroke-width="5"/><circle r="40" fill="white"/><path d="M-36 2Q-23 37 14 28Q-4 46-24 28Q-35 19-36 2" fill="#e1d9ff" stroke="none"/><g transform="translate(-2 0)"><g class="gaze"><circle r="26" fill="#ffe554"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(0)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(24)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(48)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(72)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(96)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(120)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(144)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(168)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(192)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(216)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(240)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(264)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(288)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(312)" opacity=".38"/><path stroke-width="2.4" d="M0 -20V-23" transform="rotate(336)" opacity=".38"/><circle r="15.5" fill="#34183e"/><g fill="white" stroke="none"><circle cx="-9" cy="-10" r="7"/><circle cx="8" cy="7" r="3.2"/></g></g></g></g></svg><svg viewBox="0 0 150 117" class="shoot" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g stroke="#34183e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M76 8C47 39 70 95 124 76A52 52 0 1 1 76 8Z" fill="#ffec5e"/><path d="M21 48Q22 34 34 26" stroke="white" stroke-width="6" fill="none"/></g><polygon transform="translate(106 42) rotate(-18)" points="0.0,-30.0 9.0,-12.4 28.5,-9.3 14.6,4.7 17.6,24.3 0.0,15.3 -17.6,24.3 -14.6,4.7 -28.5,-9.3 -9.0,-12.4" fill="#ff629c" stroke="#34183e" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><polygon transform="translate(137 13) rotate(25)" points="0.0,-11.0 3.3,-4.5 10.5,-3.4 5.3,1.7 6.5,8.9 0.0,5.6 -6.5,8.9 -5.3,1.7 -10.5,-3.4 -3.3,-4.5" fill="#9ffaf5" stroke="#34183e" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff36a" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s3" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fa77c7" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s4" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s5" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#ffff70" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s6" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 50 50" class="spark s7" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M25 1Q28 22 47 25Q28 28 25 49Q22 28 3 25Q22 22 25 1Z" fill="#fff" stroke="#34183e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+   <div class="viewTag" id="rotationLabel">360°</div>
+   <button id="toggle" type="button" aria-pressed="false" aria-label="背景の飾りを切り替える"><svg viewBox="0 0 50 50" class="twinkle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><polygon transform="translate(25 25) rotate(12)" points="0.0,-23.0 6.9,-9.5 21.9,-7.1 11.2,3.6 13.5,18.6 0.0,11.7 -13.5,18.6 -11.2,3.6 -21.9,-7.1 -6.9,-9.5" fill="#ffed68" stroke="#34183e" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"/></svg><span>飾り OFF</span></button>
+   <div class="shadow"></div>
+   <canvas id="dress" style="background:url(../genten-kaihi.webp) center/contain no-repeat" width="780" height="780" role="img" aria-label="原点回避の衣装を着けた全身マネキン。左右にドラッグして回転"></canvas>
+   <div class="tip" id="tip">左右にドラッグして回転</div>
+  </div>
+  <div class="turn">
+   <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
+   <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
+   <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
+  </div>
+ </div>
+ <div class="panel">
+
+  <div class="controls">
+   <div class="group">
+    <div class="lab" id="zoomLbl">見る部分</div>
+    <div id="focusGroup" role="group" aria-labelledby="zoomLbl"><button aria-pressed="true" data-focus="0"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>全身</span></button><button aria-pressed="false" data-focus="3"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>髪型</span></button><button aria-pressed="false" data-focus="1"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>上半身</span></button><button aria-pressed="false" data-focus="2"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>スカート</span></button><button aria-pressed="false" data-focus="4"><span class="mini"><canvas width="154" height="124" aria-hidden="true"></canvas></span><span>足元</span></button></div>
+   </div>
+   <div class="prop-zone">
+    <div class="lab" id="propsLabel">衣装のパーツ<button id="solo" type="button" aria-pressed="false" aria-controls="studio" hidden>全身に戻る</button></div>
+    <div id="propRow" role="group" aria-label="帯と靴・靴下の表示を選ぶ">
+     <button type="button" data-prop="1" aria-pressed="false"><canvas width="150" height="114" aria-hidden="true"></canvas><span>白い腰帯</span></button>
+     <button type="button" data-prop="2" aria-pressed="false"><canvas width="150" height="114" aria-hidden="true"></canvas><span>靴・靴下</span></button>
+     <button type="button" data-prop="0" aria-pressed="true"><i aria-hidden="true"></i><span>全身</span></button>
+    </div>
+    <span id="propChange" role="status"></span>
+   </div>
+   <details id="shapes"><summary><span>シルエットを調整</span><i aria-hidden="true"></i></summary>
+   <div class="fine">
+    <label for="headFit">頭の大きさ</label><input id="headFit" type="range" min="-7" max="7" step="1" value="0"><output for="headFit" id="headFitValue">標準</output>
+    <label for="lengthFit">髪の長さ</label><input id="lengthFit" type="range" min="-14" max="14" step="1" value="0"><output for="lengthFit" id="lengthFitValue">標準</output>
+    <label for="shoulderFit">肩幅</label><input id="shoulderFit" type="range" min="-9" max="9" step="1" value="0"><output for="shoulderFit" id="shoulderFitValue">標準</output>
+    <label for="waistFit">腰の位置</label><input id="waistFit" type="range" min="-10" max="10" step="1" value="0"><output for="waistFit" id="waistFitValue">標準</output>
+    <label for="volumeFit">スカートの幅</label><input id="volumeFit" type="range" min="-13" max="13" step="1" value="0"><output for="volumeFit" id="volumeFitValue">標準</output>
+    <label for="legFit">脚の太さ</label><input id="legFit" type="range" min="-14" max="18" step="1" value="0"><output for="legFit" id="legFitValue">標準</output>
+   </div>
+   <div class="measure"><a href="https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg" target="_blank" rel="noopener noreferrer">全身の資料を見る</a><button type="button" id="resetFit">標準に戻す</button></div>
+   </details>
+   <div class="group">
+    <div class="lab" id="swatchLbl">背景 <span id="bgName" aria-live="polite">アイスブルー</span></div>
+    <div id="colors" role="group" aria-labelledby="swatchLbl"></div>
+   </div>
+   <button type="button" id="save"><i aria-hidden="true"></i><span>画像を保存</span><small>PNG</small></button>
+  </div>
+<p class="modelnote"><span id="pieceText" aria-live="polite">走る場面で着ている赤い身頃、水色のスカート、白い腰帯を合わせました。腕を下ろした全身を回して見られます。</span> <a id="pieceSrc" href="https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg" target="_blank" rel="noopener noreferrer">走る場面の全身写真</a></p>
+ </div>
+</section>
+<div id="prints" hidden>
+ <div class="indextop"><b>保存用の画像</b><button type="button" id="closePrint">閉じる</button></div>
+ <div id="saveHint" role="status"></div>
+ <a id="saveDirect" download="genten-kaihi.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
+</div>
+</main><div id="links"><a href="#movie">▶ 公式MV</a><a href="https://asobisystem.com/news/22687/" target="_blank" rel="noopener noreferrer">衣装の記事</a><a href="https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg" target="_blank" rel="noopener noreferrer">全身の資料</a><a class="other" href="../sai-and-kou/index.html"><small>前の衣装</small>最&amp;高</a><a class="other" href="../dreamin-dreamin/index.html"><small>次の衣装</small>dreamin dreamin</a><span>非公式の衣装研究</span></div>
+<!--movie--><section id="movie" aria-labelledby="mvTitle">
+ <div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">原点回避</h2>
+ <p>大きなリボンから逃げる横姿。赤い袖と水色の裾がそれぞれ違うリズムで弾みます。</p><a href="https://www.youtube.com/watch?v=cSCqfW1aJEY" target="_blank" rel="noopener noreferrer">YouTubeで見る ↗</a>
+ <small>Kyary Pamyu Pamyu　公式MV</small><small>確認時に動画の読み込みが進みませんでした。再生できない場合はYouTubeでご覧ください。</small></div>
+ <iframe loading="lazy" title="原点回避 公式MV" src="https://www.youtube.com/embed/cSCqfW1aJEY" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section><!--endmovie-->
+<article id="field" aria-labelledby="noteTitle">
+  <div class="paperLabel">COSTUME NOTES</div>
+  <div id="folio">
+    <div id="detailPhoto">
+<button id="portraitLink" aria-label="上半身を拡大する" type="button"><canvas id="closeup" width="650" height="514" aria-label="肩から細い袖口へ向かうひだ。白い胸の切り替えの中央には細いひもが結ばれています。"></canvas></button><b>肩から細い袖口へ向かうひだ。白い胸の切り替えの中央には細いひもが結ばれています。</b>
+    </div>
+    <div class="text">
+<h2 id="noteTitle">赤いパフ袖と、水色のドレープ</h2>
+<p>2021年のMV『原点回避』で走る場面には、赤の短い身頃に白い腰帯、水色の膝丈スカートを合わせた衣装が登場します。横から撮影した場面写真では、膨らんだ肩と絞った袖口がはっきり見えます。胸の上部には白い切り替えがあり、正面の別カットで中央の白いひも結びを確認できます。</p>
+<p>白い腰帯の下から細かなギャザーが広がり、スカートに丸みのある縦ひだを作ります。裾には淡い細縁が見え、赤い靴下と白いローカットの靴が足元を引き締めます。靴の側面はかかと側が黒く、白い底の下に赤い接地面がのぞきます。</p>
+<p>横向きの場面では、栗色の髪が肩に触れるところで波打ちます。所属事務所によると、追いかけてくるリボンは高さ2m、幅2.5m。本人が頭にリボンを付ける別カットもあります。この展示は、頭飾りがなく、腕を下ろした衣装姿です。</p>
+<div class="detailLinks"><button data-show="3" data-yaw="18">髪型を見る</button><button data-show="1" data-yaw="12">上半身を見る</button><button data-show="2" data-yaw="20">スカートを見る</button><button data-show="4" data-yaw="25">足元を見る</button></div>
+    </div>
+  </div>
+</article>
+<section id="sources">
+<div><h2>資料と再現範囲</h2><p>所属事務所の横向きの場面写真を基準に、公式MVの正面静止画で胸元と腰帯を照合しました。髪と衣服を無地の展示マネキンに載せています。背面の縫い合わせ、生地の種類、腰帯の金具の細部と靴の甲の留め方は推定です。光沢とひだは公開写真の見え方を手がかりに造形しました。</p></div>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=cSCqfW1aJEY" target="_blank" rel="noopener noreferrer">公式MV｜Kyary Pamyu Pamyu</a></li>
+<li><a href="https://asobisystem.com/news/22687/" target="_blank" rel="noopener noreferrer">MVと巨大なリボンの寸法｜ASOBISYSTEM</a></li>
+<li><a href="https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg" target="_blank" rel="noopener noreferrer">走る場面の全身写真｜ASOBISYSTEM</a></li>
+<li><a href="https://i.ytimg.com/vi/cSCqfW1aJEY/hq1.jpg" target="_blank" rel="noopener noreferrer">胸元の拡大資料｜公式MVの静止画</a></li>
+<li><a href="https://i.ytimg.com/vi/cSCqfW1aJEY/hq2.jpg" target="_blank" rel="noopener noreferrer">正面から腰までの資料｜公式MVの静止画</a></li>
+<li><a href="https://prtimes.jp/main/html/rd/p/000001873.000019470.html" target="_blank" rel="noopener noreferrer">撮影と別カットの頭飾りについて｜日本コロムビア</a></li>
+</ul>
+</section>
+<footer><b>きゃりーぱみゅぱみゅ衣装研究</b><a href="#ppp-study">ページの先頭へ</a></footer>
+</div>
+</div>
+<script>
+(()=>{
+"use strict";
+function makeCostume(lite){
+ const C=false,lav=0xb6a6ef,red=0xb51c42;
+ const {sin,cos,PI,max,min,exp,pow,abs,hypot}=Math,TAU=2*PI;
+ const sat=x=>max(0,min(x,1)),bell=(x,w)=>exp(-(x*x)/(w*w)), lerp=(a,b,t)=>a+(b-a)*t;
+ const verts=[],faces=[], groups=[];
+ let part='base',layer=0;
+ function fit(p){
+   const x=p[0],y=p[1],z=p[2],s=x<0?-1:1;
+   if(part==='head'){
+    p[0]=.94*x;p[1]=-42.2+(y+42.79)*.922;
+    p[2]=z*.935;
+   }else if(part==='neck'){
+    const w=.848+.09*sat((y+38)/4);
+    p[0]=w*x;p[2]=z*w;
+   }
+   return p;
+ }
+
+ function grid(n,m,make,material,mode=0,shine=.12){
+  const f=(a,t)=>fit(make(a,t));
+  const offset=verts.length/9,first=faces.length;
+  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
+   let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
+   let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
+   let nx=dy*ez-dz*ey,ny=dz*ex-dx*ez,nz=dx*ey-dy*ex,len=hypot(nx,ny,nz)||1;
+   verts.push(p[0],p[1],p[2],nx/len,ny/len,nz/len,p[3]??u,p[4]??t,p[5]??1);
+   if(j&&i){let v=offset+j*(n+1)+i;faces.push(v-n-2,v-n-1,v,v-n-2,v,v-1)}
+  }
+  groups.push({part,layer,first,end:faces.length,material,mode,shine,offset,last:verts.length/9});
+ }
+ function lathe(section,material,shine=.15,mode=0){
+  grid(64,section.length-1,(a,t)=>{
+   let p=t*(section.length-1),k=min(section.length-2,Math.floor(p)),f=p-k;
+   let [x,y,z,o]=section[k].map((v,i)=>lerp(v,section[k+1][i],f));
+   return [x*sin(a),y,(z??x)*cos(a),a/TAU,t,o??1];
+  },material,mode,shine);
+ }
+ const cream=0xfff6e3,gold=0xd39a4a,white=0xfffbfb,pink=0xff568e;
+  // Smooth section lofts for the exhibition mannequin and accessories
+ const porcelain=0xfff3df, optic=0xfffbfd;
+ function interp(seq,t){
+  let j=t*(seq.length-1),i=min(seq.length-2,Math.floor(j)),u=j-i;
+  const a=seq[max(0,i-1)],b=seq[i],c=seq[i+1],d=seq[min(seq.length-1,i+2)];
+  return b.map((v,k)=>v+.5*u*(c[k]-a[k]+u*(2*a[k]-5*v+4*c[k]-d[k]+u*(3*(v-c[k])+d[k]-a[k]))));
+ }
+ let mirror=1;
+ function shape(seq,color,spec=.12,n=36,k=3,transform=null){
+  grid(n,(seq.length-1)*k,(a,t)=>{
+   a*=mirror;
+   let [y,x,z,rx,rz,ao]=interp(seq,t);
+   let q=[x+rx*sin(a),y,z+rz*cos(a)];
+   if(transform)q=transform(...q,a,t);
+   return [q[0],q[1],q[2],a/TAU,part==="leg"?y:t,ao??1]
+  },color,0,spec)
+ }
+ function oval(x,y,z,rx,ry,rz,col,spec=.14,n=24,transform=null){
+  grid(n,Math.max(8,Math.round(n/2)),(a,t)=>{
+   a*=mirror;let b=PI*(.0005+.999*t), q=[x+rx*sin(b)*sin(a),y-ry*cos(b),z+rz*sin(b)*cos(a)];
+   return transform?transform(...q):q
+  },col,0,spec)
+ }
+ function cord(A,B,r,col,spec=.14){
+  const U=B[0]-A[0],V=B[1]-A[1],Z=B[2]-A[2],d=hypot(U,V,Z)||1,p=hypot(U,V)||1;
+  grid(10,2,(a,t)=>{
+   const u=cos(a)*r,v=sin(a)*r;
+   return [A[0]+U*t+V*u/p+U*Z*v/(p*d),A[1]+V*t-U*u/p+V*Z*v/(p*d),A[2]+Z*t-v*p/d];
+  },col,0,spec)
+ }
+ part='neck';shape([[-51,0,-1,4,4,.76],[-44,0,-.8,4.75,4.9,.71],[-40,0,-.4,4.94,5.55,.93],[-37,0,-.25,6.4,6.22,1],[-33,0,0,8.2,7.1,.87],[-29,0,0,8.5,7.3,.69]],porcelain,.08,48);
+ part='head';shape([[-68.9,0,-1.05,.06,.08],[-68.27,0,-.9,3.54,4.1],[-66.2,0,-.96,6.38,7.27],[-63,0,-1,8.09,9.13],[-59,0,-1,8.93,10.32],[-55.25,0,-.6,8.8,10.18],[-51.48,0,-.03,8.04,9.46],[-48,0,.88,6.98,8.27],[-45.44,0,2.61,5.58,6.12],[-43.48,0,4.2,3.3,4.2],[-42.79,0,5.6,.16,.35]],porcelain,.095,58,4);
+ for(const sign of [-1,1]){
+ part="head";
+ oval(sign*8.42,-54.22,-.25,.85,2.23,1.52,porcelain);
+ }
+ mirror=1;layer=0;part="base";
+ const norm=v=>{let s=hypot(...v)||1;return v.map(x=>x/s)};
+ const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+ const sub=(a,b)=>a.map((v,i)=>v-b[i]), add=(a,b,s=1)=>a.map((v,i)=>v+b[i]*s);
+ // surface of revolution about an arbitrary line; sections are measured along that axis.
+ function turned(A,D,profile,col,spec=.24,mode=0,div=28){
+  const K=norm(D),I=norm(cross(K,abs(K[2])>.91?[0,1,0]:[0,0,1])),J=cross(I,K);
+  grid(div,profile.length-1,(a,t)=>{
+   const u=t*(profile.length-1),j=min(profile.length-2,Math.floor(u)),v=u-j;
+   const y=lerp(profile[j][0],profile[j+1][0],v),r=lerp(profile[j][1],profile[j+1][1],v);
+   const p=add(add(add(A,K,y),I,r*sin(a)),J,r*cos(a));
+   return [...p,a/TAU,y,1];
+  },col,mode,spec);
+ }
+ function tube(A,B,r,c,spec=.22,mode=0,div=24){
+  const M=sub(B,A),h=hypot(...M),b=min(.12*r,.2*h);
+  turned(A,M,[[0,.002],[0,r-b],[b,r],[h-b,r],[h,r-b],[h,.002]],c,spec,mode,div);
+ }
+ function shaft(x,y0,y1,z,r,col,spec=.22,mode=0){tube([x,y0,z],[x,y1,z],r,col,spec,mode)}
+ function ring(cx,cy,cz,R,w,color,depth=1){
+  grid(80,18,(a,t)=>{
+   let q=t*TAU,r=R+w*cos(q);
+   return [cx+r*cos(a),cy+r*sin(a),cz+depth*w*sin(q),a/TAU,t,.91+.09*cos(q)];
+  },color,0,.245);
+ }
+ function pad(cx,cy,cz,w,h,d,c,warp=0){
+  const round=n=>Math.sign(n)*pow(abs(n),.34);
+  grid(36,20,(a,t)=>{
+   let q=(t-.5)*PI, x=round(sin(a)*cos(q)),z=round(cos(a)*cos(q));
+   return [cx+x*w,cy+round(sin(q))*h-warp*x*x,cz+z*d*(1-.22*abs(warp)*(1-x*x))];
+  },c,0,.16)
+ }
+ mirror=1;layer=0;part='bodice';
+ const scarlet=0xd81c27, redEdge=0xbd1425, whiteCotton=0xfff9ee;
+ const bodyProfile=[
+  [-40.1,6.6,5.4,-.35],[-39,10.7,6.4,-.50],[-36.6,14.05,7.46,-.45],
+  [-32.2,14.7,8.43,-.29],[-27.7,14.2,9.42,.28],[-23.2,13.7,9.58,.56],
+  [-18.4,12.64,8.83,.30],[-13.3,11.40,7.73,.12],[-9.55,11.04,7.65,0]
+ ];
+ const body=(a,t,lift=0)=>{
+  const [y,rx,rz,z]=interp(bodyProfile,sat(t));
+  const p=bell(y+12.4,5)*(.28*cos(13*a+1.1)+.17*sin(21*a-3*t))+
+          bell(y+30,8)*(.12*cos(9*a+4*t));
+  const neckline=bell(t,.16)*(3.3*max(0,cos(a))**3+.72*cos(2*a));
+  return [(rx+lift+p)*sin(a),y+neckline,z+(rz+lift+p)*cos(a),a/TAU,t,.985+.076*p];
+ };
+ grid(101,55,body,scarlet,16,.24);
+ // A white panel spans the chest beneath a gathered red neckline.
+ const bib=(u,t,lift=0)=>{
+  const a=lerp(-1.04,1.04,u);
+  const edge=abs(2*u-1),cut=cos(PI*u);
+  const top=.31-.179*edge**1.6+.022*cos(6*PI*u);
+  const lower=.59-.082*edge+.026*cos(4*PI*u);
+  return body(a,lerp(top,lower,t),.27+lift+.07*sin(PI*t)+.022*cut);
+ };
+ grid(110,25,(a,t)=>bib(a/TAU,t),whiteCotton,16,.16);
+ grid(107,6,(a,t)=>bib(a/TAU,.94+.06*t,.09+.08*sin(PI*t)),0xfffcf5,16,.19);
+
+ const neckFacing=(a,t,lift=0)=>{
+  const edge=sin(PI*t)**.75;
+  const fold=(.24*cos(33*a+4*t)+.12*sin(42*a-3*t))*edge;
+  return body(a,.011+(.099+.195*max(.0,cos(a))**5)*t,.15+lift+fold);
+ };
+ grid(142,21,neckFacing,scarlet,16,.24);
+ grid(135,7,(a,t)=>neckFacing(a,.012+.101*t,.07+.14*sin(PI*t)),redEdge,16,.22);
+
+ function sewCord(points,diameter,color){
+  grid(14,27,(a,t)=>{
+   const [x,y,z]=interp(points,t);
+   const prev=interp(points,sat(t-.002)),next=interp(points,sat(t+.002));
+   const vx=next[0]-prev[0],vy=next[1]-prev[1],l=hypot(vx,vy)||1;
+   const r=diameter*(.92+.08*cos(36*t));
+   return [x+vy/l*r*sin(a),y-vx/l*r*sin(a),z+r*cos(a),a/TAU,t,1];
+  },color,16,.22);
+ }
+ oval(.13,-33.4,9.91,.57,.44,.37,0xfff8eb,.20,20);
+ sewCord([[.13,-33.38,10.35],[-1.22,-34.47,10.22],[-2.89,-35.21,9.98],[-3.68,-34.42,9.98],[-3.52,-33.32,10.22],[-1.92,-32.97,10.57],[.16,-33.41,10.57]],.211,0xfffbef);
+ sewCord([[.15,-33.40,10.48],[1.44,-34.48,10.25],[2.92,-34.76,10.18],[3.41,-33.95,10.28],[2.87,-33.05,10.45],[1.59,-33.01,10.61],[.13,-33.41,10.57]],.188,0xfff9ec);
+ sewCord([[.18,-33.20,10.70],[-.87,-31.18,10.33],[-1.71,-29.01,10.43],[-2.33,-27.41,10.67],[-2.92,-25.74,10.64]],.164,0xfffaed);
+ sewCord([[.22,-33.27,10.66],[.77,-31.22,10.42],[1.04,-29.67,10.48],[1.58,-27.63,10.66],[1.71,-26.39,10.72]],.161,0xfff5e8);
+
+ for(const side of [-1,1]){
+  // Narrow sleeve openings and tightly gathered, rounded shoulder caps.
+  layer=0;part='ruff';
+  const profile=[
+   [12.72,-34.31,-.52,4.23,-3.08,5.22],
+   [15.13,-35.24,-.44,5.12,-4.44,6.57],
+   [17.45,-34.76,-.39,5.58,-5.91,8.02],
+   [19.50,-32.71,-.36,6.24,-5.89,8.3],
+   [21.10,-29.64,-.22,6.20,-4.92,7.84],
+   [22.49,-26.08,-.12,5.52,-3.76,6.64],
+   [23.63,-22.50,.04,4.53,-2.61,5.22],
+   [24.29,-20.69,.14,3.87,-2.05,4.34],
+   [24.65,-19.86,.21,3.78,-1.84,4.16]
+  ];
+  const sleeve=(a,t,lift=0)=>{
+   const b=side*a;
+   const [x,y,z,w,h,d]=interp(profile,sat(t));
+   const gather=.42*cos(10*b+4.2*t)+.24*sin(17*b-5*t)+.2*cos(6*b-4*t);
+   const rib=(.36+.57*bell(t-.69,.29))*gather+.17*cos(2*b+.45);
+   return [side*(x+(w+rib+lift)*sin(b)),y+(h-.41*lift)*sin(b)+.36*bell(t-.9,.2)*cos(9*b),
+    z+(d+rib+lift)*cos(b),a/TAU,t,.973+.14*rib];
+  };
+  grid(126,57,sleeve,scarlet,16,.24);
+  grid(103,13,(a,t)=>sleeve(a,.86+.14*t,.09+.27*sin(PI*t)),redEdge,16,.22);
+  grid(100,9,(a,t)=>{
+   const p=sleeve(-a,1,.10-1.35*t);
+   p[1]+=.31*sin(PI*t);return p;
+  },0x8b1321,0,.13);
+  for(const band of [.893,.978]){
+   grid(116,5,(a,t)=>sleeve(a,band+.011*t,.23+.061*sin(PI*t)),0xe4313b,16,.21);
+  }
+  // Bare arms stand in relaxed position, following the sleeves into a closed wrist.
+  layer=4;part='arm';
+  const arm=[
+   [-32,17.2,-.39,3.54,4.74],[-27,20.85,-.15,4.19,4.65],
+   [-21,23.94,.17,3.17,3.90],[-15.65,26.36,.47,2.71,3.48],
+   [-9.9,28.80,.64,2.62,2.91],[-5.78,29.43,.64,2.45,2.87],
+   [-1.20,30.85,.97,2.06,2.37],[4.09,31.54,1.63,1.56,1.87],
+   [6.1,31.88,1.76,1.47,1.65]
+  ];
+  mirror=side;
+  shape(arm,porcelain,.11,45,4,(x,y,z)=>[side*x,y,z]);
+  part='hand';
+  const handMap=(x,y,z)=>[side*(31.93+.985*x+.118*y),5.27+.99*y-.146*x,1.80+z+.029*y];
+  shape([[-1,0,0,1.46,1.63],[1.18,.05,.1,1.86,1.69],[3.43,.21,.04,2.30,1.43],[5.39,.22,.08,2.28,1.11],[6.15,.20,.08,1.76,.72]],porcelain,.09,39,4,handMap);
+  for(let i=0;i<4;i++){
+   const x=-1.17+1.02*i,len=[3.43,4.14,3.72,2.72][i],w=[.57,.58,.54,.49][i];
+   shape([[4.92,x,.13,.69,1.01],[6.0,x,.14,w,.79],[6.8,x+.06,.23,w*.89,.63],[6.05+len,x+.01,.43,w*.65,.42],[6.56+len,x-.05,.52,.035,.042]],porcelain,.086,19,4,handMap);
+  }
+  shape([[2.38,-1.31,.30,.77,1.00],[3.70,-2.27,.51,.73,.89],[4.61,-2.68,.70,.70,.67],[5.81,-2.63,.94,.48,.47],[6.25,-2.45,.97,.04,.04]],porcelain,.085,22,4,handMap);
+ }
+ layer=0;mirror=1;
+
+{
+ layer=0;part='bodice';
+ // Deep white waistband with the ends of the skirt folds gathered underneath.
+ const cinch=(a,t,lift=0)=>{
+  const fold=(.13*sin(12*a+3*t)+.11*cos(19*a-2*t))*(.45+.55*sin(PI*t));
+  const rx=11.42+2.24*t+.50*t*t+fold, rz=8.02+1.75*t+1.04*t*t+fold;
+  return [(rx+lift)*sin(a),-10.05+8.17*t+.26*cos(a)*t+(1-t)*.23*cos(2*a+.18),
+          (rz+lift)*cos(a)+.18*t,a/TAU,t,.972+.13*fold];
+ };
+ function waistband(){
+ grid(136,29,cinch,0xfff9ee,16,.31);
+ for(const line of [.03,.91]){
+  grid(130,8,(a,t)=>cinch(a,line+.043*t,.074+.102*sin(PI*t)),0xfffcf3,16,.29);
+ }
+ grid(10,20,(a,t)=>cinch(-2.12+.025*(a/TAU-.5),.08+.84*t,.108),0xe0ded0,0,.14);
+
+ grid(128,14,(a,t)=>cinch(-a,t,-.35),0xe5dfd1,16,.13);
+ for(const x of [-.77,.77]){
+  const face=(x,y,z)=>[x,-6.29+y,9.05+z+.24*y];
+  grid(16,44,(a,t)=>{
+   const b=TAU*t,s=sin(b),c=cos(b);
+   return face(x+.55*s+.154*s*cos(a),1.25*c+.168*c*cos(a),.54+.179*sin(a));
+  },0xbcaa89,0,.64);
+  oval(x,-6.32,9.49,.25,.19,.17,0xb4a183,.44,16);
+ }
+ sewCord([[-1.30,-7.25,9.35],[-.37,-7.12,9.60],[.23,-7.06,9.73],[1.26,-6.89,9.67]],.108,0xf2d8ac);
+ sewCord([[-1.25,-5.65,9.95],[-.54,-5.47,9.94],[.32,-5.43,9.91],[1.25,-5.34,9.94]],.096,0xe5cba1);
+ for(const edge of [0,1]){
+  grid(126,7,(a,t)=>cinch(edge===0?-a:a,edge,.01-.37*t),0xf0e9db,16,.15);
+ }
+ }
+ waistband();
+ layer=1;part='waistband';
+ waistband();
+ layer=0;part='skirt';
+ const drape=(a,t,lift=0)=>{
+  t=sat(t);
+  const waist=bell(t,.25), f=1-waist;
+  const atan=.017*sin(4*a+1.8*t)+.023*t*sin(2*a+.84);
+  const curve=a+atan+.034*t*sin(7*a+1.7*t);
+  const p1=cos(11*curve+.52)+.29*cos(22*curve+1.7*t);
+  const p2=cos(7*curve-2.25*t+.92)+.34*cos(14*curve+1.1*t);
+  const gather=waist*(.49*cos(28*a+4*t)+.31*cos(21*a-3.1*t)+.15*sin(37*a));
+  const fold=(1.10+2.24*sin(PI*.67*t))*f*(.64*p1+.36*p2);
+  const amplitude=gather+fold+.28*f*sin(17*a+8.6*t);
+  const skirtProfile=[
+   [-3.31,11.82,9.19],[-.8,13.46,10.52],[3.65,16.02,12.6],[10.1,18.56,15.3],
+   [18.1,21.15,17.7],[27.8,24.03,20.47],[37.4,26.21,22.48],[46.49,28.34,24.90],
+   [53.1,29.2,26.14]
+  ];
+  const [y,w,d]=interp(skirtProfile,t);
+  const bottom=2.6*cos(5*a+.45)+1.09*cos(11*curve+.38)+.64*sin(18*a-.6);
+  return [(.26+.63*t)*sin(PI*t)+(w+amplitude+lift)*sin(a),
+   y+t**3.6*bottom-.24*cos(a)+.53*sin(2*a+.11)*sin(PI*t),
+   .33*sin(PI*t)+(d+amplitude+lift)*cos(a),a/TAU,t,.943+.057*p1*f+.084*p2*f+.10*gather];
+ };
+ grid(168,77,drape,0x61cee6,15,.55);
+ // The satin surface is turned up into the inside of the skirt.
+ grid(161,57,(a,t)=>{
+  const p=drape(-a,1-.95*t,-1.1-.76*sin(PI*t));
+  p[1]-=.57+.57*t; p[5]*=.90; return p;
+ },0x3f9db5,16,.25);
+ grid(168,15,(a,t)=>{
+  const p=drape(-a,1,.04-1.18*t);
+  p[1]+=.32*sin(PI*t)-.57*t;return p;
+ },0x94dce9,16,.29);
+ grid(168,10,(a,t)=>drape(a,.980+.02*t,.09+.073*sin(PI*t)),0xb8e5eb,16,.34);
+ grid(166,6,(a,t)=>drape(a,.959+.005*t,.098),0x84d1e3,16,.25);
+ // A row of compressed gathers sits directly below the edge of the white band.
+ grid(158,8,(a,t)=>drape(a,.044+.008*cos(20*a)+.021*t,.047+.096*sin(PI*t)),0x71cada,16,.24);
+}
+
+{
+ mirror=1;layer=0;part='wig';
+ const chestnut=0x80492e, midHair=0x995a38, warmHair=0xa56440, deepHair=0x653924;
+ // Short fringe follows the forehead; the side and rear hair descend to the shoulders.
+ function crown(a,t,lift=0){
+  const rear=sat((.72-cos(a))/1.72)**.85;
+  const q=lerp(.005,1.28+1.24*rear,t);
+  const furrow=.15*cos(31*a+4*t)+.062*sin(63*a-2.1*t)+.033*cos(83*a+5*t);
+  const cap=.75*bell(q-.95,.31);
+  const form=cap+.29*cos(6*a-.33)*sin(PI*t)+.22*sin(11*a+4.6*t)*t;
+  return [(9.25+lift+form+furrow)*sin(a)*sin(q),
+    -53.1-(14.26+lift)*cos(q)+.33*t**7*cos(12*a),
+    -1.14+(10.24+lift+form+furrow)*cos(a)*sin(q),
+    a/TAU+.046*sin(a)*t,t,.98+.108*furrow+.08*form];
+ }
+ grid(146,61,crown,chestnut,5,.28);
+ for(let i=0;i<39;i++){
+  const a=TAU*(i+.19)/39,spread=.083+.039*(i%3);
+  grid(8,27,(b,t)=>{
+   const p=crown(a+(b/TAU-.5)*spread+.069*sin(PI*t)*cos(i*1.18),
+    .22+.68*t,.076+.119*sin(PI*t)*sin(b*.5));return p;
+  },[midHair,chestnut,warmHair,chestnut,midHair][i%5],5,.30);
+ }
+ const fringe=(u,t,lift=0)=>{
+  const a=lerp(-1.16,1.16,u)+.13*sin(PI*t)*(u-.31);
+  const q=lerp(.43,1.32+.071*sin(PI*u)+.019*cos(13*PI*u)+.009*sin(29*PI*u),t);
+  const fullness=.42*sin(PI*t*.93)+.14*cos(34*u+3*t)+.081*sin(87*u-2*t);
+  return [(9.35+fullness+lift)*sin(a)*sin(q),-54.12-(13.5+lift)*cos(q)+.71*t**5*(1-cos(a)),
+          -.78+(10.27+fullness+lift)*cos(a)*sin(q),u*.76+.018*t,t,
+          1+.13*fullness-.10*t**11];
+ };
+ grid(135,49,(a,t)=>fringe(a/TAU,t,.035),midHair,5,.33);
+ for(let i=0;i<26;i++){
+  const u=(i+.51)/26;
+  grid(6,25,(b,t)=>fringe(u+.027*(b/TAU-.5)+.007*sin(PI*t)*sin(i),.22+.76*t,
+   .073+.089*sin(PI*t)*sin(b*.5)),[warmHair,midHair,midHair,deepHair,midHair][i%5],5,.32);
+ }
+
+ part='tails';
+ const locks=[
+  [[-56.2,7.8,1.21,1.61,1.41],[-51,8.15,1.31,1.63,1.52],[-46.4,8.11,1.47,1.55,1.51],[-43.18,8.77,1.32,1.67,1.49],[-39.03,9.5,2.37,1.50,1.66],[-35.32,8.63,3.65,1.40,1.47],[-33.39,8.30,4.22,.98,.86],[-33.17,9.50,3.93,.074,.093]],
+  [[-56.39,7.17,-3.20,1.63,2.68],[-51.8,8.21,-2.57,1.61,2.58],[-47.10,9.37,-2.78,1.56,2.39],[-43.54,9.08,-3.04,1.48,2.42],[-40.14,8.38,-3.49,1.64,2.49],[-36.41,9.53,-3.34,1.59,2.28],[-34.33,10.58,-2.70,.94,1.55],[-34.40,10.92,-1.53,.09,.11]],
+  [[-58.24,4.70,-7.03,2.55,2.63],[-51.9,5.74,-7.31,2.83,2.82],[-47.63,6.64,-7.48,2.65,2.55],[-44.45,6.02,-7.85,2.87,2.32],[-41.54,5.29,-7.18,2.62,2.27],[-38.79,5.81,-7.42,2.23,1.88],[-36.63,7.09,-8.18,1.64,1.30],[-37.28,7.90,-7.62,.09,.12]],
+  [[-57.61,1.94,-8.36,2.91,2.56],[-51.63,2.37,-9.28,2.76,1.92],[-46.71,2.13,-8.19,2.73,2.63],[-43.83,2.54,-8.78,2.45,2.85],[-40.7,2.92,-10.18,2.01,2.27],[-37.61,2.46,-10.79,1.71,1.72],[-35.49,1.40,-9.63,1.24,1.51],[-34.92,1.31,-9.80,.09,.11]]
+ ];
+ for(const side of [-1,1]){
+  for(let j=0;j<locks.length;j++){
+   let profile=locks[j];
+   const strand=(a,t,lift=0)=>{
+    const [y,x,z,w,d]=interp(profile,sat(t));
+    const curl=.15*cos(9*a+8*t+j)+.055*sin(18*a-5*t);
+    const asym=.39*side*sin(PI*t)*sin(9*t+j);
+    return [side*(x+asym+(w+lift+w*curl)*sin(side*a)),y+(j%2-.2)*.67*side*t+.70*cos(a)*sin(PI*t),
+            z+(d+lift+d*curl)*cos(a)+.33*side*t*t,a/TAU+.053*t,t,.97+.29*curl+.037*cos(5*a+3*t)];
+   };
+   grid(67,61,strand,[midHair,chestnut,deepHair,chestnut][j],5,.34);
+   for(let i=0;i<10;i++){
+    const ang=TAU*(i+.35)/10;
+    grid(6,29,(a,t)=>strand(ang+.15*(a/TAU-.5)+.05*sin(PI*t+j),.28+.67*t,
+      .07+.067*sin(PI*t)*sin(.5*a)),i%3===0?warmHair:midHair,5,.30);
+   }
+  }
+ }
+}
+
+{
+ const legProfile=[
+  [17,8.25,-.24,5.93,6.19],[28,8.37,-.08,5.83,6.01],[36.9,8.54,.25,5.41,5.74],
+  [45.8,8.7,.61,4.42,4.85],[51.7,8.79,.86,3.85,4.22],[55.83,8.86,1.05,3.52,3.81],
+  [59.74,8.91,.68,3.30,3.58],[64.53,8.98,-.05,3.54,3.93],[69.54,9.04,-.64,3.77,4.06],
+  [74.51,9.08,-.91,3.52,3.67],[79.4,9.09,-.71,2.94,3.28],[83.87,9.10,-.31,2.53,2.91],
+  [88.72,9.10,.04,2.44,2.69],[92.18,9.10,.45,2.72,3.07]
+ ];
+ const ivory=0xfcf9ec, bright=0xfffcf3, grayLine=0xd0cdc3, blackHeel=0x28252a;
+ for(const side of [-1,1]){
+  layer=0;part='pants';mirror=side;
+  shape(legProfile,porcelain,.085,64,5,(x,y,z)=>[side*x,y,z]);
+
+  layer=2;part='shoe';mirror=1;
+  const foot=(x,y,z)=>[side*9.10+.994*x+.071*z*side,y,.994*z-.071*x*side];
+  const footOutline=a=>{
+   const c=cos(a),s=sin(a);
+   return [(4.70+.31*c-.40*bell(c+.54,.42))*s*(1+.025*sin(2*a)),
+    4.13+(10.99+.26*c-.48*cos(2*a))*c];
+  };
+  const sole=(a,h,lift=0)=>{
+   const [x,z]=footOutline(a);
+   const hump=.88*bell(z-14.7,3.26)+.24*bell(z+6.12,2.36);
+   const w=1.02+.044*sin(PI*h)-.021*h+lift;
+   return [...foot(x*w,96.57+4.02*h-hump*(1-.14*h),4.13+(z-4.13)*w),a/TAU,h,1];
+  };
+  grid(110,22,(a,t)=>sole(a,.76*t),bright,16,.20);
+  grid(114,10,(a,t)=>sole(a,.756+.202*t,-.015),0xbb1729,16,.24);
+  grid(107,11,(a,t)=>{
+   const p=sole(-a,1,-.009-t*.990);p[1]+=.23*sin(PI*t);return p;
+  },0x8e1325,16,.18);
+  grid(118,6,(a,t)=>sole(a,.22+.068*t,.006),0xe1ded0,16,.21);
+  grid(117,5,(a,t)=>sole(a,.69+.025*t,.008),0xd8d8cd,16,.21);
+  for(let j=0;j<26;j++){
+   const a=TAU*j/26;
+   grid(7,4,(b,t)=>sole(a+.072*(b/TAU-.5),.868+.071*t,.003+.007*sin(PI*t)),0xd32834,0,.17);
+  }
+  const profile=[
+   [-6.12,96.32,.02],[-5.83,92.90,2.27],[-4.79,89.61,3.78],
+   [-3.11,88.2,4.08],[-.91,88.96,4.22],[1.8,88.90,4.31],
+   [4.15,90.06,4.64],[6.87,91.22,4.91],[9.39,92.25,4.92],
+   [11.87,92.99,4.42],[13.52,93.91,3.37],[14.66,94.91,1.86],[14.81,95.85,.025]
+  ];
+  const upper=(a,t,lift=0)=>{
+   const [z,y,w]=interp(profile,sat(t)),p=max(0,cos(a));
+   const base=96.68-.78*bell(z-14.8,3.1);
+   const drop=.18*cos(a)*bell(z-4.5,3.1);
+   return [...foot((w+lift)*sin(a),base+(y-base-lift)*p**.78+drop,z),
+    a/TAU,t,.99+.031*p];
+  };
+  grid(93,64,upper,ivory,16,.29);
+  // The black heel wrap ends in a diagonal on either side, with a white edge seam.
+  const patchEnd=a=>.205+.182*abs(sin(a))+.068*(1-max(0,cos(a)));
+  grid(78,38,(a,t)=>upper(a,.013+(patchEnd(a)-.013)*t,.112),blackHeel,16,.25);
+  grid(80,7,(a,t)=>upper(a,patchEnd(a)+.009*t,.140+.04*sin(PI*t)),0x4b4445,16,.22);
+  grid(74,7,(a,t)=>upper(a,patchEnd(a)+.019+.008*t,.098),grayLine,16,.22);
+  grid(83,9,(a,t)=>upper(a,.655+.352*t,.065+.098*sin(PI*t)),0xf9f7ee,16,.31);
+  for(const wing of [-1,1]){
+   grid(16,29,(a,t)=>upper(wing*(.44+.24*t+.24*(a/TAU-.5)),.31+.30*t,.143),bright,16,.26);
+   grid(9,26,(a,t)=>upper(wing*(.57+.24*t+.054*(a/TAU-.5)),.31+.30*t,.17),grayLine,16,.20);
+  }
+  for(let i=0;i<5;i++){
+   const q=.37+.054*i, r=.048+.006*i;
+   // Small low-profile crossed laces are inferred from the shoe silhouette.
+   const lace=(a,t)=>{
+    const p=upper(-.51+1.02*t,q+r*t,.213+.15*sin(PI*t));
+    p[1]-=.137*cos(a);p[2]+=.163*sin(a);return p;
+   };
+   grid(13,19,lace,0xfffaec,16,.23);
+  }
+
+  part='sock';
+  const sockProf=[
+   [79.82,-.69,2.68,3.15],[80.15,-.61,3.04,3.30],[81.44,-.52,3.04,3.27],
+   [83.65,-.36,3.01,3.25],[86.01,-.15,2.84,3.14],[88.70,.02,2.81,3.23],
+   [91.0,.38,3.08,3.55]
+  ];
+  const sock=(a,t,lift=0)=>{
+   const [y,z,w,d]=interp(sockProf,sat(t));
+   const rib=.053*cos(35*a+.67*t)+.025*cos(67*a-2*t);
+   const wrinkle=(.10*cos(21*t+2.9*sin(a))+.045*cos(44*t-3*a))*t;
+   return [...foot((w+rib+wrinkle+lift)*sin(a),y+.22*cos(a)+.18*sin(3*a-.41)*t,
+    z+(d+rib+wrinkle+lift)*cos(a)),a/TAU,t,.94+2.07*rib+.84*wrinkle];
+  };
+  grid(139,41,sock,0xc31428,16,.11);
+  grid(139,9,(a,t)=>sock(a,.055+.103*t,.073+.056*sin(PI*t)),0xb21325,16,.15);
+  grid(141,7,(a,t)=>sock(a,.044+.019*t,.118),0xe12638,16,.19);
+  grid(100,10,(a,t)=>{
+   const p=sock(-a,0,.01-.37*t);
+   p[1]+=.36*t;return p;
+  },0x991225,16,.12);
+ }
+ layer=0;mirror=1;
+}
+
+ return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
+}
+
+function framing(W,H,focus,item,only){
+ const origin=[0,0,0],shifts=[];
+ if(only){
+  if(item===2){
+   shifts[2]=[0,-90.35,-4.1];
+   return {dy:0,scale:Math.min(H/29,W/43),shifts};
+  }
+  shifts[1]=[0, 6.3, -0.15];
+  return {dy:0,scale:Math.min(H/24,W/41),shifts};
+ }
+ shifts[0]=shifts[2]=shifts[4]=origin;
+ const [dy,h,w]=[[-15, 193, 88], [24.5, 47, 63], [-23.5, 70, 75], [49, 43, 45], [-82.3, 43, 49]][focus];
+ return {dy,scale:Math.min(H/h,W/w),shifts};
+}
+function hairGroup(part,layer){
+ return ['head','neck','wig','tails'].includes(part);
+}
+function packetTint(col,accent,amount){
+  const base=1-amount;
+  const r=(col>>>16)*base+(accent>>>16)*amount;
+  const g=(col>>8&255)*base+(accent>>8&255)*amount;
+  const b=(col&255)*base+(accent&255)*amount;
+  return (r<<16)|(g<<8)|b;
+}
+function packetOval(x,y,rx,ry){
+  return (x/rx)*(x/rx)+(y/ry)*(y/ry);
+}
+function packetInk(col,u,t,pattern){
+  if(Math.abs(t)>.83){
+    if(Math.abs(t)>.951)col=packetTint(col,0xfae8d3,.27);
+    return col;
+  }
+  let wave=t+.17*u+.082*Math.sin(u*3.4);
+  if(pattern==0){
+    if(wave<-.38)col=0xffe2db;
+    if(wave>.48)col=packetTint(col,0xd94a68,.58);
+    if(packetOval(u+.17,t-.04,.61,.5)<1.)col=0xffefdf;
+    let x=(u+.14)+.34*(t-.035),y=(t-.035)-.32*(u+.14);
+    if(packetOval(x*(1.+1.1*Math.max(y,0.)),y,.27,.29)<1.){
+      col=y<-.13?0xf26b7a:0xe44357;
+      if(packetOval(x*.95,y+.035,.22,.24)<1. && Math.cos(59.*x)*Math.sin(71.*y+13.*x)>.48)col=0xffd6a0;
+    }
+    if(packetOval(x+.095,y+.258,.112,.049)<1. || packetOval(x-.092,y+.259,.102,.037)<1.)col=0x5c9572;
+    if(packetOval(u-.46,t+.3,.13,.11)<1. || packetOval(u+.52,t-.51,.097,.086)<1.)col=0xf59eac;
+  }else if(pattern==1){
+    if(wave<-.44)col=0xfff3cf;
+    if(wave>.49)col=0xe6ac4f;
+    let x=(u-.02)+.61*(t-.045),y=(t-.045)-.61*(u-.02);
+    if(Math.abs(x+.105)<.42 && Math.abs(y-.12)<.17)col=0xb9793e;
+    if(Math.abs(x+.105)<.39 && Math.abs(y-.08)<.122)col=0xf6d195;
+    if(Math.abs(x-.05)<.42 && Math.abs(y+.087)<.17)col=0xb6753b;
+    if(Math.abs(x-.05)<.39 && Math.abs(y+.119)<.145){
+      col=0xffdc97;
+      if(Math.cos(47.*x)*Math.cos(48.*y)>.12)col=0xe7b96b;
+    }
+    if(Math.abs(x+.105)<.39 && Math.abs(y-.238)<.027)col=0xffe1ae;
+  }else if(pattern==2){
+    if(wave>.36)col=packetTint(col,0xbc796c,.33);
+    if(wave<-.53)col=0xfff1db;
+    let z=packetOval(u+.06,t-.06,.48,.36);
+    if(z<1.)col=0xbb754c;
+    if(z<.84)col=0xd89b63;
+    if(z<.76 && (packetOval(u+.24,t+.04,.075,.062)<1. || packetOval(u-.11,t+.105,.06,.048)<1. || packetOval(u-.04,t-.21,.096,.051)<1. || packetOval(u+.34,t-.18,.046,.047)<1. || packetOval(u-.24,t-.024,.055,.066)<1.))col=0x754541;
+    if(packetOval(u-.51,t-.35,.066,.048)<1. || packetOval(u+.58,t+.29,.04,.045)<1.)col=0x985d47;
+  }else if(pattern==3){
+    if(wave<-.45)col=0xdef0da;
+    if(wave>.5)col=0x72b8aa;
+    if(packetOval(u+.02,t+.03,.53,.42)<1.)col=0xe9f0d8;
+    let x=u+.15*t,y=t-.09*u;
+    if(packetOval(x+.15,y+.039,.25,.25)<1. && packetOval(x+.19,y+.078,.179,.158)>.72)col=0x76ae9b;
+    if(packetOval(x-.16,y-.061,.23,.21)<1. && packetOval(x-.128,y-.03,.143,.126)>.68)col=0x98c7a8;
+    if(packetOval(u-.49,t+.45,.073,.063)<1. || packetOval(u+.59,t-.36,.069,.055)<1.)col=0xffffff;
+  }else if(pattern==4){
+    if(wave<-.39)col=packetTint(col,0xffd8cc,.51);
+    if(wave>.41)col=packetTint(col,0xda7d86,.40);
+    if(packetOval(u-.025,t+.022,.60,.41)<1.)col=0xfff4db;
+    let x=u+.4*t,y=t-.4*u;
+    if(packetOval(x+.07,y-.072,.415,.208)<1.)col=0xc5825e;
+    if(packetOval(x+.07,y-.037,.393,.138)<1.)col=0xf3c99e;
+    if(packetOval(x+.07,y+.081,.402,.165)<1.)col=0xe29d7f;
+    if(packetOval(x+.07,y+.115,.381,.133)<1.)col=0xffd8b2;
+    if(Math.abs(x+.07)<.338 && Math.abs(y-.052)<.045)col=0xffedcf;
+  }else{
+    if(wave<-.45)col=0xe4b9a5;
+    if(wave>.46)col=packetTint(col,0x75463f,.46);
+    let x=u+.37*t,y=t-.37*u;
+    if(Math.abs(x)<.465 && Math.abs(y)<.282)col=0xf1d9b8;
+    if(Math.abs(x+.032)<.399 && Math.abs(y-.025)<.226)col=0x754236;
+    if(Math.abs(x+.032)<.365 && Math.abs(y-.012)<.18){
+      col=0xa1624c;
+      if(Math.abs(x+.03)<.024 || Math.abs(y-.015)<.024)col=0x754236;
+      if(Math.abs(x+.017)<.007 || Math.abs(y-.027)<.008)col=0xbf896b;
+    }
+  }
+  return col;
+}
+function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
+ const {sin,cos,min,max,abs,PI,floor,ceil}=Math;
+ const {v,f,groups}=model;
+ const yaw=deg*PI/180, co=cos(yaw),si=sin(yaw),pitch=.079,cp=cos(pitch),sp=sin(pitch);
+ const {scale:S,dy,shifts}=framing(W,H,focus,item,only),y0=H/2+S*dy;
+ const count=v.length/9, d=model.screen||(model.screen=new Float32Array(count*7));
+ let depth=(model.depth?.length===W*H)?model.depth:(model.depth=new Float32Array(W*H));
+ depth.fill(-1e8);pixels.fill(0);
+ for(const {offset,last,first,end,material,mode,shine,layer,part} of groups){
+  if(!shifts[layer]||(focus===3&&!hairGroup(part,layer)))continue;
+  const [ox,oy,oz]=shifts[layer];
+  for(let n=offset;n<last;n++){
+    const i=n*9,o=n*7,x=v[i]+ox,y=v[i+1]+oy,z=v[i+2]+oz,qx=x*co+z*si,qz=z*co-x*si;
+    const nx=v[i+3]*co+v[i+5]*si,rz=v[i+5]*co-v[i+3]*si,ny=v[i+4]*cp+sp*rz,nz=rz*cp-sp*v[i+4];
+    const key=-.481*nx-.596*ny+.643*nz,fill=.82*nx-.34*ny+.39*nz;
+    const light=.66+.336*max(0,key)+.15*max(0,fill)+.068*max(0,-ny)+.045*max(0,-key)+.09*(1-abs(nz))**3;
+    const spec=shine*(max(0,-.265*nx-.33*ny+.906*nz)**21+.48*max(0,.58*nx-.14*ny+.801*nz)**34)+.044*(1-abs(nz))**4;
+    d[o]=W*.5+S*qx;d[o+1]=y0+S*(y*cp+sp*qz);d[o+2]=qz*cp-sp*y;
+    d[o+3]=v[i+6];d[o+4]=v[i+7];d[o+5]=light*v[i+8];d[o+6]=spec*205*v[i+8];
+  }
+  for(let i=first;i<end;i+=3){
+    const a=f[i]*7,b=f[i+1]*7,c=f[i+2]*7,ax=d[a],ay=d[a+1],bx=d[b],by=d[b+1],cx=d[c],cy=d[c+1],ux=bx-ax,uy=by-ay,vx=cx-ax,vy=cy-ay;
+    const det=ux*vy-vx*uy;if(abs(det)<.000001)continue;
+    const xmin=max(0,ceil(min(ax,bx,cx))),xmax=min(W-1,floor(max(ax,bx,cx))),ymin=max(0,ceil(min(ay,by,cy))),ymax=min(H-1,floor(max(ay,by,cy)));
+    if(xmin>xmax||ymin>ymax)continue;
+    const db=vy/det,dc=-uy/det,eb=-vx/det,ec=ux/det;
+    for(let y=ymin;y<=ymax;y++){
+      let B=(xmin-ax)*db+(y-ay)*eb,C=(xmin-ax)*dc+(y-ay)*ec,k=y*W+xmin;
+      for(let x=xmin;x<=xmax;x++,B+=db,C+=dc,k++){
+       if(B<-.00001||C<-.00001||B+C>1.00001)continue;
+       const A=1-B-C,z=d[a+2]*A+d[b+2]*B+d[c+2]*C;
+       if(z<=depth[k])continue;
+       depth[k]=z;
+       let u=d[a+3]*A+d[b+3]*B+d[c+3]*C,t=d[a+4]*A+d[b+4]*B+d[c+4]*C;
+       let col=material,L=d[a+5]*A+d[b+5]*B+d[c+5]*C,gloss=d[a+6]*A+d[b+6]*B+d[c+6]*C;
+
+       if(mode===15){
+         const phase=8.2*u+5.5*t+1.16*si+.45*co;
+         const streak=.5+.5*cos(phase);
+         L*=.85+.14*streak+.10*streak**7;
+         gloss+=31*streak**12+9*max(0,cos(44*u-14*t));
+       }
+       if(mode===16)L*=.99+.026*cos(543*u+442*t)*sin(504*u-383*t);
+       if(mode===9){const g=sin(279*u)*sin(132*t);L*=.89+.27*g;gloss+=134*max(0,g-.48)}
+       if(mode===11){
+        const pattern=floor((u+1.5)/3);u-=3*pattern;
+        col=packetInk(col,u,t,pattern);
+        if(abs(t)>.83)L*=.91+.076*cos(86*u+4*t);
+       }
+       if(mode===13)L*=.91+.083*cos(1220*u+76*t)*cos(1220*u-76*t);
+       if(mode===12){if(t>.88)col=t>.94?0xb96323:0xe19a43;else L*=.979+.03*cos(143*u)*sin(t*62)}
+       if(mode===5){L*=.982+.045*cos(u*207.3451+t*.67)+.036*sin(u*628.31)+.043*sin(u*131.94+t*.41);gloss+=14*max(0,1-abs(t-.47)*9)}
+       const hash=(Math.imul((u*3570)|0,31337)^Math.imul((t*2070)|0,17331))>>>0;
+       let grain=((hash&63)-31)*.14;
+       grain*=.68;
+       const j=k*4;
+       pixels[j]=(col>>>16)*L+gloss+grain;
+       pixels[j+1]=(col>>8&255)*L+gloss+grain;
+       pixels[j+2]=(col&255)*L+gloss+grain+max(0,1-L)*15;
+       pixels[j+3]=255;
+      }
+    }
+  }
+ }
+}
+function refit(model,head,hair,shoulder,waist,width,caliber=0){
+ model.holdOffset=width*.14;
+ const v=model.v,base=model.original||(model.original=v.slice()),clamp=t=>Math.max(0,Math.min(1,t));
+ for(const {offset,last,part} of model.groups){
+   for(let k=offset*9;k<last*9;k+=9){
+    const x=base[k],y=base[k+1],z=base[k+2],s=x<0?-1:1;
+    let sx=1,sy=1,sz=1,dx=0,dy=0;
+    if(['head','bow','wig','tails'].includes(part)){
+     sx=sy=sz=1+head*.01;
+     dy=43*(sy-1);
+     if(part==='tails'){
+      dy+=.61*hair*(y>-61?1:0);
+      if(y>-61)sy+=.01*hair;
+     }
+    }else if(part==='ruff'){
+     sx=1+.01*shoulder;
+     }else if(part==='bodice'){
+     dy=-waist*.31*clamp((y+26)/14);
+     sx=1+.004*shoulder*clamp((-y-6)/15);
+    }else if(part==='skirt'){
+     const a=clamp((y+2)/12);
+     sx=sz=1+.01*width*a;
+     dy=-waist*.31*(1-.46*a);
+    }else if(part==='pants' && caliber){
+     const a=clamp((y-17)/9)*clamp((83-y)/9);
+     const mid=s*9;
+     sx=sz=1+caliber*.01*a;
+     dx=mid*(1-sx);
+    }else if(part==='grip'){
+     const m=clamp((z-3)/10),q=clamp((-y-8)/12)*(1-m);
+     dx=s*shoulder*.157*q;
+    }else if(part==='arm'||part==='hand'){
+     const a=clamp((y+21)/38);
+     dx=s*(shoulder*(.225-.13*a)+width*.10*a);
+    }
+    v[k]=x*sx+dx;v[k+1]=y*sy+dy;v[k+2]=z*sz+(part==='grip'?model.holdOffset*clamp((z-4)/14):0);
+    if(sx===1&&sy===1&&sz===1){v[k+3]=base[k+3];v[k+4]=base[k+4];v[k+5]=base[k+5];continue}
+    let nx=base[k+3]/sx,ny=base[k+4]/sy,nz=base[k+5]/sz,len=Math.sqrt(nx*nx+ny*ny+nz*nz)||1;
+    v[k+3]=nx/len;v[k+4]=ny/len;v[k+5]=nz/len;
+   }
+ }
+ model.version=(model.version||0)+1;
+}
+function createGL(model){
+ const source=document.createElement('canvas');
+ const g=source.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:true,preserveDrawingBuffer:true});
+ if(!g)return null;
+ const vert=`#version 300 es
+ precision highp float;
+ layout(location=0) in vec3 pos;
+ layout(location=1) in vec3 norm;
+ layout(location=2) in vec3 texAO;
+ uniform vec4 size;
+ uniform vec2 yaw;
+ uniform vec3 translation;
+ out vec3 uv;
+ out vec3 n;
+ vec3 turn(vec3 p){
+   float z=p.z*yaw.x-p.x*yaw.y;
+   return vec3(p.x*yaw.x+p.z*yaw.y, .996881*p.y+.078918*z,.996881*z-.078918*p.y);
+ }
+ void main(){
+   vec3 pt=turn(pos+translation);
+   gl_Position=vec4(pt.x*2.*size.z/size.x,-(pt.y+size.w)*2.*size.z/size.y,-pt.z*.0098,1.);
+   uv=texAO;n=turn(norm);
+ }`;
+ const frag=`#version 300 es
+ precision highp float;
+ in vec3 uv;
+ in vec3 n;
+
+ uniform vec3 albedo;
+ uniform int style;
+ uniform float shine;
+ out vec4 color;
+ float pos(float x){return max(0.,x);}
+vec3 packetRGB(uint c){
+  return vec3(float(c>>16),float((c>>8)&255u),float(c&255u))/255.;
+}
+uint packetTint(uint col,uint accent,float amount){
+  vec3 c=mix(packetRGB(col),packetRGB(accent),amount)*255.;
+  return (uint(c.r)<<16)|(uint(c.g)<<8)|uint(c.b);
+}
+float packetOval(float x,float y,float rx,float ry){
+  return (x/rx)*(x/rx)+(y/ry)*(y/ry);
+}
+uint packetInk(uint col,float u,float t,int pattern){
+  if(abs(t)>.83){
+    if(abs(t)>.951)col=packetTint(col,0xfae8d3u,.27);
+    return col;
+  }
+  float wave=t+.17*u+.082*sin(u*3.4);
+  if(pattern==0){
+    if(wave<-.38)col=0xffe2dbu;
+    if(wave>.48)col=packetTint(col,0xd94a68u,.58);
+    if(packetOval(u+.17,t-.04,.61,.5)<1.)col=0xffefdfu;
+    float x=(u+.14)+.34*(t-.035),y=(t-.035)-.32*(u+.14);
+    if(packetOval(x*(1.+1.1*max(y,0.)),y,.27,.29)<1.){
+      col=y<-.13?0xf26b7au:0xe44357u;
+      if(packetOval(x*.95,y+.035,.22,.24)<1. && cos(59.*x)*sin(71.*y+13.*x)>.48)col=0xffd6a0u;
+    }
+    if(packetOval(x+.095,y+.258,.112,.049)<1. || packetOval(x-.092,y+.259,.102,.037)<1.)col=0x5c9572u;
+    if(packetOval(u-.46,t+.3,.13,.11)<1. || packetOval(u+.52,t-.51,.097,.086)<1.)col=0xf59eacu;
+  }else if(pattern==1){
+    if(wave<-.44)col=0xfff3cfu;
+    if(wave>.49)col=0xe6ac4fu;
+    float x=(u-.02)+.61*(t-.045),y=(t-.045)-.61*(u-.02);
+    if(abs(x+.105)<.42 && abs(y-.12)<.17)col=0xb9793eu;
+    if(abs(x+.105)<.39 && abs(y-.08)<.122)col=0xf6d195u;
+    if(abs(x-.05)<.42 && abs(y+.087)<.17)col=0xb6753bu;
+    if(abs(x-.05)<.39 && abs(y+.119)<.145){
+      col=0xffdc97u;
+      if(cos(47.*x)*cos(48.*y)>.12)col=0xe7b96bu;
+    }
+    if(abs(x+.105)<.39 && abs(y-.238)<.027)col=0xffe1aeu;
+  }else if(pattern==2){
+    if(wave>.36)col=packetTint(col,0xbc796cu,.33);
+    if(wave<-.53)col=0xfff1dbu;
+    float z=packetOval(u+.06,t-.06,.48,.36);
+    if(z<1.)col=0xbb754cu;
+    if(z<.84)col=0xd89b63u;
+    if(z<.76 && (packetOval(u+.24,t+.04,.075,.062)<1. || packetOval(u-.11,t+.105,.06,.048)<1. || packetOval(u-.04,t-.21,.096,.051)<1. || packetOval(u+.34,t-.18,.046,.047)<1. || packetOval(u-.24,t-.024,.055,.066)<1.))col=0x754541u;
+    if(packetOval(u-.51,t-.35,.066,.048)<1. || packetOval(u+.58,t+.29,.04,.045)<1.)col=0x985d47u;
+  }else if(pattern==3){
+    if(wave<-.45)col=0xdef0dau;
+    if(wave>.5)col=0x72b8aau;
+    if(packetOval(u+.02,t+.03,.53,.42)<1.)col=0xe9f0d8u;
+    float x=u+.15*t,y=t-.09*u;
+    if(packetOval(x+.15,y+.039,.25,.25)<1. && packetOval(x+.19,y+.078,.179,.158)>.72)col=0x76ae9bu;
+    if(packetOval(x-.16,y-.061,.23,.21)<1. && packetOval(x-.128,y-.03,.143,.126)>.68)col=0x98c7a8u;
+    if(packetOval(u-.49,t+.45,.073,.063)<1. || packetOval(u+.59,t-.36,.069,.055)<1.)col=0xffffffu;
+  }else if(pattern==4){
+    if(wave<-.39)col=packetTint(col,0xffd8ccu,.51);
+    if(wave>.41)col=packetTint(col,0xda7d86u,.40);
+    if(packetOval(u-.025,t+.022,.60,.41)<1.)col=0xfff4dbu;
+    float x=u+.4*t,y=t-.4*u;
+    if(packetOval(x+.07,y-.072,.415,.208)<1.)col=0xc5825eu;
+    if(packetOval(x+.07,y-.037,.393,.138)<1.)col=0xf3c99eu;
+    if(packetOval(x+.07,y+.081,.402,.165)<1.)col=0xe29d7fu;
+    if(packetOval(x+.07,y+.115,.381,.133)<1.)col=0xffd8b2u;
+    if(abs(x+.07)<.338 && abs(y-.052)<.045)col=0xffedcfu;
+  }else{
+    if(wave<-.45)col=0xe4b9a5u;
+    if(wave>.46)col=packetTint(col,0x75463fu,.46);
+    float x=u+.37*t,y=t-.37*u;
+    if(abs(x)<.465 && abs(y)<.282)col=0xf1d9b8u;
+    if(abs(x+.032)<.399 && abs(y-.025)<.226)col=0x754236u;
+    if(abs(x+.032)<.365 && abs(y-.012)<.18){
+      col=0xa1624cu;
+      if(abs(x+.03)<.024 || abs(y-.015)<.024)col=0x754236u;
+      if(abs(x+.017)<.007 || abs(y-.027)<.008)col=0xbf896bu;
+    }
+  }
+  return col;
+}
+
+ void main(){
+    vec3 N=normalize(n);
+    float key=dot(N,vec3(-.481,-.596,.643));
+    float fill=dot(N,vec3(.82,-.34,.39));
+    float rim=pos(1.-abs(N.z));
+    float L=(.66+.336*pos(key)+.15*pos(fill)+.068*pos(-N.y)+.045*pos(-key)+.09*rim*rim*rim)*uv.z;
+    float gloss=(shine*(pow(pos(dot(N,vec3(-.265,-.33,.906))),21.)+.48*pow(pos(dot(N,vec3(.58,-.14,.801))),34.))+.044*pow(rim,4.))*.804*uv.z;
+    vec3 col=albedo;
+    float u=uv.x,t=uv.y;
+
+    if(style==15){
+      float streak=.5+.5*cos(8.2*u+5.5*t+1.34*N.x+.41*N.z);
+      L*=.85+.14*streak+.10*pow(streak,7.);
+      gloss+=.122*pow(streak,12.)+.035*max(0.,cos(44.*u-14.*t));
+    }
+    if(style==16)L*=.99+.026*cos(543.*u+442.*t)*sin(504.*u-383.*t);
+    if(style==9){float g=sin(279.*u)*sin(132.*t);L*=.89+.27*g;gloss+=.525*max(0.,g-.48);}
+    if(style==11){
+      int pattern=int(floor((u+1.5)/3.));u-=3.*float(pattern);
+      uint rgb=(uint(albedo.r*255.+.5)<<16)|(uint(albedo.g*255.+.5)<<8)|uint(albedo.b*255.+.5);
+      col=packetRGB(packetInk(rgb,u,t,pattern));
+      if(abs(t)>.83)L*=.91+.076*cos(86.*u+4.*t);
+    }
+    if(style==13)L*=.91+.083*cos(1220.*u+76.*t)*cos(1220.*u-76.*t);
+    if(style==12){if(t>.88)col=(t>.94?vec3(185,99,35):vec3(225,154,67))/255.;else L*=.979+.03*cos(143.*u)*sin(t*62.);}
+    if(style==5){L*=.982+.045*cos(u*207.3451+t*.67)+.036*sin(u*628.31)+.043*sin(u*131.94+t*.41);gloss+=.055*max(0.,1.-abs(t-.47)*9.);}
+    vec2 h=fract(floor(uv.xy*vec2(3570.,2070.))*vec2(.1031,.1137));
+    float grain=(fract(13.41*(h.x+h.y)*(h.x+.17))-.5)*.027;
+    color=vec4(col*L+vec3(gloss+grain)+vec3(0.,0.,pos(1.-L)*.059),1.);
+ }`;
+ const prog=g.createProgram();
+ for (const [type,src] of [[g.VERTEX_SHADER,vert],[g.FRAGMENT_SHADER,frag]]){
+  const sh=g.createShader(type);g.shaderSource(sh,src);g.compileShader(sh);
+  if(!g.getShaderParameter(sh,g.COMPILE_STATUS))throw new Error(g.getShaderInfoLog(sh));
+  g.attachShader(prog,sh);g.deleteShader(sh);
+ }
+ g.linkProgram(prog);if(!g.getProgramParameter(prog,g.LINK_STATUS))throw new Error(g.getProgramInfoLog(prog));
+ g.useProgram(prog);
+ const posBuffer=g.createBuffer();let drawnVersion=model.version||0;g.bindBuffer(g.ARRAY_BUFFER,posBuffer);g.bufferData(g.ARRAY_BUFFER,model.v,g.DYNAMIC_DRAW);
+ for(let i=0;i<3;i++){g.enableVertexAttribArray(i);g.vertexAttribPointer(i,3,g.FLOAT,false,36,12*i)}
+ g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ELEMENT_ARRAY_BUFFER,model.f,g.STATIC_DRAW);
+ g.enable(g.DEPTH_TEST);g.depthFunc(g.LEQUAL);g.clearColor(0,0,0,0);
+ const props={};for(const k of ['yaw','style','shine','albedo','size','translation'])props[k]=g.getUniformLocation(prog,k);
+ if(g.getError()!==g.NO_ERROR)throw new Error('3D texture');
+ return (W,H,deg,foc,item=0,only=false)=>{
+  if(g.isContextLost())throw new Error('WebGL context');
+  if(source.width!==W||source.height!==H){source.width=W;source.height=H}
+  const {scale:S,dy,shifts}=framing(W,H,foc,item,only);
+  if((model.version||0)!==drawnVersion){g.bindBuffer(g.ARRAY_BUFFER,posBuffer);g.bufferSubData(g.ARRAY_BUFFER,0,model.v);drawnVersion=model.version||0}g.viewport(0,0,W,H);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
+  g.uniform4f(props.size,W,H,S,dy);
+  g.uniform2f(props.yaw,Math.cos(deg*Math.PI/180),Math.sin(deg*Math.PI/180));
+  let prevLayer=-1;
+  for(const {first,end,material,mode,shine,layer,part} of model.groups){
+   if(!shifts[layer]||(foc===3&&!hairGroup(part,layer)))continue;
+   if(prevLayer!==layer){g.uniform3fv(props.translation,shifts[layer]);prevLayer=layer}
+   g.uniform1i(props.style,mode);g.uniform1f(props.shine,shine);
+   g.uniform3f(props.albedo,(material>>16)/255,(material>>8&255)/255,(material&255)/255);
+   g.drawElements(g.TRIANGLES,end-first,g.UNSIGNED_INT,first*4);
+  }
+  if(g.getError()!==g.NO_ERROR)throw new Error('3D frame');
+  return source;
+ };
+}
+function run(){
+ const root=document.getElementById('ppp-study'),$=id=>root.querySelector('#'+id);
+ const dress=$('dress'),studio=$('studio'),slider=$('angle'),play=$('play'),save=$('save'),catalog=$('catalog');
+ const choices=[['アイスブルー','#d6e9f3'],['ピーチ','#fbd5e1'],['レモン','#fff0aa'],['白','#ffffff'],['黒','#201e29'],['透明',null]];
+ let item=0,solo=false,sweet=false,deg=0,foc=0,bg=0,turning=false,drag=null,frame=0,last=0,round=false,startedAt=0,active=true;
+ const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const mesh=makeCostume(false),fast=makeCostume(true);
+ const buffer=document.createElement('canvas'),buf=buffer.getContext('2d');
+ let gl=null;
+ try{gl=createGL(mesh)}catch(_){}
+ function raster(w,h,view,part,moving,prop=0,alone=false){
+  if(gl){try{return gl(w,h,view,part,prop,alone)}catch(_){gl=null}}
+  if(buffer.width!==w||buffer.height!==h){buffer.width=w;buffer.height=h}
+  const img=buf.createImageData(w,h);paint(moving?fast:mesh,img.data,w,h,view,part,prop,alone);buf.putImageData(img,0,0);return buffer;
+ }
+ function draw(live=false){
+  if($('genten-kaihi').hidden)return;
+  const bounds=dress.getBoundingClientRect(),ww=bounds.width||420,hh=bounds.height||420;
+  const mul=Math.min(live&&!gl?1:Math.max(1.75,window.devicePixelRatio||1),(live&&!gl?620:live?1220:1600)/Math.max(ww,hh));
+  const w=Math.max(1,Math.round(ww*mul)),h=Math.max(1,Math.round(hh*mul));
+  if(dress.width!==w||dress.height!==h){dress.width=w;dress.height=h}
+  const ctx=dress.getContext('2d');ctx.clearRect(0,0,w,h);
+  ctx.drawImage(raster(w,h,deg,foc,live,item,solo),0,0);
+  const display=Math.round(deg);
+  const theta=deg*Math.PI/180;
+  if(!reduce)root.style.setProperty('--look',(5.7*Math.sin(theta)).toFixed(2)+'px');
+  slider.value=String(display);$('readout').textContent=display+'°';
+  slider.setAttribute('aria-valuetext',display+'度'+(display%360===0?' 正面':display===180?' 背面':''));
+ }
+ function setPlay(on,one=false){
+  turning=on;round=one;last=0;startedAt=performance.now()+(one?1750:0);
+  play.setAttribute('aria-pressed',String(on));play.setAttribute('aria-label',on?'自動回転を止める':'自動回転を始める');play.querySelector('span').textContent=on?'一時停止':'自動回転';
+  if(frame){cancelAnimationFrame(frame);frame=0}
+  if(on&&active)frame=requestAnimationFrame(spin);
+ }
+ function spin(now){
+  frame=0;
+  if(!turning||!active||!root.isConnected)return;
+  if(now>=startedAt){
+   const delta=last?Math.min(140,now-last):0;last=now;
+   deg+=delta*.018;
+   if(deg>=360){
+     deg%=360;
+     if(round){deg=0;setPlay(false);draw();return}
+   }
+   draw(true);
+  }
+  frame=requestAnimationFrame(spin);
+ }
+ function move(d,live=false){setPlay(false);deg=d;draw(live)}
+ play.addEventListener('click',()=>{setPlay(!turning);if(!turning)draw()});
+ slider.addEventListener('input',()=>move(+slider.value,true));
+ slider.addEventListener('change',()=>move(+slider.value));
+ for(const btn of root.querySelectorAll('[data-deg]'))btn.addEventListener('click',()=>move(+btn.dataset.deg));
+ dress.addEventListener('pointerdown',e=>{
+   if(drag||e.button!==0)return;
+   setPlay(false);drag={id:e.pointerId,x:e.clientX,start:deg};
+   if(dress.setPointerCapture)dress.setPointerCapture(e.pointerId);
+ });
+ let dragFrame=0;
+ dress.addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  deg=((drag.start+(e.clientX-drag.x)*310/(dress.getBoundingClientRect().width||320))%360+360)%360;
+  if(!dragFrame)dragFrame=requestAnimationFrame(()=>{dragFrame=0;if(drag)draw(true)});
+ });
+ function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
+ for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
+ const propLabel=['全身',"白い腰帯",'靴・靴下'],propFiles=['plain',"waistband",'shoes'];
+ const notes=[["走る場面で着ている赤い身頃、水色のスカート、白い腰帯を合わせました。腕を下ろした全身を回して見られます。", "https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg", "走る場面の全身写真"], ["肩山を高く盛ったパフ袖を、狭い袖口で絞っています。白い胸の切り替えには中央に細い結びひもが見えます。", "https://i.ytimg.com/vi/cSCqfW1aJEY/hq1.jpg", "白い切り替えとひもの資料"], ["腰のギャザーから大きな縦ひだへ広がります。光沢をもつ布の裾をゆるく波打たせ、淡い縁を重ねました。", "https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg", "横からのスカートの資料"], ["栗色の前髪をそろえ、肩に届く毛先に波をつけています。走る場面の頭部には髪型だけを展示しています。", "https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg", "走る場面の髪型"], ["膝下には赤い短い靴下。白いローカットのかかとに黒い斜めの切り替えが入り、靴底の下端は赤です。", "https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg", "足元が写った全身写真"], ["赤い短い靴下と白い靴を取り出しています。斜めの黒いかかとと赤い底を確認できます。甲のひもは推定です。", "https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg", "靴と靴下が写った写真"], ["水色のスカートの上端を覆う白の幅広帯です。正面に小さな金具が見え、形と裏側の仕立ては推定しています。", "https://i.ytimg.com/vi/cSCqfW1aJEY/hq2.jpg", "腰帯の正面資料"]];
+ const initialLabel=dress.getAttribute('aria-label');
+ const focusLabel=['全身','上半身','スカート','髪型','足元'];
+ const refreshControls=()=>{
+  for(const b of root.querySelectorAll('button[data-prop]')){
+   const selected=+b.dataset.prop;
+   b.setAttribute('aria-pressed',String(solo?selected===item:selected===0));
+  }
+  for(const b of root.querySelectorAll('[data-focus]'))b.setAttribute('aria-pressed',String(!solo&&+b.dataset.focus===foc));
+  $('solo').hidden=!solo;
+  $('solo').setAttribute('aria-pressed',String(solo));
+  studio.classList.toggle('cropped',!!foc);
+  studio.classList.toggle('alone',solo);
+  const [caption,href,label]=notes[solo?(item===2?5:6):foc];
+  $('pieceText').textContent=caption;
+  Object.assign($('pieceSrc'),{href,textContent:label,target:href.startsWith('#')?'_self':'_blank',rel:'noopener noreferrer'});
+  const view=solo?propLabel[item]+'の単体表示':focusLabel[foc]+'の表示';
+  $('propChange').textContent=view;
+  dress.setAttribute('aria-label',foc||solo?view+'。左右にドラッグして回転':initialLabel);
+  paper();
+ };
+ function showProp(next,just){
+  if(turning||next!==item||just!==solo)deg=0;
+  setPlay(false);foc=0;
+  item=next;solo=just;
+  if(solo)$('shapes').open=false;
+  $('prints').hidden=true;
+  refreshControls();draw();
+  if(root.clientWidth<=670 && studio.getBoundingClientRect().top<0)studio.scrollIntoView({block:'start',behavior:reduce?'instant':'smooth'});
+ }
+ for(const b of root.querySelectorAll('button[data-prop]'))b.addEventListener('click',()=>{
+  const next=+b.dataset.prop;
+  showProp(next,next!==0);
+ });
+ $('solo').addEventListener('click',()=>showProp(0,false));
+ function propPlates(){
+  for(const b of root.querySelectorAll('button[data-prop]')){
+    const thumb=b.querySelector('canvas');if(!thumb)continue;
+    const c=thumb.getContext('2d'),i=+b.dataset.prop;
+    c.clearRect(0,0,150,114);c.save();c.translate(75,57);
+    const plate=raster(i===1?150:154,126,i===2?15:0,0,false,i,true);
+    c.drawImage(plate,-plate.width/2,-63);c.restore();
+  }
+ }
+
+ for(const b of root.querySelectorAll('[data-focus]'))b.addEventListener('click',()=>{
+  setPlay(false);foc=+b.dataset.focus;if(foc===3)deg=0;
+  solo=false;item=0;refreshControls();draw();
+  if(root.clientWidth<=670 && studio.getBoundingClientRect().top<0)studio.scrollIntoView({block:'start',behavior:reduce?'instant':'smooth'});
+ });
+ function paper(){
+  const on=sweet&&!foc&&!solo&&bg!==5;
+  $('paper').hidden=!on;
+  $('toggle').hidden=!!foc||solo||bg===5;
+  $('toggle').setAttribute('aria-pressed',String(on));
+  $('toggle').querySelector('span').textContent='飾り '+(on?'ON':'OFF');
+  studio.classList.toggle('candied',on);
+ }
+ $('toggle').addEventListener('click',()=>{sweet=!sweet;paper()});
+ function background(i){
+  bg=i;paper();
+  studio.style.setProperty('--board',choices[i][1]||'var(--check)');
+  studio.classList.toggle('night',i===4);studio.classList.toggle('clear',i===5);
+  $('bgName').textContent=choices[i][0];
+  Array.from($('colors').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+ }
+ choices.forEach(([name,col],i)=>{
+  const b=document.createElement('button'),fill=document.createElement('b');
+  b.type='button';b.setAttribute('aria-label','背景を'+name+'にする');b.title=name;
+  fill.style.background=col||'var(--check)';b.appendChild(fill);b.addEventListener('click',()=>{
+   background(i);
+   if(root.clientWidth<=670 && studio.getBoundingClientRect().bottom<80)studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  });$('colors').appendChild(b);
+ });
+ background(0);
+ const sliders=['headFit','lengthFit','shoulderFit','waistFit','volumeFit','legFit'].map($);
+ let fitFrame=0;
+ function updateShape(preview){
+  if(fitFrame)cancelAnimationFrame(fitFrame);
+  fitFrame=0;
+  const params=sliders.map(el=>+el.value);
+  sliders.forEach((el,i)=>{
+   const n=params[i],label=!n?'標準':i===3?(n>0?'上 ':'下 ')+Math.abs(n):(n>0?'+':'')+n+'%';
+   $(el.id+'Value').textContent=label;el.setAttribute('aria-valuetext',label);
+  });
+  refit(fast,...params);refit(mesh,...params);draw(preview);if(!preview){miniatures();stamp()}
+ }
+ $('shapes').addEventListener('toggle',()=>{if($('shapes').open){setPlay(false);if(solo){solo=false;item=0;refreshControls()}draw()}});
+ for(const el of sliders){
+  el.addEventListener('input',()=>{setPlay(false);if(!fitFrame)fitFrame=requestAnimationFrame(()=>updateShape(true))});
+  el.addEventListener('change',()=>updateShape(false));
+ }
+ $('resetFit').addEventListener('click',()=>{setPlay(false);sliders.forEach(el=>el.value='0');updateShape(false)});
+
+ function indexView(show){
+  setPlay(false);$('field').hidden=show;$('sources').hidden=show;$('noteLink').hidden=show;$('citeLink').hidden=show;
+  $('indexPane').hidden=!show;$('genten-kaihi').hidden=show;$('prints').hidden=true;catalog.setAttribute('aria-expanded',String(show));
+  $('navText').textContent=show?'衣装に戻る':'衣装一覧';
+  $('links').hidden=show;
+  if(!show)draw();
+ }
+  catalog.addEventListener('click',()=>indexView($('indexPane').hidden));
+ $('currentLook').addEventListener('click',e=>{e.preventDefault();indexView(false);move(0);if(foc||solo)root.querySelector('[data-focus="0"]').click();slider.focus({preventScroll:true})});
+ $('closePrint').addEventListener('click',()=>{$('prints').hidden=true;$('exportImg').removeAttribute('src');save.focus()});
+ // Use the same vector stickers on the display and the exported print.
+ const stickers=Array.from($('paper').querySelectorAll('svg'),el=>{
+  const img=new Image(),svg=el.cloneNode(true),box=el.viewBox.baseVal;
+  svg.setAttribute('width','720');svg.setAttribute('height',Math.round(720*box.height/box.width));
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(svg));
+  return {el,img,ratio:box.height/box.width};
+ });
+ function drawPaper(ctx,n){
+   ctx.save();
+   const cx=n*.5,cy=n*.48;
+   const grad=ctx.createRadialGradient(cx,cy,0,cx,cy,n*.5);
+   grad.addColorStop(0,'#ffffff66');grad.addColorStop(1,'#ffffff00');
+   ctx.fillStyle=grad;ctx.fillRect(0,0,n,n);
+   ctx.fillStyle='#ffffff21';ctx.beginPath();ctx.arc(cx,cy,.39*n,0,Math.PI*2);ctx.fill();
+   ctx.fillStyle='#ffffff';
+   for(let y=12;y<n;y+=34)for(let x=12;x<n;x+=34){
+    ctx.globalAlpha=.52*Math.min(1,Math.max(0,(Math.hypot(x-n/2,y-n/2)/n-.33)*4));
+    ctx.beginPath();ctx.arc(x,y,4.2,0,Math.PI*2);ctx.fill();
+   }
+   ctx.globalAlpha=1;
+   const pose=[[.855,.74,.208,-16],[.15,.705,.146,13],[.85,.235,.148,4],[.14,.268,.183,-12],[.228,.14,.052,0],[.748,.329,.042,0],[.115,.49,.061,0],[.204,.414,.041,0],[.86,.438,.069,0],[.83,.62,.044,0],[.25,.83,.058,0],[.754,.9,.04,0]];
+   stickers.forEach(({img,ratio},i)=>{
+    if(!img.complete||!img.naturalWidth||!pose[i])return;
+    let [x,y,k,a]=pose[i];let w=k*n,h=w*ratio;
+    ctx.save();ctx.translate(x*n,y*n);ctx.rotate(a*Math.PI/180);
+    if(i<4){ctx.shadowColor='#54295344';ctx.shadowOffsetX=3;ctx.shadowOffsetY=6}
+    ctx.drawImage(img,-w/2,-h/2,w,h);ctx.restore();
+   });
+   ctx.restore();
+ }
+
+ let printObject=null;
+ function savePhoto(){
+  setPlay(false);draw();
+  const pic=document.createElement('canvas'),edge=1600;
+  const w=pic.width=edge,h=pic.height=edge,ctx=pic.getContext('2d');
+  if(choices[bg][1]){
+    ctx.fillStyle=choices[bg][1];ctx.fillRect(0,0,w,h);if(!$('paper').hidden)drawPaper(ctx,w);
+    if(foc===0&&!solo){
+     ctx.save();ctx.translate(w/2,h*.917);ctx.scale(1,.078);
+     const soft=ctx.createRadialGradient(0,0,0,0,0,w*.169);
+     soft.addColorStop(0,'rgba(33,30,55,.20)');soft.addColorStop(1,'rgba(33,30,55,0)');
+     ctx.fillStyle=soft;ctx.fillRect(-w*.3,-w*.3,w*.6,w*.6);ctx.restore();
+    }
+  }
+  const height=!solo&&foc===0?Math.round(h*.93):h,y=!solo&&foc===0?Math.round(.035*h):0;
+  ctx.drawImage(raster(w,height,deg,foc,false,item,solo),0,y);
+  const url=pic.toDataURL('image/png'),file='genten-kaihi-3d-study-'+(solo?propFiles[item]:foc===0?'full-'+propFiles[item]:['full','bodice','skirt','hair','feet'][foc])+'-'+String(Math.round(deg)).padStart(3,'0')+'deg-'+['ice-blue','peach','lemon','white','black','transparent'][bg]+($('paper').hidden?'':'-pop')+'.png';
+  $('exportImg').alt=$('propChange').textContent+'、'+Math.round(deg)+'度';$('exportImg').src=url;$('prints').hidden=false;
+  $('saveHint').textContent='1,600 × 1,600 px　／　'+Math.round(deg)+'°　／　'+choices[bg][0]+'　 ダウンロードできない場合は、下の画像を長押し、または右クリックして保存してください。';
+  const a=$('saveDirect');a.href=url;a.download=file;
+  try{
+   const input=atob(url.split(',')[1]),bytes=new Uint8Array(input.length);
+   for(let i=0;i<input.length;i++)bytes[i]=input.charCodeAt(i);
+   const obj=URL.createObjectURL(new Blob([bytes],{type:'image/png'}));
+   if(printObject)URL.revokeObjectURL(printObject);
+   printObject=obj;
+   a.href=obj;
+  }catch(_){}
+  try{a.click()}catch(_){}
+  $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
+ }
+ save.addEventListener('click',savePhoto);
+ function details(part,angle){
+  if($('genten-kaihi').hidden)indexView(false);
+  $('shapes').open=false;
+  $('prints').hidden=true;
+  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
+  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  slider.focus({preventScroll:true});
+ }
+ $('portraitLink').addEventListener('click',()=>details('1',18));
+ for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ function stamp(){
+   const pic=$('closeup'),c=pic.getContext('2d');
+   c.clearRect(0,0,pic.width,pic.height);
+   c.drawImage(raster(650,514,18,1,false),0,0);
+ }
+ if('IntersectionObserver' in window){
+   const io=new IntersectionObserver(([a])=>{if(a.isIntersecting){io.disconnect();stamp()}},{rootMargin:'200px'});
+   io.observe($('closeup'));
+ }else stamp();
+ function miniatures(){
+  for(const btn of root.querySelectorAll('[data-focus]')){
+   const c=btn.querySelector('canvas'),ctx=c.getContext('2d'),item=+btn.dataset.focus;
+   const w=240,h=193;
+   ctx.clearRect(0,0,c.width,c.height);
+   const t=raster(w,h,item===4?26:0,item,true,0);
+   ctx.drawImage(t,0,0,c.width,c.height);
+  }
+ }
+ refreshControls();draw();dress.style.background="";requestAnimationFrame(()=>{miniatures();propPlates();if(!reduce&&startedAt===0)setPlay(true,true)});
+ if(window.ResizeObserver)new ResizeObserver(()=>{if(!drag)draw(turning&&performance.now()>startedAt)}).observe(dress);
+ else window.addEventListener('resize',()=>draw(turning&&performance.now()>startedAt));
+ if(window.IntersectionObserver)new IntersectionObserver(([entry])=>{
+   active=entry.isIntersecting;
+   if(active&&turning&&!frame){last=0;frame=requestAnimationFrame(spin)}
+ },{threshold:0}).observe(studio);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run,{once:true});else run();
+})();
+</script></body></html>
