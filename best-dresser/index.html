@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style></head><body><style>
+</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"best-dresser","title":"Best Dresser Awards","look":"Black dress and a curled mustache","when":"November 28, 2012","where":"Cerulean Tower Tokyu Hotel, Shibuya, Tokyo","scene":"The 41st Best Dresser Awards, international category","essay":["A black dress for an awards ceremony. So far, so good. Add a big bow, sheer dotted sleeves, a round collar and a scattering of colored stones. At this point I’d be out the door.","Then comes the mustache. Its tips curl neatly upward. In another photograph the ends of Kyary’s hair make exactly the same turn."],"evidence":"Ceremony photos also show the mustache held as a prop. The back opening, some of the jewels, shoe heels and soles are uncertain.","parts":{"全身":"Full look","髪飾り":"Hairpiece","胸飾り":"Jewels","スカート":"Skirt","足元":"Feet","トロフィー":"Trophy","厚底靴":"Platforms","なし":"None","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","裾の幅":"Hem width","脚の太さ":"Leg width"},"related":{"best-dresser":["Best Dresser Awards","Black dress and a curled mustache"],"harajuku-ambassador":["Harajuku Kawaii Ambassador","A medal full of toys"],"usj-hakama":["Universal Cool Japan","The ambassador’s patterned hakama"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="../collection/#look52">衣装別冊</a></li><li aria-current="page"><span>黒いドレスと付けひげ</span></li></ol></nav><nav aria-label="展示の移動"><a href="../collection/#look52">目次</a></nav></div>
-<main><h1 class="screenTitle">ベストドレッサー賞｜黒いドレスと付けひげ</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../best-dresser/" aria-current="page" id="currentLook"><img src="../best-dresser.webp" width="480" height="480" alt=""><span><b>黒いドレスと付けひげ</b><small>ベストドレッサー賞</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
+<main><h1 class="screenTitle">ベストドレッサー賞｜黒いドレスと付けひげ</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../best-dresser/" aria-current="page" id="currentLook"><img src="../best-dresser.webp" width="480" height="480" alt=""><span><b>黒いドレスと付けひげ</b><small>ベストドレッサー賞</small></span></a><a href="../harajuku-ambassador/"><img alt="" loading="lazy" width="480" height="480" src="../harajuku-ambassador.webp"><span><b>おもちゃの勲章</b><small>原宿カワイイ大使</small></span></a><a href="../usj-hakama/"><img alt="" loading="lazy" width="480" height="480" src="../usj-hakama.webp"><span><b>特命大使の袴</b><small>ユニバーサル・クールジャパン</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
 <section id="family-party" aria-label="ベストドレッサー賞の衣装">
  <div class="heading">
   <div class="songMark" style="--occupy:97%"><div class="take"><b>2012</b>授賞式　/　別冊</div><h2 aria-label="ベストドレッサー賞"><span aria-hidden="true" class="plain">ベストドレッサー賞</span><img src="../assets/letters26/best.webp" alt="ベストドレッサー賞" decoding="sync" fetchpriority="high"></h2></div>
@@ -384,7 +399,7 @@
    <canvas id="dress" width="780" height="780" role="img" aria-label="黒いドレスと付けひげを着けた無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -431,7 +446,7 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="best-dresser.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look52"><small>衣装別冊</small>目次へ</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">大使の晴れ着</span><span class="kx-en" lang="en">Dressed for the occasion</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/harajuku-ambassador/"><img src="/kpp/harajuku-ambassador.webp" alt="" width="480" height="480" loading="lazy"><span><small>2012　原宿カワイイ大使</small><b>おもちゃの勲章</b></span></a><a class="kx-en" lang="en" href="/kpp/harajuku-ambassador/?lang=en"><img src="/kpp/harajuku-ambassador.webp" alt="" width="480" height="480" loading="lazy"><span><small>2012　Harajuku Kawaii Ambassador</small><b>A medal full of toys</b></span></a><a class="kx-ja" href="/kpp/usj-hakama/"><img src="/kpp/usj-hakama.webp" alt="" width="480" height="480" loading="lazy"><span><small>2016　ユニバーサル・クールジャパン</small><b>特命大使の袴</b></span></a><a class="kx-en" lang="en" href="/kpp/usj-hakama/?lang=en"><img src="/kpp/usj-hakama.webp" alt="" width="480" height="480" loading="lazy"><span><small>2016　Universal Cool Japan</small><b>The ambassador’s patterned hakama</b></span></a><a class="kx-story kx-ja" lang="ja" href="/kpp/features/harajuku-to-coachella/"><span><small>企画展示を読む</small><b>原宿からコーチェラまで</b></span></a><a class="kx-story kx-en" lang="en" href="/kpp/features/harajuku-to-coachella/#english"><span><small>READ THE FEATURE</small><b>From Harajuku to Coachella</b></span></a></div></aside><div id="links"><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look52"><small>衣装別冊</small>目次へ</a><span>非公式の衣装研究</span></div>
 <!--movie--><!--endmovie-->
 <article id="field" aria-labelledby="noteTitle">
   <div class="paperLabel">COSTUME NOTES</div>
@@ -442,12 +457,12 @@
     <div class="text">
 <h2 id="noteTitle">この際、ひげも正装です</h2>
 <div class="byline"><span>文</span><a rel="author" href="https://djnaoyaman.github.io/"><img src="../assets/mina-crown.svg" alt="" width="24" height="24">MINA</a></div>
-<p class="opening">黒い服を着て行く先が、ベストドレッサー賞の授賞式。ここまでは、私にも思いつく。</p><p>髪を両側できゅっと結んで、てっぺんに大きなリボン。襟は丸く、袖はうっすらと腕の透ける水玉で、胸に色とりどりの石が散らばっている。ここで鏡を見たら、さすがにもう、出かけるだろう。</p><p>そこへ、ひげである。先端がくるんと上を向いている。授賞式の写真を何枚かめくると、髪の先にもまったく同じカーブがあった。</p><div class="detailLinks"><button data-show="4" data-yaw="24">足元を見る</button><button data-show="2" data-yaw="44">腰まわりを見る</button><button data-show="3" data-yaw="25">髪と飾りを見る</button></div>
+<p class="opening">黒い服を着て行く先が、ベストドレッサー賞の授賞式。ここまでは、私にも思いつく。</p><p>髪を両側できゅっと結んで、てっぺんに大きなリボン。襟は丸く、袖はうっすらと腕の透ける水玉で、胸に色とりどりの石が散らばっている。ここで鏡を見たら、さすがにもう、出かけるだろう。</p><p>そこへ、ひげである。先端がくるんと上を向いている。授賞式の写真を何枚かめくると、髪の先にもまったく同じカーブがあった。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="1" data-en="Curled moustache">跳ね上がる付けひげ</button><button type="button" aria-controls="studio" data-show="3" data-yaw="68" data-en="Turned-up hair ends">髪の毛先のカーブ</button><button type="button" aria-controls="studio" data-show="1" data-yaw="24" data-en="Jewelled bodice">胸元の石</button><button type="button" aria-controls="studio" data-show="0" data-yaw="19" data-note-prop="1" data-en="Top of the trophy">トロフィーの先端</button></div>
     </div>
   </div>
 </article>
-<section id="sources"><div><h2>写真と見比べると</h2><p>本人の登壇、授与、集合の全身と胸の接写を照合。高い黒リボン、赤みの髪を左右に結い毛先を縦巻き。跳ね上がる付けひげ。黒の丸襟とシースルーの水玉長袖、肩に透けるフリル。身頃に色と形の異なるビジュー。前中心のファスナーが台形の短いスカートの裾まで下りる。黒のフリルソックス、光る黒の厚底ひも靴。透明な宝石形の頭部を載せたトロフィーと登壇時のマイク。紅白出場者会見や直前の別の授賞式とは違う。</p><p><b>推定・未確認の部分</b>　背中の開き、前身頃のビジューの一部、靴のかかと側と底面は未確認。付けひげは手持ち小物としても確認。　見えない部分の形や布の厚み、光沢は展示用に推定しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2012年11月28日</dd><dt>どこで</dt><dd>東京・渋谷 セルリアンタワー東急ホテル</dd><dt>場面</dt><dd>第41回ベストドレッサー賞インターナショナル部門の授賞式と取材。</dd></dl></section><p>式典での装いを取り上げています。</p><p class="artRef">見出しは<a href="https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/" target="_blank" rel="noopener noreferrer">FASHIONSNAP｜授与と取材の全身写真</a></li><li><a href="https://www.cinematoday.jp/news/N0048191" target="_blank" rel="noopener noreferrer">シネマトゥデイ｜本人の説明と会場</a></li><li><a href="https://www.cinematoday.jp/gallery/E0001694" target="_blank" rel="noopener noreferrer">シネマトゥデイ｜正面・集合・寄り</a></li></ul></section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%83%99%E3%82%B9%E3%83%88%E3%83%89%E3%83%AC%E3%83%83%E3%82%B5%E3%83%BC%E8%B3%9E%E3%80%80%E9%BB%92%E3%81%84%E3%83%89%E3%83%AC%E3%82%B9%E3%81%A8%E4%BB%98%E3%81%91%E3%81%B2%E3%81%92%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fbest-dresser%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fbest-dresser%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><h2>黒いドレスに付けひげを添えて</h2><p>大きな黒いリボンに、水玉の透ける長袖。胸元には色も形も違う飾りが並び、中央のファスナーが短いスカートの裾まで続きます。シネマトゥデイの取材で、本人は鼻の下のけがを隠すために付けひげを選んだと話しています。</p><p><b>3Dで補ったところ</b>　3Dではトロフィーを手にした姿を選びました。背中の開き方、胸元の飾りの配置、厚底靴のかかとと底面は推定です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2012年11月28日</dd><dt>どこで</dt><dd>東京・渋谷 セルリアンタワー東急ホテル</dd><dt>場面</dt><dd>第41回ベストドレッサー賞インターナショナル部門の授賞式と取材。</dd></dl></section><p>式典での装いを取り上げています。</p><p class="artRef">見出しは<a href="https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/" target="_blank" rel="noopener noreferrer">FASHIONSNAP｜授与と取材の全身写真</a></li><li><a href="https://www.cinematoday.jp/news/N0048191" target="_blank" rel="noopener noreferrer">シネマトゥデイ｜本人の説明と会場</a></li><li><a href="https://www.cinematoday.jp/gallery/E0001694" target="_blank" rel="noopener noreferrer">シネマトゥデイ｜授賞式のフォトギャラリー</a></li></ul></section>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%83%99%E3%82%B9%E3%83%88%E3%83%89%E3%83%AC%E3%83%83%E3%82%B5%E3%83%BC%E8%B3%9E%E3%80%80%E9%BB%92%E3%81%84%E3%83%89%E3%83%AC%E3%82%B9%E3%81%A8%E4%BB%98%E3%81%91%E3%81%B2%E3%81%92%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fbest-dresser%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fbest-dresser%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -1038,7 +1053,7 @@ function run(){
  function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
  for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
  const propLabel=["トロフィーなし","トロフィー","厚底靴"],propFiles=['plain','accessory','footwear'];
- const notes=[["授賞式に黒いドレスでやってきた。透ける水玉の袖、黒い厚底靴、頭のてっぺんの大きなリボン。それから、くるりと跳ねた付けひげ。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"],["透ける袖に水玉。胸には形の違う飾りが並びます。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"],["黒いスカートを縦に二つに分ける、長いファスナー。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"],["頭のてっぺんに黒いリボン。頬の下には跳ね上がる付けひげ。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"],["靴下のフリルと、つやのある黒い厚底。かかとと底面の形は推定です。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"],["靴下のフリルと、つやのある黒い厚底。かかとと底面の形は推定です。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"],["トロフィーのいちばん上に、大粒の宝石のような透明なかたまり。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"],["付けひげとトロフィーがそろう、授賞式の一場面を選びました。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"]];
+ const notes=[["授賞式に黒いドレスでやってきた。透ける水玉の袖、黒い厚底靴、頭のてっぺんの大きなリボン。それから、くるりと跳ねた付けひげ。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"],["透ける袖に水玉。胸には形の違う飾りが並びます。","https://www.cinematoday.jp/gallery/E0001694","授賞式の写真を見る"],["黒いスカートを縦に二つに分ける、長いファスナー。","https://www.cinematoday.jp/gallery/E0001694","授賞式の写真を見る"],["頭のてっぺんに黒いリボン。頬の下には跳ね上がる付けひげ。","https://www.cinematoday.jp/gallery/E0001694","授賞式の写真を見る"],["靴下のフリルと、つやのある黒い厚底。かかとと底面の形は推定です。","https://www.cinematoday.jp/gallery/E0001694","授賞式の写真を見る"],["靴下のフリルと、つやのある黒い厚底。かかとと底面の形は推定です。","https://www.cinematoday.jp/gallery/E0001694","授賞式の写真を見る"],["トロフィーのいちばん上に、大粒の宝石のような透明なかたまり。","https://www.cinematoday.jp/gallery/E0001694","授賞式の写真を見る"],["付けひげとトロフィーがそろう、授賞式の一場面を選びました。","https://www.fashionsnap.com/article/2012-11-28/best-dresser-12/","着用資料を見る"]];
  const initialLabel=dress.getAttribute('aria-label');
  const focusLabel=["全身","胸飾り","スカート","髪飾り","足元"];
  const refreshControls=()=>{
@@ -1203,16 +1218,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('family-party').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',15));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1270,3 +1311,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

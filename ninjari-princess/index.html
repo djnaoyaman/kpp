@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -84,7 +84,7 @@
 <meta name="twitter:description" content="「にんじゃりばんばん」で、肘をつきながら踊る姫。人形のかんざしと四弁の花を散らした上掛け、袖の裏にのぞく橙から白足袋まで、360°で眺められます。">
 <meta name="twitter:image" content="https://djnaoyaman.github.io/kpp/assets/og/ninjari-princess.jpg">
 <meta name="twitter:image:alt" content="にんじゃりばんばんの姫の着物を着た展示用マネキンとKPPのロゴ">
-<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/kpp/#website","url":"https://djnaoyaman.github.io/kpp/","name":"きゃりーぱみゅぱみゅ衣装研究","alternateName":"KPP 衣装研究","inLanguage":"ja","description":"きゃりーぱみゅぱみゅのMVやライブに登場した衣装32着を、靴の裏までぐるりと。髪飾り、小道具、布の重なりを3Dと資料でたどる非公式の衣装研究サイトです。"},{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#page","url":"https://djnaoyaman.github.io/kpp/ninjari-princess/","name":"にんじゃりばんばん　姫の着物｜きゃりーぱみゅぱみゅ衣装研究","description":"「にんじゃりばんばん」で、肘をつきながら踊る姫。人形のかんざしと四弁の花を散らした上掛け、袖の裏にのぞく橙から白足袋まで、360°で眺められます。","inLanguage":"ja","isPartOf":{"@id":"https://djnaoyaman.github.io/kpp/#website"},"primaryImageOfPage":"https://djnaoyaman.github.io/kpp/assets/og/ninjari-princess.jpg","mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#exhibit"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#breadcrumb"},"author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"}},{"@type":"CreativeWork","@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#exhibit","name":"にんじゃりばんばん｜姫の着物","url":"https://djnaoyaman.github.io/kpp/ninjari-princess/","image":"https://djnaoyaman.github.io/kpp/assets/og/ninjari-princess.jpg","description":"「にんじゃりばんばん」で、肘をつきながら踊る姫。人形のかんざしと四弁の花を散らした上掛け、袖の裏にのぞく橙から白足袋まで、360°で眺められます。","inLanguage":"ja","about":[{"@type":"Person","name":"きゃりーぱみゅぱみゅ"},{"@type":"MusicRecording","name":"にんじゃりばんばん"}],"citation":"https://www.youtube.com/watch?v=teMdjJ3w9iM"},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装別冊","item":"https://djnaoyaman.github.io/kpp/collection/"},{"@type":"ListItem","position":3,"name":"姫の着物","item":"https://djnaoyaman.github.io/kpp/ninjari-princess/"}]}]}</script>
+<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/kpp/#website","url":"https://djnaoyaman.github.io/kpp/","name":"きゃりーぱみゅぱみゅ衣装研究","alternateName":"KPP 衣装研究","inLanguage":"ja","description":"きゃりーぱみゅぱみゅの衣装54着を360°で。シングル編32着と衣装別冊22着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。"},{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#page","url":"https://djnaoyaman.github.io/kpp/ninjari-princess/","name":"にんじゃりばんばん　姫の着物｜きゃりーぱみゅぱみゅ衣装研究","description":"「にんじゃりばんばん」で、肘をつきながら踊る姫。人形のかんざしと四弁の花を散らした上掛け、袖の裏にのぞく橙から白足袋まで、360°で眺められます。","inLanguage":"ja","isPartOf":{"@id":"https://djnaoyaman.github.io/kpp/#website"},"primaryImageOfPage":"https://djnaoyaman.github.io/kpp/assets/og/ninjari-princess.jpg","mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#exhibit"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#breadcrumb"},"author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"}},{"@type":"CreativeWork","@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#exhibit","name":"にんじゃりばんばん｜姫の着物","url":"https://djnaoyaman.github.io/kpp/ninjari-princess/","image":"https://djnaoyaman.github.io/kpp/assets/og/ninjari-princess.jpg","description":"「にんじゃりばんばん」で、肘をつきながら踊る姫。人形のかんざしと四弁の花を散らした上掛け、袖の裏にのぞく橙から白足袋まで、360°で眺められます。","inLanguage":"ja","about":[{"@type":"Person","name":"きゃりーぱみゅぱみゅ"},{"@type":"MusicRecording","name":"にんじゃりばんばん"}],"citation":"https://www.youtube.com/watch?v=teMdjJ3w9iM"},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/ninjari-princess/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装別冊","item":"https://djnaoyaman.github.io/kpp/collection/"},{"@type":"ListItem","position":3,"name":"姫の着物","item":"https://djnaoyaman.github.io/kpp/ninjari-princess/"}]}]}</script>
 <link rel="stylesheet" href="../assets/identity.css">
 <script defer src="../assets/share.js"></script>
 <script defer src="../assets/film22.js"></script><style>
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style></head><body><style>
+</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"ninjari-princess","title":"Ninjari Ban Ban","look":"The princess in pink","when":"Filmed in late February 2013","where":"A studio in Kawasaki, in a digital room of gold and clouds","scene":"The princess lounges on a purple cushion","essay":["Here’s a useful discovery. You can dance with one elbow propped up. While the ninja throws stars, the princess gives a little flick of her wrist and the great sleeve follows a fraction later.","For a moment all those tiny flowers give way to brilliant orange. The loudest color in the room usually faces inwards. It’s the lining."],"evidence":"The video shows Kyary seated or reclining. The mannequin stands to reveal the layers. Length, drape, sash knot and rear patterns are estimates. Sandals could not be confirmed.","parts":{"全身":"Full look","髪飾り":"Hairpiece","衿と帯":"Obi & neck","袖と裾":"Sleeves & hem","足元":"Feet","脇息":"Armrest","白足袋":"White tabi","脇息なし":"No armrest","頭の大きさ":"Head size","横髪の長さ":"Side hair length","肩幅":"Shoulder width","腰の位置":"Waist height","裾の幅":"Hem width","足首の太さ":"Ankle width"},"related":{"ninjari-ban-ban":["Ninjari Ban Ban","The lightning-striped ninja"],"ninjari-princess":["Ninjari Ban Ban","The princess in pink"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -355,10 +370,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="../collection/">衣装別冊</a></li><li aria-current="page"><span>姫の着物</span></li></ol></nav><nav aria-label="この曲の展示"><a href="../ninjari-ban-ban/" title="にんじゃりばんばん シングル編">本編</a></nav></div>
-<main><h1 class="screenTitle">にんじゃりばんばん｜姫の着物</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../ninjari-princess/" aria-current="page" id="currentLook"><img src="../ninjari-princess.webp" width="480" height="480" alt=""><span><b>姫の着物</b><small>にんじゃりばんばん</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
+<main><h1 class="screenTitle">にんじゃりばんばん｜姫の着物</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../ninjari-princess/" aria-current="page" id="currentLook"><img src="../ninjari-princess.webp" width="480" height="480" alt=""><span><b>姫の着物</b><small>にんじゃりばんばん</small></span></a><a href="../ninjari-ban-ban/"><img alt="" loading="lazy" width="480" height="480" src="../ninjari-ban-ban.webp"><span><b>黒い忍者装束</b><small>にんじゃりばんばん</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
 <section id="ninjari-ban-ban" aria-label="にんじゃりばんばんの衣装">
  <div class="heading">
   <div class="songMark" style="--occupy:99%"><div class="take"><b>2013</b>MUSIC VIDEO　/　別冊</div><h2 aria-label="にんじゃりばんばん"><span aria-hidden="true" class="plain">にんじゃりばんばん</span><img width="1208" height="210" src="../assets/titles23/ninjari-ban-ban.webp" alt="にんじゃりばんばん" decoding="sync" fetchpriority="high"></h2></div>
@@ -373,7 +388,7 @@
    <canvas id="dress" width="780" height="780" role="img" aria-label="人形のかんざしに茶色の日本髪、四弁花の上掛け、桃色の着物、赤い帯と白足袋を着けた無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -420,7 +435,7 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="ninjari-princess.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#movie"><svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4V20L20 12Z"/></svg> 公式MV</a><a href="https://barks.jp/news/692000/" target="_blank" rel="noopener noreferrer">MVの衣装解説</a><a href="#sources">姫の衣装の資料</a><a class="other" href="../collection/"><small>衣装別冊</small>目次へ</a><a class="other" href="../ninjari-ban-ban/"><small>シングル編</small>にんじゃりばんばん</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">同じ映像の、もう一着</span><span class="kx-en" lang="en">In the same video</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/ninjari-ban-ban/"><img src="/kpp/ninjari-ban-ban.webp" alt="" width="480" height="480" loading="lazy"><span><small>2013　にんじゃりばんばん</small><b>黒い忍者装束</b></span></a><a class="kx-en" lang="en" href="/kpp/ninjari-ban-ban/?lang=en"><img src="/kpp/ninjari-ban-ban.webp" alt="" width="480" height="480" loading="lazy"><span><small>2013　Ninjari Ban Ban</small><b>The lightning-striped ninja</b></span></a><a class="kx-story kx-ja" lang="ja" href="/kpp/features/in-motion/"><span><small>企画展示を読む</small><b>なぜ、動くと面白いのか。</b></span></a><a class="kx-story kx-en" lang="en" href="/kpp/features/in-motion/#english"><span><small>READ THE FEATURE</small><b>What changes when a costume moves?</b></span></a></div></aside><div id="links"><a href="#movie"><svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4V20L20 12Z"/></svg> 公式MV</a><a href="https://barks.jp/news/692000/" target="_blank" rel="noopener noreferrer">MVの衣装解説</a><a href="#sources">姫の衣装の資料</a><a class="other" href="../collection/"><small>衣装別冊</small>目次へ</a><a class="other" href="../ninjari-ban-ban/"><small>シングル編</small>にんじゃりばんばん</a><span>非公式の衣装研究</span></div>
 <!--movie--><section id="movie" aria-labelledby="mvTitle">
  <div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">にんじゃりばんばん</h2>
  <p>紫の座布団に横たわる姫。手を上げると、花の咲いた大きな袖の裏から橙色がのぞきます。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=teMdjJ3w9iM" target="_blank" rel="noopener noreferrer">YouTubeで見る <svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5H19V18"/></svg></a>
@@ -443,15 +458,12 @@
 <p>生成りに金色が差す上掛け。菱形をひとつ選んで中をのぞくと、四枚の花びらが行儀よくおさまっている。赤、橙、黄、緑、紫。袖が折れるところで、隣り合っていた花が近づいたり、ひとつだけ隠れたりする。</p>
 <p>薄桃の着物を赤い帯で締め、細い金色の紐を渡す。目を上げると、ぱつんと切った前髪の左右にも、小さな着物姿がいる。かんざしの人形だ。姫がちょっと首をかしげただけで、みんなそろって同じ方を向く。</p>
 </details>
-<div class="detailLinks"><button data-show="3" data-yaw="16">人形のかんざしを見る</button><button data-show="1" data-yaw="8">衿と帯を見る</button><button data-show="2" data-yaw="324">袖と裾を見る</button><button data-show="0" data-yaw="180">背の花を見る</button><button data-show="4" data-yaw="25">白足袋を見る</button></div>
+<div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="16" data-en="Doll hairpins">人形のかんざし</button><button type="button" aria-controls="studio" data-show="1" data-yaw="8" data-en="Collar and red obi">衿と赤い帯</button><button type="button" aria-controls="studio" data-show="2" data-yaw="324" data-en="Wide sleeves and hem">広い袖と裾</button><button type="button" aria-controls="studio" data-show="0" data-yaw="180" data-en="Flowers on the back">背中の花</button><button type="button" aria-controls="studio" data-show="0" data-yaw="38" data-note-prop="1" data-en="Armrest">肘を置く脇息</button></div><div class="kx-short"><a class="kx-ja" href="/kpp/ninjari-ban-ban/">黒い忍者装束へ →</a><a class="kx-en" lang="en" href="/kpp/ninjari-ban-ban/?lang=en">The lightning-striped ninja →</a></div>
     </div>
   </div>
 </article>
 <section id="sources">
-<div><h2>映像に写る姿と、立たせて補ったところ</h2>
-<p>2013年の「にんじゃりばんばん」原曲の公式MVで、きゃりーが演じる姫を取り上げました。同じ映像に登場する黒い忍者の衣装は別の展示です。</p>
-<p>正面の座り姿から桃色の着物、赤い帯、金色の帯締めを、振り向く姿と袖を上げる場面から上掛けの菱格子と四弁花、橙の裏を読み取りました。髪を結い上げた横顔と正面の寄りでは、人形のかんざしと房飾りが見えます。横になった場面では、白足袋と紫の座布団、肘を置く脇息が見えます。</p>
-<p>展示では、衣装の重なりがたどれるように無地のマネキンを立たせ、脇息を横に置きました。立位での身幅、袖丈と裾の落ち方、背中の縫い目、柄の順序、帯の結び方、髪と人形の裏側、足袋の留め具、脇息の寸法と細部は推定です。生地の繊維や金色の部分の材質、草履の着用は確認できていません。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2013年2月下旬撮影</dd><dt>どこで</dt><dd>川崎のスタジオ。金地に雲の浮かぶCGの座敷</dd><dt>場面</dt><dd>田向潤監督のMVで本人が演じ分けた姫と忍者のうち、座布団の上で退屈している姫。</dd></dl><a target="_blank" rel="noopener noreferrer" href="../ninjari-ban-ban/">同じMVの忍者装束も見る</a></section><p class="artRef">当サイトの題字の参考にしたもの<br><a target="_blank" rel="noopener noreferrer" href="https://kyary.asobisystem.com/discography/detail/4775/">KPP CLUB 5thシングル 通常盤</a></p></div>
+<div><h2>姫が横になると見えるもの</h2><p>「にんじゃりばんばん」のMVで、きゃりーが忍者と演じ分けた姫です。BARKSの撮影記事によると、着物は鮮やかなピンクのアンティーク。かんざしには人形の頭が使われています。振り向くと上掛けの菱格子に四弁の花が並び、袖を上げると裏の橙色がのぞきます。横になる場面では、白足袋と紫の座布団、肘を置く脇息も見えます。</p><p><b>3Dで補ったところ</b>　着物の重なりを見渡せるよう、姫を立たせて脇息を横に置きました。着物の色は画面で見える淡い桃色に寄せています。立ったときの身幅や袖丈、裾の落ち方、背中の縫い目、柄の配置や帯結び、人形の裏側、足袋の留め具と脇息の寸法は推定です。草履を履いたかどうかはわかりません。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2013年2月下旬撮影</dd><dt>どこで</dt><dd>川崎のスタジオ。金地に雲の浮かぶCGの座敷</dd><dt>場面</dt><dd>田向潤監督のMVで本人が演じ分けた姫と忍者のうち、座布団の上で退屈している姫。</dd></dl><a target="_blank" rel="noopener noreferrer" href="../ninjari-ban-ban/">同じMVの忍者装束も見る</a></section><p class="artRef">当サイトの題字の参考にしたもの<br><a target="_blank" rel="noopener noreferrer" href="https://kyary.asobisystem.com/discography/detail/4775/">KPP CLUB 5thシングル 通常盤</a></p></div>
 <ul>
 <li><a href="#movie">公式MV　姫の座り姿、振り向いた背、袖の裏、足袋、脇息</a></li>
 <li><a href="https://www.youtube.com/watch?v=teMdjJ3w9iM" target="_blank" rel="noopener noreferrer">Warner Music Japan　2013年の原曲MVをYouTubeで見る</a></li>
@@ -459,7 +471,7 @@
 <li><a href="https://hatenanews.com/articles/201303/13130" target="_blank" rel="noopener noreferrer">はてなニュース　忍者と姫の二役、振付</a></li>
 </ul>
 </section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%81%AB%E3%82%93%E3%81%98%E3%82%83%E3%82%8A%E3%81%B0%E3%82%93%E3%81%B0%E3%82%93%E3%80%80%E5%A7%AB%E3%81%AE%E7%9D%80%E7%89%A9%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fninjari-princess%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fninjari-princess%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%81%AB%E3%82%93%E3%81%98%E3%82%83%E3%82%8A%E3%81%B0%E3%82%93%E3%81%B0%E3%82%93%E3%80%80%E5%A7%AB%E3%81%AE%E7%9D%80%E7%89%A9%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fninjari-princess%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fninjari-princess%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -1342,16 +1354,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('ninjari-ban-ban').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',12));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1409,3 +1447,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

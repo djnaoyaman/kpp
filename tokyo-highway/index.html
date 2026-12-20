@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style></head><body><style>
+</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"tokyo-highway","title":"Tokyo Highway","look":"Cherries in her hair","when":"December 8, 2018","where":"Hall A, Tokyo International Forum","scene":"After the second interlude of the Hoshikuzu no Cherry Martini finale","essay":["One Kyary on a sleeve, another by the waist. Behind the singer, her name is spelled out in lights. Up close, the fabric repeats the introduction in tiny reclining portraits among stars and stuffed toys.","Each step sends a wave through the fabric gathered at the waist. Someone who was in full view a second ago has probably disappeared into a fold."],"evidence":"The photographic print is represented by miniature illustrations. The pattern under the sleeves and across the back, petticoat structure and shoe fastenings are uncertain.","parts":{"全身":"Full look","サクランボ":"Cherries","胸と袖":"Bodice","波打つ裾":"Wavy hem","足元":"Feet","マイク":"Mic","靴":"Shoes","なし":"None","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","腰まわりの幅":"Hip width","脚の太さ":"Leg width"},"related":{"tokyo-highway":["Tokyo Highway","Cherries in her hair"],"cherry-gown":["Cherry Bonbon","The pink robe"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="../collection/#look12">衣装別冊</a></li><li aria-current="page"><span>頭にサクランボ</span></li></ol></nav><nav aria-label="展示の移動"><a href="../collection/#look12">目次</a></nav></div>
-<main><h1 class="screenTitle">トーキョーハイウェイ｜頭にサクランボ</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../tokyo-highway/" aria-current="page" id="currentLook"><img src="../tokyo-highway.webp" width="480" height="480" alt=""><span><b>頭にサクランボ</b><small>トーキョーハイウェイ</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
+<main><h1 class="screenTitle">トーキョーハイウェイ｜頭にサクランボ</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../tokyo-highway/" aria-current="page" id="currentLook"><img src="../tokyo-highway.webp" width="480" height="480" alt=""><span><b>頭にサクランボ</b><small>トーキョーハイウェイ</small></span></a><a href="../cherry-gown/"><img alt="" loading="lazy" width="480" height="480" src="../cherry-gown.webp"><span><b>羽織ったガウン</b><small>チェリーボンボン</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
 <section id="family-party" aria-label="トーキョーハイウェイの衣装">
  <div class="heading">
   <div class="songMark" style="--occupy:97%"><div class="take"><b>2018</b>公演　/　別冊</div><h2 aria-label="トーキョーハイウェイ"><span aria-hidden="true" class="plain">トーキョーハイウェイ</span><img src="../assets/letters26/road.webp" alt="トーキョーハイウェイ" decoding="sync" fetchpriority="high"></h2></div>
@@ -384,7 +399,7 @@
    <canvas id="dress" width="780" height="780" role="img" aria-label="頭にサクランボを着けた無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -431,23 +446,23 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="tokyo-highway.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look12"><small>衣装別冊</small>目次へ</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">星屑のチェリーマティーニ</span><span class="kx-en" lang="en">On the same tour</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/cherry-gown/"><img src="/kpp/cherry-gown.webp" alt="" width="480" height="480" loading="lazy"><span><small>2018　チェリーボンボン</small><b>羽織ったガウン</b></span></a><a class="kx-en" lang="en" href="/kpp/cherry-gown/?lang=en"><img src="/kpp/cherry-gown.webp" alt="" width="480" height="480" loading="lazy"><span><small>2018　Cherry Bonbon</small><b>The pink robe</b></span></a></div></aside><div id="links"><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look12"><small>衣装別冊</small>目次へ</a><span>非公式の衣装研究</span></div>
 <!--movie--><!--endmovie-->
 <article id="field" aria-labelledby="noteTitle">
   <div class="paperLabel">COSTUME NOTES</div>
   <div id="folio">
     <div id="detailPhoto">
-<button id="portraitLink" aria-label="胸元を拡大する" type="button"><canvas id="closeup" width="650" height="514" aria-label="肘まで開いた袖に細い黒の縁。写真の柄は転載せず、色と形の組み合わせで表しました。"></canvas></button><b>肘まで開いた袖に細い黒の縁。写真の柄は転載せず、色と形の組み合わせで表しました。</b>
+<button id="portraitLink" aria-label="胸元を拡大する" type="button"><canvas id="closeup" width="650" height="514" aria-label="肘まで開いた袖に細い黒の縁。布にプリントされた人物は小さなイラストで表しました。"></canvas></button><b>肘まで開いた袖に細い黒の縁。布にプリントされた人物は小さなイラストで表しました。</b>
     </div>
     <div class="text">
 <h2 id="noteTitle">きゃりーが、何人いるでしょう</h2>
 <div class="byline"><span>文</span><a rel="author" href="https://djnaoyaman.github.io/"><img src="../assets/mina-crown.svg" alt="" width="24" height="24">MINA</a></div>
-<p class="opening">袖にひとり。腰のあたりに、もうひとり。</p><p>「トーキョーハイウェイ」を歌うきゃりーの背後には、電球で縁取った大きな「KYARY」の文字。ぐっと近づいた写真を見て、もう一度名前を呼びたくなった。赤紫の布の上で、星やぬいぐるみに交じって、何人ものきゃりーが思い思いの格好で寝そべっている。</p><p>腰できゅっと絞った布が、ひと足ごとに大きな波をつくる。さっきまで見えていたひとりは、今ごろひだの奥だろうか。頭のてっぺんのサクランボだけは、遠くの席からでも二粒、数えられそうだ。</p><div class="detailLinks"><button data-show="4" data-yaw="24">足元を見る</button><button data-show="2" data-yaw="44">腰まわりを見る</button><button data-show="3" data-yaw="25">髪と飾りを見る</button></div>
+<p class="opening">袖にひとり。腰のあたりに、もうひとり。</p><p>「トーキョーハイウェイ」を歌うきゃりーの背後には、電球で縁取った大きな「KYARY」の文字。ぐっと近づいた写真を見て、もう一度名前を呼びたくなった。赤紫の布の上で、星やぬいぐるみに交じって、何人ものきゃりーが思い思いの格好で寝そべっている。</p><p>腰できゅっと絞った布が、ひと足ごとに大きな波をつくる。さっきまで見えていたひとりは、今ごろひだの奥だろうか。頭のてっぺんのサクランボだけは、遠くの席からでも二粒、数えられそうだ。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="10" data-en="Cherries on top">頭のサクランボ</button><button type="button" aria-controls="studio" data-show="1" data-yaw="8" data-en="Bodice and sleeve print">胸と袖の柄</button><button type="button" aria-controls="studio" data-show="2" data-yaw="52" data-en="Rippling hem">波打つスカート</button><button type="button" aria-controls="studio" data-show="4" data-yaw="75" data-en="Purple platforms">紫色の厚底</button></div><div class="kx-short"><a class="kx-ja" href="/kpp/cherry-gown/">羽織ったガウンへ →</a><a class="kx-en" lang="en" href="/kpp/cherry-gown/?lang=en">The pink robe →</a></div>
     </div>
   </div>
 </article>
-<section id="sources"><div><h2>写真と見比べると</h2><p>本人の正面全身、左側面に近い寄り、遠景を照合。金髪のあご丈ボブとぱっつん前髪。頭に輝く二つの赤い実と青緑の長い柄のサクランボ。濃い赤紫地に本人の写真、ぬいぐるみ、星の散る柄。大きく開く肘丈の袖の黒い縁、絞った腰、踊ると大きく波打つ膝上の裾。白い靴下の下半分に紫系の横線、紫の甲と黒い厚底、手に黒いマイク。同公演の黒い男装とは別。</p><p><b>推定・未確認の部分</b>　背中から袖下に続く正確な柄、靴の留め方と底面、パニエ構造は未確認。写真の柄は色面に置き換えました。　見えない部分の形や布の厚み、光沢は展示用に推定しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2018年12月8日</dd><dt>どこで</dt><dd>東京国際フォーラム ホールA</dd><dt>場面</dt><dd>星屑のチェリーマティーニ 千秋楽。二度目の幕間を挟んで「KYARY」の電飾前で歌唱。</dd></dl></section><p>この曲の公式MVはYouTubeで確認できていません。</p><p class="artRef">見出しは<a href="https://2018hall.kyary.asobisystem.com/news09.html" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="https://asobisystem.com/news/9466/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜ツアー千秋楽の曲順と衣装</a></li><li><a href="https://barks.jp/news/831200/" target="_blank" rel="noopener noreferrer">BARKS｜東京公演の写真と歌唱場面</a></li></ul></section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%83%88%E3%83%BC%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%8F%E3%82%A4%E3%82%A6%E3%82%A7%E3%82%A4%E3%80%80%E9%A0%AD%E3%81%AB%E3%82%B5%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%9C%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ftokyo-highway%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ftokyo-highway%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><h2>ドレスにプリントされたきゃりー</h2><p>東京公演の「トーキョーハイウェイ」で着たワンピースです。所属事務所によると、プリントは水着姿の本人の写真を組み合わせたもの。赤紫の布に映える黒い縁取りを目で追うと、肘まで広がる袖から、波を打つ短い裾まで形がよくわかります。</p><p><b>3Dで補ったところ</b>　写真のプリントは小さな人物のイラストで表しました。背中と袖下の柄の配置、裾を内側から支える仕組み、紫の靴の留め方と底の形は推定です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2018年12月8日</dd><dt>どこで</dt><dd>東京国際フォーラム ホールA</dd><dt>場面</dt><dd>「星屑のチェリーマティーニ」千秋楽。二度目の幕間に続き、「KYARY」の電飾の前で歌う場面です。</dd></dl></section><p>この曲の公式MVはYouTubeで確認できていません。</p><p class="artRef">見出しは<a href="https://2018hall.kyary.asobisystem.com/news09.html" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="https://asobisystem.com/news/9466/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜ツアー千秋楽の曲順と衣装</a></li><li><a href="https://barks.jp/news/831200/" target="_blank" rel="noopener noreferrer">BARKS｜東京公演の写真と歌唱場面</a></li></ul></section>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%83%88%E3%83%BC%E3%82%AD%E3%83%A7%E3%83%BC%E3%83%8F%E3%82%A4%E3%82%A6%E3%82%A7%E3%82%A4%E3%80%80%E9%A0%AD%E3%81%AB%E3%82%B5%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%9C%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ftokyo-highway%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ftokyo-highway%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>(()=>{
@@ -1170,7 +1185,7 @@ function run(){
  function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
  for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
  const propLabel=['マイクなし','マイク','紫の厚底靴'],propFiles=['plain','microphone','shoes'];
- const notes=[["二度目の幕間が明けると、頭上に大きなサクランボが二粒。後ろには「KYARY」の電飾。金髪のボブがよく映える。","https://asobisystem.com/news/9466/","着用資料を見る"],["肘まで開いた袖に細い黒の縁。写真の柄は転載せず、色と形の組み合わせで表しました。","https://asobisystem.com/news/9466/","着用資料を見る"],["膝の上で波打つ裾。内側の支え方と背面の柄の配置は推定です。","https://asobisystem.com/news/9466/","着用資料を見る"],["あごの高さでそろえた金髪のボブ。赤い実を囲む輪と、すっと伸びた青緑の柄が見えます。","https://asobisystem.com/news/9466/","着用資料を見る"],["白い靴下の下半分に紫の横縞。靴は紫の甲と黒い厚底で、紐の留め方と底面は推定です。","https://asobisystem.com/news/9466/","着用資料を見る"],["白い靴下の下半分に紫の横縞。靴は紫の甲と黒い厚底で、紐の留め方と底面は推定です。","https://asobisystem.com/news/9466/","着用資料を見る"],["歌唱時に手にした黒いマイク。寸法と持つ角度は推定です。","https://asobisystem.com/news/9466/","着用資料を見る"],["東京国際フォーラムでの千秋楽、二度目の幕間が明けて登場した一着です。","https://asobisystem.com/news/9466/","着用資料を見る"]];
+ const notes=[["二度目の幕間が明けると、頭上に大きなサクランボが二粒。後ろには「KYARY」の電飾。金髪のボブがよく映える。","https://asobisystem.com/news/9466/","着用資料を見る"],["肘まで開いた袖に細い黒の縁。布にプリントされた人物は小さなイラストで表しました。","https://asobisystem.com/news/9466/","着用資料を見る"],["膝の上で波打つ裾。内側の支え方と背面の柄の配置は推定です。","https://asobisystem.com/news/9466/","着用資料を見る"],["あごの高さでそろえた金髪のボブ。赤い実を囲む輪と、すっと伸びた青緑の柄が見えます。","https://asobisystem.com/news/9466/","着用資料を見る"],["白い靴下の下半分に紫の横縞。靴は紫の甲と黒い厚底で、紐の留め方と底面は推定です。","https://asobisystem.com/news/9466/","着用資料を見る"],["白い靴下の下半分に紫の横縞。靴は紫の甲と黒い厚底で、紐の留め方と底面は推定です。","https://asobisystem.com/news/9466/","着用資料を見る"],["歌唱時に手にした黒いマイク。寸法と持つ角度は推定です。","https://asobisystem.com/news/9466/","着用資料を見る"],["東京国際フォーラムでの千秋楽、二度目の幕間が明けて登場した一着です。","https://asobisystem.com/news/9466/","着用資料を見る"]];
  const initialLabel=dress.getAttribute('aria-label');
  const focusLabel=["全身","胸と袖","波打つ裾","サクランボ","足元"];
  const refreshControls=()=>{
@@ -1335,16 +1350,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('family-party').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',15));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1402,3 +1443,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

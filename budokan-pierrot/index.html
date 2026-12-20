@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style></head><body><style>
+</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"budokan-pierrot","title":"Kira Kira Budokan","look":"The fluorescent Pierrot","when":"November 6, 2012","where":"Nippon Budokan, Tokyo","scene":"The late set beginning with “Fashion Monster”","essay":["The stripes on the right sleeve have moved across to the left leg. On the other side, white dots on pink lead down to red and white striped socks. Surely the shoes can be plain? Diamonds.","Gathered just below the knees, the trousers swell out with every step. Even from the back rows you might catch the little round ornaments answering each other from hat to toe."],"evidence":"Concert shots show the clown outfit worn on stage. The music video has a different costume. The back, sleeve lining, hat attachment and shoe interiors remain uncertain.","parts":{"全身":"Full look","帽子":"Hat","襟と袖":"Sleeves","サロペット":"Overalls","足元":"Feet","マイク":"Mic","靴":"Shoes","なし":"None","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","腰まわりの幅":"Hip width","脚の太さ":"Leg width"},"related":{"fashion-monster":["Fashion Monster","Bat wings and a telephone guitar"],"budokan-pierrot":["Kira Kira Budokan","The fluorescent Pierrot"],"budokan-patchwork":["Kira Kira Budokan","Animal-print patchwork"],"budokan-fairy":["Kira Kira Budokan","The lavender fairy"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="../collection/#look42">衣装別冊</a></li><li aria-current="page"><span>蛍光色のピエロ</span></li></ol></nav><nav aria-label="展示の移動"><a href="../fashion-monster/">本編</a></nav></div>
-<main><h1 class="screenTitle">キラキラ武道館｜蛍光色のピエロ</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../budokan-pierrot/" aria-current="page" id="currentLook"><img src="../budokan-pierrot.webp" width="480" height="480" alt=""><span><b>蛍光色のピエロ</b><small>キラキラ武道館</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
+<main><h1 class="screenTitle">キラキラ武道館｜蛍光色のピエロ</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../budokan-pierrot/" aria-current="page" id="currentLook"><img src="../budokan-pierrot.webp" width="480" height="480" alt=""><span><b>蛍光色のピエロ</b><small>キラキラ武道館</small></span></a><a href="../budokan-patchwork/"><img alt="" loading="lazy" width="480" height="480" src="../budokan-patchwork.webp"><span><b>動物柄のパッチワーク</b><small>キラキラ武道館</small></span></a><a href="../budokan-fairy/"><img alt="" loading="lazy" width="480" height="480" src="../budokan-fairy.webp"><span><b>ラベンダー色の妖精</b><small>キラキラ武道館</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
 <section id="family-party" aria-label="キラキラ武道館の衣装">
  <div class="heading">
   <div class="songMark" style="--occupy:97%"><div class="take"><b>2012</b>舞台　/　別冊</div><h2 aria-label="キラキラ武道館"><span aria-hidden="true" class="plain">キラキラ武道館</span><img src="../assets/letters26/budo.webp" alt="キラキラ武道館" decoding="sync" fetchpriority="high"></h2></div>
@@ -384,7 +399,7 @@
    <canvas id="dress" width="780" height="780" role="img" aria-label="蛍光色のピエロを着けた無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -431,8 +446,8 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="budokan-pierrot.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look42"><small>衣装別冊</small>目次へ</a><a class="other" href="../fashion-monster/"><small>シングル編</small>ファッションモンスター</a><span>非公式の衣装研究</span></div>
-<!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">ファッションモンスター</h2><p>公演の終盤を開いた曲の公式MVです。武道館で着たピエロの衣装は映像の衣装と異なります。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=GivkxpAVVC4" target="_blank" rel="noopener noreferrer">YouTubeで見る</a><small>Warner Music Japan　公式MV</small><p id="filmState" role="status">画面に入ると、音を消して再生します。</p></div><iframe loading="lazy" title="ファッションモンスター 公式MV" src="https://www.youtube.com/embed/GivkxpAVVC4?enablejsapi=1&amp;playsinline=1&amp;origin=https%3A%2F%2Fdjnaoyaman.github.io" id="film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section><!--endmovie-->
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">初武道館、次はどの出番？</span><span class="kx-en" lang="en">The first Budokan show</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/budokan-patchwork/"><img src="/kpp/budokan-patchwork.webp" alt="" width="480" height="480" loading="lazy"><span><small>2012　キラキラ武道館</small><b>動物柄のパッチワーク</b></span></a><a class="kx-en" lang="en" href="/kpp/budokan-patchwork/?lang=en"><img src="/kpp/budokan-patchwork.webp" alt="" width="480" height="480" loading="lazy"><span><small>2012　Kira Kira Budokan</small><b>Animal-print patchwork</b></span></a><a class="kx-ja" href="/kpp/budokan-fairy/"><img src="/kpp/budokan-fairy.webp" alt="" width="480" height="480" loading="lazy"><span><small>2012　キラキラ武道館</small><b>ラベンダー色の妖精</b></span></a><a class="kx-en" lang="en" href="/kpp/budokan-fairy/?lang=en"><img src="/kpp/budokan-fairy.webp" alt="" width="480" height="480" loading="lazy"><span><small>2012　Kira Kira Budokan</small><b>The lavender fairy</b></span></a><a class="kx-story kx-ja" lang="ja" href="/kpp/features/budokan/"><span><small>企画展示を読む</small><b>武道館の一夜、三つの出番。</b></span></a><a class="kx-story kx-en" lang="en" href="/kpp/features/budokan/#english"><span><small>READ THE FEATURE</small><b>Three entrances at the Budokan</b></span></a></div></aside><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look42"><small>衣装別冊</small>目次へ</a><a class="other" href="../fashion-monster/"><small>シングル編</small>ファッションモンスター</a><span>非公式の衣装研究</span></div>
+<!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">ファッションモンスター</h2><div class="kx-flag"><span class="kx-ja" lang="ja">同じ曲のMVです。衣装は公演と異なります</span><span class="kx-en" lang="en">Same song, different costume</span></div><p>公演の終盤を開いた曲の公式MVです。武道館で着たピエロの衣装は映像の衣装と異なります。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=GivkxpAVVC4" target="_blank" rel="noopener noreferrer">YouTubeで見る</a><small>Warner Music Japan　公式MV</small><p id="filmState" role="status">画面に入ると、音を消して再生します。</p></div><iframe loading="lazy" title="ファッションモンスター 公式MV" src="https://www.youtube.com/embed/GivkxpAVVC4?enablejsapi=1&amp;playsinline=1&amp;origin=https%3A%2F%2Fdjnaoyaman.github.io" id="film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section><!--endmovie-->
 <article id="field" aria-labelledby="noteTitle">
   <div class="paperLabel">COSTUME NOTES</div>
   <div id="folio">
@@ -442,12 +457,12 @@
     <div class="text">
 <h2 id="noteTitle">しましまの引っ越し</h2>
 <div class="byline"><span>文</span><a rel="author" href="https://djnaoyaman.github.io/"><img src="../assets/mina-crown.svg" alt="" width="24" height="24">MINA</a></div>
-<p class="opening">右の袖にあった縦縞が、左の脚に引っ越している。</p><p>武道館の「ファッションモンスター」で登場したピエロ。反対側の脚にはピンクに白い水玉、その下の靴下には赤と白の横縞が待ち受ける。ここまで来ると靴は無地でいいようなものを、ちゃんと菱形模様だった。</p><p>膝の下でぎゅっと絞ったパンツが、歩くたびに大きく丸く見える。遠い席でもよくわかるだろう。頭のてっぺんと足の爪先で、丸い飾りが返事をしあっている。</p><div class="detailLinks"><button data-show="4" data-yaw="24">足元を見る</button><button data-show="2" data-yaw="44">腰まわりを見る</button><button data-show="3" data-yaw="25">髪と飾りを見る</button></div>
+<p class="opening">右の袖にあった縦縞が、左の脚に引っ越している。</p><p>武道館の「ファッションモンスター」で登場したピエロ。反対側の脚にはピンクに白い水玉、その下の靴下には赤と白の横縞が待ち受ける。ここまで来ると靴は無地でいいようなものを、ちゃんと菱形模様だった。</p><p>膝の下でぎゅっと絞ったパンツが、歩くたびに大きく丸く見える。遠い席でもよくわかるだろう。頭のてっぺんと足の爪先で、丸い飾りが返事をしあっている。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="2" data-yaw="0" data-en="Mismatched legs">左右で違うパンツの柄</button><button type="button" aria-controls="studio" data-show="3" data-yaw="15" data-en="Ball on the hat">帽子の丸い飾り</button><button type="button" aria-controls="studio" data-show="4" data-yaw="12" data-en="Striped socks">横縞の靴下</button><button type="button" aria-controls="studio" data-show="0" data-yaw="44" data-note-prop="2" data-en="Diamonds and pompoms">靴の菱形と球飾り</button></div><div class="kx-short"><a class="kx-ja" href="/kpp/budokan-patchwork/">動物柄のパッチワークへ →</a><a class="kx-en" lang="en" href="/kpp/budokan-patchwork/?lang=en">Animal-print patchwork →</a><a class="kx-ja" href="/kpp/budokan-fairy/">ラベンダー色の妖精へ →</a><a class="kx-en" lang="en" href="/kpp/budokan-fairy/?lang=en">The lavender fairy →</a></div>
     </div>
   </div>
 </article>
-<section id="sources"><div><h2>写真と見比べると</h2><p>本人の正面、全身と遠景を照合。茶髪のツインテール、二股に曲がる蛍光色の帽子と先のポンポン、白いひだの襟。本人の右は黄白縦縞の袖と桃地に白い水玉の脚、左は赤系の袖と黄白縦縞の脚。深く膨らんだサロペットを膝下で絞り、前中心に大きな丸い飾り。赤白の横縞靴下、爪先に球飾りの付く菱形模様の厚底靴、黒いマイク。同曲のMV衣装とは別。</p><p><b>推定・未確認の部分</b>　背面、袖裏、帽子の固定、靴の内側と底は未確認。ステージ上のエアギターを実物の小道具に数えない。　見えない部分の形や布の厚み、光沢は展示用に推定しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2012年11月6日</dd><dt>どこで</dt><dd>日本武道館（東京）</dd><dt>場面</dt><dd>初武道館の本編終盤。「ファッションモンスター」から「きゃりーANAN」「ちゃんちゃかちゃんちゃん」までのブロック。</dd></dl></section><p class="artRef">見出しは<a href="https://wmg.jp/discography/9470/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「ファッションモンスター」</a></li><li><a href="https://natalie.mu/music/news/79529" target="_blank" rel="noopener noreferrer">音楽ナタリー｜初武道館の演出と曲順</a></li><li><a href="https://natalie.mu/music/news/79498" target="_blank" rel="noopener noreferrer">音楽ナタリー｜公演当日、別角度の写真</a></li><li><a href="https://rockinon.com/live/detail/74750" target="_blank" rel="noopener noreferrer">rockin’on.com｜武道館の三場面と演出</a></li></ul></section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9%E6%AD%A6%E9%81%93%E9%A4%A8%E3%80%80%E8%9B%8D%E5%85%89%E8%89%B2%E3%81%AE%E3%83%94%E3%82%A8%E3%83%AD%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fbudokan-pierrot%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fbudokan-pierrot%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><h2>右袖から左の脚へ</h2><p>初武道館の本編終盤に現れたピエロ。rockin’on.comにも、蛍光色の縞と水玉のサロペットが登場します。本人の右袖と左脚には黄色と白の縦縞、右脚にはピンク地に白い水玉。赤白の横縞の靴下をたどると、厚底のつま先にも帽子とおそろいの丸い飾りがあります。</p><p><b>3Dで補ったところ</b>　背中と袖の裏側、二つに分かれた帽子の留め方、靴の内側と底の形は推定です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2012年11月6日</dd><dt>どこで</dt><dd>日本武道館（東京）</dd><dt>場面</dt><dd>初の単独武道館公演の終盤。「ファッションモンスター」から本編最後の「ちゃんちゃかちゃんちゃん」まで。</dd></dl></section><p class="artRef">見出しは<a href="https://wmg.jp/discography/9470/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「ファッションモンスター」</a></li><li><a href="https://natalie.mu/music/news/79529" target="_blank" rel="noopener noreferrer">音楽ナタリー｜初武道館の演出と曲順</a></li><li><a href="https://natalie.mu/music/news/79498" target="_blank" rel="noopener noreferrer">音楽ナタリー｜公演当日の記事</a></li><li><a href="https://rockinon.com/live/detail/74750" target="_blank" rel="noopener noreferrer">rockin’on.com｜武道館の三場面と演出</a></li></ul></section>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9%E6%AD%A6%E9%81%93%E9%A4%A8%E3%80%80%E8%9B%8D%E5%85%89%E8%89%B2%E3%81%AE%E3%83%94%E3%82%A8%E3%83%AD%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fbudokan-pierrot%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fbudokan-pierrot%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>(()=>{
@@ -1139,7 +1154,7 @@ function run(){
  function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
  for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
  const propLabel=['マイクなし','マイク','球飾りの厚底靴'],propFiles=['plain','microphone','shoes'];
- const notes=[["「ファッションモンスター」が始まる。帽子は先が二つに割れ、右袖は黄と白の縞、右脚はピンクに水玉。左半身には、また違う柄。","https://natalie.mu/music/news/79529","着用資料を見る"],["首の白いひだと、左右で色の違う袖。","https://natalie.mu/music/news/79529","着用資料を見る"],["大きくふくらむサロペット。裾を膝下で絞っています。","https://natalie.mu/music/news/79529","着用資料を見る"],["帽子の先が二股に曲がり、それぞれに丸い飾りがつきます。","https://natalie.mu/music/news/79529","着用資料を見る"],["横縞の靴下と、菱形模様の厚底。甲は黄と桃を縦に分け、爪先には二色の混じったポンポン。靴底は推定です。","https://natalie.mu/music/news/79529","着用資料を見る"],["横縞の靴下と、菱形模様の厚底。甲は黄と桃を縦に分け、爪先には二色の混じったポンポン。靴底は推定です。","https://natalie.mu/music/news/79529","着用資料を見る"],["歌唱時の黒いマイク。エアギターの振りに実物のギターは加えていません。","https://natalie.mu/music/news/79529","着用資料を見る"],["遠くから目を引く大きな丸い飾りが前中心にあります。","https://natalie.mu/music/news/79529","着用資料を見る"]];
+ const notes=[["「ファッションモンスター」が始まる。帽子は先が二つに割れ、右袖は黄と白の縞、右脚はピンクに水玉。左半身には、また違う柄。","https://rockinon.com/live/detail/74750","武道館の公演レポート"],["首の白いひだと、左右で色の違う袖。","https://rockinon.com/live/detail/74750","武道館の公演レポート"],["大きくふくらむサロペット。裾を膝下で絞っています。","https://rockinon.com/live/detail/74750","武道館の公演レポート"],["帽子の先が二股に曲がり、それぞれに丸い飾りがつきます。","https://rockinon.com/live/detail/74750","武道館の公演レポート"],["横縞の靴下と、菱形模様の厚底。甲は黄と桃を縦に分け、爪先には二色の混じったポンポン。靴底は推定です。","https://rockinon.com/live/detail/74750","武道館の公演レポート"],["横縞の靴下と、菱形模様の厚底。甲は黄と桃を縦に分け、爪先には二色の混じったポンポン。靴底は推定です。","https://rockinon.com/live/detail/74750","武道館の公演レポート"],["歌唱時の黒いマイク。エアギターの振りに実物のギターは加えていません。","https://rockinon.com/live/detail/74750","武道館の公演レポート"],["遠くから目を引く大きな丸い飾りが前中心にあります。","https://rockinon.com/live/detail/74750","武道館の公演レポート"]];
  const initialLabel=dress.getAttribute('aria-label');
  const focusLabel=["全身","襟と袖","サロペット","帽子","足元"];
  const refreshControls=()=>{
@@ -1304,16 +1319,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('family-party').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',15));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1371,3 +1412,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

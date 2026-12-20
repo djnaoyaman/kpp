@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -54,7 +54,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coachella　背中のふたつの星｜きゃりーぱみゅぱみゅ衣装研究</title>
-<meta name="description" content="Coachella「背中のふたつの星」を360°で。コーチェラの第1週を締めくくるステージ。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。">
+<meta name="description" content="Coachella「背中のふたつの星」を360°で。コーチェラの第1週、土曜のGOBI STAGEのトリを務めた。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#ffbad8">
 <link rel="canonical" href="https://djnaoyaman.github.io/kpp/coachella-stars/">
@@ -71,7 +71,7 @@
 <meta property="og:site_name" content="きゃりーぱみゅぱみゅ衣装研究">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="Coachella　背中のふたつの星｜きゃりーぱみゅぱみゅ衣装研究">
-<meta property="og:description" content="Coachella「背中のふたつの星」を360°で。コーチェラの第1週を締めくくるステージ。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。">
+<meta property="og:description" content="Coachella「背中のふたつの星」を360°で。コーチェラの第1週、土曜のGOBI STAGEのトリを務めた。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。">
 <meta property="og:url" content="https://djnaoyaman.github.io/kpp/coachella-stars/">
 <meta property="og:image" content="https://djnaoyaman.github.io/kpp/assets/og/coachella-stars.jpg">
 <meta property="og:image:secure_url" content="https://djnaoyaman.github.io/kpp/assets/og/coachella-stars.jpg">
@@ -81,10 +81,10 @@
 <meta property="og:image:alt" content="Coachella「背中のふたつの星」を着た展示用マネキンとKPPのロゴ">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Coachella　背中のふたつの星｜きゃりーぱみゅぱみゅ衣装研究">
-<meta name="twitter:description" content="Coachella「背中のふたつの星」を360°で。コーチェラの第1週を締めくくるステージ。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。">
+<meta name="twitter:description" content="Coachella「背中のふたつの星」を360°で。コーチェラの第1週、土曜のGOBI STAGEのトリを務めた。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。">
 <meta name="twitter:image" content="https://djnaoyaman.github.io/kpp/assets/og/coachella-stars.jpg">
 <meta name="twitter:image:alt" content="Coachella「背中のふたつの星」を着た展示用マネキンとKPPのロゴ">
-<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/coachella-stars/","name":"Coachella　背中のふたつの星｜きゃりーぱみゅぱみゅ衣装研究","url":"https://djnaoyaman.github.io/kpp/coachella-stars/","inLanguage":"ja","description":"Coachella「背中のふたつの星」を360°で。コーチェラの第1週を締めくくるステージ。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。","author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"},"primaryImageOfPage":"https://djnaoyaman.github.io/kpp/assets/og/coachella-stars.jpg","mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/coachella-stars/#studio"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/coachella-stars/#nav"}},{"@type":"VisualArtwork","@id":"https://djnaoyaman.github.io/kpp/coachella-stars/#studio","name":"Coachella｜背中のふたつの星","url":"https://djnaoyaman.github.io/kpp/coachella-stars/","image":"https://djnaoyaman.github.io/kpp/assets/og/coachella-stars.jpg","description":"Coachella「背中のふたつの星」を360°で。コーチェラの第1週を締めくくるステージ。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。","artform":"衣装の3D展示","citation":["https://asobisystem.com/news/26249/","https://hanako.tokyo/learn/304326/","https://www.fashionsnap.com/article/kyarypamyupamyu-mikiosakabe/","https://www.buzzfeed.com/jp/ainamaruyama/kyarypamyupamyu-coachella"]},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/coachella-stars/#nav","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装別冊","item":"https://djnaoyaman.github.io/kpp/collection/"},{"@type":"ListItem","position":3,"name":"背中のふたつの星","item":"https://djnaoyaman.github.io/kpp/coachella-stars/"}]}]}</script>
+<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/coachella-stars/","name":"Coachella　背中のふたつの星｜きゃりーぱみゅぱみゅ衣装研究","url":"https://djnaoyaman.github.io/kpp/coachella-stars/","inLanguage":"ja","description":"Coachella「背中のふたつの星」を360°で。コーチェラの第1週、土曜のGOBI STAGEのトリを務めた。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。","author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"},"primaryImageOfPage":"https://djnaoyaman.github.io/kpp/assets/og/coachella-stars.jpg","mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/coachella-stars/#studio"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/coachella-stars/#nav"}},{"@type":"VisualArtwork","@id":"https://djnaoyaman.github.io/kpp/coachella-stars/#studio","name":"Coachella｜背中のふたつの星","url":"https://djnaoyaman.github.io/kpp/coachella-stars/","image":"https://djnaoyaman.github.io/kpp/assets/og/coachella-stars.jpg","description":"Coachella「背中のふたつの星」を360°で。コーチェラの第1週、土曜のGOBI STAGEのトリを務めた。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。","artform":"衣装の3D展示","citation":["https://asobisystem.com/news/26249/","https://hanako.tokyo/learn/304326/","https://www.fashionsnap.com/article/kyarypamyupamyu-mikiosakabe/","https://www.buzzfeed.com/jp/ainamaruyama/kyarypamyupamyu-coachella"]},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/coachella-stars/#nav","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装別冊","item":"https://djnaoyaman.github.io/kpp/collection/"},{"@type":"ListItem","position":3,"name":"背中のふたつの星","item":"https://djnaoyaman.github.io/kpp/coachella-stars/"}]}]}</script>
 <link rel="stylesheet" href="../assets/identity.css">
 <script defer src="../assets/share.js"></script>
 <script defer src="../assets/film22.js"></script><style>
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style></head><body><style>
+</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"coachella-stars","title":"Coachella","look":"Two stars on her back","when":"April 16, 2022","where":"Gobi Stage, Indio, California","scene":"Closing the Gobi Stage on Saturday of the first weekend, opening with “Candy Racer”","essay":["There’s a wonderful photograph of Kyary riding in a cart at Coachella. Both stars have managed to squeeze aboard. The skirt hangs over the seat, and the side view reveals just how deep the blue star is.","Mikio Sakabe’s treated polyester catches a sweep of blue-white light when she lifts an arm. The big stars have open centers. As she dances, the view through each one changes."],"evidence":"Concert images and a conversation with the designer document the fabric and grounds shoes. Internal frames, attachments, hem supports, exact shoe model and soles are uncertain.","parts":{"全身":"Full look","リボン":"Bow","襟と袖":"Sleeves","星と裾":"Stars","足元":"Feet","マイク":"Mic","靴":"Shoes","なし":"None","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","腰まわりの幅":"Hip width","脚の太さ":"Leg width"},"related":{"coachella-stars":["Coachella","Two stars on her back"],"kyoto-trains":["Candy Racer","Camouflage at the railway museum"],"poppp-la":["POPPP","The Los Angeles crown"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="../collection/#look15">衣装別冊</a></li><li aria-current="page"><span>背中のふたつの星</span></li></ol></nav><nav aria-label="展示の移動"><a href="../collection/#look15">目次</a></nav></div>
-<main><h1 class="screenTitle">Coachella｜背中のふたつの星</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../coachella-stars/" aria-current="page" id="currentLook"><img src="../coachella-stars.webp" width="480" height="480" alt=""><span><b>背中のふたつの星</b><small>Coachella</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
+<main><h1 class="screenTitle">Coachella｜背中のふたつの星</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../coachella-stars/" aria-current="page" id="currentLook"><img src="../coachella-stars.webp" width="480" height="480" alt=""><span><b>背中のふたつの星</b><small>Coachella</small></span></a><a href="../kyoto-trains/"><img alt="" loading="lazy" width="480" height="480" src="../kyoto-trains.webp"><span><b>京都鉄道博物館</b><small>キャンディーレーサー</small></span></a><a href="../poppp-la/"><img alt="" loading="lazy" width="480" height="480" src="../poppp-la.webp"><span><b>ロサンゼルスの王冠</b><small>POPPP</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
 <section id="family-party" aria-label="Coachellaの衣装">
  <div class="heading">
   <div class="songMark" style="--occupy:97%"><div class="take"><b>2022</b>フェス　/　別冊</div><h2 aria-label="Coachella"><span aria-hidden="true" class="plain">Coachella</span><img src="../assets/letters26/coachella.webp" alt="Coachella" decoding="sync" fetchpriority="high"></h2></div>
@@ -384,7 +399,7 @@
    <canvas id="dress" width="780" height="780" role="img" aria-label="背中のふたつの星を着けた無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -431,8 +446,8 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="coachella-stars.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look15"><small>衣装別冊</small>目次へ</a><span>非公式の衣装研究</span></div>
-<!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">キャンディーレーサー</h2><p>公演で披露した曲の公式MVです。洋館の映像に登場する衣装は、この展示の公演衣装とは異なります。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=umec0eIhKp8" target="_blank" rel="noopener noreferrer">YouTubeで見る</a><small>Kyary Pamyu Pamyu　公式MV</small><p id="filmState" role="status">画面に入ると、音を消して再生します。</p></div><iframe loading="lazy" title="キャンディーレーサー 公式MV" src="https://www.youtube.com/embed/umec0eIhKp8?enablejsapi=1&amp;playsinline=1&amp;origin=https%3A%2F%2Fdjnaoyaman.github.io" id="film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section><!--endmovie-->
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">「キャンディーレーサー」を歌う日</span><span class="kx-en" lang="en">On stage with Candy Racer</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/kyoto-trains/"><img src="/kpp/kyoto-trains.webp" alt="" width="480" height="480" loading="lazy"><span><small>2021　キャンディーレーサー</small><b>京都鉄道博物館</b></span></a><a class="kx-en" lang="en" href="/kpp/kyoto-trains/?lang=en"><img src="/kpp/kyoto-trains.webp" alt="" width="480" height="480" loading="lazy"><span><small>2021　Candy Racer</small><b>Camouflage at the railway museum</b></span></a><a class="kx-ja" href="/kpp/poppp-la/"><img src="/kpp/poppp-la.webp" alt="" width="480" height="480" loading="lazy"><span><small>2023　POPPP</small><b>ロサンゼルスの王冠</b></span></a><a class="kx-en" lang="en" href="/kpp/poppp-la/?lang=en"><img src="/kpp/poppp-la.webp" alt="" width="480" height="480" loading="lazy"><span><small>2023　POPPP</small><b>The Los Angeles crown</b></span></a><a class="kx-story kx-ja" lang="ja" href="/kpp/features/harajuku-to-coachella/"><span><small>企画展示を読む</small><b>原宿からコーチェラまで</b></span></a><a class="kx-story kx-en" lang="en" href="/kpp/features/harajuku-to-coachella/#english"><span><small>READ THE FEATURE</small><b>From Harajuku to Coachella</b></span></a></div></aside><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look15"><small>衣装別冊</small>目次へ</a><span>非公式の衣装研究</span></div>
+<!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">キャンディーレーサー</h2><div class="kx-flag"><span class="kx-ja" lang="ja">同じ曲のMVです。衣装は公演と異なります</span><span class="kx-en" lang="en">Same song, different costume</span></div><p>公演で披露した曲の公式MVです。洋館の映像に登場する衣装は、この展示の公演衣装とは異なります。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=umec0eIhKp8" target="_blank" rel="noopener noreferrer">YouTubeで見る</a><small>Kyary Pamyu Pamyu　公式MV</small><p id="filmState" role="status">画面に入ると、音を消して再生します。</p></div><iframe loading="lazy" title="キャンディーレーサー 公式MV" src="https://www.youtube.com/embed/umec0eIhKp8?enablejsapi=1&amp;playsinline=1&amp;origin=https%3A%2F%2Fdjnaoyaman.github.io" id="film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section><!--endmovie-->
 <article id="field" aria-labelledby="noteTitle">
   <div class="paperLabel">COSTUME NOTES</div>
   <div id="folio">
@@ -442,12 +457,12 @@
     <div class="text">
 <h2 id="noteTitle">星の座るところ</h2>
 <div class="byline"><span>文</span><a rel="author" href="https://djnaoyaman.github.io/"><img src="../assets/mina-crown.svg" alt="" width="24" height="24">MINA</a></div>
-<p class="opening">きゃりーがカートに座っている。背中の星まで、行儀よく乗っている。</p><p>コーチェラの会場を移動する一枚が、じつにいい。スカートは座席からはみ出すほど大きくて、背中の青い星には横から見てもずいぶん厚みがある。これをそっくり身につけて、あのステージに出ていったのだ。</p><p>一曲目は「キャンディーレーサー」。腕を上げると、ふくらんだ桃色の袖を青白い光が走る。MIKIO SAKABEが手がけた、加工を施したポリエステルの衣装。大きな星のまんなかが空いているから、踊るたびに、そこだけ向こうの景色が変わる。</p><div class="detailLinks"><button data-show="4" data-yaw="24">足元を見る</button><button data-show="2" data-yaw="44">腰まわりを見る</button><button data-show="3" data-yaw="25">髪と飾りを見る</button></div>
+<p class="opening">きゃりーがカートに座っている。背中の星まで、行儀よく乗っている。</p><p>コーチェラの会場を移動する一枚が、じつにいい。スカートは座席からはみ出すほど大きくて、背中の青い星には横から見てもずいぶん厚みがある。これをそっくり身につけて、あのステージに出ていったのだ。</p><p>一曲目は「キャンディーレーサー」。腕を上げると、ふくらんだ桃色の袖を青白い光が走る。MIKIO SAKABEが手がけた、加工を施したポリエステルの衣装。大きな星のまんなかが空いているから、踊るたびに、そこだけ向こうの景色が変わる。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="5" data-yaw="180" data-en="Two stars on the back">背中のふたつの星</button><button type="button" aria-controls="studio" data-show="5" data-yaw="99" data-en="Thickness of the stars">横から見る星の厚み</button><button type="button" aria-controls="studio" data-show="2" data-yaw="10" data-en="Stars at the hem">裾の小さな星</button><button type="button" aria-controls="studio" data-show="4" data-yaw="62" data-en="Bubbles under the shoes">靴底の丸い粒</button></div>
     </div>
   </div>
 </article>
-<section id="sources"><div><h2>写真と見比べると</h2><p>本人連載の正面全身、踊る側背面、移動中の横、所属事務所の公演写真を照合。青い小さなリボン、茶色の前髪とまとめ髪。強い虹色光沢のピンクの襟とボリューム袖、大きく張る円盤状の裾。背は本人の右に青、左に桃の大きな中空の星、裾には逆配色の小さな星。淡い青の靴に桃色の丸い粒状の厚底、黒いマイク。制作はMIKIO SAKABE。本人と坂部三樹郎の対談で加工ポリエステルとgroundsの靴を確認。既掲載28のLA公演の緑の衣装とは別。</p><p><b>推定・未確認の部分</b>　背の星の内部フレームと取付具、裾の内部、靴の型番と靴底面は未確認。照明下の白や青を袖の地色と決めない。　見えない部分の形や布の厚み、光沢は展示用に推定しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2022年4月16日（現地）</dd><dt>どこで</dt><dd>米国カリフォルニア州インディオ、Coachella GOBI STAGE</dd><dt>場面</dt><dd>第1週のクロージング。冒頭に「キャンディーレーサー」。第2週の単独パフォーマンスとは日付を区別。</dd></dl></section><p class="artRef">見出しは<a href="https://asobisystem.com/news/26249/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「キャンディーレーサー」</a></li><li><a href="https://asobisystem.com/news/26249/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜第1週の写真と登場曲</a></li><li><a href="https://hanako.tokyo/learn/304326/" target="_blank" rel="noopener noreferrer">Hanako｜本人の連載と着用写真</a></li><li><a href="https://www.fashionsnap.com/article/kyarypamyupamyu-mikiosakabe/" target="_blank" rel="noopener noreferrer">FASHIONSNAP｜本人・坂部三樹郎の対談</a></li><li><a href="https://www.buzzfeed.com/jp/ainamaruyama/kyarypamyupamyu-coachella" target="_blank" rel="noopener noreferrer">BuzzFeed Japan｜前面の星の配置</a></li></ul></section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=Coachella%E3%80%80%E8%83%8C%E4%B8%AD%E3%81%AE%E3%81%B5%E3%81%9F%E3%81%A4%E3%81%AE%E6%98%9F%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fcoachella-stars%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fcoachella-stars%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><h2>光を拾うドレスと二色の星</h2><p>本人の連載と所属事務所の公演記事では、移動中と舞台上で星の見え方を比べられます。背中は本人の右に青、左に桃色の大きな星。裾の小さな星は逆の配色です。FASHIONSNAPの対談では、坂部三樹郎が生地に加工したポリエステルを使ったことを、本人がgroundsの靴の履き心地を語っています。</p><p><b>3Dで補ったところ</b>　照明で色が変わって見える袖は、桃色を基調に青白い光沢を重ねました。星の内部と留め方、円盤のような裾の支えは推定です。靴の型番や底面は未確認です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2022年4月16日（現地）</dd><dt>どこで</dt><dd>米国カリフォルニア州インディオ、Coachella GOBI STAGE</dd><dt>場面</dt><dd>第1週、4月16日のGOBI STAGEのトリとして出演。最初の曲は「キャンディーレーサー」です。</dd></dl></section><p class="artRef">見出しは<a href="https://asobisystem.com/news/26249/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「キャンディーレーサー」</a></li><li><a href="https://asobisystem.com/news/26249/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜第1週の写真と登場曲</a></li><li><a href="https://hanako.tokyo/learn/304326/" target="_blank" rel="noopener noreferrer">Hanako｜本人の連載と着用写真</a></li><li><a href="https://www.fashionsnap.com/article/kyarypamyupamyu-mikiosakabe/" target="_blank" rel="noopener noreferrer">FASHIONSNAP｜本人・坂部三樹郎の対談</a></li><li><a href="https://www.buzzfeed.com/jp/ainamaruyama/kyarypamyupamyu-coachella" target="_blank" rel="noopener noreferrer">BuzzFeed Japan｜前面の星の配置</a></li></ul></section>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=Coachella%E3%80%80%E8%83%8C%E4%B8%AD%E3%81%AE%E3%81%B5%E3%81%9F%E3%81%A4%E3%81%AE%E6%98%9F%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fcoachella-stars%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fcoachella-stars%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -804,7 +819,7 @@ function platforms(base,top,lace,type=0){
 
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
 }
-function framing(W,H,focus,item,only){const shifts=[],zero=[0,0,0];if(only){if(item===2){shifts[2]=[0,-90,-5];return {dy:0,scale:Math.min(H/26,W/47),shifts}}shifts[1]=[-39.02,17.35,-34.5];return {dy:0,scale:Math.min(H/32,W/28),shifts}}shifts[0]=shifts[2]=zero;if(!focus&&item===1)shifts[1]=zero;const [dy,h,w]=[[-10.8,196,157],[21,58,90],[-9,64,105],[55,58,64],[-84,43,56]][focus];return {dy,scale:Math.min(H/h,W/w),shifts}}
+function framing(W,H,focus,item,only){const shifts=[],zero=[0,0,0];if(only){if(item===2){shifts[2]=[0,-90,-5];return {dy:0,scale:Math.min(H/26,W/47),shifts}}shifts[1]=[-39.02,17.35,-34.5];return {dy:0,scale:Math.min(H/32,W/28),shifts}}shifts[0]=shifts[2]=zero;if(!focus&&item===1)shifts[1]=zero;const [dy,h,w]=focus===5?[33,91,134]:[[-10.8,196,157],[21,58,90],[-9,74,130],[55,58,64],[-84,43,56]][focus];return {dy,scale:Math.min(H/h,W/w),shifts}}
 function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
  const {sin,cos,min,max,abs,PI,floor,ceil}=Math;
  const {v,f,groups}=model;
@@ -1046,7 +1061,7 @@ function run(){
  function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
  for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
  const propLabel=["マイクなし","マイク","粒状の厚底靴"],propFiles=["plain","microphone","shoes"];
- const notes=[["コーチェラの第1週を締めくくるステージ。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。","https://asobisystem.com/news/26249/","着用資料を見る"],["折り返した襟と、細かくしわを寄せた袖。照明を拾う光沢を表しました。","https://asobisystem.com/news/26249/","着用資料を見る"],["円盤のように張る裾に小さな星がふたつ。内側の支えは推定です。","https://asobisystem.com/news/26249/","着用資料を見る"],["茶色の髪を高い位置でまとめ、青いリボンをちょこんと載せています。","https://asobisystem.com/news/26249/","着用資料を見る"],["groundsの靴。淡い青の甲の下に、桃色の丸い粒が並びます。型番と底面は未確認です。","https://asobisystem.com/news/26249/","着用資料を見る"],["groundsの靴。淡い青の甲の下に、桃色の丸い粒が並びます。型番と底面は未確認です。","https://asobisystem.com/news/26249/","着用資料を見る"],["黒いマイク。握り方と角度は展示に合わせました。","https://asobisystem.com/news/26249/","着用資料を見る"],["本人の右に青、左に桃の大きな星。裾の小さな星は左右の色が逆です。背中の留め具は推定です。","https://asobisystem.com/news/26249/","着用資料を見る"]];
+ const notes=[["コーチェラの第1週、土曜のGOBI STAGEのトリを務めた。「キャンディーレーサー」で始まり、腕を振るたび、ピンクの大きな袖が虹色に光る。","https://asobisystem.com/news/26249/","着用資料を見る"],["折り返した襟と、細かくしわを寄せた袖。照明を拾う光沢を表しました。","https://www.fashionsnap.com/article/kyarypamyupamyu-mikiosakabe/","本人と坂部三樹郎の対談"],["円盤のように張る裾に小さな星がふたつ。内側の支えは推定です。","https://asobisystem.com/news/26249/","着用資料を見る"],["茶色の髪を高い位置でまとめ、青いリボンをちょこんと載せています。","https://asobisystem.com/news/26249/","着用資料を見る"],["groundsの靴。淡い青の甲の下に、桃色の丸い粒が並びます。型番と底面は未確認です。","https://www.fashionsnap.com/article/kyarypamyupamyu-mikiosakabe/","本人と坂部三樹郎の対談"],["groundsの靴。淡い青の甲の下に、桃色の丸い粒が並びます。型番と底面は未確認です。","https://www.fashionsnap.com/article/kyarypamyupamyu-mikiosakabe/","本人と坂部三樹郎の対談"],["黒いマイク。握り方と角度は展示に合わせました。","https://asobisystem.com/news/26249/","着用資料を見る"],["本人の右に青、左に桃の大きな星。裾の小さな星は左右の色が逆です。背中の留め具は推定です。","https://hanako.tokyo/learn/304326/","本人のコーチェラ連載"]];
  const initialLabel=dress.getAttribute('aria-label');
  const focusLabel=["全身","襟と袖","星と裾","リボン","足元"];
  const refreshControls=()=>{
@@ -1061,10 +1076,10 @@ function run(){
   studio.classList.toggle('cropped',!!foc);
   studio.classList.toggle('alone',solo);
   const hasAccessory=item===1&&foc===0;
-  const [caption,href,label]=notes[solo?(item===2?5:6):foc||(hasAccessory?7:0)];
+  const [caption,href,label]=foc===5&&!solo?[document.documentElement.lang==='en'?'The colours of the two large stars reverse those at the hem. The fastenings are inferred.':'背中の大きな星は、裾の小さな星と左右の色が逆です。留め具の形は推定です。',notes[0][1],notes[0][2]]:notes[solo?(item===2?5:6):foc||(hasAccessory?7:0)];
   $('pieceText').textContent=caption;
   Object.assign($('pieceSrc'),{href,textContent:label,target:href.startsWith('#')?'_self':'_blank',rel:'noopener noreferrer'});
-  const view=solo?propLabel[item]+'の単体表示':focusLabel[foc]+(hasAccessory?'（'+propLabel[1]+'付き）':'')+'の表示';
+  const view=foc===5&&!solo?(document.documentElement.lang==='en'?'Back stars':'背中の星') :solo?propLabel[item]+'の単体表示':focusLabel[foc]+(hasAccessory?'（'+propLabel[1]+'付き）':'')+'の表示';
   $('propChange').textContent=view;
   dress.setAttribute('aria-label',foc||solo||hasAccessory?view+'。左右にドラッグして回転':initialLabel);
   paper();
@@ -1195,7 +1210,7 @@ function run(){
   }
   const height=!solo&&foc===0?Math.round(h*.93):h,y=!solo&&foc===0?Math.round(.035*h):0;
   ctx.drawImage(raster(w,height,deg,foc,false,item,solo),0,y);
-  const url=pic.toDataURL('image/png'),file='coachella-stars-3d-study-'+(solo?propFiles[item]:foc===0?'full-'+propFiles[item]:['full','bodice','skirt','hair','feet'][foc])+'-'+String(Math.round(deg)).padStart(3,'0')+'deg-'+['light-blue','coral','gold','white','black','transparent'][bg]+($('paper').hidden?'':'-pop')+'.png';
+  const url=pic.toDataURL('image/png'),file='coachella-stars-3d-study-'+(solo?propFiles[item]:foc===5?'back-stars':foc===0?'full-'+propFiles[item]:['full','bodice','skirt','hair','feet'][foc])+'-'+String(Math.round(deg)).padStart(3,'0')+'deg-'+['light-blue','coral','gold','white','black','transparent'][bg]+($('paper').hidden?'':'-pop')+'.png';
   $('exportImg').alt=$('propChange').textContent+'、'+Math.round(deg)+'度';$('exportImg').src=url;$('prints').hidden=false;
   $('saveHint').textContent='1,600 × 1,600 px　／　'+Math.round(deg)+'°　／　'+choices[bg][0]+'　 ダウンロードできない場合は、下の画像を長押し、または右クリックして保存してください。';
   const a=$('saveDirect');a.href=url;a.download=file;
@@ -1211,16 +1226,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('family-party').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  else if(part==='5'){setPlay(false);solo=false;foc=5;item=accessoryOn?1:0;refreshControls()}
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',15));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1278,3 +1319,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

@@ -49,21 +49,3 @@ function end(){
 }
 window.addEventListener('pointerup',end);rail.addEventListener('pointercancel',end)
 rail.addEventListener('click',e=>{if(block&&e.detail){e.preventDefault();block=false}},true)
-let kind='all'
-const opts=document.querySelectorAll('[data-kind]'),cards=document.querySelectorAll('#wardrobe li'),find=$('#find')
-const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s・〜～ー]+/g,'').replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96))
-function search(){
- let num=0,q=norm(find.value)
- for(const item of cards){
- item.hidden=(kind!=='all'&&kind!==item.dataset.source)||!norm(item.dataset.name).includes(q)
- if(!item.hidden)num++
- }
- $('#tally').textContent=(num===N?'全':'')+num+'着'
- $('#nothing').hidden=!!num
- opts.forEach(b=>b.setAttribute('aria-pressed',b.dataset.kind===kind))
-}
-opts.forEach(b=>b.onclick=()=>{kind=b.dataset.kind;search()})
-find.addEventListener('input',search)
-$('#nothing button').onclick=()=>{kind='all';find.value='';search();find.focus()}
-search()
-

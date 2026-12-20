@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style></head><body><style>
+</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"family-silver","title":"Family Party","look":"The silver singing dress","when":"Filmed in mid-March 2014","where":"A studio in Kanagawa, against a magenta curtain","scene":"A TV music performance with a dancer on either side","essay":["Turn the skirt just a little. A strip that was almost black suddenly flashes white. While the robots compete on one channel, a music show is underway on another.","The dancers wear rows of triangles. In the middle, light itself puts stripes across Kyary’s dress. Angular shoulders give way to a bell-shaped hem and a glimpse of soft white underneath."],"evidence":"The performance footage shows the silhouette. Captions and framing obscure the shoes, so these are stand-ins. The reflective material, rear fastening and number of underskirt layers are unknown.","parts":{"全身":"Full look","ボブ":"Bob","立体袖":"Sleeves","スカート":"Skirt","足元":"Feet","首飾り":"Necklace","展示用靴":"Stand-in shoes","なし":"None","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","裾の幅":"Hem width","脚の太さ":"Leg width"},"related":{"family-party":["Family Party","The four-armed robot"],"family-silver":["Family Party","The silver singing dress"],"family-sports":["Family Party","The white sports uniform"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="../collection/#look5">衣装別冊</a></li><li aria-current="page"><span>銀のドレス</span></li></ol></nav><nav aria-label="展示の移動"><a href="../family-party/">本編</a></nav></div>
-<main><h1 class="screenTitle">ファミリーパーティー｜銀のドレス</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../family-silver/" aria-current="page" id="currentLook"><img src="../family-silver.webp" width="480" height="480" alt=""><span><b>銀のドレス</b><small>ファミリーパーティー</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
+<main><h1 class="screenTitle">ファミリーパーティー｜銀のドレス</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../family-silver/" aria-current="page" id="currentLook"><img src="../family-silver.webp" width="480" height="480" alt=""><span><b>銀のドレス</b><small>ファミリーパーティー</small></span></a><a href="../family-party/"><img alt="" loading="lazy" width="480" height="480" src="../family-party.webp"><span><b>四本腕のロボット</b><small>ファミリーパーティー</small></span></a><a href="../family-sports/"><img alt="" loading="lazy" width="480" height="480" src="../family-sports.webp"><span><b>白い競技服</b><small>ファミリーパーティー</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
 <section id="family-party" aria-label="ファミリーパーティーの衣装">
  <div class="heading">
   <div class="songMark" style="--occupy:97%"><div class="take"><b>2014</b>MV　/　別冊</div><h2 aria-label="ファミリーパーティー"><span aria-hidden="true" class="plain">ファミリーパーティー</span><img src="../assets/titles23/family-party.webp" alt="ファミリーパーティー" decoding="sync" fetchpriority="high"></h2></div>
@@ -384,7 +399,7 @@
    <canvas id="dress" width="780" height="780" role="img" aria-label="銀のドレスを着けた無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -431,7 +446,7 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="family-silver.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look5"><small>衣装別冊</small>目次へ</a><a class="other" href="../family-party/"><small>シングル編</small>ファミリーパーティー</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">同じMVの別の役へ</span><span class="kx-en" lang="en">Other parts in the same video</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/family-party/"><img src="/kpp/family-party.webp" alt="" width="480" height="480" loading="lazy"><span><small>2014　ファミリーパーティー</small><b>四本腕のロボット</b></span></a><a class="kx-en" lang="en" href="/kpp/family-party/?lang=en"><img src="/kpp/family-party.webp" alt="" width="480" height="480" loading="lazy"><span><small>2014　Family Party</small><b>The four-armed robot</b></span></a><a class="kx-ja" href="/kpp/family-sports/"><img src="/kpp/family-sports.webp" alt="" width="480" height="480" loading="lazy"><span><small>2014　ファミリーパーティー</small><b>白い競技服</b></span></a><a class="kx-en" lang="en" href="/kpp/family-sports/?lang=en"><img src="/kpp/family-sports.webp" alt="" width="480" height="480" loading="lazy"><span><small>2014　Family Party</small><b>The white sports uniform</b></span></a><a class="kx-story kx-ja" lang="ja" href="/kpp/features/family-party/"><span><small>企画展示を読む</small><b>一曲に、何着いる？</b></span></a><a class="kx-story kx-en" lang="en" href="/kpp/features/family-party/#english"><span><small>READ THE FEATURE</small><b>How many costumes fit into one song?</b></span></a></div></aside><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look5"><small>衣装別冊</small>目次へ</a><a class="other" href="../family-party/"><small>シングル編</small>ファミリーパーティー</a><span>非公式の衣装研究</span></div>
 <!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">ファミリーパーティー</h2><p>スポーツ中継の裏番組では、金属のように光るドレスで歌っている。二人のダンサーにはさまれた中央、青緑のボブが目印。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=paHGjIe2Wms" target="_blank" rel="noopener noreferrer">YouTubeで見る</a><small>Kyary Pamyu Pamyu　公式MV</small><p id="filmState" role="status">画面に入ると、音を消して再生します。</p></div><iframe loading="lazy" title="ファミリーパーティー 公式MV" src="https://www.youtube.com/embed/paHGjIe2Wms?enablejsapi=1&amp;playsinline=1&amp;origin=https%3A%2F%2Fdjnaoyaman.github.io" id="film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section><!--endmovie-->
 <article id="field" aria-labelledby="noteTitle">
   <div class="paperLabel">COSTUME NOTES</div>
@@ -442,12 +457,12 @@
     <div class="text">
 <h2 id="noteTitle">銀色のなかを走る黒</h2>
 <div class="byline"><span>文</span><a rel="author" href="https://djnaoyaman.github.io/"><img src="../assets/mina-crown.svg" alt="" width="24" height="24">MINA</a></div>
-<p class="opening">スカートをほんの少し回してみる。さっきまで真っ黒だったところが、急に白くなる。</p><p>ロボットたちが競技をしている裏で、テレビの歌番組が始まっていた。赤紫の幕の前、両脇のダンサーのスカートには三角形がいくつも並ぶ。真ん中に立つきゃりーのほうは、光がたちまち縞模様をつくってしまう。</p><p>肩には角があるのに、横から見た裾は釣鐘のようにまあるい。脚をひょいと上げるところまで見て、それから後ろ姿に戻ると、銀のふちの下に、ほわっと白いところがある。ここだけ少し、ドレスの裏側を見せてもらった気がする。</p><div class="detailLinks"><button data-show="4" data-yaw="24">足元を見る</button><button data-show="2" data-yaw="44">腰まわりを見る</button><button data-show="3" data-yaw="25">髪と飾りを見る</button></div>
+<p class="opening">スカートをほんの少し回してみる。さっきまで真っ黒だったところが、急に白くなる。</p><p>ロボットたちが競技をしている裏で、テレビの歌番組が始まっていた。赤紫の幕の前、両脇のダンサーのスカートには三角形がいくつも並ぶ。真ん中に立つきゃりーのほうは、光がたちまち縞模様をつくってしまう。</p><p>肩には角があるのに、横から見た裾は釣鐘のようにまあるい。脚をひょいと上げるところまで見て、それから後ろ姿に戻ると、銀のふちの下に、ほわっと白いところがある。ここだけ少し、ドレスの裏側を見せてもらった気がする。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="1" data-yaw="39" data-en="Angular sleeves">袖の角</button><button type="button" aria-controls="studio" data-show="2" data-yaw="87" data-en="Bell skirt in profile">真横から見る裾</button><button type="button" aria-controls="studio" data-show="2" data-yaw="178" data-en="White layer at the back">後ろにのぞく白い層</button><button type="button" aria-controls="studio" data-show="3" data-yaw="23" data-en="Teal bob">青緑のボブ</button></div><div class="kx-short"><a class="kx-ja" href="/kpp/family-party/">四本腕のロボットへ →</a><a class="kx-en" lang="en" href="/kpp/family-party/?lang=en">The four-armed robot →</a><a class="kx-ja" href="/kpp/family-sports/">白い競技服へ →</a><a class="kx-en" lang="en" href="/kpp/family-sports/?lang=en">The white sports uniform →</a></div>
     </div>
   </div>
 </article>
-<section id="sources"><div><h2>写真と見比べると</h2><p>1分44秒頃からの中央が本人。青緑の前髪を切り揃えた顎丈のボブ、暗く光る首飾り、角を張った金属的な短い立体袖、くびれた身頃。腰から膝上へ大きく広がる釣鐘形で、折れに沿った鏡面の銀の反射が黒く移る。3分6秒頃の後ろ姿で白っぽい下裾も見え、3分12秒頃の正面と3分22秒頃の側面、3分32秒頃に脚を持ち上げる。手に持つ小道具は確認できない。ピンクの上衣と三角形の色柄のスカートは両脇のダンサーのもの。競技服、操縦役の赤い衣装とは別。</p><p><b>推定・未確認の部分</b>　テロップと画面枠で足先が見切れ、靴の型、色や底は判別不能。背面の留め具、反射素材の種類、裾裏の段数は未確認。履物の本体は展示用シューズです。　見えない部分の形や布の厚み、光沢は展示用に推定しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2014年3月半ば、撮影はこの歌唱場面から開始</dd><dt>どこで</dt><dd>神奈川県のスタジオ。競技の裏で放送される音楽番組の赤紫の幕の前</dd><dt>場面</dt><dd>田向潤監督のMV。ロボットをイメージしたシルバーのドレスで本人が中央に立ち、左右に2人のダンサーを配する歌唱場面。</dd></dl></section><p class="artRef">見出しは<a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「ファミリーパーティー」</a></li><li><a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">BARKS　撮影と本人の3種類の衣装</a></li><li><a href="https://superhappyawesome.co/2014/04/09/kyary-pamyu-pamyu-family-party-lyrics/" target="_blank" rel="noopener noreferrer">Super Happy Awesome　MV静止画の再掲。公式MVと照合済み</a></li></ul></section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%80%80%E9%8A%80%E3%81%AE%E3%83%89%E3%83%AC%E3%82%B9%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ffamily-silver%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ffamily-silver%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><h2>歌番組の真ん中に立つ一着</h2><p>MVの約1分44秒、赤紫の幕の前で歌うきゃりーが着ているのが銀のドレスです。短い袖の角と、釣鐘のようなスカートの丸みで、光の跳ね返り方が変わります。BARKSによると、ロボットの機械的な印象から生まれたデザインです。三角模様のスカートをはいているのは両脇のダンサーです。</p><p><b>3Dで補ったところ</b>　画面の枠や文字が足先に重なるため、靴は展示用です。後ろ姿でのぞく白い裾の重なりと背中の留め具は推定です。銀色の生地の種類まではわかりません。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2014年3月半ば、撮影はこの歌唱場面から開始</dd><dt>どこで</dt><dd>神奈川県のスタジオ。競技の裏で放送される音楽番組の赤紫の幕の前</dd><dt>場面</dt><dd>田向潤監督のMV。ロボットをイメージしたシルバーのドレスで本人が中央に立ち、左右に2人のダンサーを配する歌唱場面。</dd></dl></section><p class="artRef">見出しは<a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「ファミリーパーティー」</a></li><li><a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">BARKS　撮影と本人の3種類の衣装</a></li><li><a href="https://superhappyawesome.co/2014/04/09/kyary-pamyu-pamyu-family-party-lyrics/" target="_blank" rel="noopener noreferrer">Super Happy Awesome　「ファミリーパーティー」の場面写真を掲載した記事</a></li></ul></section>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%80%80%E9%8A%80%E3%81%AE%E3%83%89%E3%83%AC%E3%82%B9%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ffamily-silver%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ffamily-silver%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -1143,16 +1158,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('family-party').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',15));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1210,3 +1251,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

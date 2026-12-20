@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -84,7 +84,7 @@
 <meta name="twitter:description" content="きゃりーぱみゅぱみゅ「ガムガムガール」のMVから夜の屋上のオレンジの衣装を展示。短い上着とフレアパンツの線を全身3Dと映像で比べられます。">
 <meta name="twitter:image" content="https://djnaoyaman.github.io/kpp/assets/og/gum-gum-girl.jpg">
 <meta name="twitter:image:alt" content="ガムガムガールの衣装を着た展示用マネキンとKPPのロゴ">
-<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/kpp/#website","url":"https://djnaoyaman.github.io/kpp/","name":"きゃりーぱみゅぱみゅ衣装研究","alternateName":"KPP 衣装研究","inLanguage":"ja","description":"きゃりーぱみゅぱみゅのMVやライブに登場した衣装32着を、靴の裏までぐるりと。髪飾り、小道具、布の重なりを3Dと資料でたどる非公式の衣装研究サイトです。"},{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#page","url":"https://djnaoyaman.github.io/kpp/gum-gum-girl/","name":"ガムガムガール の衣装｜きゃりーぱみゅぱみゅ衣装研究","description":"きゃりーぱみゅぱみゅ「ガムガムガール」のMVから夜の屋上のオレンジの衣装を展示。短い上着とフレアパンツの線を全身3Dと映像で比べられます。","inLanguage":"ja","isPartOf":{"@id":"https://djnaoyaman.github.io/kpp/#website"},"primaryImageOfPage":{"@type":"ImageObject","contentUrl":"https://djnaoyaman.github.io/kpp/assets/og/gum-gum-girl.jpg","width":1200,"height":630,"caption":"ガムガムガールの衣装を着た展示用マネキンとKPPのロゴ"},"mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#exhibit"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#breadcrumb"},"author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"}},{"@type":"CreativeWork","@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#exhibit","name":"ガムガムガールの衣装研究","url":"https://djnaoyaman.github.io/kpp/gum-gum-girl/","image":"https://djnaoyaman.github.io/kpp/assets/og/gum-gum-girl.jpg","description":"きゃりーぱみゅぱみゅ「ガムガムガール」のMVから夜の屋上のオレンジの衣装を展示。短い上着とフレアパンツの線を全身3Dと映像で比べられます。","inLanguage":"ja","about":[{"@type":"Person","name":"きゃりーぱみゅぱみゅ"},{"@type":"MusicRecording","name":"ガムガムガール"}],"citation":"https://www.youtube.com/watch?v=64OJ1mQkUro"},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装一覧","item":"https://djnaoyaman.github.io/kpp/#indexPane"},{"@type":"ListItem","position":3,"name":"ガムガムガール","item":"https://djnaoyaman.github.io/kpp/gum-gum-girl/"}]}]}</script>
+<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/kpp/#website","url":"https://djnaoyaman.github.io/kpp/","name":"きゃりーぱみゅぱみゅ衣装研究","alternateName":"KPP 衣装研究","inLanguage":"ja","description":"きゃりーぱみゅぱみゅの衣装54着を360°で。シングル編32着と衣装別冊22着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。"},{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#page","url":"https://djnaoyaman.github.io/kpp/gum-gum-girl/","name":"ガムガムガール の衣装｜きゃりーぱみゅぱみゅ衣装研究","description":"きゃりーぱみゅぱみゅ「ガムガムガール」のMVから夜の屋上のオレンジの衣装を展示。短い上着とフレアパンツの線を全身3Dと映像で比べられます。","inLanguage":"ja","isPartOf":{"@id":"https://djnaoyaman.github.io/kpp/#website"},"primaryImageOfPage":{"@type":"ImageObject","contentUrl":"https://djnaoyaman.github.io/kpp/assets/og/gum-gum-girl.jpg","width":1200,"height":630,"caption":"ガムガムガールの衣装を着た展示用マネキンとKPPのロゴ"},"mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#exhibit"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#breadcrumb"},"author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"}},{"@type":"CreativeWork","@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#exhibit","name":"ガムガムガールの衣装研究","url":"https://djnaoyaman.github.io/kpp/gum-gum-girl/","image":"https://djnaoyaman.github.io/kpp/assets/og/gum-gum-girl.jpg","description":"きゃりーぱみゅぱみゅ「ガムガムガール」のMVから夜の屋上のオレンジの衣装を展示。短い上着とフレアパンツの線を全身3Dと映像で比べられます。","inLanguage":"ja","about":[{"@type":"Person","name":"きゃりーぱみゅぱみゅ"},{"@type":"MusicRecording","name":"ガムガムガール"}],"citation":"https://www.youtube.com/watch?v=64OJ1mQkUro"},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/gum-gum-girl/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装一覧","item":"https://djnaoyaman.github.io/kpp/#indexPane"},{"@type":"ListItem","position":3,"name":"ガムガムガール","item":"https://djnaoyaman.github.io/kpp/gum-gum-girl/"}]}]}</script>
 <link rel="stylesheet" href="../assets/identity.css">
 <script defer src="../assets/share.js"></script>
 <script defer src="../assets/film22.js"></script><style>
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style></head><body><style>
+</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"gum-gum-girl","title":"Gum Gum Girl","look":"Orange flares on the rooftop","when":"Filmed in early January 2021","where":"A rooftop above the city at night","scene":"A ninja of the future takes on her enemies","essay":["A car hangs in midair, yet when Kyary lifts one arm, the jacket rides up on that side in the most ordinary way. That little tug is what makes me pause the picture.","Follow the dark red lines at the hips down the orange trousers. The shape changes at the knees, opening into a slim flare above white shoes."],"evidence":"Rooftop stills guide the colors in night lighting. The back, inner hem, hair ties, trim construction and parts of the shoes are inferred.","parts":{"全身":"Full look","髪型":"Hair","上半身":"Upper body","パンツ":"Pants","足元":"Feet","トップス":"Jacket","靴":"Shoes","着用":"Worn","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","裾の幅":"Hem width","脚の太さ":"Leg width"},"related":{"ninjari-steve-aoki-remix":["Ninjari Ban Ban – Steve Aoki Remix","Festival gingham and red ruffles"],"genten-kaihi":["Genten Kaihi","Running from the bow"],"ponponpon":["PONPONPON","Eyeball bloomers"],"tsukematsukeru":["Tsukematsukeru","Eyelashes and candy wrappers"],"candy-candy":["CANDY CANDY","Sailor collar and pink boots"],"fashion-monster":["Fashion Monster","Bat wings and a telephone guitar"],"kimi-100":["Kimi ni 100 Percent","The red flower dress"],"furisodation":["Furisodation","The twentieth birthday dress"],"ninjari-ban-ban":["Ninjari Ban Ban","The lightning-striped ninja"],"invader-invader":["Invader Invader","A patchwork dress for first contact"],"mottai-nightland":["Mottai Night Land","A pink dress for dancing with the moon"],"yume-no-hajima-ring-ring":["Yume no Hajima Ring Ring","Graduation hakama"],"family-party":["Family Party","The four-armed robot"],"kira-kira-killer":["Kira Kira Killer","Silver armor and rain clouds"],"mondai-girl":["Mondai Girl","A skirt of impossible triangles"],"crazy-party-night":["Crazy Party Night – Pumpkin no Gyakushu","The striped Halloween dress"],"sai-and-kou":["Sai & Kou","The percussion machine"],"harajuku-iyahoi":["Harajuku Iyahoi","Silver lattice on ice blue"],"easta":["Easta","The princess’s flower sash"],"kimi-no-mikata":["Kimi no Mikata","Silk in the bathroom"],"kimi-ga-iine-kuretara":["Kimi ga Iine Kuretara","Cherry-blossom pink and bell cuffs"],"kamaitachi":["Kamaitachi","The mischievous spirit"],"gum-gum-girl":["Gum Gum Girl","Orange flares on the rooftop"],"maybe-baby":["Maybe Baby","Cat ears and translucent blue sleeves"],"isshindoutai":["Isshin Doutai","The teal uniform and pink mop"],"oedoedo":["OEDOEDO","The white tea party dress"],"kuru-kuru-harajuku":["KURU KURU HARAJUKU","A pink hem of many lengths"],"dreamin-dreamin":["dreamin dreamin","Bedtime at the theater"],"genjitsu-tohi":["Genjitsu Tohi","Chic Ribbon Monster"],"focus-focus":["Focus Focus","Cargo pockets and twin tails"],"tsukihime":["Tsukihime","Stars under the meeting table"],"pang-pang-pang":["Pang Pang Pang","Pale blue waves in Miyakojima"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="#indexPane" id="openIndex" aria-controls="indexPane">衣装一覧</a></li><li aria-current="page"><span>ガムガムガール</span></li></ol></nav><nav aria-label="衣装を順に見る"><a rel="prev" href="../ninjari-steve-aoki-remix/" aria-label="前の衣装「にんじゃりばんばん Steve Aoki Remix」" title="前の衣装「にんじゃりばんばん Steve Aoki Remix」">前<span>の衣装</span></a><span class="lookCount">22 / 32</span><a rel="next" href="../genten-kaihi/" aria-label="次の衣装「原点回避」" title="次の衣装「原点回避」">次<span>の衣装</span></a></nav></div>
-<main><h1 class="screenTitle">ガムガムガールの衣装　2021年・ミュージックビデオ</h1><section id="indexPane" hidden aria-label="衣装一覧">
+<main><h1 class="screenTitle">ガムガムガールの衣装　2021年・ミュージックビデオ</h1><section id="indexPane" hidden aria-label="衣装一覧"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div>
  <div class="indextop"><strong>シングル編　32着</strong><a href="../collection/" style="font-weight:900;text-decoration:underline">衣装別冊へ</a></div>
 <div class="pair"><a href="../ponponpon/"><img src="../pon.webp" width="480" height="480" alt="" loading="lazy"><span><b>PONPONPON</b><small>2011　/　ミュージックビデオ</small></span></a>
 <a href="../tsukematsukeru/"><img src="../tsukematsukeru.webp" width="480" height="480" alt="" loading="lazy"><span><b>つけまつける</b><small>2012　/　ミュージックビデオ</small></span></a>
@@ -419,7 +434,7 @@
    <canvas id="dress" style="background:url(../gum-gum-girl.webp) center/contain no-repeat" width="780" height="780" role="img" aria-label="ガムガムガールの衣装を着けた全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="40">右斜め</button><button data-deg="90">側面</button><button data-deg="180">背面</button><button data-deg="270">側面</button><button data-deg="320">左斜め</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -466,7 +481,7 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="gum-gum-girl.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#movie"><svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4V20L20 12Z"/></svg> 公式MV</a><a href="https://fumichen2.livedoor.blog/archives/55442694.html" target="_blank" rel="noopener noreferrer">屋上の場面写真の掲載元</a><a href="https://livedoor.blogimg.jp/fumichen2/imgs/6/8/68fb08ad.jpg" target="_blank" rel="noopener noreferrer">全身の資料</a><a class="other" href="../ninjari-steve-aoki-remix/"><small>前の衣装</small>にんじゃりばんばん Steve Aoki Remix</a><a class="other" href="../genten-kaihi/"><small>次の衣装</small>原点回避</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">忍者の出番</span><span class="kx-en" lang="en">Enter the ninja</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/ninjari-steve-aoki-remix/"><img src="/kpp/ninjari-steve-aoki-remix.webp" alt="" width="480" height="480" loading="lazy"><span><small>2021　にんじゃりばんばん Steve Aoki Remix</small><b>ギンガムチェックとフリル</b></span></a><a class="kx-en" lang="en" href="/kpp/ninjari-steve-aoki-remix/?lang=en"><img src="/kpp/ninjari-steve-aoki-remix.webp" alt="" width="480" height="480" loading="lazy"><span><small>2021　Ninjari Ban Ban – Steve Aoki Remix</small><b>Festival gingham and red ruffles</b></span></a><a class="kx-ja" href="/kpp/ninjari-ban-ban/"><img src="/kpp/ninjari-ban-ban.webp" alt="" width="480" height="480" loading="lazy"><span><small>2013　にんじゃりばんばん</small><b>黒い忍者装束</b></span></a><a class="kx-en" lang="en" href="/kpp/ninjari-ban-ban/?lang=en"><img src="/kpp/ninjari-ban-ban.webp" alt="" width="480" height="480" loading="lazy"><span><small>2013　Ninjari Ban Ban</small><b>The lightning-striped ninja</b></span></a></div></aside><div id="links"><a href="#movie"><svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4V20L20 12Z"/></svg> 公式MV</a><a href="https://fumichen2.livedoor.blog/archives/55442694.html" target="_blank" rel="noopener noreferrer">屋上の場面写真の掲載元</a><a href="https://livedoor.blogimg.jp/fumichen2/imgs/6/8/68fb08ad.jpg" target="_blank" rel="noopener noreferrer">全身の資料</a><a class="other" href="../ninjari-steve-aoki-remix/"><small>前の衣装</small>にんじゃりばんばん Steve Aoki Remix</a><a class="other" href="../genten-kaihi/"><small>次の衣装</small>原点回避</a><span>非公式の衣装研究</span></div>
 <!--movie--><section id="movie" aria-labelledby="mvTitle">
  <div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">ガムガムガール</h2>
  <p>屋上で車を宙に浮かせる場面。腕が上がると、オレンジのトップスの裾が斜めに持ち上がります。白い衣装は別の場面です。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=64OJ1mQkUro" target="_blank" rel="noopener noreferrer">YouTubeで見る <svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5H19V18"/></svg></a>
@@ -489,12 +504,12 @@
 <p>頭頂から分けた黒髪の細い束が、顔の両側から胸元へ落ちる。丈の短い上着には立ち襟と前中央の淡い線。袖口の上には細かなひだが寄る。</p>
 <p>腰の高いパンツの前には、左右に暗赤色の点が並ぶ。下のほうで線が外向きに折れている。上着と靴は単体でも回せる。</p>
 </details>
-<div class="detailLinks"><button data-show="3" data-yaw="18">髪型を見る</button><button data-show="1" data-yaw="12">上半身を見る</button><button data-show="2" data-yaw="20">パンツを見る</button><button data-show="4" data-yaw="25">足元を見る</button></div>
+<div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="0" data-yaw="32" data-note-prop="1" data-en="Cropped top and sleeves">短い上着と長い袖</button><button type="button" aria-controls="studio" data-show="2" data-yaw="16" data-en="Dark red dots">パンツの暗赤色の点</button><button type="button" aria-controls="studio" data-show="3" data-yaw="12" data-en="Parting in the hair">黒い髪の分け目</button><button type="button" aria-controls="studio" data-show="4" data-yaw="62" data-en="Shoes in profile">靴の横顔</button></div>
     </div>
   </div>
 </article>
 <section id="sources">
-<div><h2>写真でわかったこと、想像で補ったところ</h2><p>MV本編の屋上の場面写真を基準にしました。色は夜景の照明下での見え方に基づきます。背面の裁断、裾の内側、髪の束のまとめ方、襟の縦線とパンツの飾りの構造、白い靴の甲・踵・底は写真から特定できない部分があり、推定です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2021年にMV公開</dd><dt>どこで</dt><dd>夜景を背に、車が宙に浮くビルの屋上</dd><dt>場面</dt><dd>オレンジの上下で敵と戦う、超能力を使う未来の忍者</dd></dl><a href="https://www.billboard-japan.com/d_news/detail/96473/2" target="_blank" rel="noopener noreferrer">この場面の資料を開く</a></section><p class="artRef">当サイトの題字の参考にしたもの<br><a target="_blank" rel="noopener noreferrer" href="https://asobisystem.com/news/20183/">ASOBISYSTEM「ガムガムガール」配信ジャケット</a></p></div>
+<div><h2>写真でわかったこと、想像で補ったところ</h2><p>MV本編の屋上の場面写真を基準にしました。色は夜景の照明下での見え方に基づきます。背面の裁断、裾の内側、髪の束のまとめ方、襟の縦線とパンツの飾りの構造、白い靴の甲・踵・底は写真から特定できない部分があり、推定です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2021年1月上旬に撮影</dd><dt>どこで</dt><dd>夜景を背に、車が宙に浮くビルの屋上</dd><dt>場面</dt><dd>オレンジの上下で敵と戦う、超能力を使う未来の忍者</dd></dl><a href="https://www.billboard-japan.com/d_news/detail/96473/2" target="_blank" rel="noopener noreferrer">撮影時期とアクションの練習｜Billboard JAPAN</a></section><p class="artRef">当サイトの題字の参考にしたもの<br><a target="_blank" rel="noopener noreferrer" href="https://asobisystem.com/news/20183/">ASOBISYSTEM「ガムガムガール」配信ジャケット</a></p></div>
 <ul>
 <li><a href="https://www.youtube.com/watch?v=64OJ1mQkUro" target="_blank" rel="noopener noreferrer">公式MV｜Kyary Pamyu Pamyu</a></li>
 <li><a href="https://fumichen2.livedoor.blog/archives/55442694.html" target="_blank" rel="noopener noreferrer">場面写真の掲載元｜ロケ地探訪の記事</a></li>
@@ -504,7 +519,7 @@
 <li><a href="https://prtimes.jp/main/html/rd/p/000001423.000019470.html" target="_blank" rel="noopener noreferrer">日本コロムビア｜アクション監督と練習の記録</a></li>
 </ul>
 </section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%82%AC%E3%83%A0%E3%82%AC%E3%83%A0%E3%82%AC%E3%83%BC%E3%83%AB%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fgum-gum-girl%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fgum-gum-girl%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%82%AC%E3%83%A0%E3%82%AC%E3%83%A0%E3%82%AC%E3%83%BC%E3%83%AB%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fgum-gum-girl%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fgum-gum-girl%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -1474,16 +1489,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('gum-gum-girl').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('2',19));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1541,3 +1582,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

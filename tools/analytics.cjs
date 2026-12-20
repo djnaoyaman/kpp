@@ -43,7 +43,7 @@ function installKppTag(expectedPath) {
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -78,4 +78,5 @@ if(!total)throw Error('No HTML pages');
 if(check&&changes.length)throw Error('要更新 '+changes.map(([f])=>path.relative(root,f)).join(', '));
 if(!check)for(const [file,result] of changes)fs.writeFileSync(file,result);
 console.log('KPP HTML',total,'changed',changes.length);
+
 

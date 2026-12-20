@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -84,7 +84,7 @@
 <meta name="twitter:description" content="きゃりーぱみゅぱみゅ「ファミリーパーティー」の四本腕のロボット衣装。MVの操縦席で見える上半身と通常盤ジャケットに写る銀のブーツを合わせ、全身を3Dで再現しました。">
 <meta name="twitter:image" content="https://djnaoyaman.github.io/kpp/assets/og/family-party.jpg">
 <meta name="twitter:image:alt" content="ファミリーパーティーの衣装を着た展示用マネキンとKPPのロゴ">
-<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/kpp/#website","url":"https://djnaoyaman.github.io/kpp/","name":"きゃりーぱみゅぱみゅ衣装研究","alternateName":"KPP 衣装研究","inLanguage":"ja","description":"きゃりーぱみゅぱみゅのMVやライブに登場した衣装32着を、靴の裏までぐるりと。髪飾り、小道具、布の重なりを3Dと資料でたどる非公式の衣装研究サイトです。"},{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/family-party/#page","url":"https://djnaoyaman.github.io/kpp/family-party/","name":"ファミリーパーティー の衣装｜きゃりーぱみゅぱみゅ衣装研究","description":"きゃりーぱみゅぱみゅ「ファミリーパーティー」の四本腕のロボット衣装。MVの操縦席で見える上半身と通常盤ジャケットに写る銀のブーツを合わせ、全身を3Dで再現しました。","inLanguage":"ja","isPartOf":{"@id":"https://djnaoyaman.github.io/kpp/#website"},"primaryImageOfPage":{"@type":"ImageObject","contentUrl":"https://djnaoyaman.github.io/kpp/assets/og/family-party.jpg","width":1200,"height":630,"caption":"ファミリーパーティーの衣装を着た展示用マネキンとKPPのロゴ"},"mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/family-party/#exhibit"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/family-party/#breadcrumb"},"author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"}},{"@type":"CreativeWork","@id":"https://djnaoyaman.github.io/kpp/family-party/#exhibit","name":"ファミリーパーティーの衣装研究","url":"https://djnaoyaman.github.io/kpp/family-party/","image":"https://djnaoyaman.github.io/kpp/assets/og/family-party.jpg","description":"きゃりーぱみゅぱみゅ「ファミリーパーティー」の四本腕のロボット衣装。MVの操縦席で見える上半身と通常盤ジャケットに写る銀のブーツを合わせ、全身を3Dで再現しました。","inLanguage":"ja","about":[{"@type":"Person","name":"きゃりーぱみゅぱみゅ"},{"@type":"MusicRecording","name":"ファミリーパーティー"}],"citation":"https://www.youtube.com/watch?v=paHGjIe2Wms"},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/family-party/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装一覧","item":"https://djnaoyaman.github.io/kpp/#indexPane"},{"@type":"ListItem","position":3,"name":"ファミリーパーティー","item":"https://djnaoyaman.github.io/kpp/family-party/"}]}]}</script>
+<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/kpp/#website","url":"https://djnaoyaman.github.io/kpp/","name":"きゃりーぱみゅぱみゅ衣装研究","alternateName":"KPP 衣装研究","inLanguage":"ja","description":"きゃりーぱみゅぱみゅの衣装54着を360°で。シングル編32着と衣装別冊22着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。"},{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/family-party/#page","url":"https://djnaoyaman.github.io/kpp/family-party/","name":"ファミリーパーティー の衣装｜きゃりーぱみゅぱみゅ衣装研究","description":"きゃりーぱみゅぱみゅ「ファミリーパーティー」の四本腕のロボット衣装。MVの操縦席で見える上半身と通常盤ジャケットに写る銀のブーツを合わせ、全身を3Dで再現しました。","inLanguage":"ja","isPartOf":{"@id":"https://djnaoyaman.github.io/kpp/#website"},"primaryImageOfPage":{"@type":"ImageObject","contentUrl":"https://djnaoyaman.github.io/kpp/assets/og/family-party.jpg","width":1200,"height":630,"caption":"ファミリーパーティーの衣装を着た展示用マネキンとKPPのロゴ"},"mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/family-party/#exhibit"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/family-party/#breadcrumb"},"author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"}},{"@type":"CreativeWork","@id":"https://djnaoyaman.github.io/kpp/family-party/#exhibit","name":"ファミリーパーティーの衣装研究","url":"https://djnaoyaman.github.io/kpp/family-party/","image":"https://djnaoyaman.github.io/kpp/assets/og/family-party.jpg","description":"きゃりーぱみゅぱみゅ「ファミリーパーティー」の四本腕のロボット衣装。MVの操縦席で見える上半身と通常盤ジャケットに写る銀のブーツを合わせ、全身を3Dで再現しました。","inLanguage":"ja","about":[{"@type":"Person","name":"きゃりーぱみゅぱみゅ"},{"@type":"MusicRecording","name":"ファミリーパーティー"}],"citation":"https://www.youtube.com/watch?v=paHGjIe2Wms"},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/family-party/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装一覧","item":"https://djnaoyaman.github.io/kpp/#indexPane"},{"@type":"ListItem","position":3,"name":"ファミリーパーティー","item":"https://djnaoyaman.github.io/kpp/family-party/"}]}]}</script>
 <link rel="stylesheet" href="../assets/identity.css">
 <script defer src="../assets/share.js"></script>
 <script defer src="../assets/film22.js"></script><style>
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style></head><body><style>
+</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"family-party","title":"Family Party","look":"The four-armed robot","when":"Filmed in mid-March 2014","where":"A cardboard robot’s cockpit at a studio in Kanagawa","scene":"The red robot competes against Kyary in white","essay":["Open up a cardboard robot and who’s driving? A second robot. This one took about two weeks to build and was first meant for the single cover alone.","Trace the arms from the silver and red boxes to the white mittens. Every last one has a thumb. Four hands should make finding your keys easy. Getting one into a lock is another matter."],"evidence":"The cover shows the full figure and the video shows the cockpit. The back, joints and partly hidden shoe are inferred. Arm angles were adjusted for display.","parts":{"全身":"Full look","かつら":"Wig","胸元":"Bodice","胴体":"Torso","足元":"Feet","4本アーム":"Four arms","靴":"Shoes","なし":"None","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","胴体の幅":"Torso width","脚の太さ":"Leg width"},"related":{"yume-no-hajima-ring-ring":["Yume no Hajima Ring Ring","Graduation hakama"],"kira-kira-killer":["Kira Kira Killer","Silver armor and rain clouds"],"ponponpon":["PONPONPON","Eyeball bloomers"],"tsukematsukeru":["Tsukematsukeru","Eyelashes and candy wrappers"],"candy-candy":["CANDY CANDY","Sailor collar and pink boots"],"fashion-monster":["Fashion Monster","Bat wings and a telephone guitar"],"kimi-100":["Kimi ni 100 Percent","The red flower dress"],"furisodation":["Furisodation","The twentieth birthday dress"],"ninjari-ban-ban":["Ninjari Ban Ban","The lightning-striped ninja"],"invader-invader":["Invader Invader","A patchwork dress for first contact"],"mottai-nightland":["Mottai Night Land","A pink dress for dancing with the moon"],"family-party":["Family Party","The four-armed robot"],"mondai-girl":["Mondai Girl","A skirt of impossible triangles"],"crazy-party-night":["Crazy Party Night – Pumpkin no Gyakushu","The striped Halloween dress"],"sai-and-kou":["Sai & Kou","The percussion machine"],"harajuku-iyahoi":["Harajuku Iyahoi","Silver lattice on ice blue"],"easta":["Easta","The princess’s flower sash"],"kimi-no-mikata":["Kimi no Mikata","Silk in the bathroom"],"kimi-ga-iine-kuretara":["Kimi ga Iine Kuretara","Cherry-blossom pink and bell cuffs"],"kamaitachi":["Kamaitachi","The mischievous spirit"],"ninjari-steve-aoki-remix":["Ninjari Ban Ban – Steve Aoki Remix","Festival gingham and red ruffles"],"gum-gum-girl":["Gum Gum Girl","Orange flares on the rooftop"],"genten-kaihi":["Genten Kaihi","Running from the bow"],"maybe-baby":["Maybe Baby","Cat ears and translucent blue sleeves"],"isshindoutai":["Isshin Doutai","The teal uniform and pink mop"],"oedoedo":["OEDOEDO","The white tea party dress"],"kuru-kuru-harajuku":["KURU KURU HARAJUKU","A pink hem of many lengths"],"dreamin-dreamin":["dreamin dreamin","Bedtime at the theater"],"genjitsu-tohi":["Genjitsu Tohi","Chic Ribbon Monster"],"focus-focus":["Focus Focus","Cargo pockets and twin tails"],"tsukihime":["Tsukihime","Stars under the meeting table"],"pang-pang-pang":["Pang Pang Pang","Pale blue waves in Miyakojima"],"family-sports":["Family Party","The white sports uniform"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="#indexPane" id="openIndex" aria-controls="indexPane">衣装一覧</a></li><li aria-current="page"><span>ファミリーパーティー</span></li></ol></nav><nav aria-label="衣装を順に見る"><a rel="prev" href="../yume-no-hajima-ring-ring/" aria-label="前の衣装「ゆめのはじまりんりん」" title="前の衣装「ゆめのはじまりんりん」">前<span>の衣装</span></a><span class="lookCount">11 / 32</span><a rel="next" href="../kira-kira-killer/" aria-label="次の衣装「きらきらキラー」" title="次の衣装「きらきらキラー」">次<span>の衣装</span></a></nav></div>
-<main><h1 class="screenTitle">ファミリーパーティーの衣装　2014年・ミュージックビデオ</h1><section id="indexPane" hidden aria-label="衣装一覧">
+<main><h1 class="screenTitle">ファミリーパーティーの衣装　2014年・ミュージックビデオ</h1><section id="indexPane" hidden aria-label="衣装一覧"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div>
  <div class="indextop"><strong>シングル編　32着</strong><a href="../collection/" style="font-weight:900;text-decoration:underline">衣装別冊へ</a></div>
 <div class="pair"><a href="../ponponpon/"><img src="../pon.webp" width="480" height="480" alt="" loading="lazy"><span><b>PONPONPON</b><small>2011　/　ミュージックビデオ</small></span></a>
 <a href="../tsukematsukeru/"><img src="../tsukematsukeru.webp" width="480" height="480" alt="" loading="lazy"><span><b>つけまつける</b><small>2012　/　ミュージックビデオ</small></span></a>
@@ -419,7 +434,7 @@
    <canvas id="dress" style="background:url(../family-party.webp) center/contain no-repeat" width="780" height="780" role="img" aria-label="ファミリーパーティーの衣装を着けた全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -466,7 +481,7 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="family-party.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#movie"><svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4V20L20 12Z"/></svg> 公式MV</a><a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">衣装の記事</a><a href="https://prod-v2-assets.wmg.jp/uploads/wpcl000011792_LLL_9cb1ce6f33.jpg" target="_blank" rel="noopener noreferrer">全身の資料</a><a class="other" href="../yume-no-hajima-ring-ring/"><small>前の衣装</small>ゆめのはじまりんりん</a><a class="other" href="../kira-kira-killer/"><small>次の衣装</small>きらきらキラー</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">同じMVの別の役へ</span><span class="kx-en" lang="en">Other parts in the same video</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/family-sports/"><img src="/kpp/family-sports.webp" alt="" width="480" height="480" loading="lazy"><span><small>2014　ファミリーパーティー</small><b>白い競技服</b></span></a><a class="kx-en" lang="en" href="/kpp/family-sports/?lang=en"><img src="/kpp/family-sports.webp" alt="" width="480" height="480" loading="lazy"><span><small>2014　Family Party</small><b>The white sports uniform</b></span></a><a class="kx-ja" href="/kpp/family-silver/"><img src="/kpp/family-silver.webp" alt="" width="480" height="480" loading="lazy"><span><small>2014　ファミリーパーティー</small><b>銀のドレス</b></span></a><a class="kx-en" lang="en" href="/kpp/family-silver/?lang=en"><img src="/kpp/family-silver.webp" alt="" width="480" height="480" loading="lazy"><span><small>2014　Family Party</small><b>The silver singing dress</b></span></a><a class="kx-story kx-ja" lang="ja" href="/kpp/features/family-party/"><span><small>企画展示を読む</small><b>一曲に、何着いる？</b></span></a><a class="kx-story kx-en" lang="en" href="/kpp/features/family-party/#english"><span><small>READ THE FEATURE</small><b>How many costumes fit into one song?</b></span></a></div></aside><div id="links"><a href="#movie"><svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4V20L20 12Z"/></svg> 公式MV</a><a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">衣装の記事</a><a href="https://prod-v2-assets.wmg.jp/uploads/wpcl000011792_LLL_9cb1ce6f33.jpg" target="_blank" rel="noopener noreferrer">全身の資料</a><a class="other" href="../yume-no-hajima-ring-ring/"><small>前の衣装</small>ゆめのはじまりんりん</a><a class="other" href="../kira-kira-killer/"><small>次の衣装</small>きらきらキラー</a><span>非公式の衣装研究</span></div>
 <!--movie--><section id="movie" aria-labelledby="mvTitle">
  <div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">ファミリーパーティー</h2>
  <p>段ボールのロボットの中に、もうひとり。操縦席で動く4本の腕を追ってみてください。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=paHGjIe2Wms" target="_blank" rel="noopener noreferrer">YouTubeで見る <svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5H19V18"/></svg></a>
@@ -488,12 +503,12 @@
 <p>角の丸い朱赤の胴に、金のハイネックを囲む深紅のV。操縦席の下に隠れた脚は通常盤のジャケットで確認できる。丸い輪から伸びる金のタイツに膝下まである銀のブーツ。甲からつま先まで階段のように三段ある。</p>
 <p>ハートの形に盛り上げ、左右の毛先を外へ反らせた金色のかつら。分け目から毛先にも、切り揃えた前髪にも、黒い線が太く入る。撮影で苦労したのは、このかつらの意外な重さだった。</p>
 </details>
-<div class="detailLinks"><button data-show="3" data-yaw="18">かつらを見る</button><button data-show="1" data-yaw="12">胸元を見る</button><button data-show="2" data-yaw="20">胴体を見る</button><button data-show="4" data-yaw="25">足元を見る</button></div>
+<div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="0" data-yaw="0" data-note-prop="1" data-en="Four arms and mittens">四本の腕と手袋</button><button type="button" aria-controls="studio" data-show="3" data-yaw="25" data-en="Heart-shaped wig">ハート形のかつら</button><button type="button" aria-controls="studio" data-show="1" data-yaw="25" data-en="Arm sockets">腕の付け根</button><button type="button" aria-controls="studio" data-show="4" data-yaw="76" data-en="Three steps on each boot">ブーツの三段の甲</button></div><div class="kx-short"><a class="kx-ja" href="/kpp/family-sports/">白い競技服へ →</a><a class="kx-en" lang="en" href="/kpp/family-sports/?lang=en">The white sports uniform →</a><a class="kx-ja" href="/kpp/family-silver/">銀のドレスへ →</a><a class="kx-en" lang="en" href="/kpp/family-silver/?lang=en">The silver singing dress →</a></div>
     </div>
   </div>
 </article>
 <section id="sources">
-<div><h2>写真でわかったこと、想像で補ったところ</h2><p>通常盤の全身写真と、操縦席で上半身が見えるMVの場面写真を参照しました。背面、各部の接続、素材、靴の内側と写真で隠れる片足の形は推定です。4本の腕の角度は展示向けに調整しました。白い競技服と銀色の歌唱用ドレスは、同じMVの別の場面に登場します。</p><a href="../family-sports/" style="display:flex;align-items:center;font-size:15px;font-weight:bold;margin:20px 0 8px;padding:8px;border-radius:14px;border:2px solid;color:#2c1630;background:#fbe1f3;gap:10px"><img alt="" width="78" height="78" src="../family-sports.webp"><span>衣装別冊<br>同じMVの「白い競技服」を見る</span></a><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2014年にMV公開</dd><dt>どこで</dt><dd>競技相手の段ボールロボットの操縦席</dd><dt>場面</dt><dd>選手役のきゃりーと対戦する、腕が四本の赤いロボット</dd></dl><a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">この場面の資料を開く</a></section><p class="artRef">当サイトの題字の参考にしたもの<br><a target="_blank" rel="noopener noreferrer" href="https://wmg.jp/kyary/news/55253">ワーナーミュージック・ジャパン「ファミリーパーティー」ジャケット解禁記事 通常盤・初回盤B</a></p></div>
+<div><h2>写真でわかったこと、想像で補ったところ</h2><p>通常盤の全身写真と、操縦席で上半身が見えるMVの場面写真を参照しました。背面、各部の接続、素材、靴の内側と写真で隠れる片足の形は推定です。4本の腕の角度は展示向けに調整しました。白い競技服と銀色の歌唱用ドレスは、同じMVの別の場面に登場します。</p><a href="../family-sports/" style="display:flex;align-items:center;font-size:15px;font-weight:bold;margin:20px 0 8px;padding:8px;border-radius:14px;border:2px solid;color:#2c1630;background:#fbe1f3;gap:10px"><img alt="" width="78" height="78" src="../family-sports.webp"><span>衣装別冊<br>同じMVの「白い競技服」を見る</span></a><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2014年3月半ばに撮影</dd><dt>どこで</dt><dd>神奈川県内のスタジオ。段ボールロボットの操縦席</dd><dt>場面</dt><dd>選手役のきゃりーと対戦する、腕が四本の赤いロボット</dd></dl><a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">三つの衣装とロボットの操縦席｜BARKS</a></section><p class="artRef">当サイトの題字の参考にしたもの<br><a target="_blank" rel="noopener noreferrer" href="https://wmg.jp/kyary/news/55253">ワーナーミュージック・ジャパン「ファミリーパーティー」ジャケット解禁記事 通常盤・初回盤B</a></p></div>
 <ul>
 <li><a href="https://www.youtube.com/watch?v=paHGjIe2Wms" target="_blank" rel="noopener noreferrer">公式MV｜Kyary Pamyu Pamyu</a></li>
 <li><a href="https://barks.jp/news/718637/" target="_blank" rel="noopener noreferrer">衣装の制作とMV採用の記事｜BARKS</a></li>
@@ -504,7 +519,7 @@
 <li><a href="https://wmg.jp/kyary/news/55253" target="_blank" rel="noopener noreferrer">Warner Music Japan｜映画の主題歌とロボットのジャケット</a></li>
 </ul>
 </section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ffamily-party%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ffamily-party%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ffamily-party%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ffamily-party%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -1596,16 +1611,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('family-party').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',15));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1663,3 +1704,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

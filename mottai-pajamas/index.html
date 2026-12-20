@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style></head><body><style>
+</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"mottai-pajamas","title":"Mottai Night Land","look":"The toy-trimmed pajamas","when":"Filmed in September 2013, worn again May 17–18, 2014","where":"A bedroom set in Kanagawa and later Zepp Tokyo","scene":"The opening dream sequence and a return to the stage","essay":["It’s hard to study pajamas when the person wearing them is so thoroughly tucked in. Above the bedcovers, the striped cap folds over into a white tassel. Little toys keep watch at the collar.","A year later the pajamas made it onto a Tokyo stage. At last we can see the long top, loose trousers and small white animal shapes making their way across the red fabric."],"evidence":"The video and a later concert photo complement each other. Two publications reproduce the same stage shot. Toy placement is approximate and the shoes are stand-ins.","parts":{"全身":"Full look","寝帽子":"Nightcap","襟の玩具":"Collar toys","上下の柄":"Print","足元":"Feet","展示用靴":"Stand-in shoes","なし":"None","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","身幅":"Body width","脚の太さ":"Leg width"},"related":{"mottai-nightland":["Mottai Night Land","A pink dress for dancing with the moon"],"mottai-pajamas":["Mottai Night Land","The toy-trimmed pajamas"],"mottai-curls":["Mottai Night Land","Curls under the chin"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="../collection/#look2">衣装別冊</a></li><li aria-current="page"><span>赤いパジャマ</span></li></ol></nav><nav aria-label="展示の移動"><a href="../mottai-nightland/">本編</a></nav></div>
-<main><h1 class="screenTitle">もったいないとらんど｜赤いパジャマ</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../mottai-pajamas/" aria-current="page" id="currentLook"><img src="../mottai-pajamas.webp" width="480" height="480" alt=""><span><b>赤いパジャマ</b><small>もったいないとらんど</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
+<main><h1 class="screenTitle">もったいないとらんど｜赤いパジャマ</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../mottai-pajamas/" aria-current="page" id="currentLook"><img src="../mottai-pajamas.webp" width="480" height="480" alt=""><span><b>赤いパジャマ</b><small>もったいないとらんど</small></span></a><a href="../mottai-nightland/"><img alt="" loading="lazy" width="480" height="480" src="../mottai-nightland.webp"><span><b>月と踊るドレス</b><small>もったいないとらんど</small></span></a><a href="../mottai-curls/"><img alt="" loading="lazy" width="480" height="480" src="../mottai-curls.webp"><span><b>動物の巻き毛</b><small>もったいないとらんど</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
 <section id="family-party" aria-label="もったいないとらんどの衣装">
  <div class="heading">
   <div class="songMark" style="--occupy:97%"><div class="take"><b>2013</b>MV　/　別冊</div><h2 aria-label="もったいないとらんど"><span aria-hidden="true" class="plain">もったいないとらんど</span><img src="../assets/titles23/mottai-nightland.webp" alt="もったいないとらんど" decoding="sync" fetchpriority="high"></h2></div>
@@ -384,7 +399,7 @@
    <canvas id="dress" width="780" height="780" role="img" aria-label="赤いパジャマを着けた無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -431,7 +446,7 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="mottai-pajamas.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look2"><small>衣装別冊</small>目次へ</a><a class="other" href="../mottai-nightland/"><small>シングル編</small>もったいないとらんど</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">夢の中で、もう一着</span><span class="kx-en" lang="en">More from this dream</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/mottai-nightland/"><img src="/kpp/mottai-nightland.webp" alt="" width="480" height="480" loading="lazy"><span><small>2013　もったいないとらんど</small><b>月と踊るドレス</b></span></a><a class="kx-en" lang="en" href="/kpp/mottai-nightland/?lang=en"><img src="/kpp/mottai-nightland.webp" alt="" width="480" height="480" loading="lazy"><span><small>2013　Mottai Night Land</small><b>A pink dress for dancing with the moon</b></span></a><a class="kx-ja" href="/kpp/mottai-curls/"><img src="/kpp/mottai-curls.webp" alt="" width="480" height="480" loading="lazy"><span><small>2013　もったいないとらんど</small><b>動物の巻き毛</b></span></a><a class="kx-en" lang="en" href="/kpp/mottai-curls/?lang=en"><img src="/kpp/mottai-curls.webp" alt="" width="480" height="480" loading="lazy"><span><small>2013　Mottai Night Land</small><b>Curls under the chin</b></span></a></div></aside><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look2"><small>衣装別冊</small>目次へ</a><a class="other" href="../mottai-nightland/"><small>シングル編</small>もったいないとらんど</a><span>非公式の衣装研究</span></div>
 <!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">もったいないとらんど</h2><p>寝帽子の先にも、襟元にも、おもちゃ。原宿で見つけた古着を仕立て直したパジャマは、翌年、Zepp Tokyoのステージにも登場した。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=7bFHzDa9U9w" target="_blank" rel="noopener noreferrer">YouTubeで見る</a><small>Warner Music Japan　公式MV</small><p id="filmState" role="status">画面に入ると、音を消して再生します。</p></div><iframe loading="lazy" title="もったいないとらんど 公式MV" src="https://www.youtube.com/embed/7bFHzDa9U9w?enablejsapi=1&amp;playsinline=1&amp;origin=https%3A%2F%2Fdjnaoyaman.github.io" id="film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section><!--endmovie-->
 <article id="field" aria-labelledby="noteTitle">
   <div class="paperLabel">COSTUME NOTES</div>
@@ -442,12 +457,12 @@
     <div class="text">
 <h2 id="noteTitle">布団の下にも、いた</h2>
 <div class="byline"><span>文</span><a rel="author" href="https://djnaoyaman.github.io/"><img src="../assets/mina-crown.svg" alt="" width="24" height="24">MINA</a></div>
-<p class="opening">パジャマの柄を知りたいのに、きゃりーがきちんと布団をかけている。</p><p>「もったいないとらんど」の寝室。目を開けると、まっすぐな前髪の上に赤と白の斜め縞があり、折れた先から白い房が垂れている。帽子のふちには小さな熊らしき顔。襟もとにも、おもちゃが集まっている。</p><p>布団の下の謎が解けるのは、翌年の東京公演だ。同じパジャマでステージに立った写真には、お尻まで隠れる上着と、ゆったりした長ズボン。赤い布の上を白い動物のような柄が、足首のほうまで駆けていた。</p><div class="detailLinks"><button data-show="4" data-yaw="24">足元を見る</button><button data-show="2" data-yaw="44">腰まわりを見る</button><button data-show="3" data-yaw="25">髪と飾りを見る</button></div>
+<p class="opening">パジャマの柄を知りたいのに、きゃりーがきちんと布団をかけている。</p><p>「もったいないとらんど」の寝室。目を開けると、まっすぐな前髪の上に赤と白の斜め縞があり、折れた先から白い房が垂れている。帽子のふちには小さな熊らしき顔。襟もとにも、おもちゃが集まっている。</p><p>布団の下の謎が解けるのは、翌年の東京公演だ。同じパジャマでステージに立った写真には、お尻まで隠れる上着と、ゆったりした長ズボン。赤い布の上を白い動物のような柄が、足首のほうまで駆けていた。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="0" data-yaw="44" data-note-prop="1" data-en="Nightcap tassel">寝帽子の先の房</button><button type="button" aria-controls="studio" data-show="1" data-yaw="10" data-en="Toys on the collar">襟元のおもちゃ</button><button type="button" aria-controls="studio" data-show="2" data-yaw="17" data-en="Pyjama print">パジャマの上下の柄</button></div><div class="kx-short"><a class="kx-ja" href="/kpp/mottai-nightland/">月と踊るドレスへ →</a><a class="kx-en" lang="en" href="/kpp/mottai-nightland/?lang=en">A pink dress for dancing with the moon →</a><a class="kx-ja" href="/kpp/mottai-curls/">動物の巻き毛へ →</a><a class="kx-en" lang="en" href="/kpp/mottai-curls/?lang=en">Curls under the chin →</a></div>
     </div>
   </div>
 </article>
-<section id="sources"><div><h2>写真と見比べると</h2><p>MVの6〜30秒頃に茶色の前髪を揃えたボブ、赤白の斜め縞の寝帽子と小さな熊のような飾り、白い房、襟の色とりどりのおもちゃ。布団から顔を出す本人。公演記事でMVと同じパジャマの着用を確認。公演の一枚で帽子から靴まで見え、赤地に白い動物のような散らし柄、ヒップを覆うゆったりした長袖、共柄の太い長ズボンを確認。両脇のダンサーの縦縞や、社交ダンスのドレスと区別。はたきと熊のぬいぐるみは公演用。</p><p><b>推定・未確認の部分</b>　MVは布団で腰以下が隠れるため、下半身の形は翌年の着用写真からの推定。MVの履物は未確認。公演の靴は代用しない。玩具の総数、柄の原画、背面、公演時の直しの有無も未確認。公演の2媒体は同一カット。履物の本体は展示用シューズです。　見えない部分の形や布の厚み、光沢は展示用に推定しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2013年9月中旬撮影。2014年5月17・18日の東京公演でも着用</dd><dt>どこで</dt><dd>神奈川県のスタジオ。花柄の寝具がある寝室。再着用はZepp Tokyo</dd><dt>場面</dt><dd>田向潤監督のMVで本人が夢を見る冒頭。古着を飯嶋久美子と相談してリメイク。うたまっぷによると原宿で1,500円。翌年の公演では「くらくら」「Super Scooter Happy」の場面で着用。</dd></dl></section><p class="artRef">見出しは<a href="https://music.fanplus.co.jp/news/20131002920465636" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「もったいないとらんど」</a></li><li><a href="https://music.fanplus.co.jp/news/20131002920465636" target="_blank" rel="noopener noreferrer">Fanplus Music　制作経緯と3種類の衣装</a></li><li><a href="https://news.utamap.com/music/144324/" target="_blank" rel="noopener noreferrer">うたまっぷNEWS　古着の入手と同じ衣装の再着用</a></li><li><a href="https://barks.jp/?p=721133" target="_blank" rel="noopener noreferrer">BARKS　Zepp Tokyo全身写真と再着用の説明</a></li><li><a href="https://realsound.jp/2014/05/post-571.html" target="_blank" rel="noopener noreferrer">Real Sound　Zepp Tokyo公演写真</a></li></ul></section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%82%82%E3%81%A3%E3%81%9F%E3%81%84%E3%81%AA%E3%81%84%E3%81%A8%E3%82%89%E3%82%93%E3%81%A9%E3%80%80%E8%B5%A4%E3%81%84%E3%83%91%E3%82%B8%E3%83%A3%E3%83%9E%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmottai-pajamas%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmottai-pajamas%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><h2>布団の中と、翌年のステージ</h2><p>MVの冒頭で見えるのは、赤と白の斜め縞の寝帽子と、襟元に集まった小さなおもちゃ。翌年のZepp Tokyo公演で同じパジャマを着たことを、うたまっぷNEWSが伝えています。公演写真では、白い動物のような柄が長い上着からゆったりしたズボンまで続きます。</p><p><b>3Dで補ったところ</b>　布団で隠れた腰から下は公演写真を参考にしました。MVで履いた靴はわからないため、展示用の靴です。柄の細部、おもちゃの数や背中の形は推定で、公演までに仕立てを変えたかは未確認です。はたきと熊のぬいぐるみはライブの小道具です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2013年9月中旬撮影。2014年5月17・18日の東京公演でも着用</dd><dt>どこで</dt><dd>神奈川県のスタジオ。花柄の寝具がある寝室。再着用はZepp Tokyo</dd><dt>場面</dt><dd>MVの冒頭、寝室で夢を見る場面。うたまっぷNEWSによると、原宿で見つけた1,500円の古着をリメイク。翌年の東京公演では「くらくら」「Super Scooter Happy」でも着用しました。</dd></dl></section><p class="artRef">見出しは<a href="https://music.fanplus.co.jp/news/20131002920465636" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「もったいないとらんど」</a></li><li><a href="https://music.fanplus.co.jp/news/20131002920465636" target="_blank" rel="noopener noreferrer">Fanplus Music　制作経緯と3種類の衣装</a></li><li><a href="https://news.utamap.com/music/144324/" target="_blank" rel="noopener noreferrer">うたまっぷNEWS　古着の入手と同じ衣装の再着用</a></li><li><a href="https://barks.jp/?p=721133" target="_blank" rel="noopener noreferrer">BARKS　Zepp Tokyo全身写真と再着用の説明</a></li><li><a href="https://realsound.jp/2014/05/post-571.html" target="_blank" rel="noopener noreferrer">Real Sound　Zepp Tokyo公演写真</a></li></ul></section>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%82%82%E3%81%A3%E3%81%9F%E3%81%84%E3%81%AA%E3%81%84%E3%81%A8%E3%82%89%E3%82%93%E3%81%A9%E3%80%80%E8%B5%A4%E3%81%84%E3%83%91%E3%82%B8%E3%83%A3%E3%83%9E%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmottai-pajamas%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmottai-pajamas%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -1040,7 +1055,7 @@ function run(){
  function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
  for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
  const propLabel=['寝帽子なし','寝帽子','展示用靴'],propFiles=['plain','nightcap','gallery-shoes'];
- const notes=[["寝帽子の先にも、襟元にも、おもちゃ。原宿で見つけた古着を仕立て直したパジャマは、翌年、Zepp Tokyoのステージにも登場した。","#movie","公式MVで見る"],["襟の左右に集まった色とりどりのおもちゃ。顔つきや数、並びは推定です。","#movie","公式MVで見る"],["公演写真を手がかりに、上下に白い柄を散らしました。動物の形は見えた輪郭からの推定です。","https://music.fanplus.co.jp/news/20131002920465636","着用資料を見る"],["茶色のボブに、赤白の斜め縞。帽子の先が顔の横まで折れています。","#movie","公式MVで見る"],["寝室での履物は未確認です。公演の靴は使わず、展示用の靴を合わせました。","https://music.fanplus.co.jp/news/20131002920465636","着用資料を見る"],["寝室での履物は未確認です。公演の靴は使わず、展示用の靴を合わせました。","https://music.fanplus.co.jp/news/20131002920465636","着用資料を見る"],["寝帽子には熊に似た小さな飾りと、ふわっと丸い白い房がつきます。","#movie","公式MVで見る"],["腰から下の形は翌年の着用写真をもとに補いました。公演で手にしたはたきや熊のぬいぐるみは、寝室の展示から外しています。","#movie","公式MVで見る"]];
+ const notes=[["寝帽子の先にも、襟元にも、おもちゃ。原宿で見つけた古着を仕立て直したパジャマは、翌年、Zepp Tokyoのステージにも登場した。","#movie","公式MVで見る"],["襟の左右に集まった色とりどりのおもちゃ。顔つきや数、並びは推定です。","#movie","公式MVで見る"],["公演写真を手がかりに、上下に白い柄を散らしました。動物の形は見えた輪郭からの推定です。","https://news.utamap.com/music/144324/","翌年の東京公演の記事"],["茶色のボブに、赤白の斜め縞。帽子の先が顔の横まで折れています。","#movie","公式MVで見る"],["寝室での履物は未確認です。公演の靴は使わず、展示用の靴を合わせました。","https://music.fanplus.co.jp/news/20131002920465636","着用資料を見る"],["寝室での履物は未確認です。公演の靴は使わず、展示用の靴を合わせました。","https://music.fanplus.co.jp/news/20131002920465636","着用資料を見る"],["寝帽子には熊に似た小さな飾りと、ふわっと丸い白い房がつきます。","#movie","公式MVで見る"],["腰から下の形は翌年の着用写真をもとに補いました。公演で手にしたはたきや熊のぬいぐるみは、寝室の展示から外しています。","https://news.utamap.com/music/144324/","翌年の東京公演の記事"]];
  const initialLabel=dress.getAttribute('aria-label');
  const focusLabel=["全身","襟の玩具","上下の柄","寝帽子","足元"];
  const refreshControls=()=>{
@@ -1205,16 +1220,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('family-party').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',15));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1272,3 +1313,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

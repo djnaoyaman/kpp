@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style></head><body><style>
+</style><style>#ppp-study .lookNav nav:last-of-type a{width:auto;min-width:4em;font-size:14px;padding:0 12px}#ppp-study #indexPane .pair a img{object-fit:contain}</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"oto-ikki","title":"Oto no Kuni","look":"The uprising dance","when":"Video release reported January 1, 2019","where":"Blue rays, a gold backdrop and the right side of the trio","scene":"A rebellion told through the arm movements of Japanese pop fans","essay":["A surprising amount goes on across that forehead. A motif appears on the white headband, then a bright blue display. One long plume reaches up from the blue bob.","A short white stick in each hand, Kyary swings her arms wide. Underneath this whole period spectacle is a pair of black sneakers with white laces I could almost find in my own hallway."],"evidence":"Front, side and kneeling views show the outfit. The crossing at the back is inferred. It is unclear whether the headband lit up on set or in postproduction, or whether the sticks lit up.","parts":{"全身":"Full look","鉢巻き":"Headband","衿と袖":"Sleeves","袴":"Hakama","足元":"Feet","白い棒":"White sticks","運動靴":"Sneakers","なし":"None","頭の大きさ":"Head size","髪の長さ":"Hair length","肩幅":"Shoulder width","腰の位置":"Waist height","袴の幅":"Hakama width","脚の太さ":"Leg width"},"related":{"oto-ikki":["Oto no Kuni","The uprising dance"],"oto-princess":["Oto no Kuni","The princess with a bow of hair"],"oto-daimyo":["Oto no Kuni","A lord on procession"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="../collection/#look8">衣装別冊</a></li><li aria-current="page"><span>一揆の踊り</span></li></ol></nav><nav aria-label="展示の移動"><a href="../collection/#look8">目次</a></nav></div>
-<main><h1 class="screenTitle">音ノ国｜一揆の踊り</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../oto-ikki/" aria-current="page" id="currentLook"><img src="../oto-ikki.webp" width="480" height="480" alt=""><span><b>一揆の踊り</b><small>音ノ国</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
+<main><h1 class="screenTitle">音ノ国｜一揆の踊り</h1><section id="indexPane" hidden aria-label="衣装別冊"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><div class="indextop"><strong><a href="#indexPane" id="openIndex">衣装別冊</a></strong><span>場面から選ぶ</span></div><div class="pair"><a href="../oto-ikki/" aria-current="page" id="currentLook"><img src="../oto-ikki.webp" width="480" height="480" alt=""><span><b>一揆の踊り</b><small>音ノ国</small></span></a><a href="../oto-princess/"><img alt="" loading="lazy" width="480" height="480" src="../oto-princess.webp"><span><b>お姫様</b><small>音ノ国</small></span></a><a href="../oto-daimyo/"><img alt="" loading="lazy" width="480" height="480" src="../oto-daimyo.webp"><span><b>参勤交代</b><small>音ノ国</small></span></a><a href="../collection/"><img src="../assets/kpp-01.png" width="480" height="480" alt=""><span><b>別冊の目次</b><small>舞台と映像、晴れの日</small></span></a></div></section>
 <section id="family-party" aria-label="音ノ国の衣装">
  <div class="heading">
   <div class="songMark" style="--occupy:97%"><div class="take"><b>2019</b>MV　/　別冊</div><h2 aria-label="音ノ国"><span aria-hidden="true" class="plain">音ノ国</span><img src="../assets/letters26/oto.webp" alt="音ノ国" decoding="sync" fetchpriority="high"></h2></div>
@@ -384,7 +399,7 @@
    <canvas id="dress" width="780" height="780" role="img" aria-label="一揆の踊りを着けた無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -423,7 +438,7 @@
    </div>
    <button type="button" id="save"><i aria-hidden="true"></i><span>画像を保存</span><small>PNG</small></button>
   </div>
-<p class="modelnote"><span id="pieceText" aria-live="polite">同じ人が画面で何度も繰り返される場面から一人分を取り出しました。</span> <a id="pieceSrc" href="#sources">着用資料を見る</a></p>
+<p class="modelnote"><span id="pieceText" aria-live="polite">三役が並ぶ場面で、白い棒を手に踊るのが一揆の役です。</span> <a id="pieceSrc" href="#sources">着用資料を見る</a></p>
  </div>
 </section>
 <div id="prints" hidden>
@@ -431,7 +446,7 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="oto-ikki.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look8"><small>衣装別冊</small>目次へ</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">「音ノ国」の三役</span><span class="kx-en" lang="en">Three roles in Oto no Kuni</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/oto-princess/"><img src="/kpp/oto-princess.webp" alt="" width="480" height="480" loading="lazy"><span><small>2019　音ノ国</small><b>お姫様</b></span></a><a class="kx-en" lang="en" href="/kpp/oto-princess/?lang=en"><img src="/kpp/oto-princess.webp" alt="" width="480" height="480" loading="lazy"><span><small>2019　Oto no Kuni</small><b>The princess with a bow of hair</b></span></a><a class="kx-ja" href="/kpp/oto-daimyo/"><img src="/kpp/oto-daimyo.webp" alt="" width="480" height="480" loading="lazy"><span><small>2019　音ノ国</small><b>参勤交代</b></span></a><a class="kx-en" lang="en" href="/kpp/oto-daimyo/?lang=en"><img src="/kpp/oto-daimyo.webp" alt="" width="480" height="480" loading="lazy"><span><small>2019　Oto no Kuni</small><b>A lord on procession</b></span></a></div></aside><div id="links"><a href="#movie">公式MV</a><a href="#sources">着用時の資料</a><a class="other" href="../collection/#look8"><small>衣装別冊</small>目次へ</a><span>非公式の衣装研究</span></div>
 <!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">MUSIC VIDEO</b><h2 id="mvTitle">音ノ国</h2><p>青い髪に白い鉢巻き。両手に棒を握り、腕を大きく振り上げる。ヲタ芸の動きが、一揆の振付になった。</p><button id="filmSound" type="button" hidden>音を出す</button><a href="https://www.youtube.com/watch?v=-OhDQfzNstg" target="_blank" rel="noopener noreferrer">YouTubeで見る</a><small>Kyary Pamyu Pamyu　公式MV</small><p id="filmState" role="status">画面に入ると、音を消して再生します。</p></div><iframe loading="lazy" title="音ノ国 公式MV" src="https://www.youtube.com/embed/-OhDQfzNstg?enablejsapi=1&amp;playsinline=1&amp;origin=https%3A%2F%2Fdjnaoyaman.github.io" id="film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section><!--endmovie-->
 <article id="field" aria-labelledby="noteTitle">
   <div class="paperLabel">COSTUME NOTES</div>
@@ -442,12 +457,12 @@
     <div class="text">
 <h2 id="noteTitle">鉢巻きが光った</h2>
 <div class="byline"><span>文</span><a rel="author" href="https://djnaoyaman.github.io/"><img src="../assets/mina-crown.svg" alt="" width="24" height="24">MINA</a></div>
-<p class="opening">額がやけに忙しい。</p><p>「音ノ国」で一揆を踊るきゃりーは、きっぱり青いおかっぱに白い鉢巻き。額に絵柄が見えたと思うと、青く光る表示が出てくる。頭の上からは、ひょろりと長い房が伸びている。</p><p>短い白い棒を左右の手に一本ずつ。腕を大きく振るヲタ芸の足元を支えているのは、白い靴紐の黒いスニーカーだ。時代劇を見ていたつもりが、急に自分の靴箱と話がつながった。</p><div class="detailLinks"><button data-show="4" data-yaw="24">足元を見る</button><button data-show="2" data-yaw="44">腰まわりを見る</button><button data-show="3" data-yaw="25">髪と飾りを見る</button></div>
+<p class="opening">額がやけに忙しい。</p><p>「音ノ国」で一揆を踊るきゃりーは、きっぱり青いおかっぱに白い鉢巻き。額に絵柄が見えたと思うと、青く光る表示が出てくる。頭の上からは、ひょろりと長い房が伸びている。</p><p>短い白い棒を左右の手に一本ずつ。腕を大きく振るヲタ芸の足元を支えているのは、白い靴紐の黒いスニーカーだ。時代劇を見ていたつもりが、急に自分の靴箱と話がつながった。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="0" data-en="Headband in front">額の鉢巻き</button><button type="button" aria-controls="studio" data-show="3" data-yaw="77" data-en="Long tassel in profile">頭の上の長い房</button><button type="button" aria-controls="studio" data-show="0" data-yaw="20" data-note-prop="1" data-en="White batons">両手の白い棒</button><button type="button" aria-controls="studio" data-show="4" data-yaw="26" data-en="White laces">白い靴ひも</button></div><div class="kx-short"><a class="kx-ja" href="/kpp/oto-princess/">お姫様へ →</a><a class="kx-en" lang="en" href="/kpp/oto-princess/?lang=en">The princess with a bow of hair →</a><a class="kx-ja" href="/kpp/oto-daimyo/">参勤交代へ →</a><a class="kx-en" lang="en" href="/kpp/oto-daimyo/?lang=en">A lord on procession →</a></div>
     </div>
   </div>
 </article>
-<section id="sources"><div><h2>写真と見比べると</h2><p>腕を上げた正面、横向き、正座を照合。青い切り揃えたボブ、頭頂に金・青の飾りと曲線を描く長い青い房。白い鉢巻きの額には絵柄が見える場面と黒枠の青い電光表示が見える場面がある。白い半襟と水色の打合せ、肘の下までの広い袖、肩越しに背へ回る白い帯。青い幅広の帯には細かな縦のひだと脇の金属輪。前が淡い水色、外側が濃紺で白三本線の、膝下を絞った膨らみのあるパンツ。下腿は明るい地に細い幾何学柄。足元は黒地に白紐・白い側線・白縁の低いスニーカー。両手に短い白い棒を一本ずつ持つ。oto-art17右上に横姿、oto-art19に額の寄り。 参照時刻はYouTube公式MVの公開プレビュー画像からの概算。</p><p><b>推定・未確認の部分</b>　背面の白い帯の交差、柄の裏側、帯の着脱方法、棒の発光の有無と材質、電光表示が実物か映像効果かは未確認。　見えない部分の形や布の厚み、光沢は展示用に推定しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2019年1月7日 MV公開の告知。撮影日は未確認</dd><dt>どこで</dt><dd>MVの青い放射状の場面、金色の背景で両手を横へ振り出す場面、三役の中の右側。</dd><dt>場面</dt><dd>本人が一揆をヲタ芸の振りで演じる場面。ほかの二役とも、反復合成された人物の数とも区別。</dd></dl></section><p class="artRef">見出しは<a href="https://asobisystem.com/news/9850/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「音ノ国」</a></li><li><a href="https://asobisystem.com/news/9850/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜本人が三役を説明した記事と宣材写真</a></li><li><a href="https://www.fantasistautamaro.com/kyary-pamyu-pamyu/" target="_blank" rel="noopener noreferrer">Fantasista Utamaro｜監督の作品集、宣材とMVの静止画</a></li><li><a href="https://nexusstudios.com/work/oto-no-kuni/" target="_blank" rel="noopener noreferrer">Nexus Studios｜三役の記述と場面写真</a></li></ul></section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E9%9F%B3%E3%83%8E%E5%9B%BD%E3%80%80%E4%B8%80%E6%8F%86%E3%81%AE%E8%B8%8A%E3%82%8A%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Foto-ikki%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Foto-ikki%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><h2>白い鉢巻きと両手の棒</h2><p>青いおかっぱに白い鉢巻き。監督の作品ページでは、横から見た長い房と、額に青い表示が浮かぶ場面に注目です。帯の脇に並ぶ輪と、膝下で絞ったパンツの白い三本線が目印です。黒いスニーカーを履き、白い棒を両手に一本ずつ持って踊ります。</p><p><b>3Dで補ったところ</b>　額の表示が実物か映像効果か、白い棒自体が光るかは未確認です。背中での白い帯の交差、帯の留め方、棒の長さや材質は推定です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2019年1月1日（MV公開を伝えた記事の日付）</dd><dt>どこで</dt><dd>「音ノ国」のMV。青い放射状の背景や、金色を背に両手を振る場面</dd><dt>場面</dt><dd>一揆をヲタ芸で表現した場面。本人がこの振り付けをお気に入りとして紹介しています。</dd></dl><a href="https://lp.p.pia.jp/article/news/30418/index.html" target="_blank" rel="noopener noreferrer">元日の公開記事と監督のコメント｜ぴあ音楽</a></section><p class="artRef">見出しは<a href="https://asobisystem.com/news/9850/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「音ノ国」</a></li><li><a href="https://asobisystem.com/news/9850/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜1月7日掲載の本人コメントと宣材写真</a></li><li><a href="https://www.fantasistautamaro.com/kyary-pamyu-pamyu/" target="_blank" rel="noopener noreferrer">Fantasista Utamaro｜監督の作品集、宣材とMVの静止画</a></li><li><a href="https://nexusstudios.com/work/oto-no-kuni/" target="_blank" rel="noopener noreferrer">Nexus Studios｜三役の記述と場面写真</a></li></ul></section>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E9%9F%B3%E3%83%8E%E5%9B%BD%E3%80%80%E4%B8%80%E6%8F%86%E3%81%AE%E8%B8%8A%E3%82%8A%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Foto-ikki%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Foto-ikki%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -1038,7 +1053,7 @@ function run(){
  function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
  for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
  const propLabel=["白い棒なし","白い棒","運動靴"],propFiles=["plain","batons","shoes"];
- const notes=[["青い髪に白い鉢巻き。両手に棒を握り、腕を大きく振り上げる。ヲタ芸の動きが、一揆の振付になった。","#movie","公式MVで見る"],["水色の袖を広げた輪郭。袖の内側は推定です。","#movie","公式MVで見る"],["紺の膨らみから格子柄の脚に続きます。","https://asobisystem.com/news/9850/","着用資料を見る"],["前髪を真っすぐにそろえた青い髪と電光の鉢巻き。","#movie","公式MVで見る"],["白い靴紐と側面の線が見える黒い運動靴です。","https://asobisystem.com/news/9850/","着用資料を見る"],["白い靴紐と側面の線が見える黒い運動靴です。","https://asobisystem.com/news/9850/","着用資料を見る"],["両手に白い棒。長さと持つ角度は推定です。","#movie","公式MVで見る"],["同じ人が画面で何度も繰り返される場面から一人分を取り出しました。","#movie","公式MVで見る"]];
+ const notes=[["青い髪に白い鉢巻き。両手に棒を握り、腕を大きく振り上げる。ヲタ芸の動きが、一揆の振付になった。","#movie","公式MVで見る"],["水色の袖を広げた輪郭。袖の内側は推定です。","#movie","公式MVで見る"],["紺の膨らみから格子柄の脚に続きます。","https://www.fantasistautamaro.com/kyary-pamyu-pamyu/","監督の作品ページを見る"],["前髪を真っすぐにそろえた青い髪と電光の鉢巻き。","#movie","公式MVで見る"],["白い靴紐と側面の線が見える黒い運動靴です。","https://www.fantasistautamaro.com/kyary-pamyu-pamyu/","監督の作品ページを見る"],["白い靴紐と側面の線が見える黒い運動靴です。","https://www.fantasistautamaro.com/kyary-pamyu-pamyu/","監督の作品ページを見る"],["両手に白い棒。長さと持つ角度は推定です。","#movie","公式MVで見る"],["三役が並ぶ場面で、白い棒を手に踊るのが一揆の役です。","#movie","公式MVで見る"]];
  const initialLabel=dress.getAttribute('aria-label');
  const focusLabel=["全身","衿と袖","袴","鉢巻き","足元"];
  const refreshControls=()=>{
@@ -1203,16 +1218,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('family-party').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',15));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1270,3 +1311,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+

@@ -36,7 +36,7 @@
   window.gtag = gtag;
   const context = {
     site_id: 'kpp',
-    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
     page_location: location.origin + expectedPath,
     page_referrer: ''
   };
@@ -84,7 +84,7 @@
 <meta name="twitter:description" content="「メイビーベイビー」を米国で初披露したロサンゼルス公演の衣装。猫耳と水色の肩飾りを3Dで観察できます。写真撮影時の演奏曲は未確認です。">
 <meta name="twitter:image" content="https://djnaoyaman.github.io/kpp/assets/og/maybe-baby.jpg">
 <meta name="twitter:image:alt" content="メイビーベイビーの衣装を着た展示用マネキンとKPPのロゴ">
-<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/kpp/#website","url":"https://djnaoyaman.github.io/kpp/","name":"きゃりーぱみゅぱみゅ衣装研究","alternateName":"KPP 衣装研究","inLanguage":"ja","description":"きゃりーぱみゅぱみゅのMVやライブに登場した衣装32着を、靴の裏までぐるりと。髪飾り、小道具、布の重なりを3Dと資料でたどる非公式の衣装研究サイトです。"},{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#page","url":"https://djnaoyaman.github.io/kpp/maybe-baby/","name":"メイビーベイビー の衣装｜きゃりーぱみゅぱみゅ衣装研究","description":"「メイビーベイビー」を米国で初披露したロサンゼルス公演の衣装。猫耳と水色の肩飾りを3Dで観察できます。写真撮影時の演奏曲は未確認です。","inLanguage":"ja","isPartOf":{"@id":"https://djnaoyaman.github.io/kpp/#website"},"primaryImageOfPage":{"@type":"ImageObject","contentUrl":"https://djnaoyaman.github.io/kpp/assets/og/maybe-baby.jpg","width":1200,"height":630,"caption":"メイビーベイビーの衣装を着た展示用マネキンとKPPのロゴ"},"mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#exhibit"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#breadcrumb"},"author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"}},{"@type":"CreativeWork","@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#exhibit","name":"メイビーベイビーの衣装研究","url":"https://djnaoyaman.github.io/kpp/maybe-baby/","image":"https://djnaoyaman.github.io/kpp/assets/og/maybe-baby.jpg","description":"「メイビーベイビー」を米国で初披露したロサンゼルス公演の衣装。猫耳と水色の肩飾りを3Dで観察できます。写真撮影時の演奏曲は未確認です。","inLanguage":"ja","about":[{"@type":"Person","name":"きゃりーぱみゅぱみゅ"},{"@type":"MusicRecording","name":"メイビーベイビー"}]},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装一覧","item":"https://djnaoyaman.github.io/kpp/#indexPane"},{"@type":"ListItem","position":3,"name":"メイビーベイビー","item":"https://djnaoyaman.github.io/kpp/maybe-baby/"}]}]}</script>
+<meta name="author" content="MINA"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/kpp/#website","url":"https://djnaoyaman.github.io/kpp/","name":"きゃりーぱみゅぱみゅ衣装研究","alternateName":"KPP 衣装研究","inLanguage":"ja","description":"きゃりーぱみゅぱみゅの衣装54着を360°で。シングル編32着と衣装別冊22着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。"},{"@type":"WebPage","@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#page","url":"https://djnaoyaman.github.io/kpp/maybe-baby/","name":"メイビーベイビー の衣装｜きゃりーぱみゅぱみゅ衣装研究","description":"「メイビーベイビー」を米国で初披露したロサンゼルス公演の衣装。猫耳と水色の肩飾りを3Dで観察できます。写真撮影時の演奏曲は未確認です。","inLanguage":"ja","isPartOf":{"@id":"https://djnaoyaman.github.io/kpp/#website"},"primaryImageOfPage":{"@type":"ImageObject","contentUrl":"https://djnaoyaman.github.io/kpp/assets/og/maybe-baby.jpg","width":1200,"height":630,"caption":"メイビーベイビーの衣装を着た展示用マネキンとKPPのロゴ"},"mainEntity":{"@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#exhibit"},"breadcrumb":{"@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#breadcrumb"},"author":{"@type":"Person","name":"MINA","url":"https://djnaoyaman.github.io/"}},{"@type":"CreativeWork","@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#exhibit","name":"メイビーベイビーの衣装研究","url":"https://djnaoyaman.github.io/kpp/maybe-baby/","image":"https://djnaoyaman.github.io/kpp/assets/og/maybe-baby.jpg","description":"「メイビーベイビー」を米国で初披露したロサンゼルス公演の衣装。猫耳と水色の肩飾りを3Dで観察できます。写真撮影時の演奏曲は未確認です。","inLanguage":"ja","about":[{"@type":"Person","name":"きゃりーぱみゅぱみゅ"},{"@type":"MusicRecording","name":"メイビーベイビー"}]},{"@type":"BreadcrumbList","@id":"https://djnaoyaman.github.io/kpp/maybe-baby/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://djnaoyaman.github.io/kpp/"},{"@type":"ListItem","position":2,"name":"衣装一覧","item":"https://djnaoyaman.github.io/kpp/#indexPane"},{"@type":"ListItem","position":3,"name":"メイビーベイビー","item":"https://djnaoyaman.github.io/kpp/maybe-baby/"}]}]}</script>
 <link rel="stylesheet" href="../assets/identity.css">
 <script defer src="../assets/share.js"></script>
 <style>
@@ -96,7 +96,22 @@
 #ppp-study .when24 dt{letter-spacing:.04em;font-weight:900}
 #ppp-study .when24 dd{margin:0}
 #ppp-study #sources .when24 a{display:inline-block;font-size:12px;margin-top:.8em;text-underline-offset:3px}
-</style></head><body><style>
+</style><style id="noteShotsStyle">
+#ppp-study .detailLinks .notePrompt{font-size:.84rem;font-weight:800;flex-basis:100%;line-height:1.5}
+#ppp-study .detailLinks button{line-height:1.45;text-wrap:balance;max-width:100%;overflow-wrap:anywhere}
+#ppp-study .detailLinks button:nth-of-type(1){background:var(--lemon)}
+#ppp-study .detailLinks button:nth-of-type(2){background:var(--ice)}
+#ppp-study .detailLinks button:nth-of-type(3){background:#ffbfdf}
+#ppp-study .detailLinks button:nth-of-type(4){background:#e8dfff}
+#ppp-study .detailLinks button:nth-of-type(5){background:#d0f7df}
+#ppp-study #noteReturn[hidden],#ppp-study .room:has(+ .panel #shapes[open]) #noteReturn{display:none}
+#ppp-study #noteReturn{display:flex;align-items:center;justify-content:space-between;gap:.36rem;background:var(--paper,#fff8eb);border-top:var(--edge);color:var(--ink);padding:2px 4%;flex:none}
+#ppp-study #noteOrigin{font-size:clamp(12px,1.25cqw,16px);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+#ppp-study #noteBack{color:inherit;font:inherit;font-size:.82rem;font-weight:800;white-space:nowrap;border:0;padding:0 3px;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#ppp-study #noteBack::after{content:"";display:inline-block;margin:0 0 .19em .6em;height:.48em;width:.48em;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#ppp-study #noteReturn:not([hidden])+.turn{border-top:1px solid #33153733}
+#ppp-study #noteBack:focus-visible,#ppp-study .detailLinks button:focus-visible{outline:3px solid #3c51a4;outline-offset:2px}
+</style><link rel="stylesheet" href="/kpp/assets/museum.css?v=27"><link rel="stylesheet" href="../assets/locale.css?v=1"><script>if(new URLSearchParams(location.search).get("lang")==="en")document.documentElement.lang="en"</script><script type="application/json" id="lookEnglish">{"slug":"maybe-baby","title":"Maybe Baby","look":"Cat ears and translucent blue sleeves","when":"April 18, 2022","where":"The Fonda Theatre, Los Angeles","scene":"The song’s first US performance","essay":["A child watching Saturday morning television in Japan and someone waiting in a Los Angeles theater could hum along to the same tune. The opening song for Ninjala had crossed the Pacific.","The ears above the green bob catch your eye first. Give the shoulders a moment. Two fine blue layers overlap a copper-colored panel, with green peeping through at the cuff."],"evidence":"Photographs from this show establish the outfit but cannot place the shutter click within the set. The sheer fabric, back seams, hem and boot details are interpretations under stage lighting.","parts":{"全身":"Full look","髪と猫耳":"Cat ears","上半身":"Upper body","スカート":"Skirt","足元":"Feet","マイク":"Mic","靴":"Shoes","なし":"None","頭の大きさ":"Head size","横髪の長さ":"Side hair length","肩幅":"Shoulder width","腰の位置":"Waist height","ドレスの裾幅":"Dress hem width","ふくらはぎの幅":"Calf width"},"related":{"genten-kaihi":["Genten Kaihi","Running from the bow"],"isshindoutai":["Isshin Doutai","The teal uniform and pink mop"],"ponponpon":["PONPONPON","Eyeball bloomers"],"tsukematsukeru":["Tsukematsukeru","Eyelashes and candy wrappers"],"candy-candy":["CANDY CANDY","Sailor collar and pink boots"],"fashion-monster":["Fashion Monster","Bat wings and a telephone guitar"],"kimi-100":["Kimi ni 100 Percent","The red flower dress"],"furisodation":["Furisodation","The twentieth birthday dress"],"ninjari-ban-ban":["Ninjari Ban Ban","The lightning-striped ninja"],"invader-invader":["Invader Invader","A patchwork dress for first contact"],"mottai-nightland":["Mottai Night Land","A pink dress for dancing with the moon"],"yume-no-hajima-ring-ring":["Yume no Hajima Ring Ring","Graduation hakama"],"family-party":["Family Party","The four-armed robot"],"kira-kira-killer":["Kira Kira Killer","Silver armor and rain clouds"],"mondai-girl":["Mondai Girl","A skirt of impossible triangles"],"crazy-party-night":["Crazy Party Night – Pumpkin no Gyakushu","The striped Halloween dress"],"sai-and-kou":["Sai & Kou","The percussion machine"],"harajuku-iyahoi":["Harajuku Iyahoi","Silver lattice on ice blue"],"easta":["Easta","The princess’s flower sash"],"kimi-no-mikata":["Kimi no Mikata","Silk in the bathroom"],"kimi-ga-iine-kuretara":["Kimi ga Iine Kuretara","Cherry-blossom pink and bell cuffs"],"kamaitachi":["Kamaitachi","The mischievous spirit"],"ninjari-steve-aoki-remix":["Ninjari Ban Ban – Steve Aoki Remix","Festival gingham and red ruffles"],"gum-gum-girl":["Gum Gum Girl","Orange flares on the rooftop"],"maybe-baby":["Maybe Baby","Cat ears and translucent blue sleeves"],"oedoedo":["OEDOEDO","The white tea party dress"],"kuru-kuru-harajuku":["KURU KURU HARAJUKU","A pink hem of many lengths"],"dreamin-dreamin":["dreamin dreamin","Bedtime at the theater"],"genjitsu-tohi":["Genjitsu Tohi","Chic Ribbon Monster"],"focus-focus":["Focus Focus","Cargo pockets and twin tails"],"tsukihime":["Tsukihime","Stars under the meeting table"],"pang-pang-pang":["Pang Pang Pang","Pale blue waves in Miyakojima"]}}</script><script defer src="../assets/locale.js?v=1"></script></head><body><style>
 #ppp-study{
  --ink:#34183e;--ice:#98e9fb;--pink:#ff58a2;--lemon:#fff06a;--paper:#fffdf3;--purple:#ac84f9;--berry:#c1196d;--line:2px solid var(--ink);--edge:2.5px solid var(--ink);
  --check:conic-gradient(#e5e5e8 25%,#fff 0 50%,#e5e5e8 0 75%,#fff 0) 0 0 / 18px 18px;
@@ -366,10 +381,10 @@
 <div id="ppp-study" class="monster" lang="ja">
 <div class="world"><header class="top">
  <a href="../" class="brand" aria-label="きゃりーぱみゅぱみゅ衣装研究 トップ"><img width="454" height="259" src="../assets/kpp-01.png" alt="KPP"><div><b>きゃりーぱみゅぱみゅ衣装研究</b><small>KYARY PAMYU PAMYU COSTUME ARCHIVE</small></div></a>
- <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
+ <nav aria-label="ページ内メニュー"><a href="#field" id="noteLink">衣装メモ</a><a href="#sources" id="citeLink">資料</a><a id="lookLang" href="?lang=en" lang="en" hreflang="en" aria-label="Read in English">EN</a><button id="catalog" type="button" aria-expanded="false" aria-controls="indexPane"><span class="gridicon" aria-hidden="true"></span><span id="navText">衣装一覧</span></button></nav>
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="#indexPane" id="openIndex" aria-controls="indexPane">衣装一覧</a></li><li aria-current="page"><span>メイビーベイビー</span></li></ol></nav><nav aria-label="衣装を順に見る"><a rel="prev" href="../genten-kaihi/" aria-label="前の衣装「原点回避」" title="前の衣装「原点回避」">前<span>の衣装</span></a><span class="lookCount">24 / 32</span><a rel="next" href="../isshindoutai/" aria-label="次の衣装「一心同体」" title="次の衣装「一心同体」">次<span>の衣装</span></a></nav></div>
-<main><h1 class="screenTitle">メイビーベイビーの衣装　2022年・ロサンゼルス公演</h1><section id="indexPane" hidden aria-label="衣装一覧">
+<main><h1 class="screenTitle">メイビーベイビーの衣装　2022年・ロサンゼルス公演</h1><section id="indexPane" hidden aria-label="衣装一覧"><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div>
  <div class="indextop"><strong>シングル編　32着</strong><a href="../collection/" style="font-weight:900;text-decoration:underline">衣装別冊へ</a></div>
 <div class="pair"><a href="../ponponpon/"><img src="../pon.webp" width="480" height="480" alt="" loading="lazy"><span><b>PONPONPON</b><small>2011　/　ミュージックビデオ</small></span></a>
 <a href="../tsukematsukeru/"><img src="../tsukematsukeru.webp" width="480" height="480" alt="" loading="lazy"><span><b>つけまつける</b><small>2012　/　ミュージックビデオ</small></span></a>
@@ -419,7 +434,7 @@
    <canvas id="dress" style="background:url(../maybe-baby.webp) center/contain no-repeat" width="780" height="780" role="img" aria-label="メイビーベイビーの衣装を着けた全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
-  <div class="turn">
+  <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
    <button type="button" id="play" aria-label="自動回転" aria-pressed="false"><i aria-hidden="true"></i><span>自動回転</span></button>
    <div class="track"><input id="angle" aria-label="衣装の向き" type="range" min="0" max="360" step="1" value="0">
    <div id="angles"><button data-deg="0">正面</button><button data-deg="90">90°</button><button data-deg="180">背面</button><button data-deg="270">270°</button><button data-deg="360">360°</button></div></div><output id="readout" for="angle" aria-live="off">0°</output>
@@ -466,7 +481,7 @@
  <div id="saveHint" role="status"></div>
  <a id="saveDirect" download="maybe-baby.png">PNGをダウンロード</a><div class="printbox"><img id="exportImg" alt="選んだ角度と背景の衣装の画像"></div>
 </div>
-</main><div id="links"><a href="https://www.lvtimes.net/music/29897/" target="_blank" rel="noopener noreferrer">公演の記事</a><a href="https://prcdn.freetls.fastly.net/release_image/19470/2370/19470-2370-e8f87af47a81dff210ce9823004b01da-1313x876.jpg" target="_blank" rel="noopener noreferrer">全身の資料</a><a class="other" href="../genten-kaihi/"><small>前の衣装</small>原点回避</a><a class="other" href="../isshindoutai/"><small>次の衣装</small>一心同体</a><span>非公式の衣装研究</span></div>
+</main><aside class="kx-related" id="moreLooks"><div class="kx-caption">MORE LOOKS</div><h2><span class="kx-ja" lang="ja">海の向こうのステージ</span><span class="kx-en" lang="en">On stages abroad</span></h2><div class="kx-rels"><a class="kx-ja" href="/kpp/poppp-la/"><img src="/kpp/poppp-la.webp" alt="" width="480" height="480" loading="lazy"><span><small>2023　POPPP</small><b>ロサンゼルスの王冠</b></span></a><a class="kx-en" lang="en" href="/kpp/poppp-la/?lang=en"><img src="/kpp/poppp-la.webp" alt="" width="480" height="480" loading="lazy"><span><small>2023　POPPP</small><b>The Los Angeles crown</b></span></a><a class="kx-ja" href="/kpp/coachella-stars/"><img src="/kpp/coachella-stars.webp" alt="" width="480" height="480" loading="lazy"><span><small>2022　Coachella</small><b>背中のふたつの星</b></span></a><a class="kx-en" lang="en" href="/kpp/coachella-stars/?lang=en"><img src="/kpp/coachella-stars.webp" alt="" width="480" height="480" loading="lazy"><span><small>2022　Coachella</small><b>Two stars on her back</b></span></a><a class="kx-story kx-ja" lang="ja" href="/kpp/features/harajuku-to-coachella/"><span><small>企画展示を読む</small><b>原宿からコーチェラまで</b></span></a><a class="kx-story kx-en" lang="en" href="/kpp/features/harajuku-to-coachella/#english"><span><small>READ THE FEATURE</small><b>From Harajuku to Coachella</b></span></a></div></aside><div id="links"><a href="https://www.lvtimes.net/music/29897/" target="_blank" rel="noopener noreferrer">公演の記事</a><a href="https://prcdn.freetls.fastly.net/release_image/19470/2370/19470-2370-e8f87af47a81dff210ce9823004b01da-1313x876.jpg" target="_blank" rel="noopener noreferrer">全身の資料</a><a class="other" href="../genten-kaihi/"><small>前の衣装</small>原点回避</a><a class="other" href="../isshindoutai/"><small>次の衣装</small>一心同体</a><span>非公式の衣装研究</span></div>
 <!--movie--><section id="movie" aria-labelledby="mvTitle"><div><b class="mvKicker" lang="en">LIVE</b><h2 id="mvTitle">2022年4月18日、ロサンゼルス</h2></div><div><p>この曲を米国で初披露した公演の衣装です。写真の撮影曲は不明です。通常版の公式MVが見つからないため、埋め込みはありません。公式バレンタイン版はアニメーションです。</p><a target="_blank" rel="noopener noreferrer" href="https://www.lvtimes.net/music/29897/">公演レポートで衣装を見る <svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5H19V18"/></svg></a><br><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=fuWmfEYaQDo">公式バレンタイン版をYouTubeで見る <svg aria-hidden="true" focusable="false" class="sign" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5H19V18"/></svg></a></div></section><!--endmovie-->
 <article id="field" aria-labelledby="noteTitle">
   <div class="paperLabel">COSTUME NOTES</div>
@@ -485,12 +500,12 @@
 <p>胸当ては銀白色。緑の身頃には黒い組紐留め。腰の帯も裾のフリンジも黒で、前に青い房が垂れる。足首丈のブーツは細かな粒のような輝き。肩の布の透け方と重なりは写真から推定した。</p>
 <p>公演を伝える記事では、この曲に続いて「チェリーボンボン」「PONPONPON」を披露。配信ジャケットのほうには、アニメの登場人物のように描かれたきゃりーがいる。</p>
 </details>
-<div class="detailLinks"><button data-show="3" data-yaw="18">髪と猫耳を見る</button><button data-show="1" data-yaw="12">胸元を見る</button><button data-show="2" data-yaw="20">スカートを見る</button><button data-show="4" data-yaw="25">靴を見る</button></div>
+<div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="20" data-en="Hair and cat ears">髪と猫耳</button><button type="button" aria-controls="studio" data-show="1" data-yaw="12" data-en="Black knots on green">緑の身頃と黒い組紐</button><button type="button" aria-controls="studio" data-show="2" data-yaw="0" data-en="Fringed hem">裾の房飾り</button><button type="button" aria-controls="studio" data-show="4" data-yaw="39" data-en="Ankle boots">足首丈のブーツ</button></div>
     </div>
   </div>
 </article>
 <section id="sources">
-<div><h2>写真でわかったこと、想像で補ったところ</h2><p>Liveen Timesに掲載された同公演の写真を、正面、寄り、横から見比べました。写真が撮られた瞬間の曲名は未確認です。舞台照明下の資料をもとに、青い袖の透け感、布の色と材質、裾の構造、背面の縫い合わせ、ブーツの装飾とヒールの細部を推定しました。マイクを持つ静止した展示姿勢です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2022年4月18日（現地時間）</dd><dt>どこで</dt><dd>米国ロサンゼルス・フォンダ・シアター</dd><dt>場面</dt><dd>単独公演で「メイビーベイビー」を米国初披露。撮影時の曲は未確認</dd></dl><a href="https://www.lvtimes.net/music/29897/" target="_blank" rel="noopener noreferrer">この場面の資料を開く</a></section><p class="artRef">当サイトの題字の参考にしたもの<br><a target="_blank" rel="noopener noreferrer" href="https://asobisystem.com/news/25164/">ASOBISYSTEM 公式MV告知のタイトル画面</a></p></div>
+<div><h2>写真でわかったこと、想像で補ったところ</h2><p>Liveen Timesに掲載された同公演の写真を、正面、寄り、横から見比べました。写真が撮られた瞬間の曲名は未確認です。舞台照明下の資料をもとに、青い袖の透け感、布の色と材質、裾の構造、背面の縫い合わせ、ブーツの装飾とヒールの細部を推定しました。マイクを持つ静止した展示姿勢です。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2022年4月18日（現地時間）</dd><dt>どこで</dt><dd>米国ロサンゼルス・フォンダ・シアター</dd><dt>場面</dt><dd>単独公演で「メイビーベイビー」を米国初披露。撮影時の曲は未確認</dd></dl><a href="https://www.lvtimes.net/music/29897/" target="_blank" rel="noopener noreferrer">米国初披露と公演写真｜Liveen Times</a></section><p class="artRef">当サイトの題字の参考にしたもの<br><a target="_blank" rel="noopener noreferrer" href="https://asobisystem.com/news/25164/">ASOBISYSTEM 公式MV告知のタイトル画面</a></p></div>
 <ul>
 <li><a href="https://www.lvtimes.net/music/29897/" target="_blank" rel="noopener noreferrer">公演レポート・曲順・米国初披露｜Liveen Times</a></li>
 <li><a href="https://www.lvtimes.net/wp-content/uploads/2022/04/sub2-4-700x467.jpg" target="_blank" rel="noopener noreferrer">胸元・猫耳・袖の重なり｜公演写真 Maya Kuraki</a></li>
@@ -502,7 +517,7 @@
 <li><a href="https://columbia.jp/artist-info/kyary/media/77601.html" target="_blank" rel="noopener noreferrer">日本コロムビア｜オープニング担当決定時の本人コメント</a></li>
 </ul>
 </section>
-<section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%83%A1%E3%82%A4%E3%83%93%E3%83%BC%E3%83%99%E3%82%A4%E3%83%93%E3%83%BC%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmaybe-baby%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmaybe-baby%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全54着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 54 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%83%A1%E3%82%A4%E3%83%93%E3%83%BC%E3%83%99%E3%82%A4%E3%83%93%E3%83%BC%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmaybe-baby%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmaybe-baby%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
 <script>
@@ -1651,16 +1666,42 @@ function run(){
   $('prints').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
  }
  save.addEventListener('click',savePhoto);
- function details(part,angle){
+ function details(part,angle,prop){
   if($('maybe-baby').hidden)indexView(false);
   $('shapes').open=false;
   $('prints').hidden=true;
-  root.querySelector('[data-focus="'+part+'"]').click();move(+angle);
-  studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+  if(prop){showProp(+prop,true)}
+  
+  else root.querySelector('[data-focus="'+part+'"]').click();
+  move(+angle);
+  studio.parentElement.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   slider.focus({preventScroll:true});
  }
  $('portraitLink').addEventListener('click',()=>details('1',18));
- for(const item of root.querySelectorAll('[data-show]'))item.addEventListener('click',()=>details(item.dataset.show,item.dataset.yaw));
+ let noteSource=null;
+ const noteStrip=$('noteReturn'),noteText=$('noteOrigin');
+ $('field').addEventListener('click',e=>{
+  const trigger=e.target.closest('button[data-show],#portraitLink');
+  if(!trigger)return;
+  noteSource=trigger;
+  noteText.textContent=trigger.id==='portraitLink'?(document.documentElement.lang==='en'?'Close-up':'衣装の細部'):trigger.textContent.trim();
+  noteStrip.hidden=false;
+ },true);
+ $('noteBack').addEventListener('click',()=>{
+  const target=noteSource&&noteSource.isConnected?noteSource:$('portraitLink');
+  noteSource=null;
+  noteStrip.hidden=true;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
+ });
+ root.addEventListener('click',e=>{
+  if(!noteStrip.hidden&&e.isTrusted&&e.target.closest('[data-focus],[data-prop],#solo')){
+   noteText.textContent=document.documentElement.lang==='en'?'3D view':'3D展示';
+  }
+ },true);
+ for(const b of root.querySelectorAll('[data-show]')){
+  b.addEventListener('click',()=>details(b.dataset.show,b.dataset.yaw,b.dataset.noteProp));
+ }
  function stamp(){
    const pic=$('closeup'),c=pic.getContext('2d');
    c.clearRect(0,0,pic.width,pic.height);
@@ -1718,3 +1759,4 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(location.hash==='#indexPane'){restore();toTop()}
 });
 </script></body></html>
+
