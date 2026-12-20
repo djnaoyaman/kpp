@@ -11,6 +11,7 @@
   if(sound){sound.hidden=false;sound.textContent=en()?'Play with sound':'音を出して再生'}
   say('音ありの自動再生が制限されています。ボタンで再生できます。','Autoplay with sound is blocked. Tap to play.');
  }
+ say('画面に入ると音ありで再生します。再生できない場合はボタンを押してください。','Autoplay with sound when visible. Tap play if blocked.');
  const playerVisible=()=>{let r=frame.getBoundingClientRect();let w=Math.max(0,Math.min(r.right,innerWidth)-Math.max(r.left,0)),h=Math.max(0,Math.min(r.bottom,innerHeight)-Math.max(r.top,0));return !document.hidden&&r.width*r.height>0&&w*h>=r.width*r.height*.5}
  function play(gesture=false){
   if(!ready||failed||!playerVisible()&&!gesture||attempted&&!gesture)return;

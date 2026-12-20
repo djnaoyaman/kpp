@@ -38,6 +38,7 @@
   for(const {segment:w,index} of segmenter.segment(v)){
    if(!han.test(w)){frag.append(w);continue}
    let r=dict[w];let left=v.slice(Math.max(0,index-6),index),right=v.slice(index+w.length,index+w.length+5);
+   if(w==='良'&&right.startsWith('すた'))r='いー';
    if(w==='着'&&/\d$/.test(left))r='ちゃく';
    if(w==='年'&&/\d$/.test(left))r='ねん';
    if(w==='月'&&/\d$/.test(left))r='がつ';
@@ -54,7 +55,7 @@
  function walk(el){if(!el||el.nodeType!==1||el.closest(skip))return;const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let nodes=[],current;while(current=walker.nextNode())nodes.push(current);nodes.forEach(renderText)}
  function annotate(){walk(document.body)}
  // Run after existing viewer, search and language initialization.
- if(document.readyState==='complete')annotate();else window.addEventListener('load',annotate,{once:true});
+ annotate();if(document.readyState!=='complete')window.addEventListener('DOMContentLoaded',annotate,{once:true});
  // Repeated updates from the 3D viewer are annotated only in visible status labels, not the canvas.
  let pending=new Set(),task=0;
  new MutationObserver(records=>{for(const r of records){let el=r.target.nodeType===1?r.target:r.target.parentElement;if(!el||el.closest(skip))continue;if(el.matches('rt,ruby'))continue;

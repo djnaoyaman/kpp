@@ -161,7 +161,7 @@ document.addEventListener('DOMContentLoaded', () => {
       slug==='kimi-100'?'The red dress is from 2016. The linked footage shows a different performance at the Budokan in 2012.':
       slug==='budokan-fairy'?'Look for the lavender wings in this footage from Kyary’s first solo show at the Budokan.':scene+'.'
     put('#movie p:not(#filmState)', movieText.replace(/\.\.$/,'.'))
-    put('#filmSound','Unmute')
+    put('#filmSound','Play with sound')
     if(one('#film'))one('#film').title=titleInFilm+' · Official video'
     many('#movie a').forEach(a=>{
       const text=a.textContent
@@ -269,7 +269,7 @@ document.addEventListener('DOMContentLoaded', () => {
       one('#exportImg').alt=caption
     }
     const state=one('#filmState')
-    if(state && eng(state.textContent))set(state,/読み込め/.test(state.textContent)?'The video could not load. Open it on YouTube.':/再生ボタン/.test(state.textContent)?'Press play if the video does not start.':'Plays muted when in view.')
+    if(state && eng(state.textContent))set(state,/読み込め/.test(state.textContent)?'The video could not load. Open it on YouTube.':/再生ボタン/.test(state.textContent)?'Press play if the video does not start.':'Autoplay with sound when visible. Tap play if blocked.')
   }
   const observer=new MutationObserver(refresh)
   const init=()=>{
