@@ -1,4 +1,57 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8">
+<!-- KPP:Google Tag Manager -->
+<script data-kpp-analytics>
+(function installKppTag(expectedPath) {
+  'use strict';
+  if (location.origin !== 'https://djnaoyaman.github.io' ||
+      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
+  const params = new URLSearchParams(location.search);
+  const mark = params.get('mina_internal') === '1';
+  const unmark = params.get('mina_internal') === '0';
+  try {
+    if (mark || unmark) {
+      if (mark) localStorage.setItem('mina.kpp.internal', '1');
+      else localStorage.removeItem('mina.kpp.internal');
+      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
+      params.delete('mina_internal');
+      const query = params.toString();
+      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
+      return;
+    }
+    if (localStorage.getItem('mina.kpp.internal') === '1' ||
+        localStorage.getItem('mina_internal') === '1' ||
+        localStorage.getItem('mina_analytics_disabled') === '1' ||
+        localStorage.getItem('analytics_consent') === 'denied' ||
+        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
+  } catch (_) { return; }
+  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
+      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
+      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
+      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
+      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
+  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
+  window.__kppTagStarted = true;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  const context = {
+    site_id: 'kpp',
+    content_group: expectedPath === '/kpp/' || expectedPath === '/kpp/collection/' ? 'index' : 'costume',
+    page_location: location.origin + expectedPath,
+    page_referrer: ''
+  };
+  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
+  window.dataLayer.push(context);
+  gtag('set', context);
+  gtag('js', new Date());
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
+  document.head.appendChild(script);
+})("/kpp/mottai-pajamas/");
+</script>
+<!-- /KPP:Google Tag Manager -->
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>もったいないとらんど　赤いパジャマ｜きゃりーぱみゅぱみゅ衣装研究</title>
 <meta name="description" content="もったいないとらんど「赤いパジャマ」を360°で。寝帽子の先にも、襟元にも、おもちゃ。原宿で見つけた古着を仕立て直したパジャマは、翌年、Zepp Tokyoのステージにも登場した。">
