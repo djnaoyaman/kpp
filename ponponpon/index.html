@@ -305,7 +305,7 @@
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="#indexPane" id="openIndex" aria-controls="indexPane">衣装一覧</a></li><li aria-current="page"><span>PONPONPON</span></li></ol></nav><nav aria-label="衣装を順に見る"><a rel="prev" href="../pang-pang-pang/" aria-label="前の衣装「Pang Pang Pang」" title="前の衣装「Pang Pang Pang」">前<span>の衣装</span></a><span class="lookCount">01 / 32</span><a rel="next" href="../tsukematsukeru/" aria-label="次の衣装「つけまつける」" title="次の衣装「つけまつける」">次<span>の衣装</span></a></nav></div>
 <main><h1 class="screenTitle">PONPONPONの衣装　2011年・ミュージックビデオ</h1><section id="indexPane" hidden aria-label="衣装一覧">
- <div class="indextop"><strong>衣装一覧</strong><span>全 32 着</span></div>
+ <div class="indextop"><strong>シングル編　32着</strong><a href="../collection/" style="font-weight:900;text-decoration:underline">衣装別冊へ</a></div>
 <div class="pair"><a href="../ponponpon/" id="currentLook" aria-current="page"><img src="../pon.webp" width="480" height="480" alt="" loading="lazy"><span><b>PONPONPON</b><small>2011　/　ミュージックビデオ</small></span></a>
 <a href="../tsukematsukeru/"><img src="../tsukematsukeru.webp" width="480" height="480" alt="" loading="lazy"><span><b>つけまつける</b><small>2012　/　ミュージックビデオ</small></span></a>
 <a href="../candy-candy/"><img src="../candy-candy.webp" width="480" height="480" alt="" loading="lazy"><span><b>CANDY CANDY</b><small>2012　/　ミュージックビデオ</small></span></a>
@@ -347,7 +347,7 @@
  </div>
  <div class="room">
   <div id="studio">
-   <div id="paper" aria-hidden="true"><span class="cutout" style="left:14.399999999999999%;top:22.3%;width:14.7%;transform:translate(-50%,-50%) rotate(-17deg)"><img alt="" src="../assets/decor/ponponpon.webp" style="left:0%"></span><span class="cutout" style="left:85.9%;top:26.1%;width:15.1%;transform:translate(-50%,-50%) rotate(11deg)"><img alt="" src="../assets/decor/ponponpon.webp" style="left:-100%"></span><span class="cutout" style="left:13.900000000000002%;top:71.39999999999999%;width:16.7%;transform:translate(-50%,-50%) rotate(3deg)"><img alt="" src="../assets/decor/ponponpon.webp" style="left:-200%"></span><span class="cutout" style="left:86%;top:73%;width:16.6%;transform:translate(-50%,-50%) rotate(-6deg)"><img alt="" src="../assets/decor/ponponpon.webp" style="left:-300%"></span></div>
+   <div id="paper" aria-hidden="true"><span class="cutout" style="left:11.8%;top:26.5%;width:14.7%;transform:translate(-50%,-50%) rotate(-17deg)"><img alt="" src="../assets/decor/ponponpon.webp" style="left:0%"></span><span class="cutout" style="left:87.9%;top:25.3%;width:15.1%;transform:translate(-50%,-50%) rotate(11deg)"><img alt="" src="../assets/decor/ponponpon.webp" style="left:-100%"></span><span class="cutout" style="left:13.9%;top:76.2%;width:16.7%;transform:translate(-50%,-50%) rotate(3deg)"><img alt="" src="../assets/decor/ponponpon.webp" style="left:-200%"></span><span class="cutout" style="left:86.2%;top:77.5%;width:16.6%;transform:translate(-50%,-50%) rotate(-6deg)"><img alt="" src="../assets/decor/ponponpon.webp" style="left:-300%"></span></div>
    <div class="viewTag" id="rotationLabel">360°</div>
    <button id="toggle" type="button" aria-pressed="true" aria-label="背景の飾りを切り替える"><svg viewBox="0 0 50 50" class="twinkle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><polygon transform="translate(25 25) rotate(12)" points="0.0,-23.0 6.9,-9.5 21.9,-7.1 11.2,3.6 13.5,18.6 0.0,11.7 -13.5,18.6 -11.2,3.6 -21.9,-7.1 -6.9,-9.5" fill="#ffed68" stroke="#34183e" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"/></svg><span>飾り ON</span></button>
    <div class="shadow"></div>
@@ -1482,7 +1482,7 @@ function run(){
     ctx.beginPath();ctx.arc(x,y,4.2,0,Math.PI*2);ctx.fill();
    }
    ctx.globalAlpha=1;
-   const pose=[[0.144,0.223,0.147,-17],[0.859,0.261,0.151,11],[0.139,0.714,0.167,3],[0.86,0.73,0.166,-6]];
+   const pose=[[0.118,0.265,0.147,-17],[0.879,0.253,0.151,11],[0.139,0.762,0.167,3],[0.862,0.775,0.166,-6]];
    if(stickers.complete&&stickers.naturalWidth===1024)pose.forEach(([x,y,k,a],i)=>{
     const w=n*k;
     ctx.save();ctx.translate(x*n,y*n);ctx.rotate(a*Math.PI/180);
@@ -1493,6 +1493,7 @@ function run(){
  }
  let printObject=null;
  function savePhoto(){
+  if(!$('paper').hidden&&!stickers.complete){stickers.decode().then(savePhoto,()=>{if(stickers.complete)savePhoto()});return}
   setPlay(false);draw();
   const pic=document.createElement('canvas'),edge=1600;
   const w=pic.width=edge,h=pic.height=edge,ctx=pic.getContext('2d');

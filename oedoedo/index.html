@@ -317,7 +317,7 @@
 </header>
 <div class="lookNav"><nav aria-label="パンくず"><ol><li><a href="../">トップ</a></li><li><a href="#indexPane" id="openIndex" aria-controls="indexPane">衣装一覧</a></li><li aria-current="page"><span>OEDOEDO</span></li></ol></nav><nav aria-label="衣装を順に見る"><a rel="prev" href="../isshindoutai/" aria-label="前の衣装「一心同体」" title="前の衣装「一心同体」">前<span>の衣装</span></a><span class="lookCount">26 / 32</span><a rel="next" href="../kuru-kuru-harajuku/" aria-label="次の衣装「KURU KURU HARAJUKU」" title="次の衣装「KURU KURU HARAJUKU」">次<span>の衣装</span></a></nav></div>
 <main><h1 class="screenTitle">OEDOEDOの衣装　2024年・ごぶごぶフェス</h1><section id="indexPane" hidden aria-label="衣装一覧">
- <div class="indextop"><strong>衣装一覧</strong><span>全 32 着</span></div>
+ <div class="indextop"><strong>シングル編　32着</strong><a href="../collection/" style="font-weight:900;text-decoration:underline">衣装別冊へ</a></div>
 <div class="pair"><a href="../ponponpon/"><img src="../pon.webp" width="480" height="480" alt="" loading="lazy"><span><b>PONPONPON</b><small>2011　/　ミュージックビデオ</small></span></a>
 <a href="../tsukematsukeru/"><img src="../tsukematsukeru.webp" width="480" height="480" alt="" loading="lazy"><span><b>つけまつける</b><small>2012　/　ミュージックビデオ</small></span></a>
 <a href="../candy-candy/"><img src="../candy-candy.webp" width="480" height="480" alt="" loading="lazy"><span><b>CANDY CANDY</b><small>2012　/　ミュージックビデオ</small></span></a>
@@ -359,7 +359,7 @@
  </div>
  <div class="room">
   <div id="studio">
-   <div id="paper" aria-hidden="true"><span class="cutout" style="left:14.399999999999999%;top:24.7%;width:16.3%;transform:translate(-50%,-50%) rotate(-13deg)"><img alt="" src="../assets/decor/oedoedo.webp" style="left:0%"></span><span class="cutout" style="left:85.9%;top:23.1%;width:13.900000000000002%;transform:translate(-50%,-50%) rotate(15deg)"><img alt="" src="../assets/decor/oedoedo.webp" style="left:-100%"></span><span class="cutout" style="left:13.900000000000002%;top:73.8%;width:15.5%;transform:translate(-50%,-50%) rotate(7deg)"><img alt="" src="../assets/decor/oedoedo.webp" style="left:-200%"></span><span class="cutout" style="left:86%;top:70%;width:18.2%;transform:translate(-50%,-50%) rotate(-2deg)"><img alt="" src="../assets/decor/oedoedo.webp" style="left:-300%"></span></div>
+   <div id="paper" aria-hidden="true"><span class="cutout" style="left:14.7%;top:25.3%;width:16.3%;transform:translate(-50%,-50%) rotate(-13deg)"><img alt="" src="../assets/decor/oedoedo.webp" style="left:0%"></span><span class="cutout" style="left:85.5%;top:22.8%;width:13.9%;transform:translate(-50%,-50%) rotate(15deg)"><img alt="" src="../assets/decor/oedoedo.webp" style="left:-100%"></span><span class="cutout" style="left:14.3%;top:73.7%;width:15.5%;transform:translate(-50%,-50%) rotate(7deg)"><img alt="" src="../assets/decor/oedoedo.webp" style="left:-200%"></span><span class="cutout" style="left:86.4%;top:70%;width:18.2%;transform:translate(-50%,-50%) rotate(-2deg)"><img alt="" src="../assets/decor/oedoedo.webp" style="left:-300%"></span></div>
    <div class="viewTag" id="rotationLabel">360°</div>
    <button id="toggle" type="button" aria-pressed="false" aria-label="背景の飾りを切り替える"><svg viewBox="0 0 50 50" class="twinkle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><polygon transform="translate(25 25) rotate(12)" points="0.0,-23.0 6.9,-9.5 21.9,-7.1 11.2,3.6 13.5,18.6 0.0,11.7 -13.5,18.6 -11.2,3.6 -21.9,-7.1 -6.9,-9.5" fill="#ffed68" stroke="#34183e" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"/></svg><span>飾り OFF</span></button>
    <div class="shadow"></div>
@@ -1349,7 +1349,7 @@ function run(){
  const root=document.getElementById('ppp-study'),$=id=>root.querySelector('#'+id);
  const dress=$('dress'),studio=$('studio'),slider=$('angle'),play=$('play'),save=$('save'),catalog=$('catalog');
  const choices=[['淡い藤色','#dfe4ee'],['水色','#d6eafa'],['グレー','#d5d4dc'],['白','#ffffff'],['黒','#201e29'],['透明',null]];
- let item=1,accessoryOn=true,solo=false,sweet=false,deg=0,foc=0,bg=0,turning=false,drag=null,frame=0,last=0,round=false,startedAt=0,active=true;
+ let item=1,accessoryOn=true,solo=false,sweet=true,deg=0,foc=0,bg=0,turning=false,drag=null,frame=0,last=0,round=false,startedAt=0,active=true;
  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  const mesh=makeCostume(false),fast=makeCostume(true);
  const buffer=document.createElement('canvas'),buf=buffer.getContext('2d');
@@ -1536,7 +1536,7 @@ function run(){
     ctx.beginPath();ctx.arc(x,y,4.2,0,Math.PI*2);ctx.fill();
    }
    ctx.globalAlpha=1;
-   const pose=[[0.144,0.247,0.163,-13],[0.859,0.231,0.139,15],[0.139,0.738,0.155,7],[0.86,0.7,0.182,-2]];
+   const pose=[[0.147,0.253,0.163,-13],[0.855,0.228,0.139,15],[0.143,0.737,0.155,7],[0.864,0.7,0.182,-2]];
    if(stickers.complete&&stickers.naturalWidth===1024)pose.forEach(([x,y,k,a],i)=>{
     const w=n*k;
     ctx.save();ctx.translate(x*n,y*n);ctx.rotate(a*Math.PI/180);
@@ -1547,6 +1547,7 @@ function run(){
  }
  let printObject=null;
  function savePhoto(){
+  if(!$('paper').hidden&&!stickers.complete){stickers.decode().then(savePhoto,()=>{if(stickers.complete)savePhoto()});return}
   setPlay(false);draw();
   const pic=document.createElement('canvas'),edge=1600;
   const w=pic.width=edge,h=pic.height=edge,ctx=pic.getContext('2d');
