@@ -1,0 +1,25 @@
+{
+  "name": "きゃりーぱみゅぱみゅ衣装研究",
+  "short_name": "KPP 衣装研究",
+  "description": "きゃりーぱみゅぱみゅのMVやライブに登場した衣装32着を、靴の裏までぐるりと。髪飾り、小道具、布の重なりを3Dと資料でたどる非公式の衣装研究サイトです。",
+  "lang": "ja",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#ffbad8",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

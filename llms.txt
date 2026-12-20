@@ -1,0 +1,42 @@
+# きゃりーぱみゅぱみゅ衣装研究
+
+> きゃりーぱみゅぱみゅのMVやライブに登場した衣装32着を、靴の裏までぐるりと。髪飾り、小道具、布の重なりを3Dと資料でたどる非公式の衣装研究サイトです。
+
+## 展示台帳
+
+- [PONPONPON](https://djnaoyaman.github.io/kpp/ponponpon/)　2011年 ミュージックビデオ。子どものころ、何に乗ってた？。
+- [つけまつける](https://djnaoyaman.github.io/kpp/tsukematsukeru/)　2012年 ミュージックビデオ。食べ終わっても捨てられない。
+- [CANDY CANDY](https://djnaoyaman.github.io/kpp/candy-candy/)　2012年 ミュージックビデオ。ピンクのブーツの終着点。
+- [ファッションモンスター](https://djnaoyaman.github.io/kpp/fashion-monster/)　2012年 ミュージックビデオ。縞の行き先を追う。
+- [キミに100パーセント](https://djnaoyaman.github.io/kpp/kimi-100/)　2016年 日本武道館公演。花びらの隙間から。
+- [ふりそでーしょん](https://djnaoyaman.github.io/kpp/furisodation/)　2013年 ミュージックビデオ。本人には読めない「20」。
+- [にんじゃりばんばん](https://djnaoyaman.github.io/kpp/ninjari-ban-ban/)　2013年 ミュージックビデオ。白いつま先で忍び足。
+- [インベーダーインベーダー](https://djnaoyaman.github.io/kpp/invader-invader/)　2013年 ミュージックビデオ。耳もとから、宇宙へ。
+- [もったいないとらんど](https://djnaoyaman.github.io/kpp/mottai-nightland/)　2013年 ミュージックビデオ。月夜に選んだ靴の色。
+- [ゆめのはじまりんりん](https://djnaoyaman.github.io/kpp/yume-no-hajima-ring-ring/)　2014年 ミュージックビデオ。袴のずっと下のほうに。
+- [ファミリーパーティー](https://djnaoyaman.github.io/kpp/family-party/)　2014年 ミュージックビデオ。四本とも、親指がある。
+- [きらきらキラー](https://djnaoyaman.github.io/kpp/kira-kira-killer/)　2014年 ミュージックビデオ。雨が降りそうな襟元。
+- [もんだいガール](https://djnaoyaman.github.io/kpp/mondai-girl/)　2015年 ミュージックビデオ。三角の向こうが透けている。
+- [Crazy Party Night 〜ぱんぷきんの逆襲〜](https://djnaoyaman.github.io/kpp/crazy-party-night/)　2015年 ミュージックビデオ。裾の内側に赤が待っている。
+- [最&高](https://djnaoyaman.github.io/kpp/sai-and-kou/)　2016年 ミュージックビデオ。肩から先は機械まかせ。
+- [原宿いやほい](https://djnaoyaman.github.io/kpp/harajuku-iyahoi/)　2017年 ミュージックビデオ。銀色にも持ち場がある。
+- [良すた](https://djnaoyaman.github.io/kpp/easta/)　2017年 ミュージックビデオ。グレーが忙しい。
+- [きみのみかた](https://djnaoyaman.github.io/kpp/kimi-no-mikata/)　2018年 ミュージックビデオ。いちばん下にも、窓がある。
+- [きみがいいねくれたら](https://djnaoyaman.github.io/kpp/kimi-ga-iine-kuretara/)　2019年 ミュージックビデオ。手を振った、そのあとに。
+- [かまいたち](https://djnaoyaman.github.io/kpp/kamaitachi/)　2020年 ミュージックビデオ。房がいちばん忙しい。
+- [にんじゃりばんばん Steve Aoki Remix](https://djnaoyaman.github.io/kpp/ninjari-steve-aoki-remix/)　2021年 JAPAN JAM 2021。赤のなかの、ほんの少しの白。
+- [ガムガムガール](https://djnaoyaman.github.io/kpp/gum-gum-girl/)　2021年 ミュージックビデオ。膝を境に、話が変わる。
+- [原点回避](https://djnaoyaman.github.io/kpp/genten-kaihi/)　2021年 ミュージックビデオ。逃げ足にも赤。
+- [メイビーベイビー](https://djnaoyaman.github.io/kpp/maybe-baby/)　2022年 ロサンゼルス公演。横顔にだけ現れる銅色。
+- [一心同体](https://djnaoyaman.github.io/kpp/isshindoutai/)　2022年 ミュージックビデオ。青はひだの奥で待っている。
+- [OEDOEDO](https://djnaoyaman.github.io/kpp/oedoedo/)　2024年 ごぶごぶフェス。白い服のいちばん下。
+- [KURU KURU HARAJUKU](https://djnaoyaman.github.io/kpp/kuru-kuru-harajuku/)　2025年 ASOBIEXPO 2025。ぐるりと回すと、裾が上がる。
+- [dreamin dreamin](https://djnaoyaman.github.io/kpp/dreamin-dreamin/)　2025年 LINE CUBE SHIBUYA 公演。眠るには少々にぎやかな袖。
+- [現実逃避](https://djnaoyaman.github.io/kpp/genjitsu-tohi/)　2025年 ZEROTOKYO 公演。影まで蝶結び。
+- [Focus Focus](https://djnaoyaman.github.io/kpp/focus-focus/)　2026年 ミュージックビデオ。片方だけが、長い。
+- [月姫](https://djnaoyaman.github.io/kpp/tsukihime/)　2026年 ミュージックビデオ。机の下にも星がある。
+- [Pang Pang Pang](https://djnaoyaman.github.io/kpp/pang-pang-pang/)　2026年 宮古島での初披露。ひだの縁に引いた一本の線。
+
+## 資料について
+
+着用写真に写らない部分は推定を含みます。公演での着用と楽曲の公式映像の衣装は異なることがあります。個別ページの参考資料でご確認ください。

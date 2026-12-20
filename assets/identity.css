@@ -1,0 +1,23 @@
+.send{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;padding:32px 5%;background:white;color:#361530;font:700 15px/1.4 "Yu Gothic",Meiryo,sans-serif}
+.send a,.send button,#ppp-study .send :is(button,a){display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:42px;padding:9px 16px;border:2px solid #361530;font:800 14px/1.4 Arial,"Yu Gothic",Meiryo,sans-serif;background:#fff;color:#361530;text-decoration:none;border-radius:28px;cursor:pointer;box-shadow:1px 2px #361530}
+.send button[hidden],#ppp-study .send button[hidden]{display:none}.send [role=status]:empty{display:none}.send [role=status]{flex-basis:100%;text-align:center;font-size:14px;overflow-wrap:anywhere}
+.send a:hover,.send button:hover,#ppp-study .send :is(a,button):hover{background:#fff067}
+#ppp-study .top{background:white;padding-block:6px}
+#ppp-study .top a.brand{display:flex;align-items:center;text-decoration:none}
+#ppp-study .top a.brand img{height:auto;display:block;width:clamp(82px,8.2vw,114px)}
+#ppp-study .top a.brand small{letter-spacing:.14em}
+#ppp-study .text .opening{font-size:1.1em;font-weight:700;line-height:1.85}
+#ppp-study .archiveDetail{margin-top:24px;border-top:1.5px dashed #74536f;padding-block:15px}
+#ppp-study .archiveDetail summary{cursor:pointer;font-size:.93rem;font-weight:800}
+#ppp-study #field .archiveDetail p{font-size:.93rem}
+#ppp-study .screenTitle{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+#ppp-study .world:has(#indexPane:not([hidden])) .send{display:none}
+#ppp-study footer a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+ #ppp-study .top a.brand img{width:clamp(56px,16.4vw,80px)}#ppp-study .top a.brand small{font-size:clamp(7px,1.8vw,10px);letter-spacing:.02em}
+ #ppp-study .top a.brand b{font-size:clamp(10px,3.02vw,15px)}#ppp-study .top a.brand{gap:7px}
+ .send b{flex-basis:100%;text-align:center}.send{gap:10px;padding-inline:10px}
+ .send a,.send button,#ppp-study .send :is(a,button){padding:8px 12px;font-size:13px}
+ #ppp-study footer{flex-wrap:wrap;font-size:.77rem;gap:10px}
+}
+@media(max-width:375px){#ppp-study .top a.brand small{display:none}#ppp-study .top a.brand img{width:48px}}
