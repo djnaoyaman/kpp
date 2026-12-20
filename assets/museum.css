@@ -132,4 +132,20 @@ body:has(#english:target) .kx-header .kx-en,body:has(#english:target) .kx-footer
  .kx-recent>a small{font-size:10px}
  .kx-recent>a b{font-size:12px}
 }
+#indexPane #tally{white-space:nowrap}
+@media(max-width:405px){
+ #ppp-study .room .turn{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"play . angle" "track track track";gap:7px;align-items:center;padding:8px 6% 6px}
+ #ppp-study .room .turn #play{grid-area:play;min-height:36px;padding-inline:14px}
+ #ppp-study .room .turn #readout{grid-area:angle;font-size:17px;width:4em}
+ #ppp-study .room .turn .track{grid-area:track;width:100%}
+ #ppp-study .room .turn #angles button{font-size:12px;min-width:0;min-height:30px;padding-inline:2px}
+ #indexPane .tools>div button{padding-inline:1px;font-size:12px}
+}
+@media(max-width:352px){
+ #indexPane .tools>div button:nth-child(n+4){flex-basis:40%}
+ .kx-header nav{gap:7px;flex-wrap:wrap;justify-content:flex-end}
+ .kx-recent>a{flex-direction:column;justify-content:center;text-align:center;padding:6px 4px}
+ .kx-recent>a img{width:80%;height:76px}
+ .kx-banner>nav{font-size:12px}
+}
 
