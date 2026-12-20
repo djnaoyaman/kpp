@@ -584,6 +584,22 @@ function makeCostume(lite){
    return [q[0],q[1],q[2],a/TAU,part==="leg"?y:t,ao??1]
   },color,0,spec)
  }
+ 
+// KPP HAND STANDARD v2: wrist collar, elongated palm, four tapered fingers and opposed thumb.
+ function kppRelaxedHand(M,col,opts={}){
+  const length=opts.length||1,wide=opts.width||1,curl=opts.curl??.65;
+  const map=(x,y,z)=>M(x*(1+(wide-1)*Math.min(1,Math.max(0,y)/4)),y>0?y*length:y,z);
+  shape([[-1.10,0,0,1.58,1.68],[.42,0,0,1.68,1.58],[2.42,-.08,.07,2.09,1.48],[4.68,-.10,.08,2.48,1.42],[6.55,-.06,.11,2.53,1.15],[7.34,.0,.12,2.17,.88]],col,.09,38,5,map);
+  for(let j=0;j<4;j++){
+   const x=[-1.75,-.58,.60,1.72][j],l=[12.95,14.20,13.42,11.78][j],r=[.65,.69,.63,.53][j],spread=[-.30,-.08,.13,.29][j],c=curl*(.80+j*.12);
+   shape([[6.21,x,.08,r*1.04,.97],[7.42,x,.14,r,.80],[9.25,x+spread*.29,.18+c*.22,r*.91,.70],
+    [l-.95,x+spread*.86,.18+c*.81,r*.78,.57],[l-.42,x+spread,.18+c,r*.57,.42],[l-.14,x+spread,.18+c,r*.30,.24],[l,x+spread,.18+c,.035,.05]],col,.085,22,4,map);
+   if(opts.nails){const q=map(x+spread,l-.74,.18+c+.36);oval(...q,r*.62,.63,.12,opts.nails,.26,14);}
+  }
+  shape([[2.31,-1.15,.12,.76,1.01],[3.52,-2.11,.31,.93,.94],[5.25,-3.03,.51,.83,.83],[7.04,-3.52,.83,.68,.67],
+    [8.21,-3.67,1.06,.52,.48],[8.64,-3.60,1.13,.29,.27],[8.78,-3.58,1.14,.04,.05]],col,.088,24,4,map);
+ }
+
  function oval(x,y,z,rx,ry,rz,col,spec=.14,n=24,transform=null){
   grid(n,Math.max(8,Math.round(n/2)),(a,t)=>{
    a*=mirror;let b=PI*(.0005+.999*t), q=[x+rx*sin(b)*sin(a),y-ry*cos(b),z+rz*sin(b)*cos(a)];
@@ -751,15 +767,8 @@ function makeCostume(lite){
   part='hand';
   const handMap=(x,y,z)=>[side*(53.87+.45*y+.90*x),15.69+.93*y-.36*x,2.04+.118*y+z];
   mirror=side;
-  shape([[-2.2,0,0,2.12,2.13],[.01,0,0,2.27,2.14],[2.4,.11,.03,2.87,1.91],
-    [4.22,.15,.10,3.03,1.73],[5.69,.21,.08,2.6,1.43]],porcelain,.096,40,3,handMap);
-  for(let i=0;i<4;i++){
-   const x=-1.99+1.43*i,r=[.77,.83,.76,.67][i],L=[9.39,10.67,10.19,8.83][i];
-   shape([[4.31,x,0,r*1.11,1.09],[6.10,x,0,r,1.00],[L-.82,x+.04*i,-.31,r*.73,.78],
-    [L,x+.09*i,-.72,.034,.053]],porcelain,.09,16,3,handMap);
-  }
-  shape([[1.65,-1.6,.06,.87,1.18],[3.19,-2.54,.14,.98,1.19],[5.14,-3.62,-.12,.76,.91],
-    [6.44,-3.93,-.55,.49,.59],[7.13,-3.89,-.64,.04,.05]],porcelain,.09,16,3,handMap);
+  const map=(x,y,z)=>handMap(x*(1.26-.12*Math.min(1,Math.max(0,y)/6)),y,z*1.23);
+  kppRelaxedHand(map,porcelain,{curl:-.47,length:.94});
   mirror=1;layer=0;
  }
 

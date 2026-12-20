@@ -602,6 +602,22 @@ function makeCostume(lite){
    return [q[0],q[1],q[2],a/TAU,part==="leg"?y:t,ao??1]
   },color,0,spec)
  }
+ 
+// KPP HAND STANDARD v2: wrist collar, elongated palm, four tapered fingers and opposed thumb.
+ function kppRelaxedHand(M,col,opts={}){
+  const length=opts.length||1,wide=opts.width||1,curl=opts.curl??.65;
+  const map=(x,y,z)=>M(x*(1+(wide-1)*Math.min(1,Math.max(0,y)/4)),y>0?y*length:y,z);
+  shape([[-1.10,0,0,1.58,1.68],[.42,0,0,1.68,1.58],[2.42,-.08,.07,2.09,1.48],[4.68,-.10,.08,2.48,1.42],[6.55,-.06,.11,2.53,1.15],[7.34,.0,.12,2.17,.88]],col,.09,38,5,map);
+  for(let j=0;j<4;j++){
+   const x=[-1.75,-.58,.60,1.72][j],l=[12.95,14.20,13.42,11.78][j],r=[.65,.69,.63,.53][j],spread=[-.30,-.08,.13,.29][j],c=curl*(.80+j*.12);
+   shape([[6.21,x,.08,r*1.04,.97],[7.42,x,.14,r,.80],[9.25,x+spread*.29,.18+c*.22,r*.91,.70],
+    [l-.95,x+spread*.86,.18+c*.81,r*.78,.57],[l-.42,x+spread,.18+c,r*.57,.42],[l-.14,x+spread,.18+c,r*.30,.24],[l,x+spread,.18+c,.035,.05]],col,.085,22,4,map);
+   if(opts.nails){const q=map(x+spread,l-.74,.18+c+.36);oval(...q,r*.62,.63,.12,opts.nails,.26,14);}
+  }
+  shape([[2.31,-1.15,.12,.76,1.01],[3.52,-2.11,.31,.93,.94],[5.25,-3.03,.51,.83,.83],[7.04,-3.52,.83,.68,.67],
+    [8.21,-3.67,1.06,.52,.48],[8.64,-3.60,1.13,.29,.27],[8.78,-3.58,1.14,.04,.05]],col,.088,24,4,map);
+ }
+
  function oval(x,y,z,rx,ry,rz,col,spec=.14,n=24,transform=null){
   grid(n,Math.max(8,Math.round(n/2)),(a,t)=>{
    a*=mirror;let b=PI*(.0005+.999*t), q=[x+rx*sin(b)*sin(a),y-ry*cos(b),z+rz*sin(b)*cos(a)];
@@ -749,7 +765,7 @@ function makeCostume(lite){
   grid(7,54,(a,t)=>sleeve(1.21+.033*a/TAU,t*.981,.035),0xdeafbf,0,.21);
   const O=at(1).slice(0,3),K=norm(sub(O,at(.953).slice(0,3)));
   const X=norm(cross(K,[0,0,1])),B=norm(cross(X,K));
-  const palmC=add(O,K,6.03);
+  const palmC=add(O,K,7.45);
   function bellCuff(a,t,inside=false){
    const lower=max(0,X[1]*sin(a)+B[1]*cos(a));
    const flare=t**1.41;
@@ -773,21 +789,9 @@ function makeCostume(lite){
   part='hand';
   const flesh=0xf2eae4;
   tube(add(O,K,-1.23),palmC,1.53,flesh,.15,0,25);
-  const hand=(forward,side,thick)=>add(add(add(palmC,K,forward),X,side),B,thick);
-  grid(51,31,(a,t)=>{
-   const q=PI*(.003+.994*t);
-   return hand(2.12-2.88*cos(q),2.29*sin(q)*sin(-a),1.20*sin(q)*cos(a));
-  },flesh,0,.17);
-  for(let n=0;n<4;n++){
-   const side=(n-1.53)*1.08, long=[2.9,3.85,3.6,2.66][n];
-   const P=hand(3.80,side,0),Q=hand(5.55,side*1.10,-.33),R=hand(3.81+long,side*1.17,-.68);
-   tube(P,Q,.56-n*.022,flesh,.16,0,12);tube(Q,R,.48-n*.018,flesh,.16,0,12);
-   oval(...R,.48-n*.018,.48-n*.018,.48-n*.018,flesh,.16,14);
-  }
-  const dir=j?1:-1;
-  const thumbA=hand(1.30,-1.71*dir,.15),thumbB=hand(2.3,-2.83*dir,-.26),thumbC=hand(3.76,-3.05*dir,-.63);
-  tube(thumbA,thumbB,.67,flesh,.16,0,15);tube(thumbB,thumbC,.57,flesh,.16,0,15);
-  oval(...thumbC,.57,.57,.58,flesh,.16,16);
+  const hand=(x,y,z)=>add(add(add(palmC,K,y),X,x*(j?1:-1)),B,z);
+  const keepMirror=mirror;mirror=j?1:-1;
+  kppRelaxedHand(hand,flesh,{width:1.02,curl:.25});mirror=keepMirror;
   part='sleeve';
  }
 }
