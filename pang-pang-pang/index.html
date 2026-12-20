@@ -585,10 +585,10 @@ function makeCostume(lite){
   },color,0,spec)
  }
  
-// KPP HAND STANDARD v2: wrist collar, elongated palm, four tapered fingers and opposed thumb.
+// KPP HAND STANDARD v3: wrist collar, elongated palm, four tapered fingers and opposed thumb.
  function kppRelaxedHand(M,col,opts={}){
-  const length=opts.length||1,wide=opts.width||1,curl=opts.curl??.65;
-  const map=(x,y,z)=>M(x*(1+(wide-1)*Math.min(1,Math.max(0,y)/4)),y>0?y*length:y,z);
+  const length=1.33*(opts.length||1),wide=1.24*(opts.width||1),curl=opts.curl??.65;
+  const map=(x,y,z)=>M(x*(1+(wide-1)*Math.min(1,Math.max(0,y)/4)),y>0?y*length:y,z*(1+.18*Math.min(1,Math.max(0,y)/4)));
   shape([[-1.10,0,0,1.58,1.68],[.42,0,0,1.68,1.58],[2.42,-.08,.07,2.09,1.48],[4.68,-.10,.08,2.48,1.42],[6.55,-.06,.11,2.53,1.15],[7.34,.0,.12,2.17,.88]],col,.09,38,5,map);
   for(let j=0;j<4;j++){
    const x=[-1.75,-.58,.60,1.72][j],l=[12.95,14.20,13.42,11.78][j],r=[.65,.69,.63,.53][j],spread=[-.30,-.08,.13,.29][j],c=curl*(.80+j*.12);
@@ -604,7 +604,7 @@ function makeCostume(lite){
  function kppMicHand(wrist,center,direction,col,handSign=1,radius=1.43){
   const plus=(a,b,s=1)=>a.map((x,i)=>x+s*b[i]),minus=(a,b)=>plus(a,b,-1),dot=(a,b)=>a.reduce((n,x,i)=>n+x*b[i],0),unit=a=>{const l=Math.hypot(...a)||1;return a.map(x=>x/l)},cross3=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
   const A=unit(direction),w=minus(wrist,center),U=unit(minus(w,A.map(x=>x*dot(w,A)))),V=unit(cross3(A,U)).map(x=>x*handSign);
-  const p=(u,v,a)=>plus(plus(plus(center,U,u),V,v),A,a);
+  const p=(u,v,a)=>plus(plus(plus(center,U,u),V,v*1.14),A,a*1.30);
   const palmMid=p(radius+1.22,0,0),towards=unit(minus(palmMid,wrist));
   const joint=(pointList,radii)=>{
    grid(22,Math.max(16,pointList.length*5),(ang,t)=>{
@@ -619,15 +619,15 @@ function makeCostume(lite){
   joint([plus(wrist,towards,-.65),wrist,plus(wrist,towards,1.80),edge,palmMid],[1.61,1.73,1.88,2.12,1.65]);
   grid(40,38,(a,t)=>{
    const q=Math.PI*(.0005+.999*t),b=Math.sin(q),ax=-3.75*Math.cos(q);
-   return p(radius+1.28+1.29*b*Math.cos(a),2.42*b*Math.sin(a)*handSign,ax);
+   return p(radius+1.48+1.49*b*Math.cos(a),2.42*b*Math.sin(a)*handSign,ax);
   },col,0,.09);
   for(let i=0;i<4;i++){
-   const a=-2.54+1.62*i,r=[.67,.74,.72,.61][i],reach=[2.45,2.70,2.63,2.34][i],R=radius+r*.82;
+   const a=-2.54+1.62*i,r=[.77,.85,.83,.70][i],reach=[2.45,2.70,2.63,2.34][i],R=radius+r*.82;
    const pt=(theta,ax=a)=>p(R*Math.cos(theta),R*Math.sin(theta),ax);
    joint([p(radius+1.14,1.56,a),pt(.76),pt(1.36,a+.09),pt(2.02,a+.15),pt(reach,a+.20),pt(reach+.16,a+.21)],[r*1.03,r,r*.96,r*.82,r*.60,.04]);
   }
   const ta=dot(w,A)>0?3.05:-3.05, tr=radius+.74;
-  joint([p(radius+1.32,-1.12,ta),p(radius+.95,-2.13,ta*.92),p(.20,-tr,ta*.70),p(-radius*.52,-tr*.73,ta*.48),p(-radius*.78,-tr*.56,ta*.36)],[.88,.86,.74,.53,.045]);
+  joint([p(radius+1.32,-1.12,ta),p(radius+.95,-2.13,ta*.92),p(.20,-tr,ta*.70),p(-radius*.52,-tr*.73,ta*.48),p(-radius*.78,-tr*.56,ta*.36)],[1.03,.99,.86,.62,.045]);
  }
 
  function oval(x,y,z,rx,ry,rz,col,spec=.14,n=24,transform=null){
