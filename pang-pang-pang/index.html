@@ -748,7 +748,7 @@ for(const s of [-1,1]){
   return p;
  },laceIvory,17,.19);
  part='arm';layer=4;mirror=s;
- const wrist=s>0?11.3:13.5, wx=s>0?32.54:34;
+ const wrist=13.5, wx=34;
  const move=(x,y,z)=>[s*x,y,z];
  shape([[-22.91,19.63,.17,4.03,4.03],[-16.41,22.42,.38,3.75,3.85],[-9.58,25.79,.56,3.2,3.1],
  [-4.16,27.8,.91,2.85,2.95],[1.18,29.4,1.54,2.64,2.66],[6.37,wx-1.26,2.43,2.01,2.03],
@@ -756,7 +756,7 @@ for(const s of [-1,1]){
  part='hand';
  const palm=(x,y,z)=>[s*(wx+x+.14*y),wrist+y-.12*x,3.36+.14*y+z];
  if(s<0)kppRelaxedHand(palm,porcelain,{width:1.02,curl:.48});
- else {mirror=1;const A=[33.02,29.48,6.26],D=norm([.049,-.979,.18]);kppMicHand([wx+.16,wrist+1.04,3.52],add(A,D,9.6),D,porcelain,-1,1.44);}
+ else {mirror=1;const A=[34.48,31.68,6.26],D=norm([.049,-.979,.18]);kppMicHand([wx+.16,wrist+1.04,3.52],add(A,D,9.6),D,porcelain,-1,1.44);}
  mirror=1;layer=0;
 }
 
@@ -941,7 +941,7 @@ for(const [side,x,z,yaw] of [[-1,-9.88,.3,-.41],[1,9.93,3.14,.13]]){
  layer=0;part='leg';
 }
 part='microphone';layer=1;
-const A=[33.02,29.48,6.26],D=norm([.049,-.979,.18]);
+const A=[34.48,31.68,6.26],D=norm([.049,-.979,.18]);
 turned(A,D,[[0,.04],[.09,1.01],[.23,1.21],[.62,1.29],[3.53,1.32],[8.5,1.41],[12.54,1.55],[13.14,1.63]],
  0x28252a,.31,0,48);
 turned(A,D,[[.17,1.20],[.31,1.26],[.51,1.26],[.63,1.24]],0x59555e,.44,0,45);

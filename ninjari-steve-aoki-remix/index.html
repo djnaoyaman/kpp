@@ -680,7 +680,7 @@ function makeCostume(lite){
 const scarlet=0xd9162b, satinRed=0xf13928, ivory=0xfffaf2;
 const arms=[
  {s:-1,wristX:32.65,wristY:13.22,wristZ:2.56},
- {s:1,wristX:30.85,wristY:7.94,wristZ:4.01}
+ {s:1,wristX:32.65,wristY:13.22,wristZ:4.01}
 ];
 const lacePanels=[];
 const rib=(path,width,col,twist=.28)=>{
@@ -777,7 +777,7 @@ for(const {s,wristX,wristY,wristZ} of arms){
  part='hand';
  const palm=(x,y,z)=>[s*(wristX+x+.11*y),wristY+y-.13*x,wristZ+z+.12*y];
  if(s<0)kppRelaxedHand(palm,porcelain,{curl:.35,nails:0x44977f});
- else {mirror=1;const A=[30.6,26.42,6.12],D=norm([.041,-.982,.087]);kppMicHand([wristX,wristY,wristZ],add(A,D,9.2),D,porcelain,-1,1.48);}
+ else {mirror=1;const A=[32.40,31.70,6.12],D=norm([.041,-.982,.087]);kppMicHand([wristX,wristY,wristZ],add(A,D,9.2),D,porcelain,-1,1.48);}
  mirror=1;layer=0;
 }
 
@@ -1019,7 +1019,7 @@ for(const [sign,x,z,yaw] of [[-1,-10.13,.25,-.48],[1,10.1,2.71,.16]]){
 }
 // Black stage microphone with silver grille and a narrow metallic band.
 layer=1;part='microphone';
-const A=[30.6,26.42,6.12],D=norm([.041,-.982,.087]);
+const A=[32.40,31.70,6.12],D=norm([.041,-.982,.087]);
 turned(A,D,[[0,.05],[.06,.88],[.24,1.08],[.52,1.13],[.78,1.14],[4.81,1.30],[8.65,1.53],
  [12.14,1.60],[13.24,1.60],[13.60,1.42],[13.68,1.12]],0x272932,.33,0,46);
 turned(A,D,[[.30,1.10],[.40,1.17],[.54,1.18],[.65,1.14]],0x706d75,.52,0,47);

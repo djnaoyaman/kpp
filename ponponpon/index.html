@@ -972,10 +972,11 @@ function makeCostume(lite){
  }
  // Curved gloved grip, a separate forearm and a bent elbow in the mic pose
  layer=5;part='holding';
- const elbow=[26.9,-1.4,1.9],wrist=[30.8,-6.3,15.1];
- turned([17.76,-24.7,.04],sub(elbow,[17.76,-24.7,.04]),[[0,3.82],[4,4.17],[8,4.03],[14,3.64],[19,3.05],[23.2,2.96],[25,2.97]],porcelain,.08);
+ const shoulder=[17.76,-24.7,.04],elbow=[26.9,4.3,1.9],wrist=[30.8,-6.3,15.1];
+ const armScale=(p,A,B)=>p.map(([d,r])=>[d*Math.hypot(...sub(B,A))/p.at(-1)[0],r]);
+ turned(shoulder,sub(elbow,shoulder),armScale([[0,3.82],[4,4.17],[8,4.03],[14,3.64],[19,3.05],[23.2,2.96],[25,2.97]],shoulder,elbow),porcelain,.08);
  oval(...elbow,3.15,3.13,3.16,porcelain,.08);
- turned(elbow,sub(wrist,elbow),[[-1.1,2.91],[1.45,3.24],[3.4,3.36],[6.5,3.04],[9.8,2.63],[12.3,2.19],[16,2.03]],porcelain,.092);
+ turned(elbow,sub(wrist,elbow),armScale([[-1.1,2.91],[1.45,3.24],[3.4,3.36],[6.5,3.04],[9.8,2.63],[12.3,2.19],[16,2.03]],elbow,wrist),porcelain,.092);
  const cuffAxis=norm(sub(wrist,elbow));
  turned(wrist,cuffAxis,[[-2.9,2.34],[-2.5,2.95],[-2,2.98],[-1.07,2.56],[.42,2.37],[2,2.82],[3.2,2.3]],optic,.114);
  tube(add(wrist,cuffAxis,-2.85),add(wrist,cuffAxis,-2.27),3.03,pink,.23);
