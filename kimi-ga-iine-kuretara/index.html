@@ -762,7 +762,7 @@ function makeCostume(lite){
   grid(7,54,(a,t)=>sleeve(1.21+.033*a/TAU,t*.981,.035),0xdeafbf,0,.21);
   const O=at(1).slice(0,3),K=norm(sub(O,at(.953).slice(0,3)));
   const X=norm(cross(K,[0,0,1])),B=norm(cross(X,K));
-  const palmC=add(O,K,11.25);
+  const palmC=add(O,K,6.15);
   function bellCuff(a,t,inside=false){
    const lower=max(0,X[1]*sin(a)+B[1]*cos(a));
    const flare=t**1.41;
@@ -788,7 +788,7 @@ function makeCostume(lite){
   tube(add(O,K,-1.23),palmC,1.53,flesh,.15,0,25);
   const hand=(x,y,z)=>add(add(add(palmC,K,y),X,x*(j?1:-1)),B,z);
   const keepMirror=mirror;mirror=j?1:-1;
-  kppRelaxedHand(hand,flesh,{width:1.02,curl:.25});mirror=keepMirror;
+  kppRelaxedHand(hand,flesh,{length:.88,width:1.12,curl:.80});mirror=keepMirror;
   part='sleeve';
  }
 }

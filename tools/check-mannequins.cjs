@@ -1,0 +1,19 @@
+'use strict';
+// Render the published archive source itself, without browsers or dependencies.
+// Usage: node tools/check-mannequins.cjs [site-root]
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=process.argv[2]||path.resolve(__dirname,'..');
+const slugs=["best-dresser","budokan-fairy","budokan-patchwork","budokan-pierrot","budokan-uma","candy-candy","cherry-gown","coachella-stars","crazy-party-night","dreamin-dreamin","easta","family-party","family-silver","family-sports","fashion-monster","focus-focus","furisodation","genjitsu-tohi","genten-kaihi","gum-gum-girl","harajuku-ambassador","harajuku-iyahoi","icenomi-mi","invader-invader","isshindoutai","kamaitachi","kimi-100","kimi-ga-iine-kuretara","kimi-no-mikata","kira-kira-killer","kohaku-hime","kuru-kuru-harajuku","kyoto-trains","london-nanda","maybe-baby","mondai-girl","mottai-curls","mottai-nightland","mottai-pajamas","ninjari-ban-ban","ninjari-princess","ninjari-steve-aoki-remix","oedoedo","oto-daimyo","oto-ikki","oto-princess","pang-pang-pang","ponponpon","poppp-la","sai-and-kou","shibuya-furisode","shibuya-stage","tokyo-highway","tsukematsukeru","tsukihime","usj-hakama","yume-no-hajima-ring-ring"];
+const failures=[];let frames=0;
+const selected=process.argv[3]?[process.argv[3]]:slugs;if(selected.some(s=>!slugs.includes(s)))throw Error('unknown costume');
+for(const slug of selected){try{
+ const html=fs.readFileSync(path.join(root,slug,'index.html'),'utf8');
+ const src=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(x=>x.includes('function makeCostume(lite)')&&x.includes('function paint('));
+ if(!src)throw Error('model script missing');new vm.Script(src);
+ const {makeCostume,paint,t}=vm.runInNewContext(src.split('function run(){')[0]+'return {makeCostume,paint,t:typeof eyePrint==="function"?eyePrint():null};})()',{}, {timeout:30000});
+ const m=makeCostume(true);if(!m.v.length||m.v.some(x=>!Number.isFinite(x))||m.f.some(x=>x*9>=m.v.length))throw Error('invalid mesh');
+ const f=t?paint.bind(null,m,t):paint.bind(null,m),item=+(src.match(/let item=(\d)/)?.[1]||0);
+ for(const yaw of [0,32,90,180]){const w=300,p=new Uint8ClampedArray(w*w*4);f(p,w,w,yaw,0,item,false);if(!p.some((v,i)=>i%4===3&&v))throw Error('empty frame '+yaw);frames++;}
+ console.log(slug,'OK');
+ }catch(e){failures.push(slug+': '+e.message);}}
+console.log(frames,'frames /',selected.length,'models');if(failures.length){console.error(failures.join('\n'));process.exitCode=1;}

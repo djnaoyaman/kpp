@@ -770,7 +770,7 @@ function makeCostume(lite){
  part='bodice';
  const rounded=n=>Math.sign(n)*abs(n)**.44;
  for(let i=0;i<7;i++){
-  const q=TAU*i/7,cy=16.2-.9*sin(q),cx=37.06+3.44*sin(q),cz=3.7+3.39*cos(q);
+  const q=TAU*i/7,cy=7.7-.9*sin(q),cx=35.56+3.44*sin(q),cz=3.7+3.39*cos(q);
   grid(44,15,(a,t)=>{
    const u=rounded(sin(a)),v=rounded(cos(a)),r=1.25+.34*cos(TAU*t),d=.38*sin(TAU*t);
    const tilt=(i%2?-.45:.45),ring=r*u,span=r*v;
@@ -1067,6 +1067,13 @@ function makeCostume(lite){
  layer=0;
 }
 
+ // KPP body proportions: shorten the exposed arm while retaining the shoulder and palm.
+ for(const g of groups)if(g.part==='arm'||g.part==='hand')for(let n=g.offset;n<g.last;n++){
+   const k=n*9,side=Math.sign(verts[k]),y=verts[k+1],arm=g.part==='arm';
+   const q=arm?sat((y+25)/45.5):1;
+   verts[k]-=side*1.5*q;verts[k+1]-=8.5*q;
+   if(arm&&y>-25&&y<20.5){const nx=verts[k+3],ny=(verts[k+4]+side*1.5/45.5*nx)/(1-8.5/45.5),nz=verts[k+5],l=hypot(nx,ny,nz)||1;verts[k+3]=nx/l;verts[k+4]=ny/l;verts[k+5]=nz/l;}
+ }
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
 }
 

@@ -795,7 +795,7 @@ function makeCostume(lite){
 
   part='bodice';
   const band=(a,t,lift=0)=>{
-   const x=lerp(34.78,38.45,t),y=lerp(10.95,18.85,t),z=lerp(2.59,4.15,t);
+   const x=lerp(33.60,37.00,t),y=lerp(4.24,10.66,t),z=lerp(2.59,4.15,t);
    const round=.17*sin(PI*t),u=sin(a),v=cos(a),r=lerp(3.42,3.36,t)+round+lift;
    return [s*x+.91*r*u,y-.418*s*r*u-.20*v,z+(lerp(3.19,3.03,t)+round+lift)*v];
   };
@@ -1249,6 +1249,13 @@ function makeCostume(lite){
   layer=0;
  }
 
+ // KPP body proportions: shorten the exposed arm while retaining the shoulder and palm.
+ for(const g of groups)if(g.part==='arm'||g.part==='hand')for(let n=g.offset;n<g.last;n++){
+   const k=n*9,side=Math.sign(verts[k]),y=verts[k+1],arm=g.part==='arm';
+   const q=arm?sat((y+25)/45.5):1;
+   verts[k]-=side*1.5*q;verts[k+1]-=8.5*q;
+   if(arm&&y>-25&&y<20.5){const nx=verts[k+3],ny=(verts[k+4]+side*1.5/45.5*nx)/(1-8.5/45.5),nz=verts[k+5],l=hypot(nx,ny,nz)||1;verts[k+3]=nx/l;verts[k+4]=ny/l;verts[k+5]=nz/l;}
+ }
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
 }
 

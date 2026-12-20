@@ -22,4 +22,7 @@ for(const [s,a,b] of [['fashion-monster','[[-18,-22','[[17.82,-23'],['shibuya-st
 {let s=read('ninjari-steve-aoki-remix');if(!s.includes('{s:-1,wristX:32.65,wristY:13.22')||!s.includes('{s:1,wristX:32.65,wristY:13.22'))throw Error('wrist alignment')}
 {let s=read('pang-pang-pang');if(!s.includes('const wrist=13.5, wx=34;'))throw Error('wrist alignment')}
 {let p=array(read('mondai-girl'),'const arm=');let l=length(p);const stature=170.45;const ratio=l/stature;if(ratio<.25||ratio>.30)throw Error('mondai-girl arm-to-height '+ratio);console.log('mondai-girl arm length',l.toFixed(2),'ratio',ratio.toFixed(3));}
+for(const s of ['family-silver','harajuku-ambassador','mottai-curls','mottai-pajamas']){let h=read(s);if(!h.includes('map(shorten)')||!h.includes('map(handRow)')||!h.includes('const shorten='))throw Error(s+' arm shortening missing');}
+for(const s of ['candy-candy','crazy-party-night','kira-kira-killer','ninjari-ban-ban','mottai-nightland','invader-invader','tsukematsukeru'])if(!read(s).includes('KPP body proportions: shorten the exposed arm'))throw Error(s+' mannequin correction missing');
+if(!read('kimi-ga-iine-kuretara').includes('const palmC=add(O,K,6.15)'))throw Error('sleeve-to-palm gap');
 console.log('arm profile checks passed');
