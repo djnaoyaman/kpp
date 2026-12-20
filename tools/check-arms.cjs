@@ -21,4 +21,5 @@ for(const [s,a,b] of [['fashion-monster','[[-18,-22','[[17.82,-23'],['shibuya-st
 }
 {let s=read('ninjari-steve-aoki-remix');if(!s.includes('{s:-1,wristX:32.65,wristY:13.22')||!s.includes('{s:1,wristX:32.65,wristY:13.22'))throw Error('wrist alignment')}
 {let s=read('pang-pang-pang');if(!s.includes('const wrist=13.5, wx=34;'))throw Error('wrist alignment')}
+{let p=array(read('mondai-girl'),'const arm=');let l=length(p);const stature=170.45;const ratio=l/stature;if(ratio<.25||ratio>.30)throw Error('mondai-girl arm-to-height '+ratio);console.log('mondai-girl arm length',l.toFixed(2),'ratio',ratio.toFixed(3));}
 console.log('arm profile checks passed');
