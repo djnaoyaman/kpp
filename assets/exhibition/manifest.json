@@ -20,7 +20,8 @@
     "source": "/kpp/candy-candy.webp",
     "title": "CANDY CANDY",
     "look": "セーラーとピンクのブーツ",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "fashion-monster",
@@ -35,7 +36,8 @@
     "source": "/kpp/kimi-100.webp",
     "title": "キミに100パーセント",
     "look": "赤い花のドレス",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "furisodation",
@@ -50,28 +52,32 @@
     "source": "/kpp/ninjari-ban-ban.webp",
     "title": "にんじゃりばんばん",
     "look": "黒い忍者装束",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "invader-invader",
     "source": "/kpp/invader-invader.webp",
     "title": "インベーダーインベーダー",
     "look": "パッチワークのドレス",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "mottai-nightland",
     "source": "/kpp/mottai-nightland.webp",
     "title": "もったいないとらんど",
     "look": "月と踊るドレス",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "yume-no-hajima-ring-ring",
     "source": "/kpp/yume-no-hajima-ring-ring.webp",
     "title": "ゆめのはじまりんりん",
     "look": "卒業式の袴",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "family-party",
@@ -86,321 +92,367 @@
     "source": "/kpp/kira-kira-killer.webp",
     "title": "きらきらキラー",
     "look": "銀の鎧と雲のスカート",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "mondai-girl",
     "source": "/kpp/mondai-girl.webp",
     "title": "もんだいガール",
     "look": "三角形のスカート",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "crazy-party-night",
     "source": "/kpp/crazy-party-night.webp",
     "title": "Crazy Party Night 〜ぱんぷきんの逆襲〜",
     "look": "ハロウィンの縞模様",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "sai-and-kou",
     "source": "/kpp/sai-and-kou.webp",
     "title": "最&amp;高",
     "look": "打楽器を鳴らすロボット",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "harajuku-iyahoi",
     "source": "/kpp/harajuku-iyahoi.webp",
     "title": "原宿いやほい",
     "look": "水色のドレスと銀の格子",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "easta",
     "source": "/kpp/easta.webp",
     "title": "良すた",
     "look": "花をまとった姫",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "kimi-no-mikata",
     "source": "/kpp/kimi-no-mikata.webp",
     "title": "きみのみかた",
     "look": "一度きりの長回し",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "kimi-ga-iine-kuretara",
     "source": "/kpp/kimi-ga-iine-kuretara.webp",
     "title": "きみがいいねくれたら",
     "look": "桜色の袖",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "kamaitachi",
     "source": "/kpp/kamaitachi.webp",
     "title": "かまいたち",
     "look": "旗を振るいたずらっ子",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "ninjari-steve-aoki-remix",
     "source": "/kpp/ninjari-steve-aoki-remix.webp",
     "title": "にんじゃりばんばん Steve Aoki Remix",
     "look": "ギンガムチェックとフリル",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "gum-gum-girl",
     "source": "/kpp/gum-gum-girl.webp",
     "title": "ガムガムガール",
     "look": "オレンジのフレアパンツ",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "genten-kaihi",
     "source": "/kpp/genten-kaihi.webp",
     "title": "原点回避",
     "look": "逃げる足とリボン",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "maybe-baby",
     "source": "/kpp/maybe-baby.webp",
     "title": "メイビーベイビー",
     "look": "猫耳と透ける青い袖",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "isshindoutai",
     "source": "/kpp/isshindoutai.webp",
     "title": "一心同体",
     "look": "青緑の制服とモップ",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "oedoedo",
     "source": "/kpp/oedoedo.webp",
     "title": "OEDOEDO",
     "look": "白いお茶会のドレス",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "kuru-kuru-harajuku",
     "source": "/kpp/kuru-kuru-harajuku.webp",
     "title": "KURU KURU HARAJUKU",
     "look": "桃色の段違いの裾",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "dreamin-dreamin",
     "source": "/kpp/dreamin-dreamin.webp",
     "title": "dreamin dreamin",
     "look": "劇場の寝間着",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "genjitsu-tohi",
     "source": "/kpp/genjitsu-tohi.webp",
     "title": "現実逃避",
     "look": "シックリボンモンスター",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "focus-focus",
     "source": "/kpp/focus-focus.webp",
     "title": "Focus Focus",
     "look": "カーゴポケットとツインテール",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "tsukihime",
     "source": "/kpp/tsukihime.webp",
     "title": "月姫",
     "look": "テーブルの下の星",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "pang-pang-pang",
     "source": "/kpp/pang-pang-pang.webp",
     "title": "Pang Pang Pang",
     "look": "宮古島の水色の波",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "ninjari-princess",
     "source": "/kpp/ninjari-princess.webp",
     "title": "にんじゃりばんばん",
     "look": "姫の着物",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "mottai-pajamas",
     "source": "/kpp/mottai-pajamas.webp",
     "title": "もったいないとらんど",
     "look": "赤いパジャマ",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "mottai-curls",
     "source": "/kpp/mottai-curls.webp",
     "title": "もったいないとらんど",
     "look": "動物の巻き毛",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "family-sports",
     "source": "/kpp/family-sports.webp",
     "title": "ファミリーパーティー",
     "look": "白い競技服",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "family-silver",
     "source": "/kpp/family-silver.webp",
     "title": "ファミリーパーティー",
     "look": "銀のドレス",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "oto-princess",
     "source": "/kpp/oto-princess.webp",
     "title": "音ノ国",
     "look": "お姫様",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "oto-daimyo",
     "source": "/kpp/oto-daimyo.webp",
     "title": "音ノ国",
     "look": "参勤交代",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "oto-ikki",
     "source": "/kpp/oto-ikki.webp",
     "title": "音ノ国",
     "look": "一揆の踊り",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "budokan-patchwork",
     "source": "/kpp/budokan-patchwork.webp",
     "title": "キラキラ武道館",
     "look": "動物柄のパッチワーク",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "budokan-fairy",
     "source": "/kpp/budokan-fairy.webp",
     "title": "キラキラ武道館",
     "look": "ラベンダー色の妖精",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "budokan-pierrot",
     "source": "/kpp/budokan-pierrot.webp",
     "title": "キラキラ武道館",
     "look": "蛍光色のピエロ",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "cherry-gown",
     "source": "/kpp/cherry-gown.webp",
     "title": "チェリーボンボン",
     "look": "羽織ったガウン",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "tokyo-highway",
     "source": "/kpp/tokyo-highway.webp",
     "title": "トーキョーハイウェイ",
     "look": "頭にサクランボ",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "kyoto-trains",
     "source": "/kpp/kyoto-trains.webp",
     "title": "キャンディーレーサー",
     "look": "京都鉄道博物館",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "coachella-stars",
     "source": "/kpp/coachella-stars.webp",
     "title": "Coachella",
     "look": "背中のふたつの星",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "poppp-la",
     "source": "/kpp/poppp-la.webp",
     "title": "POPPP",
     "look": "ロサンゼルスの王冠",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "harajuku-ambassador",
     "source": "/kpp/harajuku-ambassador.webp",
     "title": "原宿カワイイ大使",
     "look": "おもちゃの勲章",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "usj-hakama",
     "source": "/kpp/usj-hakama.webp",
     "title": "ユニバーサル・クールジャパン",
     "look": "特命大使の袴",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "best-dresser",
     "source": "/kpp/best-dresser.webp",
     "title": "ベストドレッサー賞",
     "look": "黒いドレスと付けひげ",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "shibuya-furisode",
     "source": "/kpp/shibuya-furisode.webp",
     "title": "渋谷区新成人を祝う会",
     "look": "ユニコーンの振り袖",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "shibuya-stage",
     "source": "/kpp/shibuya-stage.webp",
     "title": "渋谷区新成人を祝う会",
     "look": "同じ柄のステージドレス",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "budokan-uma",
     "source": "/kpp/budokan-uma.png",
     "title": "UMA 105 日本武道館",
     "look": "開幕のピンクのドレス",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "london-nanda",
     "source": "/kpp/london-nanda.png",
     "title": "なんだこれくしょん ロンドン公演",
     "look": "おなかのモンスター",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "kohaku-hime",
     "source": "/kpp/kohaku-hime.png",
     "title": "第64回NHK紅白歌合戦",
     "look": "悪いお姫様の赤い着物",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   },
   {
     "slug": "icenomi-mi",
     "source": "/kpp/icenomi-mi.png",
     "title": "アイスの実",
     "look": "「み」篇の妖精のドレス",
-    "ready": false
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]
