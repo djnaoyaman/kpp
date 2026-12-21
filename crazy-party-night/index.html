@@ -543,7 +543,9 @@ function makeCostume(lite){
     const a=sat((y+21)/42);
     p[0]=x*.827-s*(.71+3.76*a)+s*(1+6*a);
     p[1]=-20.95+(y+17.41)*1.08;
-    p[2]=z*.817+.8*a;
+    const axis=21.6+.38*(y+21)+.0036*(y+21)**2;
+    p[0]+=.14*(x-s*axis)*sin(PI*a);
+    p[2]=z*(.817+.14*sin(PI*a))+.8*a;
    }else if(part==='hand'){
     p[0]=s*38.26+.865*(x-s*43.07)-s*.185*(y-19.5);
     p[1]=18.93+.948*(y-19.5)+s*.19*(x-s*43.07);
@@ -669,7 +671,7 @@ function makeCostume(lite){
  const black=0x211c24, ink=0x16131b, blackEdge=0x30242c, thread=0x4b202c;
  const armOffset=y=>{
   const t=sat((y+25)/39);
-  return 8.05*(.23*t+.77*t*t*(3-2*t));
+  return 6.1*t;
  };
  const bodyProfile=[
   [-37.0,5.75,6.54,-.35],[-35.6,9.54,7.25,-.43],[-33.1,14.72,8.84,-.42],
@@ -839,7 +841,7 @@ function makeCostume(lite){
   for(let k=group.offset*9;k<group.last*9;k+=9){
    const x=verts[k],y=verts[k+1],sign=Math.sign(x),d=(armOffset(y+.01)-armOffset(y-.01))/.02;
    const blend=group.part==='arm'?sat((y+25)/4)*sat((-10.4-y)/3.7):0;
-   const narrow=1-.18*blend;
+   const narrow=1+.04*blend;
    const center=18.2+.462*(y+24.5);
    verts[k]=sign*center+(x-sign*center)*narrow+sign*armOffset(y);
    verts[k+2]=.12+(verts[k+2]-.12)*narrow;
@@ -1259,8 +1261,8 @@ function makeCostume(lite){
  for(const g of groups)if(g.part==='arm'||g.part==='hand')for(let n=g.offset;n<g.last;n++){
    const k=n*9,side=Math.sign(verts[k]),y=verts[k+1],arm=g.part==='arm';
    const q=arm?sat((y+25)/45.5):1;
-   verts[k]-=side*1.5*q;verts[k+1]-=8.5*q;
-   if(arm&&y>-25&&y<20.5){const nx=verts[k+3],ny=(verts[k+4]+side*1.5/45.5*nx)/(1-8.5/45.5),nz=verts[k+5],l=hypot(nx,ny,nz)||1;verts[k+3]=nx/l;verts[k+4]=ny/l;verts[k+5]=nz/l;}
+   verts[k]-=side*1.5*q;verts[k+1]-=9.5*q;
+   if(arm&&y>-25&&y<20.5){const nx=verts[k+3],ny=(verts[k+4]+side*1.5/45.5*nx)/(1-9.5/45.5),nz=verts[k+5],l=hypot(nx,ny,nz)||1;verts[k+3]=nx/l;verts[k+4]=ny/l;verts[k+5]=nz/l;}
  }
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
 }
