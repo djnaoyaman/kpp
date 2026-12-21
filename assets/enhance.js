@@ -32,6 +32,14 @@
  const segmenter=new Intl.Segmenter('ja',{granularity:'word'}),han=/[\p{Script=Han}々〆]/u,skip='script,style,svg,canvas,iframe,noscript,input,textarea,select,rt,rp,ruby,[lang=en],.plain,.cutout,.sr,.screenTitle,.letterpress';
  // Keep compounds together even when the browser splits them into single kanji.
  const compounds={着いた:'ついた',着いて:'ついて',足り:'たり',平置き:'ひらおき',一着:'いっちゃく',何着:'なんちゃく',三着:'さんちゃく',長回し:'ながまわし',原曲:'げんきょく',十日間:'とおかかん',十二時:'じゅうにじ',十時:'じゅうじ',四十五分:'よんじゅうごふん',三本:'さんぼん',太腿:'ふともも',二色:'にしょく',三色:'さんしょく',膝下:'ひざした',左腕:'ひだりうで',三人:'さんにん',三年:'さんねん',三段:'さんだん',目指:'めざ',縁取:'ふちど',黒子:'くろこ',中田:'なかた',波打:'なみう',上衣:'じょうい',何時:'なんじ',五分:'ごふん',生地:'きじ',背負:'せお',出合:'であ'};
+ // Ordinal counters take め, unlike the nouns 曲目 and 着目.
+ const numbers=['','いち','に','さん','よん','ご','ろく','なな','はち','きゅう','じゅう'];
+ for(const [i,n] of [...'一二三四五六七八九十'].entries()){
+  const sound=({一:'いっ',六:'ろっ',八:'はっ',十:'じゅっ'})[n]||numbers[i+1];
+  compounds[n+'曲目']=sound+'きょくめ';
+  compounds[n+'着目']=(n==='六'?'ろく':sound)+'ちゃくめ';
+ }
+ Object.assign(compounds,{何曲目:'なんきょくめ',何着目:'なんちゃくめ',曲目:'きょくもく',着目:'ちゃくもく'});
  const phrases=new RegExp(Object.keys(compounds).sort((a,b)=>b.length-a.length).join('|'),'gu');
  function* words(v){
   let start=0;
@@ -191,6 +199,7 @@
    let r=dict[w];let left=v.slice(Math.max(0,index-6),index),right=v.slice(index+w.length,index+w.length+5);
    const stem=stems[w];
    if(compounds[w])r=compounds[w];
+   if(/[0-9０-９]$/.test(left)&&/^[曲着]目$/.test(w))r=w==='曲目'?'きょくめ':'ちゃくめ';
    if(stem&&stem[1].test(right))r=stem[0];
    if(w==='着'&&/^[けかいく]/.test(right))r='つ';
    if(w==='弾'&&right.startsWith('い'))r='ひ';
