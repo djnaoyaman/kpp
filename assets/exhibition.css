@@ -25,3 +25,57 @@
 .kx-ex-figure.kx-ex-turn{width:min(100%,calc(clamp(330px,68vh,680px) * var(--kx-ratio)));height:auto;aspect-ratio:var(--kx-ratio);max-height:100%}
 .kx-ex-turn .kx-ex-img{object-fit:fill;max-height:none}
 @media(max-width:580px){.kx-ex-figure.kx-ex-turn{width:min(100%,calc(clamp(300px,56vh,540px) * var(--kx-ratio)))}}
+
+/* Costume viewer */
+#ppp-study .kx-ex-panel,.kx-ex-panel.plain{
+ --plum:#34183e;
+ grid-column:1/-1;min-width:0;width:100%;box-sizing:border-box;
+ background:#fffaf5;color:var(--plum);border:2px solid var(--plum);
+ box-shadow:4px 5px 0 var(--plum);border-radius:24px;
+ padding:clamp(10px,2vw,22px);margin:20px 0 24px;
+ grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);
+ gap:clamp(16px,3vw,42px);align-items:center;
+}
+.kx-ex-panel .kx-ex-tools{grid-area:1/2;display:grid;gap:18px;width:min(100%,360px);align-content:center;justify-self:center}
+.kx-ex-panel .kx-ex-visual{grid-area:1/1;min-width:0;grid-template:minmax(0,1fr)/minmax(0,1fr);background:#f7dde5;border-radius:15px}
+.kx-ex-panel .kx-ex-figure{min-width:0;min-height:0;grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.kx-ex-panel .kx-ex-title{text-align:center;font-weight:900;letter-spacing:.08em}
+:is(#ppp-study,body) .kx-ex-controls{box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:4px;padding:4px;border:1px solid #d8becb;background:#f6eaf0;border-radius:28px}
+:is(#ppp-study,body) .kx-ex-toolbar .kx-ex-controls{max-width:310px}
+:is(#ppp-study,body) .kx-ex-controls button,:is(#ppp-study,body) .kx-ex-zoom button{
+ display:grid;place-items:center;min-width:0;min-height:44px;border:none;
+ border-radius:24px;font-size:14px;line-height:1.25;font-family:inherit;font-weight:800;
+ padding:6px 2px;background:transparent;color:#34183e;cursor:pointer;box-shadow:none;letter-spacing:0
+}
+:is(#ppp-study,body) .kx-ex-controls button[aria-pressed=true]{background:#34183e;color:white}
+:is(#ppp-study,body) .kx-ex-angles{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;border:0;padding:0;background:none}
+:is(#ppp-study,body) .kx-ex-angles button{font-size:13px;border:1px solid #dac5d1;background:white}
+:is(#ppp-study,body) .kx-ex-angles button[aria-pressed=true]{color:#34183e;background:#ffdaeb;border-color:#b91a63}
+.kx-ex-panel .kx-ex-zoom{right:9px;bottom:9px;display:flex;align-items:center;background:white;border:1px solid #34183e;box-shadow:0 2px 0 #34183e}
+:is(#ppp-study,body) .kx-ex-zoom button{width:44px;font-size:22px;font-weight:500}
+.kx-ex-zoom:after{content:'';position:absolute;left:50%;height:18px;border-left:1px solid #ddcbd6;pointer-events:none}
+:is(#ppp-study,body) .kx-ex-zoom button:disabled{opacity:.35;cursor:default}
+:is(#ppp-study,body) .kx-ex-jump{
+ box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;
+ min-height:62px;padding:9px 17px;border:2px solid #34183e;border-radius:16px;
+ background:#fff06a;color:#34183e;text-decoration:none;box-shadow:0 3px 0 #34183e;
+ font-size:16px;line-height:1.4;font-weight:900;transition:transform .15s,box-shadow .15s
+}
+.kx-ex-jump .kx-ex-orbit{position:relative;display:grid;place-items:center;width:48px;height:36px;font:900 15px/1 Arial,sans-serif;padding-bottom:5px;box-sizing:border-box}
+.kx-ex-orbit:before{content:'';position:absolute;inset:12px 1px 3px;border:2px solid currentColor;border-top-color:transparent;border-radius:50%}
+.kx-ex-orbit:after{content:'';position:absolute;right:0;top:14px;width:6px;height:6px;border-top:2px solid;border-left:2px solid;transform:rotate(18deg)}
+:is(#ppp-study,body) .kx-ex-jump:after{content:'';width:9px;height:9px;border-right:2px solid;border-bottom:2px solid;transform:rotate(-45deg);margin:0 2px 0 auto;flex:none}
+:is(#ppp-study,body) .kx-ex-jump:hover{background:#ffdf55}
+:is(#ppp-study,body) .kx-ex-jump:active{transform:translateY(2px);box-shadow:0 1px 0 #34183e}
+:is(#ppp-study,body) .kx-ex-note{color:#685368;text-align:left;font-size:12px!important;font-weight:500;line-height:1.8;letter-spacing:.01em;max-width:none}
+.kx-ex-target{scroll-margin-top:20px}
+@media(max-width:760px){
+ #ppp-study .kx-ex-panel,.kx-ex-panel.plain{grid-template-columns:minmax(0,1fr);gap:12px;border-radius:18px;box-shadow:3px 4px 0 #34183e}
+ .kx-ex-panel .kx-ex-tools{display:contents}
+ .kx-ex-panel .kx-ex-title{grid-area:1/1;font-size:17px!important}
+ .kx-ex-tools>.kx-ex-controls:first-of-type{grid-area:2/1}
+ .kx-ex-panel .kx-ex-visual{grid-area:3/1}
+ .kx-ex-tools>.kx-ex-angles,.kx-ex-tools>.kx-ex-jump,.kx-ex-tools>.kx-ex-note{grid-column:1;max-width:440px}
+ .kx-ex-tools>.kx-ex-note{padding:2px 4px}
+ :is(#ppp-study,body) .kx-ex-jump{font-size:15px;min-height:56px}
+}
