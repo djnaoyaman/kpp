@@ -64,3 +64,5 @@
  }).observe(document.body,{subtree:true,childList:true,characterData:true});
 })()
 
+
+;(()=>{const s=document.createElement('script');s.src='/kpp/assets/exhibition.js?v=1';document.head.append(s)})();
