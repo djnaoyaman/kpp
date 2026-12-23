@@ -12,7 +12,7 @@ for(const s of ['kuru-kuru-harajuku','genjitsu-tohi']){
  pair(s,l,r,.02);pair(s+' upper',l.slice(0,4),r.slice(0,4));pair(s+' lower',l.slice(3),r.slice(3));
  for(let i=0;i<l.length;i++)for(let j=3;j<5;j++)if(ratio(l[i][j],r[i][j])>.01)throw Error(s+' radius mismatch');
 }
-{let [l,r]=array(read('kimi-ga-iine-kuretara'),'const sleeves=');pair('kimi-ga-iine-kuretara',l,r,.02);for(let i=0;i<l.length;i++)for(let j=3;j<5;j++)if(ratio(l[i][j],r[i][j])>.01)throw Error('sleeve radius mismatch')}
+{let [l,r]=literal(read('kimi-ga-iine-kuretara').match(/const sleeves=([\s\S]*?);\n/)[1]);pair('kimi-ga-iine-kuretara',l,r,.02);for(let i=0;i<l.length;i++)for(let j=3;j<5;j++)if(ratio(l[i][j],r[i][j])>.01)throw Error('sleeve radius mismatch')}
 {let [l,r]=array(read('gum-gum-girl'),'const sleeves=');pair('gum-gum-girl',l.path,r.path,.02)}
 {let m=read('best-dresser').match(/let profile=s===1\?(\[\[.*?\]\]):(\[\[.*?\]\])/);pair('best-dresser',literal(m[1]),literal(m[2]),.02)}
 for(const [s,a,b] of [['fashion-monster','[[-18,-22','[[17.82,-23'],['shibuya-stage','[[-12,23','[[-12,-23']]){
@@ -21,8 +21,13 @@ for(const [s,a,b] of [['fashion-monster','[[-18,-22','[[17.82,-23'],['shibuya-st
 }
 {let s=read('ninjari-steve-aoki-remix');if(!s.includes('{s:-1,wristX:32.65,wristY:13.22')||!s.includes('{s:1,wristX:32.65,wristY:13.22'))throw Error('wrist alignment')}
 {let s=read('pang-pang-pang');if(!s.includes('const wrist=13.5, wx=34;'))throw Error('wrist alignment')}
-{let p=array(read('mondai-girl'),'const arm=');let l=length(p);const stature=170.45;const ratio=l/stature;if(ratio<.25||ratio>.30)throw Error('mondai-girl arm-to-height '+ratio);console.log('mondai-girl arm length',l.toFixed(2),'ratio',ratio.toFixed(3));}
+// These 14 models now use the exact PONPONPON arm geometry, not a silhouette heuristic.
+const canonicalSlugs=['candy-candy','easta','fashion-monster','furisodation','genten-kaihi','invader-invader','kimi-100','kimi-no-mikata','kira-kira-killer','mondai-girl','mottai-nightland','ninjari-ban-ban','ninjari-princess','tsukematsukeru'];
+const bodyMesh=slug=>{const html=read(slug),src=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(x=>x.includes('function makeCostume(lite)')&&x.includes('function paint('));if(!src)throw Error(slug+' missing model');return vm.runInNewContext(src.split('function run(){')[0]+'return {makeCostume};})()',{}, {timeout:30000}).makeCostume(false);};
+const armXYZ=m=>m.groups.filter(g=>g.part==='arm').flatMap(g=>Array.from({length:g.last-g.offset},(_,i)=>Array.from(m.v.slice((g.offset+i)*9,(g.offset+i)*9+3))).flat());
+const ref=armXYZ(bodyMesh('ponponpon'));
+for(const slug of canonicalSlugs){const xyz=armXYZ(bodyMesh(slug));if(xyz.length!==ref.length)throw Error(slug+' arm topology differs from PONPONPON');let d=0;for(let i=0;i<ref.length;i++)d=Math.max(d,Math.abs(xyz[i]-ref[i]));if(d!==0)throw Error(slug+' arm differs '+d);console.log(slug,'canonical arm XYZ values',xyz.length,'max deviation',d);}
 for(const s of ['family-silver','harajuku-ambassador','mottai-curls','mottai-pajamas']){let h=read(s);if(!h.includes('map(shorten)')||!h.includes('map(handRow)')||!h.includes('const shorten='))throw Error(s+' arm shortening missing');}
-for(const s of ['candy-candy','crazy-party-night','kira-kira-killer','ninjari-ban-ban','mottai-nightland','invader-invader','tsukematsukeru'])if(!read(s).includes('KPP body proportions: shorten the exposed arm'))throw Error(s+' mannequin correction missing');
+if(!read('crazy-party-night').includes('KPP body proportions: shorten the exposed arm'))throw Error('crazy-party-night mannequin correction missing');
 if(!read('kimi-ga-iine-kuretara').includes('const palmC=add(O,K,6.15)'))throw Error('sleeve-to-palm gap');
 console.log('arm profile checks passed');

@@ -534,11 +534,12 @@ function makeCostume(lite){
     p[0]=w*x;p[2]=z*w;
    }else if(part==='arm'){
     const a=sat((y+21)/42);
-    p[0]=x*.827-s*(.71+3.76*a)+s*(1+6*a);
+    // PONPONPON canonical mannequin arm; identical loft and fit.
+    p[0]=x*.827-s*(.71+3.76*a);
     p[1]=-20.95+(y+17.41)*1.08;
     p[2]=z*.817+.8*a;
    }else if(part==='hand'){
-    p[0]=s*38.26+.865*(x-s*43.07)-s*.185*(y-19.5);
+    p[0]=s*31.26+.865*(x-s*43.07)-s*.185*(y-19.5);
     p[1]=18.93+.948*(y-19.5)+s*.19*(x-s*43.07);
     p[2]=4.35+.9*(z-4.31);
    }else if(part==='leg'){
