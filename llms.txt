@@ -1,6 +1,6 @@
 # きゃりーぱみゅぱみゅ衣装研究
 
-> きゃりーぱみゅぱみゅの衣装65着を360°で。シングル編32着と衣装別冊33着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
+> きゃりーぱみゅぱみゅの衣装66着を360°で。シングル編32着と衣装別冊34着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
 
 - [English guide and index](https://djnaoyaman.github.io/kpp/en/)
 - [全衣装を探す](https://djnaoyaman.github.io/kpp/#indexPane)
@@ -79,6 +79,7 @@
 - [アイスの実｜「み」篇の妖精のドレス](https://djnaoyaman.github.io/kpp/icenomi-mi/)　2013年 広告
 - [PAMYU FES 2026｜赤い女王のドレス](https://djnaoyaman.github.io/kpp/pamyu-fes-red-queen/)　2026年 公演
 - [KURU KURU HARAJUKU｜白いトゲのパファーコート](https://djnaoyaman.github.io/kpp/kuru-kuru-harajuku-mv-2026/)　2026年 MV
+- [アイスの実｜十二単風の花文様衣装](https://djnaoyaman.github.io/kpp/icenomi-junihitoe-2015/)　2015年 広告
 - [きゃりーかぶきかぶき｜紫チェックと金の出雲阿国衣装](https://djnaoyaman.github.io/kpp/kabuki-izumo-okuni-2019/)　2019年 公演
 - [きゃりーかぶきかぶき｜ぶっ返りの赤い着物](https://djnaoyaman.github.io/kpp/kabuki-bukkaeri-2019/)　2019年 公演
 - [まぼろしのユートピア｜おしゃかカワイイ・薄桃色の和装](https://djnaoyaman.github.io/kpp/izumo-oshaka-kawaii-2019/)　2019年 公演

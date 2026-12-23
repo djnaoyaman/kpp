@@ -532,5 +532,15 @@
     "lookEn": "Purple checks and gold Izumo no Okuni costume",
     "ready": true,
     "turnRatio": 0.7782101167315175
+  },
+  {
+    "slug": "icenomi-junihitoe-2015",
+    "source": "/kpp/icenomi-junihitoe-2015.webp",
+    "title": "アイスの実",
+    "titleEn": "Ice no Mi",
+    "look": "十二単風の花文様衣装",
+    "lookEn": "Floral layered court robe",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]
