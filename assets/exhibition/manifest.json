@@ -592,5 +592,15 @@
     "lookEn": "Gold brocade and rainbow ballroom dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "coca-cola-halloween-pumpkin-2015",
+    "source": "/kpp/coca-cola-halloween-pumpkin-2015.webp",
+    "title": "HALLOWEEN DANCE PARTY",
+    "titleEn": "HALLOWEEN DANCE PARTY",
+    "look": "赤黒のかぼちゃモンスタードレス",
+    "lookEn": "Red and black pumpkin monster dress",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

@@ -50,7 +50,7 @@ for(let f of ['index.html','en/index.html']){
   let found=cards.filter(c=>c[3].toLowerCase().includes(q.toLowerCase()))
   if(found.length!==n)out.push([f,q,found.map(r=>r[4])])
  }
- for(let [type,n] of [['single',32],['extra',39],['media',5]])if(cards.filter(c=>c[1]===type||c[2]===type).length!==n)out.push('Filter '+type+' '+f)
+ for(let [type,n] of [['single',32],['extra',40],['media',6]])if(cards.filter(c=>c[1]===type||c[2]===type).length!==n)out.push('Filter '+type+' '+f)
 }
 console.log({pages:docs.length,nLinks,nLook,focus,js,json,errors:out.length})
 if(out.length){console.log(out.slice(0,15));process.exitCode=1}
