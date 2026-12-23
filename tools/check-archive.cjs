@@ -46,11 +46,11 @@ for(let f of ['index.html','en/index.html']){
  let cards=[...get(f).matchAll(/<li data-group="([^"]+)" data-source="([^"]*)" data-year="[^"]*" data-name="([^"]+)"[^>]*><a href="([^"]*)"/g)]
  assert.equal(cards.length,nLook)
  assert.equal(new Set(cards.map(c=>c[4])).size,nLook)
- for(let [q,n] of [['音ノ国',6],['武道館',5],['ファミリーパーティー',3],['コーチェラ',1],['Oto no Kuni',6],['Family Party',3],['ロンドン',1],['紅白',1],['アイスの実',1]]){
+ for(let [q,n] of [['音ノ国',7],['武道館',5],['ファミリーパーティー',3],['コーチェラ',1],['Oto no Kuni',7],['Family Party',3],['ロンドン',1],['紅白',1],['アイスの実',1]]){
   let found=cards.filter(c=>c[3].toLowerCase().includes(q.toLowerCase()))
   if(found.length!==n)out.push([f,q,found.map(r=>r[4])])
  }
- for(let [type,n] of [['single',32],['extra',32],['media',2]])if(cards.filter(c=>c[1]===type||c[2]===type).length!==n)out.push('Filter '+type+' '+f)
+ for(let [type,n] of [['single',32],['extra',33],['media',2]])if(cards.filter(c=>c[1]===type||c[2]===type).length!==n)out.push('Filter '+type+' '+f)
 }
 console.log({pages:docs.length,nLinks,nLook,focus,js,json,errors:out.length})
 if(out.length){console.log(out.slice(0,15));process.exitCode=1}
