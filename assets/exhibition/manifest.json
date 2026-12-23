@@ -632,5 +632,15 @@
     "lookEn": "Silver dress with planetary rings",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "candy-wave-rose-2022",
+    "source": "/kpp/candy-wave-rose-2022.webp",
+    "title": "CANDY WAVE",
+    "titleEn": "CANDY WAVE",
+    "look": "立体バラと水色レースのドレス",
+    "lookEn": "Floral dress with roses and blue lace",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

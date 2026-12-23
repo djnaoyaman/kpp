@@ -2483,6 +2483,39 @@
       "wear": "assets/exhibition/nisshinbo-dog-theater-2016/wear.webp",
       "wearSHA256": "f9eb656a3dc9538c697e9d294b1d9aac7e300b4a7b523fb3df284c0fbb961976",
       "thumbnailSHA256": "306fbc4a4c081cb899e97f0e16b72bf24e33307028384dc9feb27d1541807447"
+    },
+    {
+      "slug": "candy-wave-rose-2022",
+      "path": "candy-wave-rose-2022.webp",
+      "wear": "assets/exhibition/candy-wave-rose-2022/wear.webp",
+      "wearSHA256": "c68aebf147a7ddcd32adad8dd63f3ea085c4514fba3b5835284f5442122ba2d6",
+      "thumbnailSHA256": "779d0b90f91fb3bfb050d0f2d4482a6e2567886706a1277a1b3b146c8913f0ad",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        135,
+        5,
+        548,
+        1036
+      ],
+      "flag": "detected",
+      "scale": 0.42677,
+      "subject": [
+        176,
+        440
+      ],
+      "placement": [
+        94,
+        18
+      ]
     }
   ]
 }
