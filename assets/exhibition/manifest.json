@@ -454,5 +454,14 @@
     "look": "「み」篇の妖精のドレス",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "pamyu-fes-red-queen",
+    "source": "/kpp/pamyu-fes-red-queen.webp",
+    "title": "PAMYU FES 2026",
+    "look": "赤い女王のドレス",
+    "lookEn": "Red Queen gown",
+    "ready": true,
+    "turnRatio": 0.7782101167315175
   }
 ]
