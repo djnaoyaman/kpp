@@ -1,6 +1,6 @@
 # きゃりーぱみゅぱみゅ衣装研究
 
-> きゃりーぱみゅぱみゅの衣装58着を360°で。シングル編32着と衣装別冊26着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
+> きゃりーぱみゅぱみゅの衣装59着を360°で。シングル編32着と衣装別冊27着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
 
 - [English guide and index](https://djnaoyaman.github.io/kpp/en/)
 - [全衣装を探す](https://djnaoyaman.github.io/kpp/#indexPane)
@@ -78,6 +78,7 @@
 - [第64回NHK紅白歌合戦｜悪いお姫様の赤い着物](https://djnaoyaman.github.io/kpp/kohaku-hime/)　2013年 テレビ
 - [アイスの実｜「み」篇の妖精のドレス](https://djnaoyaman.github.io/kpp/icenomi-mi/)　2013年 広告
 - [PAMYU FES 2026｜赤い女王のドレス](https://djnaoyaman.github.io/kpp/pamyu-fes-red-queen/)　2026年 公演
+- [KURU KURU HARAJUKU｜白いトゲのパファーコート](https://djnaoyaman.github.io/kpp/kuru-kuru-harajuku-mv-2026/)　2026年 MV
 
 ## 資料について
 

@@ -463,5 +463,14 @@
     "lookEn": "Red Queen gown",
     "ready": true,
     "turnRatio": 0.7782101167315175
+  },
+  {
+    "slug": "kuru-kuru-harajuku-mv-2026",
+    "source": "/kpp/kuru-kuru-harajuku-mv-2026.webp",
+    "title": "KURU KURU HARAJUKU",
+    "look": "白いトゲのパファーコート",
+    "lookEn": "White spiked puffer coat",
+    "ready": true,
+    "turnRatio": 0.7782101167315175
   }
 ]
