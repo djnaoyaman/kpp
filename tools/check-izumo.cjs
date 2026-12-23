@@ -6,7 +6,7 @@ assert(code);
 const {makeCostume,paint}=vm.runInNewContext(code.split('function run(){')[0]+'return {makeCostume,paint};})()',{}, {timeout:30000});
 const rows=code.match(/const armRows=(\[\[.*?\]\]\.map\(.*?\));/s);
 assert(rows,'arm profile');const a=vm.runInNewContext(rows[1]);const len=a.slice(1).reduce((n,q,i)=>n+Math.hypot(...q.slice(0,3).map((x,j)=>x-a[i][j])),0);
-assert(code.includes('for(const s of [-1,1])')&&code.includes('shape(armRows,porcelain'),'symmetric arm paths');
+assert(code.includes('for(const s of [-1,1])')&&code.includes('shape(armRows.slice(2),porcelain'),'symmetric arm paths');
 const stature=101.8-(-42.2+(-68.9+42.79)*.922);
 assert(len/stature>=.25&&len/stature<=.30,'arm-to-height ratio '+len/stature);
 assert(code.includes('kppRelaxedHand((x,y,z)=>[s*'),'mirrored standard five-finger hands');
