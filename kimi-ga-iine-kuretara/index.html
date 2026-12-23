@@ -558,7 +558,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand';n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -779,12 +779,29 @@ function makeCostume(lite){
    const p=bellCuff(a,.913+.022*t);
    return add(p.slice(0,3),norm(sub(p.slice(0,3),add(O,K,4))),.046);
   },0xf4cbd7,0,.24);
-  part='hand';
-  const flesh=0xf2eae4;
-  tube(add(O,K,-1.23),palmC,1.92,flesh,.15,0,25);
-  const hand=(x,y,z)=>add(add(add(palmC,K,y),X,x*(j?1:-1)),B,z);
-  const keepMirror=mirror;mirror=j?1:-1;
-  kppRelaxedHand(hand,flesh,{length:1,width:1.08,curl:.48});mirror=keepMirror;
+  // Canonical mannequin beneath the long existing sleeve. Start at the concealed shoulder,
+  // follow the recorded sleeve centerline, and keep the exact initial mannequin length/radii.
+  const flesh=0xf2eae4,restRows=[[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]];
+  const rest=t=>{const [y,x,z,rx,rz]=interp(restRows,t),a=sat((y+21)/42);return [x*.827-(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a,rx*.827,rz*.817]};
+  const armPath=path.slice(1).map(r=>r.slice(0,3)).concat([palmC]);
+  const oldArm=t=>interp(armPath,t),M=lite?max(3,Math.round(33*.42)):33,arc=f=>{let d=0,q=f(0);for(let i=1;i<=M;i++){const r=f(i/M);d+=hypot(r[0]-q[0],r[1]-q[1],r[2]-q[2]);q=r}return d};
+  const ratio=arc(rest)/arc(oldArm),armRoot=oldArm(0),pose=t=>oldArm(t).map((x,k)=>armRoot[k]+ratio*(x-armRoot[k]));
+  part='posedArm';
+  grid(34,33,(a,t)=>{const C=pose(t),[,,,rx,rz]=rest(t),D=norm(sub(pose(min(1,t+.001)),pose(max(0,t-.001)))),U=norm(cross(D,[0,0,1])),V=cross(U,D);return [...add(add(C,U,rx*sin(a)),V,rz*cos(a)),a/TAU,t,1]},flesh,0,.15);
+  part='posedHand';
+  const wrist=pose(1),side=j?1:-1,keepMirror=mirror;mirror=side;
+  // Rotate the same initial hand geometry onto the posed wrist.
+  const rf=rest(1).slice(0,3),rp=rest(.96).slice(0,3);rf[0]*=side;rp[0]*=side;
+      const refK=norm(sub(rf,rp)),refX=norm(cross(refK,[0,0,1])),refB=cross(refX,refK),targetK=norm(sub(pose(1),pose(.96))),targetX=norm(cross(targetK,[0,0,1])),targetB=cross(targetX,targetK);
+      const dot3=(a,b)=>a.reduce((sum,x,i)=>sum+x*b[i],0);
+  const canonicalPalm=(x,y,z)=>{const P=[side*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x],X=P[0],Y=P[1],Z=P[2],S=X<0?-1:1;const q=sub([S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)],rf);return add(add(add(wrist,targetK,dot3(q,refK)),targetX,dot3(q,refX)),targetB,dot3(q,refB))};
+  shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],flesh,.13,34,3,canonicalPalm);
+  for(let j=0;j<4;j++){
+    const u=-2.34+j*1.69,r=[.87,.91,.83,.72][j],v=[13.7,14.45,13.95,12.1][j],ang=(j-1.6)*.35;
+    shape([[6.81,u,0,r*1.08,1.37],[8.47,u,0,r,1.01],[11.1,u+ang*.55,-.25,r*.91,.94],[v-1.43,u+ang-.19,-.81,r*.78,.79],[v-.42,u+ang-.22,-1.22,r*.62,.62],[v,u+ang-.3,-1.43,.28,.29]],flesh,.12,14,2,canonicalPalm)
+  }
+  shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],flesh,.09,18,3,canonicalPalm);
+  mirror=keepMirror;
   part='sleeve';
  }
 }

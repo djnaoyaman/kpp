@@ -531,7 +531,7 @@ function makeCostume(lite){
  const C=false,lav=0xb6a6ef,red=0xb51c42;
  const {sin,cos,PI,max,min,exp,pow,abs,hypot}=Math,TAU=2*PI;
  const sat=x=>max(0,min(x,1)),bell=(x,w)=>exp(-(x*x)/(w*w)), lerp=(a,b,t)=>a+(b-a)*t;
- const verts=[],faces=[], groups=[];
+ const verts=[],faces=[], groups=[];let armMicDelta=[0,0,0];
  let part='base',layer=0;
  function fit(p){
    const x=p[0],y=p[1],z=p[2],s=x<0?-1:1;
@@ -566,7 +566,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand';n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -772,14 +772,31 @@ function makeCostume(lite){
   for(const edge of [0,TAU])grid(6,38,(a,t)=>{
    const p=pointedWing(edge,t);p[2]-=.17*a/TAU;return p;
   },0xf884bc,0,.51);
-  part='arm';
-  grid(55,54,(a,t)=>axialRibbon(arms[i],a,t),0xf1e8e1,0,.17);
-  const origin=arms[i].at(-1).slice(0,3),prev=arms[i].at(-2).slice(0,3);
-  const K=norm(sub(origin,prev)),sx=norm(cross(K,[0,0,1])),sz=cross(sx,K),skin=0xf1e8e1;
-  const local=(x,y,z)=>add(add(add(origin,K,y),sx,x*side),sz,z);
-  const keepMirror=mirror;mirror=side;
-  if(i===0)kppRelaxedHand(local,skin,{curl:.50,width:1.02});
-  else {mirror=1;const top=[20.80,-34.70,12.25],base=[32.80,-23.60,19.70],axis=norm(sub(base,top));kppMicHand(origin,add(top,axis,12.1),axis,skin,-1,1.28);}
+  // Retain each documented arm gesture. Match the initial mannequin's true arc length and radii.
+  const restRows=[[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]];
+  const rest=t=>{const [y,x,z,rx,rz]=interp(restRows,t),a=sat((y+21)/42);return [x*.827-(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a,rx*.827,rz*.817]};
+  const old=t=>{const [x,y,z]=interp(arms[i],t),a=sat((y+21)/42),S=x<0?-1:1;return [x*.827-S*(.71+3.76*a)+S*(1+6*a),-20.95+(y+17.41)*1.08,z*.817+.8*a]};
+  const M=lite?max(3,Math.round(33*.42)):33,arc=f=>{let total=0,q=f(0);for(let j=1;j<=M;j++){const r=f(j/M);total+=hypot(r[0]-q[0],r[1]-q[1],r[2]-q[2]);q=r}return total};
+  const ratio=arc(rest)/arc(old),armRoot=old(0),pose=t=>old(t).map((x,k)=>armRoot[k]+ratio*(x-armRoot[k]));
+  part='posedArm';
+  grid(34,33,(a,t)=>{const P=pose(t),[,,,rx,rz]=rest(t),K=norm(sub(pose(min(1,t+.001)),pose(max(0,t-.001)))),X=norm(cross(K,[0,0,1])),B=cross(X,K);return [...add(add(P,X,rx*sin(a)),B,rz*cos(a)),a/TAU,t,1];},0xf1e8e1,0,.17);
+  part='posedHand';
+  const origin=pose(1),prev=pose(.96),K=norm(sub(origin,prev)),sx=norm(cross(K,[0,0,1])),sz=cross(sx,K),skin=0xf1e8e1;
+  const local=(x,y,z)=>add(add(add(origin,K,y),sx,x*side),sz,z),keepMirror=mirror;mirror=side;
+  if(i===0){
+      // Rigidly orient the initial mannequin free hand; retain its shape and size.
+      const rf=rest(1).slice(0,3),rp=rest(.96).slice(0,3);rf[0]*=side;rp[0]*=side;
+      const refK=norm(sub(rf,rp)),refX=norm(cross(refK,[0,0,1])),refB=cross(refX,refK),targetK=K,targetX=norm(cross(targetK,[0,0,1])),targetB=cross(targetX,targetK);
+      const dot3=(a,b)=>a.reduce((sum,x,i)=>sum+x*b[i],0);
+  const canonicalPalm=(x,y,z)=>{const P=[side*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x],X=P[0],Y=P[1],Z=P[2],S=X<0?-1:1;const q=sub([S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)],rf);return add(add(add(origin,targetK,dot3(q,refK)),targetX,dot3(q,refX)),targetB,dot3(q,refB))};
+  shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],skin,.13,34,3,canonicalPalm);
+  for(let j=0;j<4;j++){
+    const u=-2.34+j*1.69,r=[.87,.91,.83,.72][j],v=[13.7,14.45,13.95,12.1][j],ang=(j-1.6)*.35;
+    shape([[6.81,u,0,r*1.08,1.37],[8.47,u,0,r,1.01],[11.1,u+ang*.55,-.25,r*.91,.94],[v-1.43,u+ang-.19,-.81,r*.78,.79],[v-.42,u+ang-.22,-1.22,r*.62,.62],[v,u+ang-.3,-1.43,.28,.29]],skin,.12,14,2,canonicalPalm)
+  }
+  shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],skin,.09,18,3,canonicalPalm);
+  }
+  else {mirror=1;armMicDelta=sub(origin,arms[i].at(-1).slice(0,3));const top=add([20.80,-34.70,12.25],armMicDelta),base=add([32.80,-23.60,19.70],armMicDelta),axis=norm(sub(base,top));kppMicHand(origin,add(top,axis,12.1),axis,skin,-1,1.28);}
   mirror=keepMirror;
  }
 
@@ -1037,7 +1054,7 @@ function makeCostume(lite){
   },0xd5759e,0,.26);
  }
  layer=1;part='microphone';
- const top=[20.80,-34.70,12.25],base=[32.80,-23.60,19.70],axis=norm(sub(base,top)),h=hypot(...sub(base,top));
+ const top=add([20.80,-34.70,12.25],armMicDelta),base=add([32.80,-23.60,19.70],armMicDelta),axis=norm(sub(base,top)),h=hypot(...sub(base,top));
  turned(top,axis,[[0,.02],[.07,1.07],[.41,1.61],[1.19,1.97],[2.14,1.95],[3.04,1.76],[3.62,1.63],[3.71,1.47]],0xf5f3f5,.39,33,56);
  turned(top,axis,[[3.62,1.35],[3.70,1.56],[4.09,1.59],[4.31,1.46],[4.60,1.41],[h-.36,1.18],[h-.13,1.12],[h,.03]],0xf7f4f1,.42,0,47);
  turned(top,axis,[[4.03,1.55],[4.09,1.62],[4.23,1.63],[4.30,1.46]],0xc1bec5,.59,0,42);
