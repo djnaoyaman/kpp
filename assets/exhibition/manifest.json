@@ -562,5 +562,15 @@
     "lookEn": "Pink and turquoise conductor uniform",
     "ready": true,
     "turnRatio": 0.7782101167315175
+  },
+  {
+    "slug": "space-shower-awards-2016",
+    "source": "/kpp/space-shower-awards-2016.webp",
+    "title": "SPACE SHOWER MUSIC AWARDS",
+    "titleEn": "SPACE SHOWER MUSIC AWARDS",
+    "look": "メークルームの光沢ブルードレス",
+    "lookEn": "Silver-blue vanity dress",
+    "ready": true,
+    "turnRatio": 0.7782101167315175
   }
 ]

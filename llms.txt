@@ -1,6 +1,6 @@
 # きゃりーぱみゅぱみゅ衣装研究
 
-> きゃりーぱみゅぱみゅの衣装68着を360°で。シングル編32着と衣装別冊36着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
+> きゃりーぱみゅぱみゅの衣装69着を360°で。シングル編32着と衣装別冊37着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
 
 - [English guide and index](https://djnaoyaman.github.io/kpp/en/)
 - [全衣装を探す](https://djnaoyaman.github.io/kpp/#indexPane)
@@ -79,6 +79,7 @@
 - [アイスの実｜「み」篇の妖精のドレス](https://djnaoyaman.github.io/kpp/icenomi-mi/)　2013年 広告
 - [PAMYU FES 2026｜赤い女王のドレス](https://djnaoyaman.github.io/kpp/pamyu-fes-red-queen/)　2026年 公演
 - [KURU KURU HARAJUKU｜白いトゲのパファーコート](https://djnaoyaman.github.io/kpp/kuru-kuru-harajuku-mv-2026/)　2026年 MV
+- [SPACE SHOWER MUSIC AWARDS｜メークルームの光沢ブルードレス](https://djnaoyaman.github.io/kpp/space-shower-awards-2016/)　2016年 公演
 - [SEIBU KPP TRAIN｜桃色と水色の車掌衣装](https://djnaoyaman.github.io/kpp/seibu-kpp-train-2016/)　2016年 広告
 - [FULL CONTROL TOKYO｜光る手裏剣の桃色ドレス](https://djnaoyaman.github.io/kpp/full-control-tokyo-2013/)　2013年 公演
 - [アイスの実｜十二単風の花文様衣装](https://djnaoyaman.github.io/kpp/icenomi-junihitoe-2015/)　2015年 広告
