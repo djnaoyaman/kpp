@@ -612,5 +612,15 @@
     "lookEn": "Crimson petal dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "coca-cola-halloween-reporter-2015",
+    "source": "/kpp/coca-cola-halloween-reporter-2015.webp",
+    "title": "HALLOWEEN DANCE PARTY",
+    "titleEn": "HALLOWEEN DANCE PARTY",
+    "look": "飾り眼鏡と桃色のジャケット",
+    "lookEn": "Jeweled glasses and pink jacket",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

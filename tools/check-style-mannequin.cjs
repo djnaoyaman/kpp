@@ -3,7 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=process.argv[2]||path.resolve(__dirname,'..'),standard=JSON.parse(fs.readFileSync(path.join(root,'tools/mannequin-standard.json')));
 const read=slug=>fs.readFileSync(path.join(root,slug,'index.html'),'utf8');
 const ref=read('ponponpon'),parts=['head','neck'].map(p=>ref.match(new RegExp("part='"+p+"';shape\\(.*?\\);"))[0]);
-const slugs=['pamyu-fes-red-queen','kuru-kuru-harajuku-mv-2026','izumo-otohime-2019','midnight-sun-2023','dreamin-dreamin-apron-2025','izumo-oshaka-kawaii-2019','kabuki-bukkaeri-2019','kabuki-izumo-okuni-2019','icenomi-junihitoe-2015','full-control-tokyo-2013','seibu-kpp-train-2016','space-shower-awards-2016','crazy-party-night-birdcage-2015','aquos-kimono-ballroom-2015','coca-cola-halloween-pumpkin-2015','au-christmas-red-dress-2013'];
+const slugs=['pamyu-fes-red-queen','kuru-kuru-harajuku-mv-2026','izumo-otohime-2019','midnight-sun-2023','dreamin-dreamin-apron-2025','izumo-oshaka-kawaii-2019','kabuki-bukkaeri-2019','kabuki-izumo-okuni-2019','icenomi-junihitoe-2015','full-control-tokyo-2013','seibu-kpp-train-2016','space-shower-awards-2016','crazy-party-night-birdcage-2015','aquos-kimono-ballroom-2015','coca-cola-halloween-pumpkin-2015','au-christmas-red-dress-2013','coca-cola-halloween-reporter-2015'];
 for(const slug of slugs){
  const h=read(slug);for(const p of parts)assert(h.includes(p),slug+' head/neck changed');
  assert(h.includes(JSON.stringify(standard.arm)),slug+' canonical arm cross-sections missing');
