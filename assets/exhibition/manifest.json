@@ -542,5 +542,15 @@
     "lookEn": "Floral layered court robe",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "full-control-tokyo-2013",
+    "source": "/kpp/full-control-tokyo-2013.webp",
+    "title": "FULL CONTROL TOKYO",
+    "titleEn": "FULL CONTROL TOKYO",
+    "look": "光る手裏剣の桃色ドレス",
+    "lookEn": "Pink dress with reflective pinwheel motifs",
+    "ready": true,
+    "turnRatio": 0.7782101167315175
   }
 ]

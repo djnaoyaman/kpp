@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="256" viewBox="0 0 1024 256"><defs>
+<linearGradient id="p" x2=".8" y2="1"><stop stop-color="#ffbce5"/><stop offset=".45" stop-color="#fc6cb9"/><stop offset="1" stop-color="#c73883"/></linearGradient>
+<linearGradient id="s" x2=".7" y2="1"><stop stop-color="#f8fdff"/><stop offset=".4" stop-color="#c5d6df"/><stop offset=".7" stop-color="#edf8fc"/><stop offset="1" stop-color="#8799ad"/></linearGradient>
+<linearGradient id="g" x2=".75" y2="1"><stop stop-color="#fff3a3"/><stop offset=".52" stop-color="#e8bc48"/><stop offset="1" stop-color="#af7d23"/></linearGradient>
+<path id="blade" d="M0 1 Q8 -16 20 -29 Q37 -44 70 -55 Q61 -28 43 -7 Q22 9 0 1Z"/>
+</defs>
+<g transform="translate(128 128) scale(1.35)" stroke="#ad377a" stroke-width="3" stroke-linejoin="round">
+<path d="M-7 -11 Q-44 -44 -76 -40 L-70 45 Q-34 33 -7 10Z" fill="url(#p)"/><path d="M7 -11 Q44 -44 76 -40 L70 45 Q34 33 7 10Z" fill="url(#p)"/><path d="M-12 -10 L13 -10 L13 11 L-12 11Z" fill="#f154a7"/><path d="M-66 -28 Q-34 -11 -13 -2 M66 -28 Q34 -11 13 -2" fill="none" stroke="#ffbadc"/>
+</g>
+<g transform="translate(384 128) scale(1.35)" fill="url(#s)" stroke="#91a2b5" stroke-width="2.5"><use href="#blade"/><use href="#blade" transform="rotate(90)"/><use href="#blade" transform="rotate(180)"/><use href="#blade" transform="rotate(270)"/><circle r="8" fill="#f2faff"/></g>
+<g transform="translate(640 128) scale(1.35)"><rect x="-73" y="-42" width="146" height="84" rx="8" fill="#d7493e" stroke="#9e302a" stroke-width="3"/><path d="M-50 13 C-72 -12 -22 -39 2 -13 C24 16 -25 38 -39 10 C-50 -12 -20 -22 -10 -5 C0 11 -26 14 -26 3 M24 16 C4 -7 45 -37 65 -12 C79 9 52 28 37 18 C19 7 38 -9 49 -3" fill="none" stroke="#f8d76e" stroke-width="6" stroke-linecap="round"/></g>
+<g transform="translate(896 128) scale(1.35)" stroke="#9e3548" stroke-width="3" stroke-linejoin="round"><path d="M-25 -75 L20 -75 L19 -7 Q20 25 56 40 Q68 49 64 69 L-43 69 Q-47 57 -39 40 L-25 9Z" fill="#cd314d"/><path d="M-27 10 L-14 43 M-16 -4 L6 12 M-14 30 L12 20 M-8 38 L14 31" stroke="#fff5e8" stroke-width="6"/><path d="M-46 61 Q0 64 65 59 L64 70 L-43 70Z" fill="#fff5e8"/><path d="M-14 -52 L-28 -59 L-26 -41 L-12 -46 L4 -41 L5 -59Z M-15 -23 L-30 -30 L-29 -11 L-14 -17 L3 -11 L4 -30Z" fill="url(#g)" stroke="#c09b36"/></g>
+</svg>
