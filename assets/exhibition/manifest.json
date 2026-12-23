@@ -552,5 +552,15 @@
     "lookEn": "Pink dress with reflective pinwheel motifs",
     "ready": true,
     "turnRatio": 0.7782101167315175
+  },
+  {
+    "slug": "seibu-kpp-train-2016",
+    "source": "/kpp/seibu-kpp-train-2016.webp",
+    "title": "SEIBU KPP TRAIN",
+    "titleEn": "SEIBU KPP TRAIN",
+    "look": "桃色と水色の車掌衣装",
+    "lookEn": "Pink and turquoise conductor uniform",
+    "ready": true,
+    "turnRatio": 0.7782101167315175
   }
 ]
