@@ -63,3 +63,7 @@
 ### 衣装一覧サムネイル統一規格（2026-12-24）
 - 一覧・関連衣装・別冊・索引のサムネイルは既存の着用展示（assets/exhibition/<slug>/wear.webp）のみから生成。3Dレンダーや平置き画像は使用しない。480×480 WebP、同じピンク背景 #EEA8B9、全身は原則440px高・最大444px幅、上下左右中央、縦横比を保持。頭飾り・靴まで欠けず、衣装本体の色、造形を変更しない。明示された大きな衣装や装身具は全体が入る最大倍率まで。
 - python tools/build-thumbnails.py --slug <slug> で追加衣装を生成（Pillow・numpy・scipy）。全件仕様更新時だけ --all を使用。元の着用、平置き、回転画像を変更しない。node tools/check-thumbnails.cjs で全件の寸法、着用元と派生先のハッシュ、主要一覧の参照を検査。リストと新作の縮尺をPC・スマホで目視する。3D修正作業でサムネイルを3D画像に戻さない。
+
+
+## Exact PONPONPON body geometry (2026-12-24)
+The reference is the existing PONPONPON fitted raw cross-sections and transforms, not independently approximate profiles. Retain exact head, neck, shoulder-to-wrist and thigh-to-ankle lengths/radii; use canonical palm/fingers (only documented hand poses may differ). For modern lite models only anatomy uses the original grid minimum 16 and factors .39/.42; garment grids can remain optimized. Outer sleeves, stockings, gloves, shoes and props are independent garment meshes. A fully covered, absent leg mesh is explicitly N/A, never described as numerically verified. Use node tools/check-style-mannequin.cjs to compare actual full and lite vertices, and compare 0/32/90/180/270-degree renders with the original/reference for garment clipping, body shape and framing.

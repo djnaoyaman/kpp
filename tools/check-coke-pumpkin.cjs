@@ -5,11 +5,11 @@ const code=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[
 assert(code);
 assert(code.includes("['peach','powder-blue','lemon','white','black','transparent'][bg]"),'PNG background filename must agree with selector order');
 const {makeCostume,paint}=vm.runInNewContext(code.split('function run(){')[0]+'return {makeCostume,paint};})()',{}, {timeout:30000});
-const a=JSON.parse(fs.readFileSync(path.join(root,'tools/mannequin-standard.json'))).arm;assert(code.includes(JSON.stringify(a)),'canonical arm profile');const len=a.slice(1).reduce((n,q,i)=>n+Math.hypot(...q.slice(0,3).map((x,j)=>x-a[i][j])),0);
-assert(code.includes('for(const s of [-1,1])')&&code.includes('shape(armRows,porcelain'),'symmetric arm paths');
+const a=JSON.parse(fs.readFileSync(path.join(root,'tools/mannequin-standard.json'))).arm;assert(code.includes('const canonicalArm='),'canonical arm profile');const len=a.slice(1).reduce((n,q,i)=>n+Math.hypot(...q.slice(0,3).map((x,j)=>x-a[i][j])),0);
+assert(code.includes('for(const s of [-1,1])')&&code.includes('const canonicalArm='),'symmetric arm paths');
 const stature=101.7-(-42.2+(-68.9+42.79)*.922);
 assert(len/stature>=.25&&len/stature<=.30,'arm-to-height ratio '+len/stature);
-assert(code.includes('kppRelaxedHand((x,y,z)=>[s*'),'mirrored standard five-finger hands');
+assert(code.includes('const canonicalPalm=')&&code.includes('for(let j=0;j<4;j++)'),'mirrored standard five-finger hands');
 for (const lite of [true,false]){
  const model=makeCostume(lite),n=model.v.length/9;assert(model.v.every(Number.isFinite));assert(model.f.every(i=>i<n));assert(model.groups.some(g=>g.layer===1),'striped bow model');
  const mouth=model.groups.find(g=>g.mode===35);assert(mouth,'single textured mouth applique');

@@ -484,7 +484,7 @@ function makeCostume(lite){
  const {sin,cos,PI,max,min,exp,pow,abs,hypot}=Math,TAU=2*PI;
  const sat=x=>max(0,min(x,1)),bell=(x,w)=>exp(-(x*x)/(w*w)), lerp=(a,b,t)=>a+(b-a)*t;
  const verts=[],faces=[], groups=[];
- let part='base',layer=0;
+ let part='base',layer=0,canonicalBodyGrid=false;
  function fit(p){
    const x=p[0],y=p[1],z=p[2],s=x<0?-1:1;
    if(part==='head'){
@@ -500,7 +500,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  if(lite){const body=['head','neck','arm','hand','leg'].includes(part)&&(material===0xfff3df||canonicalBodyGrid);n=max(body?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -638,9 +638,18 @@ function makeCostume(lite){
  const armRows=[[-24.827,17.153,0,3.969,3.832],[-19.795,18.254,0.095,4.084,4.061],[-14.527,19.423,0.08,3.758,3.743],[-9.554,20.876,-0.08,3.197,3.242],[-4.89,22.447,-0.163,2.808,2.851],[-0.255,24.148,0.343,3.234,3.118],[5.562,26.406,1.218,2.97,2.799],[9.002,27.643,1.948,2.613,2.543],[15.549,30.085,3.485,2.09,2.023],[20.641,31.794,4.231,2.092,1.969]].map(q=>q);
  for(const s of [-1,1]){
   part='arm';layer=4;mirror=s;
-  shape(armRows.slice(2),porcelain,.09,40,4,(x,y,z)=>[s*x,y,z]);
+  const canonicalArm=(x,y,z)=>{x*=s;const S=x<0?-1:1,a=sat((y+21)/42);return [x*.827-S*(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a]};
+  shape([[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]],porcelain,.079,34,3,canonicalArm);
   part='hand';
-  kppRelaxedHand((x,y,z)=>[s*(31.794+.96*x+.086*y),20.641+.87*y-.08*x,4.231+.10*y+.96*z],porcelain,{width:1.01,curl:.45});
+  canonicalBodyGrid=true;
+  const canonicalPalm=(x,y,z)=>{const p=[s*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x];const X=p[0],Y=p[1],Z=p[2],S=X<0?-1:1;return [S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)]};
+  shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],porcelain,.13,34,3,canonicalPalm);
+  for(let j=0;j<4;j++){
+    const u=-2.34+j*1.69,r=[.87,.91,.83,.72][j],v=[13.7,14.45,13.95,12.1][j],ang=(j-1.6)*.35;
+    shape([[6.81,u,0,r*1.08,1.37],[8.47,u,0,r,1.01],[11.1,u+ang*.55,-.25,r*.91,.94],[v-1.43,u+ang-.19,-.81,r*.78,.79],[v-.42,u+ang-.22,-1.22,r*.62,.62],[v,u+ang-.3,-1.43,.28,.29]],porcelain,.12,14,2,canonicalPalm)
+  }
+  shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],porcelain,.09,18,3,canonicalPalm);
+  canonicalBodyGrid=false;
   mirror=1;layer=0;
  }
  const bodyRows=[[-37,5.3,5.2],[-35,12,7.5],[-31.5,16.1,9.3],[-24,16.3,10.6],[-17,14.9,10.45],[-8,12.1,9.2],[-1.5,12.4,9.2],[4,15.0,10.1]];
