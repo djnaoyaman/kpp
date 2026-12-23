@@ -21,13 +21,11 @@ for(const [s,a,b] of [['fashion-monster','[[-18,-22','[[17.82,-23'],['shibuya-st
 }
 {let s=read('ninjari-steve-aoki-remix');if(!s.includes('{s:-1,wristX:32.65,wristY:13.22')||!s.includes('{s:1,wristX:32.65,wristY:13.22'))throw Error('wrist alignment')}
 {let s=read('pang-pang-pang');if(!s.includes('const wrist=13.5, wx=34;'))throw Error('wrist alignment')}
-// These 14 models now use the exact PONPONPON arm geometry, not a silhouette heuristic.
-const canonicalSlugs=['candy-candy','easta','fashion-monster','furisodation','genten-kaihi','invader-invader','kimi-100','kimi-no-mikata','kira-kira-killer','mondai-girl','mottai-nightland','ninjari-ban-ban','ninjari-princess','tsukematsukeru'];
-const bodyMesh=slug=>{const html=read(slug),src=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(x=>x.includes('function makeCostume(lite)')&&x.includes('function paint('));if(!src)throw Error(slug+' missing model');return vm.runInNewContext(src.split('function run(){')[0]+'return {makeCostume};})()',{}, {timeout:30000}).makeCostume(false);};
+// These 19 models now use the exact PONPONPON arm geometry, not a silhouette heuristic.
+const canonicalSlugs=['crazy-party-night','family-silver','harajuku-ambassador','mottai-curls','mottai-pajamas','candy-candy','easta','fashion-monster','furisodation','genten-kaihi','invader-invader','kimi-100','kimi-no-mikata','kira-kira-killer','mondai-girl','mottai-nightland','ninjari-ban-ban','ninjari-princess','tsukematsukeru'];
+const bodyMesh=(slug,lite)=>{const html=read(slug),src=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(x=>x.includes('function makeCostume(lite)')&&x.includes('function paint('));if(!src)throw Error(slug+' missing model');return vm.runInNewContext(src.split('function run(){')[0]+'return {makeCostume};})()',{}, {timeout:30000}).makeCostume(lite);};
 const armXYZ=m=>m.groups.filter(g=>g.part==='arm').flatMap(g=>Array.from({length:g.last-g.offset},(_,i)=>Array.from(m.v.slice((g.offset+i)*9,(g.offset+i)*9+3))).flat());
-const ref=armXYZ(bodyMesh('ponponpon'));
-for(const slug of canonicalSlugs){const xyz=armXYZ(bodyMesh(slug));if(xyz.length!==ref.length)throw Error(slug+' arm topology differs from PONPONPON');let d=0;for(let i=0;i<ref.length;i++)d=Math.max(d,Math.abs(xyz[i]-ref[i]));if(d!==0)throw Error(slug+' arm differs '+d);console.log(slug,'canonical arm XYZ values',xyz.length,'max deviation',d);}
-for(const s of ['family-silver','harajuku-ambassador','mottai-curls','mottai-pajamas']){let h=read(s);if(!h.includes('map(shorten)')||!h.includes('map(handRow)')||!h.includes('const shorten='))throw Error(s+' arm shortening missing');}
-if(!read('crazy-party-night').includes('KPP body proportions: shorten the exposed arm'))throw Error('crazy-party-night mannequin correction missing');
+for(const lite of [false,true]){const ref=armXYZ(bodyMesh('ponponpon',lite));
+for(const slug of canonicalSlugs){const xyz=armXYZ(bodyMesh(slug,lite));if(xyz.length!==ref.length)throw Error(slug+' arm topology differs from PONPONPON '+lite);let d=0;for(let i=0;i<ref.length;i++)d=Math.max(d,Math.abs(xyz[i]-ref[i]));if(d!==0)throw Error(slug+' arm differs '+d+' lite='+lite);console.log(slug,'canonical arm XYZ values',xyz.length,'max deviation',d,'lite',lite);}}
 if(!read('kimi-ga-iine-kuretara').includes('const palmC=add(O,K,6.15)'))throw Error('sleeve-to-palm gap');
 console.log('arm profile checks passed');

@@ -484,11 +484,11 @@ function makeCostume(lite){
     p[0]=w*x;p[2]=z*w;
    }else if(part==='arm'){
     const a=sat((y+21)/42);
-    p[0]=x*.827-s*(.71+3.76*a)+s*(1+6*a);
+    p[0]=x*.827-s*(.71+3.76*a);
     p[1]=-20.95+(y+17.41)*1.08;
     p[2]=z*.817+.8*a;
    }else if(part==='hand'){
-    p[0]=s*38.26+.865*(x-s*43.07)-s*.185*(y-19.5);
+    p[0]=s*31.26+.865*(x-s*43.07)-s*.185*(y-19.5);
     p[1]=18.93+.948*(y-19.5)+s*.19*(x-s*43.07);
     p[2]=4.35+.9*(z-4.31);
    }else if(part==='leg'){
@@ -507,7 +507,11 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  if(lite){
+   // Match PONPONPON tessellation for canonical body lofts only; do not change garments.
+   const bodyGrid=(part==='arm'&&n===34&&m===33)||(part==='hand')||(['leg','calf','pants'].includes(part)&&n===42&&m===42);
+   n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)));
+  }
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -612,7 +616,13 @@ function makeCostume(lite){
  function legs(){
    for(const s of [-1,1]){
      part='calf';layer=0
-     shape([[14,9.05*s,0,7,7],[27,9.15*s,.33,6.9,7.13],[36,9.26*s,.35,5.45,5.6],[45,9.38*s,.69,4.01,4.06],[49,9.46*s,1.1,3.99,4.25],[54,9.57*s,.23,3.89,3.97],[62,9.73*s,-1.12,4.44,4.79],[68,9.78*s,-1,3.95,4.11],[79,9.9*s,-.55,2.61,3.18],[85.5,9.91*s,-.24,2.69,3.09],[89,9.91*s,.2,2.74,3.02]],0xea0461,.113,44,4)
+     mirror=s;
+   const canonicalLeg=(x,y,z)=>{x*=s;const S=x<0?-1:1,h=sat((y-25)/55),m=10+2.82*h;
+    const slim=.804+.023*bell(y-53,7)-.03*bell(y-77,6),w=(.893-.068*bell(y-49,12)-.047*bell(y-64,10))*slim;
+    const axis=8.56+.28*h-.54*bell(y-48,15),cz=.98*bell(y-55,7)-.96*bell(y-70,8);
+    return [S*axis+(x-S*m)*w,y-2.4*bell(y-45,14),cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7))]};
+     shape([[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]],0xea0461,.113,42,3,canonicalLeg);
+     mirror=1;
    }
  }
  function feet(){
@@ -633,18 +643,19 @@ function makeCostume(lite){
    layer=0
  }
  function arm(s,reach=40,lift=0){
-   part='limb'
-   const v=reach-40
-   const shorten=([y,x,z,...r])=>y<=-22?[y,x,z,...r]:[-22+(y+22)*.75,s*(22+(s*x-22)*.75),.4+(z-.4)*.75,...r];
-   const handRow=([y,x,z,...r])=>[y-10.5,x-s*(reach-22)*.25,z-.975,...r];
-   shape([[-31,s*17.5,0,4.37,4.37],[-22,s*22,.4,4.83,4.86],[-12,s*25.95,1,4.22,4.1],[-3,s*29.15,1.4,3.73,3.58],[2,s*(31+v*.24),2.1,3.92,3.7],[10+lift*.5,s*(35+v*.61),3.44,3.06,3.02],[18+lift,s*(39+v),4,2.33,2.37],[20+lift,s*reach,4.3,2.46,2.29]].map(shorten),porcelain,.09,36,4)
-   shape([[17.8+lift,s*(reach-.85),4.15,2.3,2.28],[20+lift,s*reach,4.48,2.61,2.54],[23+lift,s*(reach+.76),4.93,2.09,3.48],[26+lift,s*(reach+1.27),5.1,1.62,3.27],[27+lift,s*(reach+1.29),5.1,1.2,2.71]].map(handRow),porcelain,.09)
-   for(let j=0;j<4;j++){
-     const z=2.85+j*1.53,y=[30.85,32.34,32.05,31.39][j]
-     shape([[25+lift,s*(reach+1.18),z,.86,.87],[27+lift,s*(reach+1.45),z,.83,.79],[y-1.28+lift,s*(reach+1.4),z+.08*j,.72,.7],[y+lift,s*(reach+1.17),z+.08*j,.23,.18]].map(handRow),porcelain,.09,18,2)
-   }
-   shape([[21.6+lift,s*(reach+.44),6.73,1.09,1.17],[23.8+lift,s*reach,7.68,1.1,1.12],[26.75+lift,s*(reach-.77),8.45,.8,.87],[27.45+lift,s*(reach-1.03),8.46,.28,.33]].map(handRow),porcelain,.11,18,2)
+  part='arm';mirror=s;const canonicalArm=(x,y,z)=>[s*x,y,z];
+  shape([[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]],porcelain,.079,34,3,canonicalArm);
+  part='hand';
+  const palm=(x,y,z)=>[s*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x];
+  shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],porcelain,.13,34,3,palm);
+  for(let j=0;j<4;j++){
+    const u=-2.34+j*1.69,r=[.87,.91,.83,.72][j],v=[13.7,14.45,13.95,12.1][j],ang=(j-1.6)*.35;
+    shape([[6.81,u,0,r*1.08,1.37],[8.47,u,0,r,1.01],[11.1,u+ang*.55,-.25,r*.91,.94],[v-1.43,u+ang-.19,-.81,r*.78,.79],[v-.42,u+ang-.22,-1.22,r*.62,.62],[v,u+ang-.3,-1.43,.28,.29]],porcelain,.12,14,2,palm)
+  }
+  shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],porcelain,.09,18,3,palm);
+  mirror=1;
  }
+
  function bob(col,dark,long=0,puff=0){
    part='wig'
    const root=(a,t,r=0)=>{
@@ -878,7 +889,7 @@ function makeCostume(lite){
  }
  for(let h of [2.26,3.17,-8.64])tube(M(h),M(h+.24),h>0?1.77:1.31,0x7f7681,.49)
 
- for(const g of groups)if(g.layer===1&&g.part==='limb')for(let n=g.offset;n<g.last;n++){verts[9*n]+=-5.625;verts[9*n+1]+=-10.5;verts[9*n+2]+=-0.975;}
+ for(const g of groups)if(g.layer===1&&g.part==='limb')for(let n=g.offset;n<g.last;n++){verts[9*n]+=-9.0;verts[9*n+1]+=0.0;verts[9*n+2]+=-0.975;}
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
 }
 

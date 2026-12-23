@@ -541,13 +541,11 @@ function makeCostume(lite){
     p[0]=w*x;p[2]=z*w;
    }else if(part==='arm'){
     const a=sat((y+21)/42);
-    p[0]=x*.827-s*(.71+3.76*a)+s*(1+6*a);
+    p[0]=x*.827-s*(.71+3.76*a);
     p[1]=-20.95+(y+17.41)*1.08;
-    const axis=21.6+.38*(y+21)+.0036*(y+21)**2;
-    p[0]+=.14*(x-s*axis)*sin(PI*a);
-    p[2]=z*(.817+.14*sin(PI*a))+.8*a;
+    p[2]=z*.817+.8*a;
    }else if(part==='hand'){
-    p[0]=s*38.26+.865*(x-s*43.07)-s*.185*(y-19.5);
+    p[0]=s*31.26+.865*(x-s*43.07)-s*.185*(y-19.5);
     p[1]=18.93+.948*(y-19.5)+s*.19*(x-s*43.07);
     p[2]=4.35+.9*(z-4.31);
    }else if(part==='leg'){
@@ -566,7 +564,11 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  if(lite){
+   // Match PONPONPON tessellation for canonical body lofts only; do not change garments.
+   const bodyGrid=(part==='arm'&&n===34&&m===33)||(part==='hand')||(['leg','calf','pants'].includes(part)&&n===42&&m===42);
+   n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)));
+  }
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -827,7 +829,7 @@ function makeCostume(lite){
   part='bodice';
   const cuff=(a,t,lift=0)=>{
    const u=sin(a),v=cos(a),width=3.10+lift;
-   const x=44.81+.61*t,y=9.5+1.16*t,z=3.88+.15*t;
+   const x=30.10+.61*t,y=18.0+1.16*t,z=3.88+.15*t;
    return [side*x+.878*width*u,y-.47*side*width*u-.11*v,z+(2.84+lift)*v];
   };
   grid(65,18,(a,t)=>cuff(a,t,.095+.26*sin(PI*t)),0xb31e37,0,.30);
@@ -836,19 +838,7 @@ function makeCostume(lite){
   }
  }
 
- for(const group of groups){
-  if(group.part!=='arm'&&group.part!=='hand')continue;
-  for(let k=group.offset*9;k<group.last*9;k+=9){
-   const x=verts[k],y=verts[k+1],sign=Math.sign(x),d=(armOffset(y+.01)-armOffset(y-.01))/.02;
-   const blend=group.part==='arm'?sat((y+25)/4)*sat((-10.4-y)/3.7):0;
-   const narrow=1+.04*blend;
-   const center=18.2+.462*(y+24.5);
-   verts[k]=sign*center+(x-sign*center)*narrow+sign*armOffset(y);
-   verts[k+2]=.12+(verts[k+2]-.12)*narrow;
-   const nx=verts[k+3]/narrow,ny=verts[k+4]-sign*d*nx,nz=verts[k+5]/narrow,length=hypot(nx,ny,nz)||1;
-   verts[k+3]=nx/length;verts[k+4]=ny/length;verts[k+5]=nz/length;
-  }
- }
+
 }
 
 {
@@ -1257,13 +1247,6 @@ function makeCostume(lite){
  layer=0;
 }
 
- // KPP body proportions: shorten the exposed arm while retaining the shoulder and palm.
- for(const g of groups)if(g.part==='arm'||g.part==='hand')for(let n=g.offset;n<g.last;n++){
-   const k=n*9,side=Math.sign(verts[k]),y=verts[k+1],arm=g.part==='arm';
-   const q=arm?sat((y+25)/45.5):1;
-   verts[k]-=side*1.5*q;verts[k+1]-=9.5*q;
-   if(arm&&y>-25&&y<20.5){const nx=verts[k+3],ny=(verts[k+4]+side*1.5/45.5*nx)/(1-9.5/45.5),nz=verts[k+5],l=hypot(nx,ny,nz)||1;verts[k+3]=nx/l;verts[k+4]=ny/l;verts[k+5]=nz/l;}
- }
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
 }
 
