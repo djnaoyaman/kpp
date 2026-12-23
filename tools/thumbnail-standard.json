@@ -1,0 +1,2488 @@
+{
+  "version": 1,
+  "canvas": [
+    480,
+    480
+  ],
+  "fullSubjectHeight": 440,
+  "maxSubjectWidth": 444,
+  "paddingPink": "#EEA8B9",
+  "source": "approved worn display only",
+  "items": [
+    {
+      "slug": "ponponpon",
+      "path": "pon.webp",
+      "source": [
+        700,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        163,
+        1,
+        596,
+        1032
+      ],
+      "flag": "detected",
+      "scale": 0.42677,
+      "subject": [
+        185,
+        440
+      ],
+      "placement": [
+        78,
+        20
+      ],
+      "wear": "assets/exhibition/ponponpon/wear.webp",
+      "wearSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+      "thumbnailSHA256": "d1406c638ea911daf4418e87d4caee441dc4853a353bce799089b8cee47758a5"
+    },
+    {
+      "slug": "tsukematsukeru",
+      "path": "tsukematsukeru.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        205,
+        8,
+        551,
+        996
+      ],
+      "flag": "detected",
+      "scale": 0.44534,
+      "subject": [
+        154,
+        440
+      ],
+      "placement": [
+        72,
+        16
+      ],
+      "wear": "assets/exhibition/tsukematsukeru/wear.webp",
+      "wearSHA256": "6ae55f034fb66567546d6982a4dbf034b05d798f4f8dc86a16247a6921333e9f",
+      "thumbnailSHA256": "8d18913254f2dd7845f1df19f16af4c366c854d3b745514a1d7c2ea348c12832"
+    },
+    {
+      "slug": "candy-candy",
+      "path": "candy-candy.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        210,
+        4,
+        551,
+        1008
+      ],
+      "flag": "detected",
+      "scale": 0.43825,
+      "subject": [
+        149,
+        440
+      ],
+      "placement": [
+        73,
+        18
+      ],
+      "wear": "assets/exhibition/candy-candy/wear.webp",
+      "wearSHA256": "ed451a2214c2167901e833568582f340ebb779df8b3a61888d2505fb54a722c3",
+      "thumbnailSHA256": "2011121f1c223456130520d3dde1f0fbff05875c5480e510dea66b9fa9f18237"
+    },
+    {
+      "slug": "fashion-monster",
+      "path": "monster.webp",
+      "source": [
+        695,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        155,
+        12,
+        590,
+        1010
+      ],
+      "flag": "detected",
+      "scale": 0.44088,
+      "subject": [
+        192,
+        440
+      ],
+      "placement": [
+        76,
+        15
+      ],
+      "wear": "assets/exhibition/fashion-monster/wear.webp",
+      "wearSHA256": "e9237b89b3c6cb27d85bd175d6f9b3ef318a948f4dd541da498c4c9269b09de9",
+      "thumbnailSHA256": "d29b82edd4cc3b91953c8d12a018e2603ea0727ae66f4e7d2104fea43d91726e"
+    },
+    {
+      "slug": "kimi-100",
+      "path": "kimi-100.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        203,
+        11,
+        546,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.44444,
+      "subject": [
+        152,
+        440
+      ],
+      "placement": [
+        74,
+        15
+      ],
+      "wear": "assets/exhibition/kimi-100/wear.webp",
+      "wearSHA256": "4df36f5f7bb33976ff052a9a8f72be5447c34203b1f4fd712ad6535e4e388011",
+      "thumbnailSHA256": "ae4daae602db408ce11e0540316a705dc9aa7ec72c74e6f2469a20e5c6549157"
+    },
+    {
+      "slug": "furisodation",
+      "path": "furisodation.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        184,
+        11,
+        570,
+        996
+      ],
+      "flag": "detected",
+      "scale": 0.4467,
+      "subject": [
+        172,
+        440
+      ],
+      "placement": [
+        72,
+        15
+      ],
+      "wear": "assets/exhibition/furisodation/wear.webp",
+      "wearSHA256": "3989a008e93f54b9ec0204dc1efcc6afec21c0c2c41e18fe507738984f13abc7",
+      "thumbnailSHA256": "ef18cf41f9f024eb7598a85c004f0bce867dbab8af73224fa56e26c9a0869227"
+    },
+    {
+      "slug": "ninjari-ban-ban",
+      "path": "ninjari-ban-ban.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        208,
+        11,
+        553,
+        1006
+      ],
+      "flag": "detected",
+      "scale": 0.44221,
+      "subject": [
+        153,
+        440
+      ],
+      "placement": [
+        72,
+        15
+      ],
+      "wear": "assets/exhibition/ninjari-ban-ban/wear.webp",
+      "wearSHA256": "ec4207990558456ded10d9f058a480c8158670b354085975dbbe5fb4cc45467f",
+      "thumbnailSHA256": "c3d501f8564ba68d0e2f38aba735b55f457a4893abc26522f5387f6270b9471b"
+    },
+    {
+      "slug": "invader-invader",
+      "path": "invader-invader.webp",
+      "source": [
+        765,
+        1020
+      ],
+      "trim": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "box": [
+        238,
+        4,
+        544,
+        985
+      ],
+      "flag": "detected",
+      "scale": 0.44852,
+      "subject": [
+        137,
+        440
+      ],
+      "placement": [
+        65,
+        18
+      ],
+      "wear": "assets/exhibition/invader-invader/wear.webp",
+      "wearSHA256": "961157b0250a5f5a094f2e6b01624cff20db29509c5dda9e28a3349dd6af2628",
+      "thumbnailSHA256": "090a8867efb84b9a8490543abddf8d964be5fd6c53536189d15543324df4a356"
+    },
+    {
+      "slug": "mottai-nightland",
+      "path": "mottai-nightland.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        222,
+        6,
+        546,
+        989
+      ],
+      "flag": "detected",
+      "scale": 0.44761,
+      "subject": [
+        145,
+        440
+      ],
+      "placement": [
+        68,
+        17
+      ],
+      "wear": "assets/exhibition/mottai-nightland/wear.webp",
+      "wearSHA256": "2b5ca04c41cc60ca8bcb449e7b706a7b1b8e3263840d264af66ae6a216a9826d",
+      "thumbnailSHA256": "f2bb1f27dc382228f796efbfed5e32f78c0716b9111b7ccae783717751515a96"
+    },
+    {
+      "slug": "yume-no-hajima-ring-ring",
+      "path": "yume-no-hajima-ring-ring.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        95,
+        1,
+        641,
+        999
+      ],
+      "flag": "detected",
+      "scale": 0.44088,
+      "subject": [
+        241,
+        440
+      ],
+      "placement": [
+        78,
+        20
+      ],
+      "wear": "assets/exhibition/yume-no-hajima-ring-ring/wear.webp",
+      "wearSHA256": "2a1f75ce971e6763a15e729e17537e1885e5cb63a5c8ed29024e260dd3e92874",
+      "thumbnailSHA256": "ae77d496603aa8fe3a34947b186da746e824b29f8e5eae6df70c3355d8fe6758"
+    },
+    {
+      "slug": "family-party",
+      "path": "family-party.webp",
+      "source": [
+        887,
+        887
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        91,
+        24,
+        793,
+        863
+      ],
+      "flag": "detected",
+      "scale": 0.52443,
+      "subject": [
+        368,
+        440
+      ],
+      "placement": [
+        8,
+        7
+      ],
+      "wear": "assets/exhibition/family-party/wear.webp",
+      "wearSHA256": "7af00b37f56f79bcd5230bb24c4831c844aaea8b58c75f6b438bb8c0077bcebc",
+      "thumbnailSHA256": "07f7014f09e92956ea5f9f6372c7575348c55b817ce636be3d96ec38854bd1cb"
+    },
+    {
+      "slug": "kira-kira-killer",
+      "path": "kira-kira-killer.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        215,
+        8,
+        548,
+        1013
+      ],
+      "flag": "detected",
+      "scale": 0.43781,
+      "subject": [
+        146,
+        440
+      ],
+      "placement": [
+        73,
+        16
+      ],
+      "wear": "assets/exhibition/kira-kira-killer/wear.webp",
+      "wearSHA256": "6c34c3c7a3b820daa9d4cd5604246d7dd8da1075052ad9fe0222392595608f87",
+      "thumbnailSHA256": "34bc02304c94243dd378492433d013f9ae15144f0c0749f35f680f234f0585ef"
+    },
+    {
+      "slug": "mondai-girl",
+      "path": "mondai-girl.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        189,
+        11,
+        570,
+        999
+      ],
+      "flag": "detected",
+      "scale": 0.44534,
+      "subject": [
+        170,
+        440
+      ],
+      "placement": [
+        71,
+        15
+      ],
+      "wear": "assets/exhibition/mondai-girl/wear.webp",
+      "wearSHA256": "435be6f9a1af218cf30661abe6aa53f8f27e59d256a82c69fae6591ebb02d1d1",
+      "thumbnailSHA256": "3ca2f28fe61e6f37dd050c3801e0e00c9ffac532ded0d0e9fe68682b68b1a235"
+    },
+    {
+      "slug": "crazy-party-night",
+      "path": "crazy-party-night.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        201,
+        6,
+        555,
+        1013
+      ],
+      "flag": "detected",
+      "scale": 0.43694,
+      "subject": [
+        155,
+        440
+      ],
+      "placement": [
+        75,
+        17
+      ],
+      "wear": "assets/exhibition/crazy-party-night/wear.webp",
+      "wearSHA256": "f5f5ddfbff5c05ec96b24e72053880afd1cda5d20a1121889b8712ec573b8e66",
+      "thumbnailSHA256": "a51a0f3927397b200b2ff0334719bc9683cdb05b83acf589184359f036b5cbbf"
+    },
+    {
+      "slug": "sai-and-kou",
+      "path": "sai-and-kou.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        133,
+        4,
+        655,
+        1004
+      ],
+      "flag": "detected",
+      "scale": 0.44,
+      "subject": [
+        230,
+        440
+      ],
+      "placement": [
+        67,
+        18
+      ],
+      "wear": "assets/exhibition/sai-and-kou/wear.webp",
+      "wearSHA256": "44f4edeee385572286512e1dfe7c0a56a30c0c897c4f5dd44e15d9c435233b92",
+      "thumbnailSHA256": "29de15bc4c460fea1c20267e87e1ace01a35dc0279a3bbe8a6b236dffec56327"
+    },
+    {
+      "slug": "harajuku-iyahoi",
+      "path": "harajuku-iyahoi.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        167,
+        4,
+        596,
+        1018
+      ],
+      "flag": "detected",
+      "scale": 0.43393,
+      "subject": [
+        186,
+        440
+      ],
+      "placement": [
+        74,
+        18
+      ],
+      "wear": "assets/exhibition/harajuku-iyahoi/wear.webp",
+      "wearSHA256": "2fe6f55223b61ba46a6df5cac39adad9bd142da8f55f5848c313886e688fa607",
+      "thumbnailSHA256": "df024190cb7e7f7218ce993c8d6678325383039cb911216447897c2d770ce389"
+    },
+    {
+      "slug": "easta",
+      "path": "easta.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        217,
+        16,
+        546,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.4467,
+      "subject": [
+        147,
+        440
+      ],
+      "placement": [
+        70,
+        13
+      ],
+      "wear": "assets/exhibition/easta/wear.webp",
+      "wearSHA256": "33f5711bb7fdd67f62c5c6fa44c9254f4aec81146ca31ed113892535e4ff0490",
+      "thumbnailSHA256": "a9d6df5ef6a90bb65219cc160785e3f3b1728e899080a8578161a538568688a4"
+    },
+    {
+      "slug": "kimi-no-mikata",
+      "path": "kimi-no-mikata.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        217,
+        13,
+        536,
+        999
+      ],
+      "flag": "detected",
+      "scale": 0.44625,
+      "subject": [
+        142,
+        440
+      ],
+      "placement": [
+        72,
+        14
+      ],
+      "wear": "assets/exhibition/kimi-no-mikata/wear.webp",
+      "wearSHA256": "2a5e02996571bd2672d63de58c3020d217598d8b86861a94f06e77002bb2324a",
+      "thumbnailSHA256": "86641402ee237ad7776124920ad68e8aa2b2e421f7c66d3107497fbf3a5db007"
+    },
+    {
+      "slug": "kimi-ga-iine-kuretara",
+      "path": "kimi-ga-iine-kuretara.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        181,
+        8,
+        582,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.4431,
+      "subject": [
+        178,
+        440
+      ],
+      "placement": [
+        71,
+        16
+      ],
+      "wear": "assets/exhibition/kimi-ga-iine-kuretara/wear.webp",
+      "wearSHA256": "2c76c59b8c8d0a8f72cabc954e1149dde6fae2cb3ea0bd86c023ad2c524dd501",
+      "thumbnailSHA256": "ceab34f892612258d89d3bed0218312c3e8e5cacb7daffa1899b92d463405450"
+    },
+    {
+      "slug": "kamaitachi",
+      "path": "kamaitachi.webp",
+      "source": [
+        704,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        197,
+        5,
+        545,
+        1005
+      ],
+      "flag": "detected",
+      "scale": 0.44,
+      "subject": [
+        153,
+        440
+      ],
+      "placement": [
+        77,
+        18
+      ],
+      "wear": "assets/exhibition/kamaitachi/wear.webp",
+      "wearSHA256": "e2ec2b452e4e7682b8e0bbef0b5ea132da92b18cd01ae4d9cc884dba5e6cd598",
+      "thumbnailSHA256": "1928ce22f28728869f6a44ab7ca2a289da4b3acbc7d42373f0d6ed675d1661d6"
+    },
+    {
+      "slug": "ninjari-steve-aoki-remix",
+      "path": "ninjari-steve-aoki-remix.webp",
+      "source": [
+        723,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "box": [
+        155,
+        10,
+        582,
+        1007
+      ],
+      "flag": "detected",
+      "scale": 0.44132,
+      "subject": [
+        188,
+        440
+      ],
+      "placement": [
+        77,
+        16
+      ],
+      "wear": "assets/exhibition/ninjari-steve-aoki-remix/wear.webp",
+      "wearSHA256": "eaebbe5d32b742f20e26472a47ea915291f0d617406212e4adbb2745eddc27fc",
+      "thumbnailSHA256": "1411fb0838a992d129a169e5aec7f3b16088675898b4612ee22ab505b5991e82"
+    },
+    {
+      "slug": "gum-gum-girl",
+      "path": "gum-gum-girl.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        232,
+        8,
+        539,
+        1006
+      ],
+      "flag": "detected",
+      "scale": 0.44088,
+      "subject": [
+        135,
+        440
+      ],
+      "placement": [
+        70,
+        16
+      ],
+      "wear": "assets/exhibition/gum-gum-girl/wear.webp",
+      "wearSHA256": "29b686a46c312fc6de637d4f64b8347518ae007608da7646399785f865b83784",
+      "thumbnailSHA256": "9e7a09d127be580f407523c7ef3e7ca1ed8583897cc2a21a4494a6da990a386e"
+    },
+    {
+      "slug": "genten-kaihi",
+      "path": "genten-kaihi.webp",
+      "source": [
+        699,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        171,
+        1,
+        510,
+        997
+      ],
+      "flag": "detected",
+      "scale": 0.44177,
+      "subject": [
+        150,
+        440
+      ],
+      "placement": [
+        90,
+        20
+      ],
+      "wear": "assets/exhibition/genten-kaihi/wear.webp",
+      "wearSHA256": "fcdaaedc772e6dfb143057b82d69108d8b49182d99072e8096a079a7170b1e23",
+      "thumbnailSHA256": "1a3abddebbd63876630837046444847cb2d30b627a5f4cd13989f350cdd42d46"
+    },
+    {
+      "slug": "maybe-baby",
+      "path": "maybe-baby.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        193,
+        4,
+        545,
+        1006
+      ],
+      "flag": "detected",
+      "scale": 0.43912,
+      "subject": [
+        155,
+        440
+      ],
+      "placement": [
+        78,
+        18
+      ],
+      "wear": "assets/exhibition/maybe-baby/wear.webp",
+      "wearSHA256": "6d9e92c2d84f627497e71cd5afba804b5015675d522d0b5d9b272280053c6ba9",
+      "thumbnailSHA256": "7cff76f57b2da47accf2be0d1a55ade64648dc2851601d08969ea73a11f21bae"
+    },
+    {
+      "slug": "isshindoutai",
+      "path": "isshindoutai.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        220,
+        8,
+        517,
+        1008
+      ],
+      "flag": "detected",
+      "scale": 0.44,
+      "subject": [
+        131,
+        440
+      ],
+      "placement": [
+        78,
+        16
+      ],
+      "wear": "assets/exhibition/isshindoutai/wear.webp",
+      "wearSHA256": "6ee2368b318585b360d9141c7b71f38caba2bb11ef7580e72a9b9a31f5319bd7",
+      "thumbnailSHA256": "470339c65b9626a5450f914dc12346303298372f87d88cc957e572f7a3ea5ece"
+    },
+    {
+      "slug": "oedoedo",
+      "path": "oedoedo.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        213,
+        1,
+        534,
+        1004
+      ],
+      "flag": "detected",
+      "scale": 0.43868,
+      "subject": [
+        141,
+        440
+      ],
+      "placement": [
+        76,
+        20
+      ],
+      "wear": "assets/exhibition/oedoedo/wear.webp",
+      "wearSHA256": "a818ab81d48309b18782f15fad05132545ece82c090a5e4a04af89e286ccb22d",
+      "thumbnailSHA256": "e13f9d986438b4f9365b07fb9812ab75fad5c9147a4b6bc2e6aab13fa48e9161"
+    },
+    {
+      "slug": "kuru-kuru-harajuku",
+      "path": "kuru-kuru-harajuku.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        210,
+        8,
+        567,
+        1004
+      ],
+      "flag": "detected",
+      "scale": 0.44177,
+      "subject": [
+        158,
+        440
+      ],
+      "placement": [
+        68,
+        16
+      ],
+      "wear": "assets/exhibition/kuru-kuru-harajuku/wear.webp",
+      "wearSHA256": "ca1027c376e2d33292c48ca3b1cb13c634573cb03f189f364fa8670cbeace429",
+      "thumbnailSHA256": "99f8acf82d6762c5389b9e9a3be70beb7ef954c56d7e6f1a8012636490f278b0"
+    },
+    {
+      "slug": "dreamin-dreamin",
+      "path": "dreamin-dreamin.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        186,
+        13,
+        572,
+        1016
+      ],
+      "flag": "detected",
+      "scale": 0.43868,
+      "subject": [
+        169,
+        440
+      ],
+      "placement": [
+        74,
+        14
+      ],
+      "wear": "assets/exhibition/dreamin-dreamin/wear.webp",
+      "wearSHA256": "33ffcb464f59902c68bd41e012ea49a51cee044ca19f32a43889dae477ecd251",
+      "thumbnailSHA256": "23d92f9f3e9fe35545ef84c8905ddecb4c38a5d7d1440404a5251534aab9c834"
+    },
+    {
+      "slug": "genjitsu-tohi",
+      "path": "genjitsu-tohi.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        126,
+        16,
+        642,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.4467,
+      "subject": [
+        230,
+        440
+      ],
+      "placement": [
+        68,
+        13
+      ],
+      "wear": "assets/exhibition/genjitsu-tohi/wear.webp",
+      "wearSHA256": "ed7a378648f6ed14ed0e9618744a40e9e881be1c67a9a0e7861b0bc95319fe10",
+      "thumbnailSHA256": "9ded532002e4ce78575797249f5fa454e19f3de77d9836674daaadb7d91c5cc8"
+    },
+    {
+      "slug": "focus-focus",
+      "path": "focus-focus.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        208,
+        16,
+        553,
+        1004
+      ],
+      "flag": "detected",
+      "scale": 0.44534,
+      "subject": [
+        154,
+        440
+      ],
+      "placement": [
+        71,
+        13
+      ],
+      "wear": "assets/exhibition/focus-focus/wear.webp",
+      "wearSHA256": "33ea5c6df3d8b8001d0d395fa0263a90f6bea168c328e3d3ec28b15a1b61c307",
+      "thumbnailSHA256": "addc12fe364f23b01988733e115c5758c9ae7a4b974e61026615db348c8d2b27"
+    },
+    {
+      "slug": "tsukihime",
+      "path": "tsukihime.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        203,
+        16,
+        555,
+        996
+      ],
+      "flag": "detected",
+      "scale": 0.44898,
+      "subject": [
+        158,
+        440
+      ],
+      "placement": [
+        70,
+        13
+      ],
+      "wear": "assets/exhibition/tsukihime/wear.webp",
+      "wearSHA256": "7885e9f15ea77bbc141012cdd3e2457b8fbe616db8a42bbf2c37f0a43fb251d6",
+      "thumbnailSHA256": "d69e804c47cca05becc198106d632afd3518f4e90998ac89b7b3c014d4d4451f"
+    },
+    {
+      "slug": "pang-pang-pang",
+      "path": "pang-pang-pang.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        198,
+        11,
+        560,
+        1013
+      ],
+      "flag": "detected",
+      "scale": 0.43912,
+      "subject": [
+        159,
+        440
+      ],
+      "placement": [
+        74,
+        15
+      ],
+      "wear": "assets/exhibition/pang-pang-pang/wear.webp",
+      "wearSHA256": "e2241637c970b2b79f488b671b429174a92c19280a92d9bf9327b0862a88efdb",
+      "thumbnailSHA256": "54bc516bce9a0978ea70c3cc22c5c6e4f7358df05f46777b4a6a19e50943dd6d"
+    },
+    {
+      "slug": "ninjari-princess",
+      "path": "ninjari-princess.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        191,
+        6,
+        563,
+        1004
+      ],
+      "flag": "detected",
+      "scale": 0.44088,
+      "subject": [
+        164,
+        440
+      ],
+      "placement": [
+        74,
+        17
+      ],
+      "wear": "assets/exhibition/ninjari-princess/wear.webp",
+      "wearSHA256": "6f2ca6e7daab7e88064bfeada122e51d81e16ff356966559fc65baae59c2af92",
+      "thumbnailSHA256": "9b1d5416e552d9fedc8873a30a7b63eb7d4e81065c28e9f720aa98ed92510892"
+    },
+    {
+      "slug": "mottai-pajamas",
+      "path": "mottai-pajamas.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        217,
+        8,
+        536,
+        1008
+      ],
+      "flag": "detected",
+      "scale": 0.44,
+      "subject": [
+        140,
+        440
+      ],
+      "placement": [
+        74,
+        16
+      ],
+      "wear": "assets/exhibition/mottai-pajamas/wear.webp",
+      "wearSHA256": "3ff9e8f5ac8ec4711f5de7eadc01f92837c56b1b0060b332cb52a2449d63c075",
+      "thumbnailSHA256": "697aa21b8bad1318336c988a954527423555f1056e0af2e07038692f1dd196ac"
+    },
+    {
+      "slug": "mottai-curls",
+      "path": "mottai-curls.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        215,
+        13,
+        529,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.44534,
+      "subject": [
+        140,
+        440
+      ],
+      "placement": [
+        74,
+        14
+      ],
+      "wear": "assets/exhibition/mottai-curls/wear.webp",
+      "wearSHA256": "9b0a07a768d711f42ffb49415043c89dd9bf3991ad8874608c05ac24ede5f66f",
+      "thumbnailSHA256": "1bf0bed4a5d08e0a98aee4f0d68538ea2a9e6f45a1afc44c57d5b89307aa46de"
+    },
+    {
+      "slug": "family-sports",
+      "path": "family-sports.webp",
+      "source": [
+        714,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        226,
+        8,
+        530,
+        1012
+      ],
+      "flag": "detected",
+      "scale": 0.43825,
+      "subject": [
+        133,
+        440
+      ],
+      "placement": [
+        74,
+        16
+      ],
+      "wear": "assets/exhibition/family-sports/wear.webp",
+      "wearSHA256": "3240732f895480a0dea63bb3917fb0e5187569849f307ad5fc7b14b40bb9bb23",
+      "thumbnailSHA256": "43c52e6b913e0242849c7cee056f49952c818436d378019adf17b0d881a56209"
+    },
+    {
+      "slug": "family-silver",
+      "path": "family-silver.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        222,
+        11,
+        546,
+        1004
+      ],
+      "flag": "detected",
+      "scale": 0.4431,
+      "subject": [
+        144,
+        440
+      ],
+      "placement": [
+        70,
+        15
+      ],
+      "wear": "assets/exhibition/family-silver/wear.webp",
+      "wearSHA256": "41976c62d8d96ba496d5e7bdbd3b145301f8e56d00689a6675fee768670fb5da",
+      "thumbnailSHA256": "668107fe2969fb0cc6cb6c691e845d666bfee05de9a9c2fb5274fe035e55bcd7"
+    },
+    {
+      "slug": "oto-princess",
+      "path": "oto-princess.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        195,
+        8,
+        574,
+        1016
+      ],
+      "flag": "detected",
+      "scale": 0.43651,
+      "subject": [
+        165,
+        440
+      ],
+      "placement": [
+        72,
+        17
+      ],
+      "wear": "assets/exhibition/oto-princess/wear.webp",
+      "wearSHA256": "24054b89d3bc238d07910cd378a682e3b32268c7407b08d2973cea0b53e83bde",
+      "thumbnailSHA256": "4cc8ed647f277bf7e1b774bcde4411ea8b2d53799e1508ab313419ee657678af"
+    },
+    {
+      "slug": "oto-daimyo",
+      "path": "oto-daimyo.webp",
+      "source": [
+        648,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        142,
+        3,
+        526,
+        1009
+      ],
+      "flag": "detected",
+      "scale": 0.43738,
+      "subject": [
+        168,
+        440
+      ],
+      "placement": [
+        94,
+        19
+      ],
+      "wear": "assets/exhibition/oto-daimyo/wear.webp",
+      "wearSHA256": "15dda094f971a69ecadeacf4de5b3c9456b241d976e53cd262802da78ec0a90e",
+      "thumbnailSHA256": "0233f0314160bfeff7c4197dabd9a5004cc8087d3a766e52731ed4ab5767977a"
+    },
+    {
+      "slug": "oto-ikki",
+      "path": "oto-ikki.webp",
+      "source": [
+        749,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        167,
+        1,
+        579,
+        1004
+      ],
+      "flag": "detected",
+      "scale": 0.43868,
+      "subject": [
+        181,
+        440
+      ],
+      "placement": [
+        76,
+        20
+      ],
+      "wear": "assets/exhibition/oto-ikki/wear.webp",
+      "wearSHA256": "1505c873392d3ccf1ec7edf237a7a76aaa9472b5e0fb8bd4c44495e21404c755",
+      "thumbnailSHA256": "9632c4e4b09369132ab8addcb03a87b567b4c93df9691aa7e3d52ebff699cd7b"
+    },
+    {
+      "slug": "budokan-patchwork",
+      "path": "budokan-patchwork.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        198,
+        8,
+        563,
+        1011
+      ],
+      "flag": "detected",
+      "scale": 0.43868,
+      "subject": [
+        160,
+        440
+      ],
+      "placement": [
+        73,
+        16
+      ],
+      "wear": "assets/exhibition/budokan-patchwork/wear.webp",
+      "wearSHA256": "cbe71d7621b25969df2f5214e1ae2c3db9a800c14bca5cc2ee6025985860e62c",
+      "thumbnailSHA256": "0da0723276dda7cf6c9d7fafe36df0fb700a2510a535aa95d94dcafa8a496e58"
+    },
+    {
+      "slug": "budokan-fairy",
+      "path": "budokan-fairy.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        100,
+        8,
+        655,
+        1013
+      ],
+      "flag": "detected",
+      "scale": 0.43781,
+      "subject": [
+        243,
+        440
+      ],
+      "placement": [
+        75,
+        16
+      ],
+      "wear": "assets/exhibition/budokan-fairy/wear.webp",
+      "wearSHA256": "8822eb4b4598475c493c41a91069b3e62bfff6c853e85ac8decd674b5acc6701",
+      "thumbnailSHA256": "b3280ad339eb98c803eb9a4159580ee4a2b25819426b610794237bb7c14018a6"
+    },
+    {
+      "slug": "budokan-pierrot",
+      "path": "budokan-pierrot.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        234,
+        4,
+        536,
+        1013
+      ],
+      "flag": "detected",
+      "scale": 0.43608,
+      "subject": [
+        132,
+        440
+      ],
+      "placement": [
+        72,
+        18
+      ],
+      "wear": "assets/exhibition/budokan-pierrot/wear.webp",
+      "wearSHA256": "1be083b8ebe170109cbacda24d877e1d5db36b8b304a1040fe2473e6d6991d3a",
+      "thumbnailSHA256": "72d636bd58ac8b606593db01f2ca1c08d4bc8859d2b9f285abc6c952075cce39"
+    },
+    {
+      "slug": "cherry-gown",
+      "path": "cherry-gown.webp",
+      "source": [
+        744,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        152,
+        6,
+        594,
+        1009
+      ],
+      "flag": "detected",
+      "scale": 0.43868,
+      "subject": [
+        194,
+        440
+      ],
+      "placement": [
+        76,
+        17
+      ],
+      "wear": "assets/exhibition/cherry-gown/wear.webp",
+      "wearSHA256": "fc8828e68450c7d2604fa2bcb758716e2aa9ff91d2f5fc0468625caca54b8b85",
+      "thumbnailSHA256": "36edac96f0ae416487fb0fa7c92594ad0f378f021bfba32f870a28f3096779d6"
+    },
+    {
+      "slug": "tokyo-highway",
+      "path": "tokyo-highway.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        193,
+        1,
+        582,
+        1011
+      ],
+      "flag": "detected",
+      "scale": 0.43564,
+      "subject": [
+        169,
+        440
+      ],
+      "placement": [
+        71,
+        20
+      ],
+      "wear": "assets/exhibition/tokyo-highway/wear.webp",
+      "wearSHA256": "a907c452256c4d30d4fb7c3733628a34bba7a1263f828ba69135ff200e3834c6",
+      "thumbnailSHA256": "a3f653ea45854c9deead2a3893a772c92ea4bf4ee42f43cf24c5ff37978e02d0"
+    },
+    {
+      "slug": "kyoto-trains",
+      "path": "kyoto-trains.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        195,
+        6,
+        562,
+        1016
+      ],
+      "flag": "detected",
+      "scale": 0.43564,
+      "subject": [
+        160,
+        440
+      ],
+      "placement": [
+        75,
+        17
+      ],
+      "wear": "assets/exhibition/kyoto-trains/wear.webp",
+      "wearSHA256": "ddea8c7ae340ebde4dcdf5096bf453b58074df1123873817378beb028a4d8e91",
+      "thumbnailSHA256": "4f31899647fd0fd5a3fcd5f87dec3bc39dd95c0194e0fd4e3d253ce61a6d4a54"
+    },
+    {
+      "slug": "coachella-stars",
+      "path": "coachella-stars.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        117,
+        8,
+        649,
+        1023
+      ],
+      "flag": "detected",
+      "scale": 0.4335,
+      "subject": [
+        231,
+        440
+      ],
+      "placement": [
+        74,
+        17
+      ],
+      "wear": "assets/exhibition/coachella-stars/wear.webp",
+      "wearSHA256": "c8af9be8a8b3fadc73c285c1b7b583a445a29e275608e470fba78143c1dec595",
+      "thumbnailSHA256": "8ce1778f5347ee7191f0bc2b6afaab83a52f5683aedec8840cbe2fc522625c90"
+    },
+    {
+      "slug": "poppp-la",
+      "path": "poppp-la.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        119,
+        6,
+        655,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.44221,
+      "subject": [
+        237,
+        440
+      ],
+      "placement": [
+        69,
+        17
+      ],
+      "wear": "assets/exhibition/poppp-la/wear.webp",
+      "wearSHA256": "21637a136493f0b0939555d6cb7737ab20cf24cfc525957a6f68632cb00e2c9d",
+      "thumbnailSHA256": "a9bf78c00da02396dd23af4d9794bad53173587280f6cef5a7e5f51dde1d0f07"
+    },
+    {
+      "slug": "harajuku-ambassador",
+      "path": "harajuku-ambassador.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        179,
+        8,
+        553,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.4431,
+      "subject": [
+        166,
+        440
+      ],
+      "placement": [
+        78,
+        16
+      ],
+      "wear": "assets/exhibition/harajuku-ambassador/wear.webp",
+      "wearSHA256": "87afd74c03763c68bd0d15153169233d5457754cb1bb9a82bf9ac54b5081f96a",
+      "thumbnailSHA256": "ee557b898e90f3edd572d37e788c9395a8382fb62ff985197bb13f08e39e19f4"
+    },
+    {
+      "slug": "usj-hakama",
+      "path": "usj-hakama.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        186,
+        16,
+        575,
+        1016
+      ],
+      "flag": "detected",
+      "scale": 0.44,
+      "subject": [
+        171,
+        440
+      ],
+      "placement": [
+        73,
+        13
+      ],
+      "wear": "assets/exhibition/usj-hakama/wear.webp",
+      "wearSHA256": "5bd9832608236373da90af4b607c750198202fb0dacc9520cac767ec9b34ebb6",
+      "thumbnailSHA256": "87e0011c8a79c80c35e61a291cd9093a40685556c43d8c5ce03843225b993736"
+    },
+    {
+      "slug": "best-dresser",
+      "path": "best-dresser.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        215,
+        11,
+        529,
+        1011
+      ],
+      "flag": "detected",
+      "scale": 0.44,
+      "subject": [
+        138,
+        440
+      ],
+      "placement": [
+        76,
+        15
+      ],
+      "wear": "assets/exhibition/best-dresser/wear.webp",
+      "wearSHA256": "4c5171a8c706f7acfffb1c9b1beaf9012e814062b7782d7fe829d92edc6e74e3",
+      "thumbnailSHA256": "4e02caa1c5875e0b3e8f5bcb6f8a63ac14e208d9c2b753c2f68856279905b776"
+    },
+    {
+      "slug": "shibuya-furisode",
+      "path": "shibuya-furisode.webp",
+      "source": [
+        767,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "box": [
+        200,
+        6,
+        552,
+        1011
+      ],
+      "flag": "detected",
+      "scale": 0.43781,
+      "subject": [
+        154,
+        440
+      ],
+      "placement": [
+        75,
+        17
+      ],
+      "wear": "assets/exhibition/shibuya-furisode/wear.webp",
+      "wearSHA256": "77e49736e0cdb25365dc9137bd6abe6abdfbddeeb29e27facfbf39ffc76de385",
+      "thumbnailSHA256": "d65083fade33a8094da2958cebe136c64f783c1f43ebc22b5a2fcfffee12f205"
+    },
+    {
+      "slug": "shibuya-stage",
+      "path": "shibuya-stage.webp",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        208,
+        6,
+        553,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.44221,
+      "subject": [
+        153,
+        440
+      ],
+      "placement": [
+        72,
+        17
+      ],
+      "wear": "assets/exhibition/shibuya-stage/wear.webp",
+      "wearSHA256": "a678d37c66ee2c1f8ebefd51a6285c535cfc08aae618398237a146e36b5785ea",
+      "thumbnailSHA256": "c80cc03c2d93479469e79c1de18c22b593b3b2cfd4ea52da820a4a0efe150745"
+    },
+    {
+      "slug": "budokan-uma",
+      "path": "budokan-uma.png",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        165,
+        6,
+        601,
+        1011
+      ],
+      "flag": "detected",
+      "scale": 0.43781,
+      "subject": [
+        191,
+        440
+      ],
+      "placement": [
+        72,
+        17
+      ],
+      "wear": "assets/exhibition/budokan-uma/wear.webp",
+      "wearSHA256": "eee1a693185d72de63e1e8f50ffd5573d2de3ed4775d5cb4fa168de9bf462d02",
+      "thumbnailSHA256": "63f9cefff670906d1388c554a63a355f1d522b7e35f0aad31ed08441021dca75"
+    },
+    {
+      "slug": "london-nanda",
+      "path": "london-nanda.png",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        244,
+        1,
+        527,
+        1011
+      ],
+      "flag": "detected",
+      "scale": 0.43564,
+      "subject": [
+        123,
+        440
+      ],
+      "placement": [
+        72,
+        20
+      ],
+      "wear": "assets/exhibition/london-nanda/wear.webp",
+      "wearSHA256": "383ee508448ab54691e16de9942ff9e6703c7313a2d71b39a29b914ce550802b",
+      "thumbnailSHA256": "b64f600c8abeb60cef0ac30573c0618217fddf3f7ab9ae846392dbaaf0ea6380"
+    },
+    {
+      "slug": "kohaku-hime",
+      "path": "kohaku-hime.png",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        13,
+        6,
+        752,
+        1001
+      ],
+      "flag": "detected",
+      "scale": 0.44221,
+      "subject": [
+        327,
+        440
+      ],
+      "placement": [
+        71,
+        17
+      ],
+      "wear": "assets/exhibition/kohaku-hime/wear.webp",
+      "wearSHA256": "d4c3874161ad96c208065396031666dc6f9c052d51b2af8be5e73bb7d5d143d0",
+      "thumbnailSHA256": "9804811fb42ba6023f99c9b8f2513203a6498289f7cbd348eba5fcef32aecee9"
+    },
+    {
+      "slug": "icenomi-mi",
+      "path": "icenomi-mi.png",
+      "source": [
+        768,
+        1024
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        203,
+        16,
+        551,
+        1006
+      ],
+      "flag": "detected",
+      "scale": 0.44444,
+      "subject": [
+        155,
+        440
+      ],
+      "placement": [
+        72,
+        13
+      ],
+      "wear": "assets/exhibition/icenomi-mi/wear.webp",
+      "wearSHA256": "07db75a8da2f35e93ec4d8b17e0a827c28afbab5ce70012113896ccf69067f14",
+      "thumbnailSHA256": "fdc418e51d8ac615fc115ae9447c2dd3629f420545396b54e8be9217b2cbffd8"
+    },
+    {
+      "slug": "pamyu-fes-red-queen",
+      "path": "pamyu-fes-red-queen.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        34,
+        49,
+        666,
+        1036
+      ],
+      "flag": "detected",
+      "scale": 0.4458,
+      "subject": [
+        282,
+        440
+      ],
+      "placement": [
+        84,
+        -2
+      ],
+      "wear": "assets/exhibition/pamyu-fes-red-queen/wear.webp",
+      "wearSHA256": "4fada1cdf2d4425076fc8d949897598c8c82b13c191d45333c0b9beeb0a34593",
+      "thumbnailSHA256": "3e1c734fb28669240c2f46fde32fcdca43042f83613d39f49ed5b8a4aff659fa"
+    },
+    {
+      "slug": "kuru-kuru-harajuku-mv-2026",
+      "path": "kuru-kuru-harajuku-mv-2026.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        54,
+        18,
+        637,
+        1018
+      ],
+      "flag": "detected",
+      "scale": 0.44,
+      "subject": [
+        257,
+        440
+      ],
+      "placement": [
+        88,
+        12
+      ],
+      "wear": "assets/exhibition/kuru-kuru-harajuku-mv-2026/wear.webp",
+      "wearSHA256": "beab52005cdb1df9363f69e8561323cb5709d6bc469f42cbefc1c3abfe1ce72a",
+      "thumbnailSHA256": "3b6654aa233beda3473d6e955d1a03d97f7837fe0535ca5f6d3fd854c0d57dfa"
+    },
+    {
+      "slug": "izumo-otohime-2019",
+      "path": "izumo-otohime-2019.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        69,
+        10,
+        620,
+        1023
+      ],
+      "flag": "detected",
+      "scale": 0.43435,
+      "subject": [
+        239,
+        440
+      ],
+      "placement": [
+        90,
+        16
+      ],
+      "wear": "assets/exhibition/izumo-otohime-2019/wear.webp",
+      "wearSHA256": "3acfc03e2df485a670f2db27c74a589ba38e9838e6b7c5135fc1c41175c5ef0e",
+      "thumbnailSHA256": "46c17ca29a9f1436f3d1962377454557c9d3c009db340c1098ed4a21ec7f43b9"
+    },
+    {
+      "slug": "midnight-sun-2023",
+      "path": "midnight-sun-2023.webp",
+      "source": [
+        443,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        46,
+        27,
+        424,
+        1038
+      ],
+      "flag": "detected",
+      "scale": 0.43521,
+      "subject": [
+        165,
+        440
+      ],
+      "placement": [
+        138,
+        8
+      ],
+      "wear": "assets/exhibition/midnight-sun-2023/wear.webp",
+      "wearSHA256": "8228ed2ca63901dd182a3faaa9c729b63f04cb1bc0d92cceabf7ed99bb128207",
+      "thumbnailSHA256": "b8400e1d52af1ba8570468d19c97e5c20e811ce64aa44f9bcc2cb028328c1ca0"
+    },
+    {
+      "slug": "dreamin-dreamin-apron-2025",
+      "path": "dreamin-dreamin-apron-2025.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        133,
+        5,
+        550,
+        1040
+      ],
+      "flag": "detected",
+      "scale": 0.42512,
+      "subject": [
+        177,
+        440
+      ],
+      "placement": [
+        95,
+        18
+      ],
+      "wear": "assets/exhibition/dreamin-dreamin-apron-2025/wear.webp",
+      "wearSHA256": "b855c3f810994eedc5f51f88b96431fd379b7f7048038411daf937dbed992d68",
+      "thumbnailSHA256": "9c1ca739f2ac0d12582e7531e66e4051537957c7832b5b3b9a6e6d3f3247cf58"
+    },
+    {
+      "slug": "izumo-oshaka-kawaii-2019",
+      "path": "izumo-oshaka-kawaii-2019.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        146,
+        21,
+        530,
+        1025
+      ],
+      "flag": "detected",
+      "scale": 0.43825,
+      "subject": [
+        168,
+        440
+      ],
+      "placement": [
+        92,
+        11
+      ],
+      "wear": "assets/exhibition/izumo-oshaka-kawaii-2019/wear.webp",
+      "wearSHA256": "807a033fbbd7587d8cd21d09a27c6b6967546bc0c0c8860b60875fa32dc8a9aa",
+      "thumbnailSHA256": "017f4f9737bdd71d351b1a355fa1281de5dc1045f28816d0e30d02327ff61b05"
+    },
+    {
+      "slug": "kabuki-bukkaeri-2019",
+      "path": "kabuki-bukkaeri-2019.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        113,
+        12,
+        585,
+        1043
+      ],
+      "flag": "detected",
+      "scale": 0.42677,
+      "subject": [
+        201,
+        440
+      ],
+      "placement": [
+        91,
+        15
+      ],
+      "wear": "assets/exhibition/kabuki-bukkaeri-2019/wear.webp",
+      "wearSHA256": "b14f9bb1d2efee1c20d1b64e88a773fb3b777277741357971e6bcfae6b100fb0",
+      "thumbnailSHA256": "28e9a52ecf6b0461c522a5538e3bbc9bd15a78d8c9c6a34fca65b4e4b42fdd0d"
+    },
+    {
+      "slug": "kabuki-izumo-okuni-2019",
+      "path": "kabuki-izumo-okuni-2019.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        126,
+        14,
+        565,
+        1023
+      ],
+      "flag": "detected",
+      "scale": 0.43608,
+      "subject": [
+        191,
+        440
+      ],
+      "placement": [
+        89,
+        14
+      ],
+      "wear": "assets/exhibition/kabuki-izumo-okuni-2019/wear.webp",
+      "wearSHA256": "ff14dd638d047b7351d34ef0aeba4bc4d5d28123dfc2a497d7b6e5ef0c2ed516",
+      "thumbnailSHA256": "091e2f9a69e912b89676842a0cc8911ee5a91c4287f713866af333076752585e"
+    },
+    {
+      "slug": "icenomi-junihitoe-2015",
+      "path": "icenomi-junihitoe-2015.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        7,
+        25,
+        699,
+        1023
+      ],
+      "flag": "detected",
+      "scale": 0.44088,
+      "subject": [
+        305,
+        440
+      ],
+      "placement": [
+        84,
+        9
+      ],
+      "wear": "assets/exhibition/icenomi-junihitoe-2015/wear.webp",
+      "wearSHA256": "d39490e0ef1ff595c41f9c5e826a5474530f244bbf4f0ed9a3f8c7c6bd8ca3a5",
+      "thumbnailSHA256": "51cfb7677fad319b88d6db351acb6e9f3d185203eda8d618a6e5ecbccc72f330"
+    },
+    {
+      "slug": "full-control-tokyo-2013",
+      "path": "full-control-tokyo-2013.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        126,
+        3,
+        554,
+        1029
+      ],
+      "flag": "detected",
+      "scale": 0.42885,
+      "subject": [
+        184,
+        440
+      ],
+      "placement": [
+        94,
+        19
+      ],
+      "wear": "assets/exhibition/full-control-tokyo-2013/wear.webp",
+      "wearSHA256": "e584b4140d5b22344ed117c543cd5876afc9726b7e7e6585ddbc8dfbd56e6822",
+      "thumbnailSHA256": "8f36e5c5858e1788ada1404f3b2946f9684c61a28b06fcf75c89ef82842580fa"
+    },
+    {
+      "slug": "seibu-kpp-train-2016",
+      "path": "seibu-kpp-train-2016.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        183,
+        5,
+        506,
+        1036
+      ],
+      "flag": "detected",
+      "scale": 0.42677,
+      "subject": [
+        138,
+        440
+      ],
+      "placement": [
+        93,
+        18
+      ],
+      "wear": "assets/exhibition/seibu-kpp-train-2016/wear.webp",
+      "wearSHA256": "13594a6c2161ff03c95eee48ebd34726d729358de47dfdd1b2edfbb39bc25e5e",
+      "thumbnailSHA256": "609fca148dd5ef57c24a5bc5506da3bdbdda0d0dc879cf4ad2b228fff21ccd5c"
+    },
+    {
+      "slug": "space-shower-awards-2016",
+      "path": "space-shower-awards-2016.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        58,
+        10,
+        629,
+        1036
+      ],
+      "flag": "detected",
+      "scale": 0.42885,
+      "subject": [
+        245,
+        440
+      ],
+      "placement": [
+        93,
+        16
+      ],
+      "wear": "assets/exhibition/space-shower-awards-2016/wear.webp",
+      "wearSHA256": "c1d963061afe1820f72204e5b3d891c2ea8d45c7a064441dac1d5a906f67d62c",
+      "thumbnailSHA256": "811cef49929721a1967a721e01fc80fadadb4c17ca35126f2399940a496613fb"
+    },
+    {
+      "slug": "crazy-party-night-birdcage-2015",
+      "path": "crazy-party-night-birdcage-2015.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        91,
+        7,
+        589,
+        1038
+      ],
+      "flag": "detected",
+      "scale": 0.42677,
+      "subject": [
+        213,
+        440
+      ],
+      "placement": [
+        95,
+        17
+      ],
+      "wear": "assets/exhibition/crazy-party-night-birdcage-2015/wear.webp",
+      "wearSHA256": "88bc0e33ed6ba284e46d88a798a72dcb30e940642686e361bbe1b77b5b4d3f66",
+      "thumbnailSHA256": "3f4cb20af0b4cc9e44eb3e08281fee8bbdc5e7418e0ec238f2d3df31a1829b0e"
+    },
+    {
+      "slug": "aquos-kimono-ballroom-2015",
+      "path": "aquos-kimono-ballroom-2015.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        71,
+        5,
+        602,
+        1034
+      ],
+      "flag": "detected",
+      "scale": 0.4276,
+      "subject": [
+        227,
+        440
+      ],
+      "placement": [
+        96,
+        18
+      ],
+      "wear": "assets/exhibition/aquos-kimono-ballroom-2015/wear.webp",
+      "wearSHA256": "8eba5d1baaeeed6f4300e58d17c35cd5038310b1382c594257a0ed75f2248266",
+      "thumbnailSHA256": "36c105f96d76cc53ccc25a42acd0a0b6b887761167aa00e86143f3ae45d05014"
+    },
+    {
+      "slug": "coca-cola-halloween-pumpkin-2015",
+      "path": "coca-cola-halloween-pumpkin-2015.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        139,
+        3,
+        545,
+        1038
+      ],
+      "flag": "detected",
+      "scale": 0.42512,
+      "subject": [
+        173,
+        440
+      ],
+      "placement": [
+        95,
+        19
+      ],
+      "wear": "assets/exhibition/coca-cola-halloween-pumpkin-2015/wear.webp",
+      "wearSHA256": "b30287217e482ce33fef3484268dc4e0160cc5de9ab24de7d18b4bbc8d16240e",
+      "thumbnailSHA256": "2aa9c7b0483d632cc0c2392d20a8df3b52766a00f2024e6b50d3c1823da3e799"
+    },
+    {
+      "slug": "au-christmas-red-dress-2013",
+      "path": "au-christmas-red-dress-2013.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        146,
+        3,
+        537,
+        1040
+      ],
+      "flag": "detected",
+      "scale": 0.4243,
+      "subject": [
+        166,
+        440
+      ],
+      "placement": [
+        95,
+        19
+      ],
+      "wear": "assets/exhibition/au-christmas-red-dress-2013/wear.webp",
+      "wearSHA256": "4b28dcacdc6c5b2361df35be448dc4ba89e4d3f58b0430966822ed4a811321e3",
+      "thumbnailSHA256": "522796fe027b6cd6dbfe3ce034c3808a0fe572fd987c283694acacfcf33fddaf"
+    },
+    {
+      "slug": "coca-cola-halloween-reporter-2015",
+      "path": "coca-cola-halloween-reporter-2015.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        183,
+        7,
+        495,
+        1040
+      ],
+      "flag": "detected",
+      "scale": 0.42594,
+      "subject": [
+        133,
+        440
+      ],
+      "placement": [
+        96,
+        17
+      ],
+      "wear": "assets/exhibition/coca-cola-halloween-reporter-2015/wear.webp",
+      "wearSHA256": "6bea15eba45e23e4600bc8485a986f43aed394843cd478d6629ce66d85da84ab",
+      "thumbnailSHA256": "5b641d6cfe1b99f96fd4a94117f59178aa5ae1500e45f1ff7725ef6a97580023"
+    },
+    {
+      "slug": "nisshinbo-dog-theater-2016",
+      "path": "nisshinbo-dog-theater-2016.webp",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        148,
+        34,
+        530,
+        1029
+      ],
+      "flag": "detected",
+      "scale": 0.44221,
+      "subject": [
+        169,
+        440
+      ],
+      "placement": [
+        90,
+        5
+      ],
+      "wear": "assets/exhibition/nisshinbo-dog-theater-2016/wear.webp",
+      "wearSHA256": "f9eb656a3dc9538c697e9d294b1d9aac7e300b4a7b523fb3df284c0fbb961976",
+      "thumbnailSHA256": "306fbc4a4c081cb899e97f0e16b72bf24e33307028384dc9feb27d1541807447"
+    }
+  ]
+}
