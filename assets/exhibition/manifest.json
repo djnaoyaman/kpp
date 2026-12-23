@@ -472,5 +472,15 @@
     "lookEn": "White spiked puffer coat",
     "ready": true,
     "turnRatio": 0.7782101167315175
+  },
+  {
+    "slug": "izumo-otohime-2019",
+    "source": "/kpp/izumo-otohime-2019.webp",
+    "title": "まぼろしのユートピア",
+    "titleEn": "Maboroshi no Utopia",
+    "look": "白と金の音姫ドレス",
+    "lookEn": "White and gold Otohime gown",
+    "ready": true,
+    "turnRatio": 0.7782101167315175
   }
 ]
