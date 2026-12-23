@@ -622,5 +622,15 @@
     "lookEn": "Jeweled glasses and pink jacket",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "nisshinbo-dog-theater-2016",
+    "source": "/kpp/nisshinbo-dog-theater-2016.webp",
+    "title": "日清紡ドッグシアター「うたう」",
+    "titleEn": "Nisshinbo Dog Theater: Singing",
+    "look": "惑星の輪と銀色のドレス",
+    "lookEn": "Silver dress with planetary rings",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

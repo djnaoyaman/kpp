@@ -1,6 +1,6 @@
 # きゃりーぱみゅぱみゅ衣装研究
 
-> きゃりーぱみゅぱみゅの衣装74着を360°で。シングル編32着と衣装別冊42着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
+> きゃりーぱみゅぱみゅの衣装75着を360°で。シングル編32着と衣装別冊43着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
 
 - [English guide and index](https://djnaoyaman.github.io/kpp/en/)
 - [全衣装を探す](https://djnaoyaman.github.io/kpp/#indexPane)
@@ -79,6 +79,7 @@
 - [アイスの実｜「み」篇の妖精のドレス](https://djnaoyaman.github.io/kpp/icenomi-mi/)　2013年 広告
 - [PAMYU FES 2026｜赤い女王のドレス](https://djnaoyaman.github.io/kpp/pamyu-fes-red-queen/)　2026年 公演
 - [KURU KURU HARAJUKU｜白いトゲのパファーコート](https://djnaoyaman.github.io/kpp/kuru-kuru-harajuku-mv-2026/)　2026年 MV
+- [日清紡ドッグシアター「うたう」｜惑星の輪と銀色のドレス](https://djnaoyaman.github.io/kpp/nisshinbo-dog-theater-2016/)　2016年 広告
 - [HALLOWEEN DANCE PARTY｜飾り眼鏡と桃色のジャケット](https://djnaoyaman.github.io/kpp/coca-cola-halloween-reporter-2015/)　2015年 広告
 - [au スマートバリュー「クリスマス」｜深紅の花弁ドレス](https://djnaoyaman.github.io/kpp/au-christmas-red-dress-2013/)　2013年 広告
 - [HALLOWEEN DANCE PARTY｜赤黒のかぼちゃモンスタードレス](https://djnaoyaman.github.io/kpp/coca-cola-halloween-pumpkin-2015/)　2015年 広告
