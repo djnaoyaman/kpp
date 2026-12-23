@@ -508,7 +508,7 @@ function makeCostume(lite){
   const offset=verts.length/9,first=faces.length;
   if(lite){
    // Match PONPONPON tessellation for canonical body lofts only; do not change garments.
-   const bodyGrid=(part==='arm'&&n===34&&m===33)||(part==='hand')||(['leg','calf','pants'].includes(part)&&n===42&&m===42);
+   const bodyGrid=(['arm','posedArm'].includes(part)&&n===34&&m===33)||(part==='hand')||(['leg','calf','pants'].includes(part)&&n===42&&m===42);
    n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)));
   }
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
@@ -659,14 +659,24 @@ const id=41;
    }
  }
  function limbs(){
+   // Preserve the documented stage stance. Use the exact original mannequin cross-sections
+   // and normalize the posed centerline to the original arm length, not its XYZ position.
+   const restRows=[[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]];
+   const poseRows=[[13,-31,0,4.65],[18,-24.1,0,4.96],[22.1,-18,0,4.3],[27.78,-11.77,.3,3.42],[30,-9.41,1.1,3.1],[35,-6.15,3.7,3.59],[40.51,-3.2,7,2.76],[44.32,-1.08,9.64,2.1],[46.31,-.22,10.78,2.19]];
+   const rest=t=>{const [y,x,z,rx,rz]=interp(restRows,t),a=sat((y+21)/42);return [x*.827-(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a,rx*.827,rz*.817]};
+   const old=t=>interp(poseRows,t).slice(0,3),M=lite?max(3,Math.round(33*.42)):33;
+   const arc=f=>{let total=0,q=f(0);for(let i=1;i<=M;i++){const r=f(i/M);total+=hypot(r[0]-q[0],r[1]-q[1],r[2]-q[2]);q=r}return total};
+   const ratio=arc(rest)/arc(old),root=old(0),pose=t=>old(t).map((x,i)=>root[i]+ratio*(x-root[i]));
+   const delta=pose(1).map((x,i)=>x-old(1)[i]);
    for(const s of [-1,1]){
-    part='limb';
+    part='posedArm';
     const limb=(a,t)=>{
-      const [x,y,z,w]=interp([[13,-31,0,4.65],[18,-24.1,0,4.96],[22.1,-18,0,4.3],[27.78,-11.77,.3,3.42],[30,-9.41,1.1,3.1],[35,-6.15,3.7,3.59],[40.51,-3.2,7,2.76],[44.32,-1.08,9.64,2.1],[46.31,-.22,10.78,2.19]],t)
-      const tilt=.54+.49*sat(t*2-.56),twist=.55*sat(t*2-.5),u=sin(a*s)*w,v=cos(a)*w;
+      const [x,y,z]=pose(t),[,,,rx,rz]=rest(t);
+      const tilt=.54+.49*sat(t*2-.56),twist=.55*sat(t*2-.5),u=sin(a*s)*rx,v=cos(a)*rz;
       return [s*(x+u*cos(tilt)-v*sin(tilt)*sin(twist)),y-u*sin(tilt)-v*cos(tilt)*sin(twist),z+v*cos(twist),a/TAU,t,.972-.09*bell(t-.39,.078)]
-    }
-    grid(39,54,limb,porcelain,0,.072)
+    };
+    grid(34,33,limb,porcelain,0,.072);
+    part='limb';const handStart=verts.length;
     if(s===1){
       oval(47.5,.28,11.29,3.85,3.85,2.73,porcelain,.075,26)
       for(let j=0;j<4;j++){
@@ -687,9 +697,11 @@ const id=41;
       trim(t=>curve([-45.1,.84,12.51],[-45.2,-2,14.19],[-48.14,-3.58,14.56],t),t=>1.11-.47*t,porcelain,.085,20,13)
       dot(-48.14,-3.58,14.56,.71,porcelain,.07)
     }
+    // Rigidly move the existing posed hand with the canonical wrist.
+    for(let k=handStart;k<verts.length;k+=9){verts[k]+=s*delta[0];verts[k+1]+=delta[1];verts[k+2]+=delta[2];}
    }
    part='mic';layer=1;
-   const A=[49.04,.4,14.62],D=[.12,-.966,.235],K=norm(D),at=y=>add(A,K,y)
+   const A=[49.04+delta[0],.4+delta[1],14.62+delta[2]],D=[.12,-.966,.235],K=norm(D),at=y=>add(A,K,y)
    turned(A,D,[[-9.6,.06],[-9.6,1.1],[-9.3,1.45],[-7.9,1.5],[8.9,1.66],[10,1.95],[10.42,.3]],0x231d29,.28,0,42)
    for(let y of [-8.3,-6,8.5,9.34])tube(at(y),at(y+.25),y>8?1.95:1.53,0x666172,.45)
    turned(A,D,[[9.8,1.59],[10.2,1.93],[11.3,2.21],[12.7,2.32],[13.61,2.23],[14.4,1.85],[14.95,1.12],[15.2,.05]],0x46414f,.19,25,52)
