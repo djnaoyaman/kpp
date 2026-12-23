@@ -602,5 +602,15 @@
     "lookEn": "Red and black pumpkin monster dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "au-christmas-red-dress-2013",
+    "source": "/kpp/au-christmas-red-dress-2013.webp",
+    "title": "au スマートバリュー「クリスマス」",
+    "titleEn": "au Smart Value Christmas",
+    "look": "深紅の花弁ドレス",
+    "lookEn": "Crimson petal dress",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]
