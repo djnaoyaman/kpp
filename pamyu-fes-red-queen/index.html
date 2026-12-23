@@ -699,7 +699,7 @@ function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];
  if(only){shifts[1]=[0,71,0];return {dy:0,scale:Math.min(H/19,W/25),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-12,209,126],[9,62,74],[-43,112,117],[54,56,65],[-80,58,115]][focus];
+ const [dy,h,w]=[[-15.9,189,118],[9,62,74],[-43,112,117],[54,56,65],[-80,58,115]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){

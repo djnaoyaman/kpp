@@ -177,5 +177,21 @@
     "width": 17.35,
     "height": 24.07,
     "depth": 19.46
+  },
+  "displayFrame": {
+    "reference": "ponponpon",
+    "bodyHeightUnits": 188,
+    "verticalOffset": -15.9,
+    "widthUnits": 110,
+    "mobileCanvas": [
+      352,
+      401
+    ],
+    "desktopCanvas": [
+      609,
+      705
+    ],
+    "minCanvasMarginPx": 8,
+    "exception": "Enlarge framing bounds only to fit costume or accessory extents; no arbitrary extra margin. Externally loaded garment-only meshes require actual browser confirmation."
   }
 }

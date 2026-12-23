@@ -707,7 +707,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:86,scale:Math.min(H/35,W/49),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-3,216,164],[34,90,115],[-30,145,154],[76,52,72],[-81,66,155]][focus];
+ const [dy,h,w]=[[-15.4,190,133],[34,90,115],[-30,145,154],[76,52,72],[-81,66,155]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){
