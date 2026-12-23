@@ -512,5 +512,15 @@
     "lookEn": "Oshaka Kawaii pale pink kimono look",
     "ready": true,
     "turnRatio": 0.7782101167315175
+  },
+  {
+    "slug": "kabuki-bukkaeri-2019",
+    "source": "/kpp/kabuki-bukkaeri-2019.webp",
+    "title": "きゃりーかぶきかぶき",
+    "titleEn": "Kyary Kabuki Kabuki",
+    "look": "ぶっ返りの赤い着物",
+    "lookEn": "Red kimono after the Bukkaeri transformation",
+    "ready": true,
+    "turnRatio": 0.7782101167315175
   }
 ]
