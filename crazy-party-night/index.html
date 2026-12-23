@@ -531,6 +531,7 @@ function makeCostume(lite){
  const sat=x=>max(0,min(x,1)),bell=(x,w)=>exp(-(x*x)/(w*w)), lerp=(a,b,t)=>a+(b-a)*t;
  const verts=[],faces=[], groups=[];
  let part='base',layer=0;
+ function clearancePose(p){const S=p[0]<0?-1:1,dx=Math.abs(p[0])-17.15,dy=p[1]+24.827,A=14*Math.PI/180;return[S*(17.15+dx*Math.cos(A)+dy*Math.sin(A)),-24.827+dy*Math.cos(A)-dx*Math.sin(A),p[2]];}
  function fit(p){
    const x=p[0],y=p[1],z=p[2],s=x<0?-1:1;
    if(part==='head'){
@@ -539,7 +540,7 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
-   }else if(part==='arm'){
+   }else if(part==='posedArm'){
     const a=sat((y+21)/42);
     p[0]=x*.827-s*(.71+3.76*a);
     p[1]=-20.95+(y+17.41)*1.08;
@@ -558,7 +559,7 @@ function makeCostume(lite){
     p[2]=cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7));
     p[1]=y-2.4*bell(y-45,14);
    }
-   return p;
+   return part==='posedArm'||part==='hand'?clearancePose(p):p;
  }
 
  function grid(n,m,make,material,mode=0,shine=.12){
@@ -566,7 +567,7 @@ function makeCostume(lite){
   const offset=verts.length/9,first=faces.length;
   if(lite){
    // Match PONPONPON tessellation for canonical body lofts only; do not change garments.
-   const bodyGrid=(part==='arm'&&n===34&&m===33)||(part==='hand')||(['leg','calf','pants'].includes(part)&&n===42&&m===42);
+   const bodyGrid=(part==='posedArm'&&n===34&&m===33)||(part==='hand')||(['leg','calf','pants'].includes(part)&&n===42&&m===42);
    n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)));
   }
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
@@ -622,7 +623,7 @@ function makeCostume(lite){
   part='head';
   oval(sign*8.42,-54.22,-.25,.85,2.23,1.52,porcelain);
   // Upper arms and forearms
-  layer=4;part='arm';mirror=sign;
+  layer=4;part='posedArm';mirror=sign;
   const m=(x,y,z)=>[sign*x,y,z];
   shape([[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]],porcelain,.079,34,3,m);
   // Unadorned hands and dark cuff
@@ -830,7 +831,7 @@ function makeCostume(lite){
   const cuff=(a,t,lift=0)=>{
    const u=sin(a),v=cos(a),width=3.10+lift;
    const x=30.10+.61*t,y=18.0+1.16*t,z=3.88+.15*t;
-   return [side*x+.878*width*u,y-.47*side*width*u-.11*v,z+(2.84+lift)*v];
+   return clearancePose([side*x+.878*width*u,y-.47*side*width*u-.11*v,z+(2.84+lift)*v]);
   };
   grid(65,18,(a,t)=>cuff(a,t,.095+.26*sin(PI*t)),0xb31e37,0,.30);
   for(const end of [0,1]){
