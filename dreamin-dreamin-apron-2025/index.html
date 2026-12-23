@@ -397,7 +397,7 @@
    <div class="viewTag" id="rotationLabel">360°</div>
    <button id="toggle" type="button" aria-pressed="false" aria-label="背景の飾りを切り替える"><svg viewbox="0 0 50 50" class="twinkle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><polygon transform="translate(25 25) rotate(12)" points="0.0,-23.0 6.9,-9.5 21.9,-7.1 11.2,3.6 13.5,18.6 0.0,11.7 -13.5,18.6 -11.2,3.6 -21.9,-7.1 -6.9,-9.5" fill="#ffed68" stroke="#34183e" stroke-width="3.22" stroke-linecap="round" stroke-linejoin="round"></polygon></svg><span>飾り OFF</span></button>
    <div class="shadow"></div>
-   <canvas id="dress" width="780" height="780" role="img" aria-label="きらめくエプロンの桃色ドレスの無地の全身マネキン。左右にドラッグして回転"></canvas>
+   <p id="meshStatus" role="status" aria-live="polite" style="position:absolute;z-index:7;bottom:5px;left:10px;margin:0;font-size:11px;background:#fff;padding:3px 7px;border-radius:6px">高精細3Dを読み込んでいます</p><canvas id="dress" width="780" height="780" role="img" aria-label="きらめくエプロンの桃色ドレスの無地の全身マネキン。左右にドラッグして回転"></canvas>
    <div class="tip" id="tip">左右にドラッグして回転</div>
   </div>
   <div id="noteReturn" hidden><span id="noteOrigin"></span><button type="button" id="noteBack" aria-controls="field" data-en="Back to notes">衣装メモに戻る</button></div><div class="turn">
@@ -463,7 +463,7 @@
 <section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/dreamin-dreamin-apron-2025.webp" alt="きゃりーぱみゅぱみゅ「dreamin dreamin」の衣装（きらめくエプロンの桃色ドレス）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>dreamin dreamin・きらめくエプロンの桃色ドレス の3D再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>公式公演写真では、光沢のある桃色の布、襟の折り返し、短いフリル袖、腰の帯、段を重ねたスカート、胸と正面のエプロンに並ぶ淡い色の丸い飾り、大きな偏光色のリボンを確認できます。遠景から足元の桃色系の靴も見えます。素材の種類、飾りの正確な数、背面や靴の細部は推定です。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2025年10月25日</dd><dt>どこで</dt><dd>東京・LINE CUBE SHIBUYA</dd><dt>場面</dt><dd>母になった姿・「キャンディーレーサー」からの新衣装</dd></dl></div><div><p class="artRef">当サイトの題字・飾りはこの展示用に描き起こしたものです。</p><ul><li><a href="https://asobisystem.com/news/64238/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜公式公演レポート</a></li><li><a href="https://asobisystem.com/wp-content/uploads/2025/10/1R_4645-scaled.jpg" target="_blank" rel="noopener noreferrer">公演写真 1</a></li><li><a href="https://asobisystem.com/wp-content/uploads/2025/10/2R_2577-scaled.jpg" target="_blank" rel="noopener noreferrer">公演写真 2</a></li><li><a href="https://asobisystem.com/wp-content/uploads/2025/10/1R_5002-scaled.jpg" target="_blank" rel="noopener noreferrer">公演写真 3</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">全62着を探す</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">All 62 looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8Cdreamin+dreamin%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fdreamin-dreamin-apron-2025%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fdreamin-dreamin-apron-2025%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
 </div>
 </div>
-<script>(()=>{
+<script src="../assets/kx-textured-model.js?v=1"></script><script>(()=>{
 "use strict";
 function makeCostume(lite){
  const C=false,lav=0xb6a6ef,baseRed=0xb51c42;
@@ -673,9 +673,9 @@ function makeCostume(lite){
 }
 
 function framing(W,H,focus,item,only){
- const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:77,scale:Math.min(H/50,W/72),shifts}}
+ const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:80,scale:Math.min(H/50,W/72),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-2,222,140],[8,95,115],[-38,115,115],[53,58,85],[-79,65,75]][focus];
+ const [dy,h,w]=[[-3,211,120],[27,84,98],[-26,91,99],[70,70,87],[-82,55,62]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){
@@ -798,6 +798,7 @@ function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
        depth[k]=z;
        let u=d[a+3]*A+d[b+3]*B+d[c+3]*C,t=d[a+4]*A+d[b+4]*B+d[c+4]*C;
        let col=material,L=d[a+5]*A+d[b+5]*B+d[c+5]*C,gloss=d[a+6]*A+d[b+6]*B+d[c+6]*C;
+       if(mode===40&&model.texturePixels){const tx=max(0,min(model.textureWidth-1,Math.round(u*(model.textureWidth-1)))),ty=max(0,min(model.textureHeight-1,Math.round(t*(model.textureHeight-1)))),q=(ty*model.textureWidth+tx)*4,p=model.texturePixels;col=(p[q]<<16)|(p[q+1]<<8)|p[q+2];L=.52+.48*L;gloss*=.25}
 
        if(mode===15)L*=.992+.053*sin(887*u+134*t)*cos(904*u-178*t)+.033*cos(967*u+59*sin(26*t));
        let alpha=255;
@@ -851,6 +852,15 @@ function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
 function refit(model,head,hair,shoulder,waist,width,caliber=0){
  model.holdOffset=width*.14;
  const v=model.v,base=model.original||(model.original=v.slice()),clamp=t=>Math.max(0,Math.min(1,t));
+ if(model.textured){
+  const ease=t=>{t=clamp(t);return t*t*(3-2*t)};
+  for(let k=0;k<v.length;k+=9){
+   const x=base[k],y=base[k+1],z=base[k+2],h=ease((-y-43)/22),sh=ease((-y-9)/25)*ease((y+59)/16),sk=ease((y+7)/25)*ease((69-y)/14),lg=ease((y-43)/22)*ease((96-y)/10);
+   const sx=1+head*.01*h+.008*shoulder*sh+.01*width*sk+.008*caliber*lg,sz=1+head*.01*h+.01*width*sk+.008*caliber*lg;
+   v[k]=x*sx;v[k+1]=y+(y+52)*head*.01*h+hair*.1*h-waist*.31*ease((y+22)/20)*ease((67-y)/23);v[k+2]=z*sz;
+  }
+  model.version=(model.version||0)+1;return;
+ }
  for(const {offset,last,part,layer} of model.groups){
    for(let k=offset*9;k<last*9;k+=9){
     const x=base[k],y=base[k+1],z=base[k+2],s=x<0?-1:1;
@@ -918,6 +928,7 @@ function createGL(model){
  in vec3 uv;
  in vec3 n;
 
+ uniform sampler2D meshColor;
  uniform vec3 albedo;
  uniform int style;
  uniform float shine;
@@ -1012,6 +1023,7 @@ uint packetInk(uint col,float u,float t,int pattern){
     float gloss=(shine*(pow(pos(dot(N,vec3(-.265,-.33,.906))),21.)+.48*pow(pos(dot(N,vec3(.58,-.14,.801))),34.))+.044*pow(rim,4.))*.804*uv.z;
     vec3 col=albedo;
     float u=uv.x,t=uv.y;
+    if(style==40){col=texture(meshColor,vec2(u,t)).rgb;L=.52+.48*L;gloss*=.25;}
 
     if(style==15)L*=.992+.053*sin(887.*u+134.*t)*cos(904.*u-178.*t)+.033*cos(967.*u+59.*sin(26.*t));
     float a=1.;
@@ -1053,6 +1065,8 @@ uint packetInk(uint col,float u,float t,int pattern){
  }
  g.linkProgram(prog);if(!g.getProgramParameter(prog,g.LINK_STATUS))throw new Error(g.getProgramInfoLog(prog));
  g.useProgram(prog);
+ if(model.textureImage){g.activeTexture(g.TEXTURE0);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL,false);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,model.textureImage);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MAG_FILTER,g.LINEAR);g.generateMipmap(g.TEXTURE_2D);g.uniform1i(g.getUniformLocation(prog,'meshColor'),0);}
+ else {g.activeTexture(g.TEXTURE0);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGBA,1,1,0,g.RGBA,g.UNSIGNED_BYTE,new Uint8Array([255,255,255,255]));g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.NEAREST);}
  const posBuffer=g.createBuffer();let drawnVersion=model.version||0;g.bindBuffer(g.ARRAY_BUFFER,posBuffer);g.bufferData(g.ARRAY_BUFFER,model.v,g.DYNAMIC_DRAW);
  for(let i=0;i<3;i++){g.enableVertexAttribArray(i);g.vertexAttribPointer(i,3,g.FLOAT,false,36,12*i)}
  g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ELEMENT_ARRAY_BUFFER,model.f,g.STATIC_DRAW);
@@ -1087,19 +1101,20 @@ function run(){
  const root=document.getElementById('ppp-study'),$=id=>root.querySelector('#'+id);
  const dress=$('dress'),studio=$('studio'),slider=$('angle'),play=$('play'),save=$('save'),catalog=$('catalog');
  const choices=[['ピーチ','#fbd5e1'],['パウダーブルー','#d8eaf3'],['レモン','#fff0aa'],['白','#ffffff'],['黒','#201e29'],['透明',null]];
- let item=1,accessoryOn=true,solo=false,sweet=false,deg=0,foc=0,bg=0,turning=false,drag=null,frame=0,last=0,round=false,startedAt=0,active=true;
+ let item=1,accessoryOn=true,solo=false,sweet=true,deg=0,foc=0,bg=1,turning=false,drag=null,frame=0,last=0,round=false,startedAt=0,active=true;
  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- const mesh=makeCostume(false),fast=makeCostume(true);
+ let mesh=null,fast=null;let loading=true;
  const buffer=document.createElement('canvas'),buf=buffer.getContext('2d');
  let gl=null;
- try{gl=createGL(mesh)}catch(_){}
+ 
  function raster(w,h,view,part,moving,prop=0,alone=false){
+  if(!mesh){buffer.width=w;buffer.height=h;return buffer}
   if(gl){try{return gl(w,h,view,part,prop,alone)}catch(_){gl=null}}
   if(buffer.width!==w||buffer.height!==h){buffer.width=w;buffer.height=h}
   const img=buf.createImageData(w,h);paint(moving?fast:mesh,img.data,w,h,view,part,prop,alone);buf.putImageData(img,0,0);return buffer;
  }
  function draw(live=false){
-  if($('family-party').hidden)return;
+  if($('family-party').hidden||loading)return;
   const bounds=dress.getBoundingClientRect(),ww=bounds.width||420,hh=bounds.height||420;
   const mul=Math.min(live&&!gl?1:Math.max(1.75,window.devicePixelRatio||1),(live&&!gl?620:live?1220:1600)/Math.max(ww,hh));
   const w=Math.max(1,Math.round(ww*mul)),h=Math.max(1,Math.round(hh*mul));
@@ -1229,7 +1244,7 @@ function run(){
    if(root.clientWidth<=670 && studio.getBoundingClientRect().bottom<80)studio.scrollIntoView({block:'center',behavior:reduce?'instant':'smooth'});
   });$('colors').appendChild(b);
  });
- background(0);
+ background(1);
  const sliders=['headFit','lengthFit','shoulderFit','waistFit','volumeFit','legFit'].map($);
  let fitFrame=0;
  function updateShape(preview){
@@ -1240,7 +1255,7 @@ function run(){
    const n=params[i],label=!n?'標準':i===3?(n>0?'上 ':'下 ')+Math.abs(n):(n>0?'+':'')+n+'%';
    $(el.id+'Value').textContent=label;el.setAttribute('aria-valuetext',label);
   });
-  refit(fast,...params);refit(mesh,...params);draw(preview);if(!preview){miniatures();stamp()}
+  if(mesh){refit(mesh,...params);if(fast!==mesh)refit(fast,...params)}draw(preview);if(!preview){miniatures();stamp()}
  }
  $('shapes').addEventListener('toggle',()=>{if($('shapes').open){setPlay(false);if(solo){solo=false;item=accessoryOn?1:0;refreshControls()}draw()}});
  for(const el of sliders){
@@ -1285,6 +1300,7 @@ function run(){
  }
  let printObject=null;
  function savePhoto(){
+  if(loading)return;
   if(!$('paper').hidden&&!stickers.complete){stickers.decode().then(savePhoto,()=>{if(stickers.complete)savePhoto()});return}
   setPlay(false);draw();
   const pic=document.createElement('canvas'),edge=1600;
@@ -1300,7 +1316,7 @@ function run(){
   }
   const height=!solo&&foc===0?Math.round(h*.93):h,y=!solo&&foc===0?Math.round(.035*h):0;
   ctx.drawImage(raster(w,height,deg,foc,false,item,solo),0,y);
-  const url=pic.toDataURL('image/png'),file='dreamin-dreamin-apron-2025-3d-study-'+(solo?propFiles[item]:foc===0?'full-'+propFiles[item]:['full','bodice','skirt','hair','feet'][foc])+'-'+String(Math.round(deg)).padStart(3,'0')+'deg-'+['powder-blue','peach','lemon','white','black','transparent'][bg]+($('paper').hidden?'':'-pop')+'.png';
+  const url=pic.toDataURL('image/png'),file='dreamin-dreamin-apron-2025-3d-study-'+(solo?propFiles[item]:foc===0?'full-'+propFiles[item]:['full','bodice','skirt','hair','feet'][foc])+'-'+String(Math.round(deg)).padStart(3,'0')+'deg-'+['peach','powder-blue','lemon','white','black','transparent'][bg]+($('paper').hidden?'':'-pop')+'.png';
   $('exportImg').alt=$('propChange').textContent+'、'+Math.round(deg)+'度';$('exportImg').src=url;$('prints').hidden=false;
   $('saveHint').textContent='1,600 × 1,600 px　／　'+Math.round(deg)+'°　／　'+choices[bg][0]+'　 ダウンロードできない場合は、下の画像を長押し、または右クリックして保存してください。';
   const a=$('saveDirect');a.href=url;a.download=file;
@@ -1370,7 +1386,11 @@ function run(){
    ctx.drawImage(t,0,0,c.width,c.height);
   }
  }
- refreshControls();draw();dress.style.background="";requestAnimationFrame(()=>{miniatures();propPlates();if(false&&!reduce&&startedAt===0)setPlay(true,true)});
+ refreshControls();
+ dress.style.background='center / contain no-repeat url(../assets/exhibition/dreamin-dreamin-apron-2025/model-preview.webp)';
+ const status=$('meshStatus');if(document.documentElement.lang==='en')status.textContent='Loading high-detail 3D';save.disabled=true;
+ const finish=()=>{loading=false;save.disabled=false;dress.style.background="";try{gl=createGL(mesh)}catch(_){};updateShape(false);requestAnimationFrame(()=>{miniatures();propPlates();stamp()})};
+ window.kxLoadTexturedModel('../assets/exhibition/dreamin-dreamin-apron-2025/model.json').then(m=>{mesh=fast=m;status.hidden=true;dress.dataset.detailModel='textured';finish()}).catch(e=>{console.warn('High-detail 3D unavailable',e);mesh=makeCostume(false);fast=makeCostume(true);status.textContent=document.documentElement.lang==='en'?'Simplified 3D fallback':'簡易3D表示（高精細データ未取得）';dress.dataset.detailModel='simplified';finish()});
  if(window.ResizeObserver)new ResizeObserver(()=>{if(!drag)draw(turning&&performance.now()>startedAt)}).observe(dress);
  else window.addEventListener('resize',()=>draw(turning&&performance.now()>startedAt));
  if(window.IntersectionObserver)new IntersectionObserver(([entry])=>{
