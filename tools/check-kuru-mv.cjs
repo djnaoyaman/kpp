@@ -4,8 +4,7 @@ const root=process.argv[2]||path.resolve(__dirname,'..'),html=fs.readFileSync(pa
 const code=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).find(s=>s.includes('function makeCostume(lite)')&&s.includes('function paint('));
 assert(code);
 const {makeCostume,paint}=vm.runInNewContext(code.split('function run(){')[0]+'return {makeCostume,paint};})()',{}, {timeout:30000});
-const rows=code.match(/shape\((\[\[-31\.5,17\.4,.15,3\.9,3\.9\].*?\]\]),porcelain,.08,36,4/s);
-assert(rows,'arm profile');const profile=vm.runInNewContext(rows[1]);const a=profile.map(q=>[q[1],q[0],q[2]]);
+const profile=JSON.parse(fs.readFileSync(path.join(root,'tools/mannequin-standard.json'))).arm;assert(code.includes(JSON.stringify(profile)),'canonical arm profile');const a=profile.map(q=>[q[1],q[0],q[2]]);
 const len=a.slice(1).reduce((n,q,i)=>n+Math.hypot(...q.map((x,j)=>x-a[i][j])),0);
 assert(code.includes('for(const s of [-1,1])')&&code.includes('mirror=s')&&code.includes('[s*x,y,z]'),'symmetric arm paths');
 const stature=101.15-(-42.2+(-68.9+42.79)*.922);

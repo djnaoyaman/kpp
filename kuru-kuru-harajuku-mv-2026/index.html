@@ -496,6 +496,10 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
+   }else if(part==='leg'&&x!==0){
+    p[0]=s*8.811+(x-s*12.2)*.72;p[2]=z*.78;
+   }else if(part==='shoe'){
+    p[0]=s*8.811+(x-s*12.7)*.85;p[2]=z*.90;
    }
    return p;
  }
@@ -658,8 +662,8 @@ function makeCostume(lite){
   const shoulder=[s*17.4,-31.5,.15],elbow=[s*25,-10,.45],wrist=[s*32.0,14.2,2.7];
   // concealed anatomical arm, bilateral, same neutral mannequin proportions
   part='arm';layer=4;mirror=s;
-  shape([[-31.5,17.4,.15,3.9,3.9],[-21,21.2,.25,3.85,3.8],[-10,25,.45,3.5,3.5],[2,28.5,1.5,3,3],[14.2,32,2.7,2.05,2.05]],porcelain,.08,36,4,(x,y,z)=>[s*x,y,z]);
-  part='hand';kppRelaxedHand((x,y,z)=>[s*(32+x+.05*y),14.2+y,z+2.7],porcelain,{width:.98,curl:.55});
+  shape([[-24.827,17.153,0,3.969,3.832],[-19.795,18.254,0.095,4.084,4.061],[-14.527,19.423,0.08,3.758,3.743],[-9.554,20.876,-0.08,3.197,3.242],[-4.89,22.447,-0.163,2.808,2.851],[-0.255,24.148,0.343,3.234,3.118],[5.562,26.406,1.218,2.97,2.799],[9.002,27.643,1.948,2.613,2.543],[15.549,30.085,3.485,2.09,2.023],[20.641,31.794,4.231,2.092,1.969]],porcelain,.08,36,4,(x,y,z)=>[s*x,y,z]);
+  part='hand';kppRelaxedHand((x,y,z)=>[s*(31.794+.96*x+.05*y),20.641+.87*y,4.231+.96*z],porcelain,{width:.98,curl:.55});
   mirror=1;layer=0;part='ruff';
   // soft drop-shoulder tubular jacket sleeves with channels and outward spikes
   const levels=[{y:-31.5,x:19,r:10.7},{y:-23,x:22,r:11.4},{y:-14,x:25,r:12.0},{y:-5,x:28,r:11.6},{y:5,x:30,r:10.9},{y:15,x:32,r:8.5}];
@@ -673,7 +677,7 @@ function makeCostume(lite){
   }
   // Tipped shoulder fan and extended cuff spikes visible across the music video
   for(let n=0;n<3;n++)softPoint([s*(23+n*5),-32+n*3,1.0],[s*.64,-.76,.16*(n-1)],12.5-n*.6,5.4,frost);
-  part='ruff';grid(58,14,(a,t)=>{let r=8.1+.5*sin(PI*t);return [s*32+r*sin(a),14.35+3.5*t,2+r*.8*cos(a),a/TAU,t,1]},shade,0,.12)
+  part='ruff';grid(58,14,(a,t)=>{let r=8.1+.5*sin(PI*t);return [s*32+r*sin(a),15.4+5.5*t,2+r*.8*cos(a),a/TAU,t,1]},shade,0,.12)
  }
  // Warm-brown blunt fringe inside the white fabric hood, face kept blank.
  part='wig';grid(96,44,(a,t)=>{let b=.02+(1.57+.46*max(0,-cos(a)))*t,r=sin(b)*(1+.018*cos(36*a));return [10.7*r*sin(a),-56.5-14.1*cos(b),-.8+10.5*r*cos(a),a/TAU,t,.99+.06*cos(36*a)]},hair,5,.24);
