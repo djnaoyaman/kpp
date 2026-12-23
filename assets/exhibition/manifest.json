@@ -582,5 +582,15 @@
     "lookEn": "Pink feather birdcage dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "aquos-kimono-ballroom-2015",
+    "source": "/kpp/aquos-kimono-ballroom-2015.webp",
+    "title": "AQUOS 4K",
+    "titleEn": "AQUOS 4K",
+    "look": "金襴と虹色の舞踏会ドレス",
+    "lookEn": "Gold brocade and rainbow ballroom dress",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]
