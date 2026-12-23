@@ -189,6 +189,15 @@ document.addEventListener('DOMContentLoaded', () => {
       first.replaceWith(...paragraphs)
     }
   }
+  // Generated source figures describe the current look, never the template costume.
+  const sourceImage=one('#sources .costume-photo img')
+  if(sourceImage)sourceImage.alt='Unofficial reconstruction of Kyary Pamyu Pamyu’s '+look+' at '+title+' on a display mannequin. Not an original photograph.'
+  put('#sources .costume-photo figcaption',title+' · '+look+' (reconstruction, not an original photograph)')
+  put('.title-reading',title)
+  many('#indexPane .pair a').forEach(a=>{
+    const img=a.querySelector('img'), caption=a.querySelector('b')
+    if(img && caption)img.alt=caption.textContent
+  })
   put('#sources h2','What we could verify')
   const proof=many('#sources > div > p:not(.artRef)')
   if(proof.length){
