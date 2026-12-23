@@ -482,5 +482,15 @@
     "lookEn": "White and gold Otohime gown",
     "ready": true,
     "turnRatio": 0.7782101167315175
+  },
+  {
+    "slug": "midnight-sun-2023",
+    "source": "/kpp/midnight-sun-2023.webp",
+    "title": "Midnight Sun",
+    "titleEn": "Midnight Sun",
+    "look": "ヴェールと白い花のドレス",
+    "lookEn": "White flower and veil dress",
+    "ready": true,
+    "turnRatio": 0.7782101167315175
   }
 ]
