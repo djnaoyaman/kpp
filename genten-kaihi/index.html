@@ -899,8 +899,12 @@ function makeCostume(lite){
  ];
  const ivory=0xfcf9ec, bright=0xfffcf3, grayLine=0xd0cdc3, blackHeel=0x28252a;
  for(const side of [-1,1]){
-  layer=0;part='pants';mirror=side;
-  shape(legProfile,porcelain,.085,64,5,(x,y,z)=>[side*x,y,z]);
+  layer=0;part='leg';mirror=side;const canonicalLeg=(x,y,z)=>{x*=side;const S=x<0?-1:1,h=sat((y-25)/55),m=10+2.82*h;
+   const slim=.804+.023*bell(y-53,7)-.03*bell(y-77,6),w=(.893-.068*bell(y-49,12)-.047*bell(y-64,10))*slim;
+   const axis=8.56+.28*h-.54*bell(y-48,15),cz=.98*bell(y-55,7)-.96*bell(y-70,8);
+   return [S*axis+(x-S*m)*w,y-2.4*bell(y-45,14),cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7))]};
+  shape([[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]],porcelain,.1,42,3,canonicalLeg);
+ mirror=1;
 
   layer=2;part='shoe';mirror=1;
   const foot=(x,y,z)=>[side*9.10+.994*x+.071*z*side,y,.994*z-.071*x*side];
