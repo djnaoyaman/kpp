@@ -40,6 +40,15 @@
   compounds[n+'着目']=(n==='六'?'ろく':sound)+'ちゃくめ';
  }
  Object.assign(compounds,{何曲目:'なんきょくめ',何着目:'なんちゃくめ',曲目:'きょくもく',着目:'ちゃくもく'});
+ // A title can contain punctuation or kana; keep it as one reading unit.
+ Object.assign(compounds,{'最&高':'さいあんどこう','最＆高':'さいあんどこう',最高峰:'さいこうほう',最高:'さいこう',最前列:'さいぜんれつ',最上段:'さいじょうだん',
+  良すた:'いいすた',月姫:'つきひめ',音ノ国:'おとのくに',生配信:'なまはいしん',生成り:'きなり',会議卓:'かいぎたく',結い髪:'ゆいがみ',結い上げ:'ゆいあげ',額当て:'ひたいあて',
+  長ズボン:'ながずぼん',立位:'りつい',額縁:'がくぶち',作字:'さくじ',宣材:'せんざい',衣装展:'いしょうてん',静止画:'せいしが',被写界深度:'ひしゃかいしんど',
+  着用時:'ちゃくようじ',撮影時:'さつえいじ',公演時:'こうえんじ',何本:'なんぼん',何段:'なんだん',何枚:'なんまい',何センチ:'なんせんち',何回:'なんかい',
+  一本:'いっぽん',二本:'にほん',三本:'さんぼん',四本:'よんほん',五本:'ごほん',六本:'ろっぽん',七本:'ななほん',八本:'はっぽん',九本:'きゅうほん',十本:'じゅっぽん',
+  一人:'ひとり',二人:'ふたり',二人組:'ふたりぐみ',一回:'いっかい',一週間:'いっしゅうかん',一日間:'いちにちかん',二日間:'ふつかかん',三日間:'みっかかん',
+  一粒:'ひとつぶ',二粒:'ふたつぶ',一房:'ひとふさ',二房:'ふたふさ',一枚:'いちまい',二枚:'にまい'});
+
  const phrases=new RegExp(Object.keys(compounds).sort((a,b)=>b.length-a.length).join('|'),'gu');
  function* words(v){
   let start=0;
@@ -219,6 +228,29 @@
    if(w==='年'&&/\d$/.test(left))r='ねん';
    if(w==='月'&&/\d$/.test(left))r='がつ';
    if(w==='日'&&/\d$/.test(left))r='にち';
+   // Resolve readings that depend on the following kana or numeric counter.
+   if(w==='額')r=/^に入った認証証/.test(v.slice(index+w.length))?'がく':'ひたい';
+   if(w==='卓')r='たく';
+   if(w==='外'&&/^[しすせ]/.test(right))r='はず';
+   if(w==='空'&&/^(?:い[たて]|け|かない|かず|き[まそ]|く(?:[、。！？\s]|$))/.test(right))r='あ';
+   if(w==='空'&&/^にし/.test(right)&&/手$/.test(left))r='から';
+   if(w==='回'&&/^[っらりるれろ]/.test(right))r='まわ';
+   if(w==='分'&&/^[か]/.test(right)&&!/\d$/.test(left))r='わ';
+   if(w==='分'&&/\d$/.test(left))r=/[013468]$/.test(left)?'ぷん':'ふん';
+   if(w==='結'&&/^[いっ]/.test(right))r='ゆ';
+   if(w==='終'&&/^[え]/.test(right))r='お';
+   if(w==='頼'&&/^[まみむめも]/.test(right))r='たの';
+   if(w==='保'&&/^[ったちつてと]/.test(right))r='たも';
+   if(w==='歩'&&/^[いかきくけこ]/.test(right))r='ある';
+   if(w==='決'&&/^[まみむめも]/.test(right))r='き';
+   if(w==='長'&&/^かっ/.test(right))r='なが';
+   if(w==='上'&&/^っ/.test(right))r='のぼ';
+   if(w==='下'&&/^っ/.test(right))r='くだ';
+   if(w==='編'&&/^[まみむめもん]/.test(right))r='あ';
+   if(w==='本'&&/\d$/.test(left))r=/[0168]$/.test(left)?'ぽん':/[3]$/.test(left)?'ぼん':'ほん';
+   if(w==='人'&&/\d$/.test(left))r='にん';
+   if(w==='時'&&/(着用|撮影|公演|再生|保存|表示|操作)$/.test(left))r='じ';
+
    if(!r||!/^[\p{Script=Hiragana}ー]+$/u.test(r)||r===w){frag.append(w);continue}
    // Leave written okurigana outside the ruby.
    let tail=w.match(/[\p{Script=Hiragana}]+$/u)?.[0]||'';

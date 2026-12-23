@@ -1,0 +1,22 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=process.argv[2]||path.resolve(__dirname,'..');
+const src=fs.readFileSync(path.join(root,'assets/enhance.js'),'utf8'),d={window:{}};
+vm.runInNewContext(fs.readFileSync(path.join(root,'assets/readings.js'),'utf8'),d);
+const start=src.indexOf(' const segmenter='),end=src.indexOf(' function renderText(node)');
+const logic=src.slice(src.indexOf('   let r=dict[w];'),src.indexOf('   // Leave written okurigana'));
+const code=src.slice(start,end)+'\nfunction read(v){let o=[];for(const {segment:w,index} of words(v)){if(!han.test(w))continue;'+logic.replace('frag.append(w);continue','continue')+'o.push([w,r])}return o}';
+const ctx={dict:d.window.KPP_READINGS,Intl};vm.createContext(ctx);vm.runInContext(code,ctx);
+const pairs=[
+ ['最&高の衣装','最&高','さいあんどこう'],['最＆高の衣装','最＆高','さいあんどこう'],['最高に楽しい','最高','さいこう'],
+ ['生成りの衿','生成り','きなり'],['額に小さなカール','額','ひたい'],['額に入った認証証','額','がく'],['会議卓の左端','会議卓','かいぎたく'],
+ ['結い髪','結い髪','ゆいがみ'],['髪を結った','結','ゆ'],['靴を外して','外','はず'],['空いている手','空','あ'],['空から降る','空','そら'],
+ ['スカートを回った','回','まわ'],['第64回NHK','回','かい'],['分からない','分','わ'],['12時45分','分','ふん'],['22時03分','分','ぷん'],
+ ['何本も見えた','何本','なんぼん'],['何段も重なり','何段','なんだん'],['何枚も重ねた','何枚','なんまい'],
+ ['生配信ライブ','生配信','なまはいしん'],['歌い終え','終','お'],['頼まれた','頼','たの'],['形を保って','保','たも'],
+ ['歩いて行ける','歩','ある'],['決まった','決','き'],['立位での裾','立位','りつい'],['音ノ国','音ノ国','おとのくに'],['月姫','月姫','つきひめ'],['良すた','良すた','いいすた'],
+ ['二曲目','二曲目','にきょくめ'],['4曲目','曲目','きょくめ'],['曲目を確認','曲目','きょくもく'],['見足りなかった','足り','たり'],
+ ['編んだ髪','編','あ'],['長かった黄色','長','なが'],['二本の髪留め','二本','にほん'],['何色がいいか','何','なに']
+];
+for(const [v,w,r] of pairs)assert(ctx.read(v).some(x=>x[0]===w&&x[1]===r),JSON.stringify({v,w,r,actual:ctx.read(v)}));
+console.log('ruby reading regression cases passed:',pairs.length);
