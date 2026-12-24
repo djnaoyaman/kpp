@@ -67,3 +67,11 @@
 
 ## Exact PONPONPON body geometry (2026-12-24)
 The reference is the existing PONPONPON fitted raw cross-sections and transforms, not independently approximate profiles. Retain exact head, neck, shoulder-to-wrist and thigh-to-ankle lengths/radii; use canonical palm/fingers (only documented hand poses may differ). For modern lite models only anatomy uses the original grid minimum 16 and factors .39/.42; garment grids can remain optimized. Outer sleeves, stockings, gloves, shoes and props are independent garment meshes. A fully covered, absent leg mesh is explicitly N/A, never described as numerically verified. Use node tools/check-style-mannequin.cjs to compare actual full and lite vertices, and compare 0/32/90/180/270-degree renders with the original/reference for garment clipping, body shape and framing.
+
+
+### 題字（タイトルアート）の独立した品質ゲート（2026-12-24）
+- 題字は衣装の補助ラベルではなく、各作品の独立したアート作品とする。初期の PONPONPON、CANDY CANDY、ファッションモンスター、KURU KURU HARAJUKU と同じ制作水準を維持する。すべての作品を同じ書体・光沢・縁取り・配色変更で量産しない。
+- まず公式のジャケット・公演告知・当時の誌面・公開された静止画から題名、時期、文字の骨格・重心・字間・色・モチーフを調べ、出典と参考にした具体的要素を記録。題字のない資料から制作する場合は展示独自の非公式アートと明記。公式画像の切り抜きは使わない。曲名が同一で新しい公式題字が確認できない場合、合格済みの同曲題字を再使用し、衣装固有の装飾は別に制作する。
+- 文字自体を一字ずつデザインする。汎用フォントのテキスト配置・色替えのみ、均一なグラデーションや縁取りを使い回した仮題字は不合格。独自の文字形、シルエット、余白、構成、色、モチーフを作品ごとに設計する。SVG／ラスターの別やファイル容量では合否を決めない。仮設計は公開せず、生成上限・残高不足を理由に簡略化しない。
+- 新規・修正題字について、資料、制作意図、初期の合格済み3作品以上と新作を同じピンク背景・同じ表示寸法で並べた比較、PC（1440px）・スマホ（390px）のページ実表示、文字表記・alt・透過境界・余白・比率・視認性を確認した記録を残す。作品固有性、字形の精巧さ、既存シリーズと同等の魅力の3項目が目視合格した後に衣装・題字を公開。機械検査のみで合格にしない。
+- 2026-12-24の77着の棚卸しでは、汎用テキストのみのSVG18着、文字パスのSVG3着、混合SVG3着、WebP53着。指定5着は優先再制作対象。その他のSVG題字も別枠で実画面を検品する。合格済み着用・平置き・360°・サムネイルは題字修正で変更しない。
