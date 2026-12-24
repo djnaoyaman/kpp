@@ -281,4 +281,4 @@
 })()
 
 
-;(()=>{const s=document.createElement('script');s.src='/kpp/assets/exhibition.js?v=7';document.head.append(s)})();
+;(()=>{const s=document.createElement('script');s.src='/kpp/assets/exhibition.js?v=8';document.head.append(s)})();

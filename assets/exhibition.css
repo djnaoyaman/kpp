@@ -266,3 +266,55 @@
 /* Draw the selection marker as geometry rather than a font symbol. */
 .kx-reel-center:after{content:'';width:26px;height:20px;padding:0}
 .kx-reel-center:before{content:'';position:absolute;width:12px;height:9px;top:5px;left:50%;transform:translateX(-50%);background:#38102e;clip-path:polygon(0 0,100% 0,50% 100%);z-index:2;pointer-events:none}
+
+/* Photo saving: matching native share buttons and non-destructive preview backgrounds. */
+#ppp-study .kx-photo-palette{width:100%;min-width:0;display:grid;gap:8px}
+#ppp-study .kx-photo-palette-title{font-weight:800;font-size:14px;color:#34183e}
+#ppp-study .kx-photo-swatches{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;width:100%}
+#ppp-study .kx-photo-swatch{display:grid;justify-items:center;align-items:center;gap:3px;border:1px solid transparent;border-radius:12px;background:transparent;min-width:0;min-height:48px;padding:3px 0;color:#34183e;font-family:inherit;font-weight:700;font-size:10px;line-height:1.2;cursor:pointer;box-shadow:none;letter-spacing:0;overflow:hidden}
+#ppp-study .kx-photo-swatch[aria-pressed=true]{border-color:#bd1551;background:#ffecf3}
+#ppp-study .kx-photo-swatch:disabled{opacity:.3;cursor:not-allowed}
+#ppp-study .kx-photo-color{display:block;width:26px;height:26px;border:1px solid #bcaab6;border-radius:50%}
+#ppp-study .kx-photo-original{background:linear-gradient(135deg,#eda9b9,#f8d9e5)}
+#ppp-study .kx-photo-clear{background:repeating-conic-gradient(#ddd 0% 25%,white 0% 50%) 50% / 10px 10px}
+#ppp-study .kx-photo-status{font-size:12px!important;line-height:1.55;white-space:normal;color:#685368;margin:0!important;padding:0;max-width:100%;text-align:left}
+#ppp-study .kx-photo-save,#ppp-study .kx-photo-share,#ppp-study .kx-photo-download,#ppp-study .kx-photo-close{font-family:inherit;font-weight:800;font-size:14px;line-height:1.3;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid #34183e;border-radius:14px;padding:9px 14px;cursor:pointer;color:#34183e;background:#fff;text-decoration:none;box-shadow:0 2px #34183e;letter-spacing:0}
+#ppp-study .kx-photo-save,#ppp-study .kx-photo-share{background:#34183e;color:#fff;box-shadow:none}
+#ppp-study .kx-photo-save{width:100%}
+#ppp-study .kx-photo-save svg,#ppp-study .kx-photo-share svg{width:20px;height:20px;flex:none}
+#ppp-study .kx-photo-preview{grid-column:1/-1;width:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;border:1px solid #d8becb;border-radius:16px;padding:12px;background:#fff}
+#ppp-study .kx-photo-preview[hidden]{display:none!important}
+#ppp-study .kx-photo-header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#ppp-study .kx-photo-output{display:block;width:min(100%,640px);height:auto;align-self:center;background:repeating-conic-gradient(#ddd 0% 25%,white 0% 50%) 50% / 18px 18px;user-select:auto;-webkit-touch-callout:default;-webkit-user-select:auto}
+#ppp-study #kx-3d-photo-share{margin:0 10px 12px 0}
+#ppp-study #exportImg{user-select:auto;-webkit-touch-callout:default}
+#ppp-study .kx-photo-mat{box-sizing:border-box;padding:6%}
+#ppp-study .kx-photo-mat.kx-ex-turn{padding:0;transform:scale(.86)}
+#ppp-study :is(.kx-photo-save,.kx-photo-share,.kx-photo-download,.kx-photo-close,.kx-photo-swatch):focus-visible{outline:3px solid #bd1551;outline-offset:2px}
+@media(max-width:760px){
+ #ppp-study .kx-photo-palette,#ppp-study .kx-ex-tools>.kx-photo-save{grid-column:1;max-width:440px}
+ #ppp-study .kx-photo-swatches{gap:2px}
+ #ppp-study .kx-photo-swatch{min-height:48px}
+ #ppp-study .kx-photo-swatch small{font-size:9px!important}
+}
+/* Keep saving adjacent to the image; paging and explanatory notes follow. */
+@media(min-width:761px){
+ #ppp-study .kx-ex-panel:has(.kx-photo-preview:not([hidden])) .kx-photo-preview{grid-area:2/1/3/-1}
+ #ppp-study .kx-ex-panel:has(.kx-photo-preview:not([hidden])) .kx-pager-exhibit{grid-area:3/1/4/-1}
+}
+@media(max-width:760px){
+ #ppp-study .kx-ex-tools>.kx-ex-angles{grid-area:4/1}
+ #ppp-study .kx-ex-tools>.kx-photo-palette{grid-area:5/1}
+ #ppp-study .kx-ex-tools>.kx-photo-save{grid-area:6/1}
+ #ppp-study .kx-ex-tools>.kx-ex-jump{grid-area:7/1}
+ #ppp-study .kx-ex-tools>.kx-ex-note{grid-area:8/1}
+ #ppp-study .kx-pager-exhibit{grid-area:9/1}
+ #ppp-study .kx-ex-panel:has(.kx-photo-preview:not([hidden])) .kx-photo-preview{grid-area:7/1}
+ #ppp-study .kx-ex-panel:has(.kx-photo-preview:not([hidden])) .kx-ex-jump{grid-area:8/1}
+ #ppp-study .kx-ex-panel:has(.kx-photo-preview:not([hidden])) .kx-ex-note{grid-area:9/1}
+ #ppp-study .kx-ex-panel:has(.kx-photo-preview:not([hidden])) .kx-pager-exhibit{grid-area:10/1}
+}
+@media(max-width:360px){
+ #ppp-study .kx-photo-swatches{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #ppp-study .kx-photo-swatch small{font-size:11px!important}
+}

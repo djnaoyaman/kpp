@@ -12,6 +12,51 @@ function controls(options,fn){const group=el('div','kx-ex-controls plain');group
 const modeOptions=[['wear',t('着用展示','Worn display')],['flat',t('平置き展示','Flat lay')]];
 const modeKey='kpp.exhibition.mode';
 
+// An image file (not a link) is handed to the OS. On iOS choose "Save Image"
+// in the sheet; the preview's long-press and PNG download remain available.
+const isTouchDevice=()=>matchMedia('(pointer: coarse)').matches||/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const pngFile=(url,name)=>{
+ const raw=atob(url.slice(url.indexOf(',')+1)),bytes=new Uint8Array(raw.length);
+ for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+ return new File([bytes],name,{type:'image/png'});
+};
+function shareFile(file,status){
+ try{
+  if(typeof navigator.share==='function'&&typeof navigator.canShare==='function'&&navigator.canShare({files:[file]})){
+   if(navigator.userActivation && !navigator.userActivation.isActive){status.textContent=t('「写真に保存・共有」を押して、共有メニューで画像を保存してください。','Tap Save to Photos / share, then choose Save Image.');return false;}
+   // Call synchronously from the click; awaiting image decoding first loses activation in Safari.
+   navigator.share({files:[file]}).then(()=>{status.textContent=t('写真の共有メニューを閉じました。','Share sheet closed.')}).catch(err=>{
+    if(err.name!=='AbortError')status.textContent=t('画像を長押しして写真に保存するか、PNGをダウンロードしてください。','Hold the image to save it, or download the PNG.');
+   });return true;
+  }
+ }catch{}
+ status.textContent=t('画像を長押しして写真に保存するか、PNGをダウンロードしてください。','Hold the image to save it, or download the PNG.');
+ return false;
+}
+function photoIcon(){
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.8');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');
+ for(const d of ['M4 9v10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9','M12 15V3M8 7l4-4 4 4']){const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',d);svg.append(path)}return svg;
+}
+// Reuse all existing 3D exporters (including legacy, textured and 360 models).
+// Their synchronous PNG preview already includes the selected position/background.
+// Prevent only the automatic synthetic download on phones, never the manual link.
+function install3DPhotoSave(){
+ const prints=document.getElementById('prints'),direct=document.getElementById('saveDirect'),preview=document.getElementById('exportImg');
+ if(!prints||!direct||!preview||document.getElementById('kx-3d-photo-share'))return;
+ const btn=el('button','kx-photo-share',t('写真に保存・共有','Save to Photos / share'));btn.id='kx-3d-photo-share';btn.type='button';btn.prepend(photoIcon());
+ const status=el('p','kx-photo-status',t('共有メニューで「画像を保存」を選択。表示されないときは画像を長押し。','Choose Save Image in the share sheet, or touch and hold the image.'));status.setAttribute('role','status');
+ direct.before(btn);direct.after(status);
+ if(isTouchDevice()){const label=document.querySelector('#save span');if(label)label.textContent=t('写真に保存','Save to Photos');}
+ const offer=()=>{try{if(!preview.src.startsWith('data:image/png'))throw Error('PNG not ready');return shareFile(pngFile(preview.src,direct.download||'costume-3d.png'),status)}catch{status.textContent=t('画像を長押しして保存してください。','Touch and hold the image to save it.');return false}};
+ btn.addEventListener('click',offer);
+ document.addEventListener('click',ev=>{
+  if(ev.target!==direct||ev.isTrusted||!isTouchDevice())return;
+  ev.preventDefault();offer();
+ },true);
+}
+install3DPhotoSave();
+
+
 // All costume pages share the wardrobe's order, including the single/extra boundary.
 // Build both controls from the same manifest so future displays are included automatically.
 function installPager(rows,slug){
@@ -162,7 +207,7 @@ function improveCollection(){
  tabs.after(bar);compact.onclick=()=>{const active=document.body.classList.toggle('kx-collection-compact');compact.setAttribute('aria-pressed',String(active));compact.textContent=active?t('読み物表示','Detailed view'):t('コンパクト表示','Compact view')};
 }
 
-async function run(){const res=await fetch(root+'manifest.json',{cache:'no-cache'});if(!res.ok)return;const rows=await res.json();const map=new Map(rows.map(r=>[r.slug,r]));for(const a of document.querySelectorAll('.kx-menu a,.kx-header nav a,.kx-tools a')){const copy=a.cloneNode(true);copy.querySelectorAll('rt,rp').forEach(x=>x.remove());const val=copy.textContent.trim();if(/^全\d+着を探す$/.test(val))a.textContent='全'+rows.length+'着を探す';else if(/^All \d+ looks$/.test(val))a.textContent='All '+rows.length+' looks';}const css=document.createElement('link');css.rel='stylesheet';css.href='/kpp/assets/exhibition.css?v=6';document.head.append(css);improveCollection();
+async function run(){const res=await fetch(root+'manifest.json',{cache:'no-cache'});if(!res.ok)return;const rows=await res.json();const map=new Map(rows.map(r=>[r.slug,r]));for(const a of document.querySelectorAll('.kx-menu a,.kx-header nav a,.kx-tools a')){const copy=a.cloneNode(true);copy.querySelectorAll('rt,rp').forEach(x=>x.remove());const val=copy.textContent.trim();if(/^全\d+着を探す$/.test(val))a.textContent='全'+rows.length+'着を探す';else if(/^All \d+ looks$/.test(val))a.textContent='All '+rows.length+' looks';}const css=document.createElement('link');css.rel='stylesheet';css.href='/kpp/assets/exhibition.css?v=7';document.head.append(css);improveCollection();
 const list=document.querySelector('#wardrobe');if(list){const cards=[...list.querySelectorAll('li>a')].map(a=>{const img=a.querySelector('img'),slug=new URL(a.href).pathname.split('/').filter(Boolean).pop();if(!img)return null;return {a,img,r:map.get(slug),src:img.getAttribute('src'),alt:img.alt}}).filter(Boolean);
 let syncRoulette=null;const toolbar=el('div','kx-ex-toolbar'),status=el('span','kx-ex-status');const ctrl=controls(modeOptions,set);toolbar.append(ctrl.group,status);list.before(toolbar);
 function set(mode){ctrl.set(mode);save(modeKey,mode);for(const {a,img,r,src,alt} of cards){const ready=r?.ready;const unavailable=mode==='flat'&&!ready;a.classList.toggle('kx-ex-pending',unavailable);a.classList.toggle('kx-ex-ready',!!ready);img.style.visibility=unavailable?'hidden':'';img.src=ready?(mode==='wear'?r.source:root+r.slug+'/flat.webp'):src;img.alt=ready?(lang&&r.titleEn?r.titleEn:r.title)+' '+(lang&&r.lookEn?r.lookEn:r.look)+' '+(mode==='flat'?t('平置き展示','flat lay'):t('着用展示','worn display')):alt;let label=a.querySelector('.kx-ex-label');if(unavailable&&!label){label=el('small','kx-ex-label',t('平置き展示 準備中','Flat lay in preparation'));a.querySelector('div')?.append(label)}if(label)label.hidden=!unavailable;}
@@ -173,6 +218,57 @@ const room=canvas.closest('.room')||canvas.closest('section');if(!room)return;
 const panel=el('section','kx-ex-panel plain');panel.id='kx-exhibit';panel.setAttribute('aria-label',t('衣装の再現展示','Costume reconstruction display'));const heading=el('h2','kx-ex-title',t('衣装展示','Costume display'));heading.append(el('span','kx-ex-current',lang?(row.titleEn||row.title):row.title));
 const visual=el('div','kx-ex-visual'),figure=el('div','kx-ex-figure'),img=el('img','kx-ex-img');img.decoding='async';figure.append(img);visual.append(figure);const zoom=el('div','kx-ex-zoom');const zin=el('button','','＋'),zout=el('button','','−');zin.type=zout.type='button';zin.setAttribute('aria-label',t('拡大','Zoom in'));zout.setAttribute('aria-label',t('縮小','Zoom out'));zoom.append(zout,zin);visual.append(zoom);
 let mode=pick(modeKey),angle=0,scale=1;
+
+let background='original',alphaPath='',exportURL='',fileForShare=null;
+const colors=[['original',t('元の背景','Original'),''],['soda',t('ソーダ','Soda'),'#98e9fb'],['peach',t('ピーチ','Peach'),'#ffb8d8'],['lemon',t('レモン','Lemon'),'#fff08d'],['white',t('白','White'),'#ffffff'],['black',t('黒','Black'),'#201e29'],['clear',t('透明','Transparent'),null]];
+const palette=el('div','kx-photo-palette'),paletteTitle=el('div','kx-photo-palette-title',t('背景','Background')),swatches=el('div','kx-photo-swatches');swatches.setAttribute('role','group');swatches.setAttribute('aria-label',t('衣装展示の背景を選ぶ','Costume display background'));
+const paletteNote=el('p','kx-photo-status');paletteNote.setAttribute('aria-live','polite');palette.append(paletteTitle,swatches,paletteNote);
+const exportBtn=el('button','kx-photo-save',isTouchDevice()?t('写真に保存','Save to Photos'):t('画像を保存','Save image'));exportBtn.type='button';exportBtn.prepend(photoIcon());exportBtn.setAttribute('aria-label',t('衣装展示の画像を保存','Save costume display image'));
+const photoBox=el('section','kx-photo-preview');photoBox.hidden=true;photoBox.setAttribute('aria-label',t('保存用の衣装画像','Costume image for saving'));
+const photoHeader=el('div','kx-photo-header'),photoTitle=el('strong','',t('保存用の画像','Image to save')),close=el('button','kx-photo-close',t('閉じる','Close'));close.type='button';photoHeader.append(photoTitle,close);
+const photoStatus=el('p','kx-photo-status',t('共有メニューで「画像を保存」を選択。画像を長押ししても保存できます。','Choose Save Image in the share sheet, or touch and hold the image.'));photoStatus.setAttribute('role','status');
+const photoImg=el('img','kx-photo-output');photoImg.alt=t('保存用の衣装画像','Costume image to save');const photoShare=el('button','kx-photo-share',t('写真に保存・共有','Save to Photos / share'));photoShare.type='button';photoShare.prepend(photoIcon());const photoDownload=el('a','kx-photo-download',t('PNGをダウンロード','Download PNG'));photoBox.append(photoHeader,photoStatus,photoShare,photoDownload,photoImg);
+close.onclick=()=>{photoBox.hidden=true;exportBtn.focus({preventScroll:true})};
+photoShare.onclick=()=>{if(fileForShare)shareFile(fileForShare,photoStatus)};
+const canReplace=()=>mode==='wear'&&angle===0&&!!alphaPath;
+function chosen(){return colors.find(c=>c[0]===background)||colors[0]}
+function updatePalette(){
+ if(!canReplace()&&background==='clear')background='original';
+ const color=chosen();const replace=canReplace()&&background!=='original';
+ visual.style.background=background==='clear'?'repeating-conic-gradient(#ddd 0% 25%,#fff 0% 50%) 50% / 18px 18px':color[2]||'#f7dde5';
+ figure.classList.toggle('kx-photo-mat',background!=='original'&&!replace);
+ for(const [key,btn]of buttons){btn.setAttribute('aria-pressed',String(key===background));btn.disabled=key==='clear'&&!canReplace()}
+ paletteTitle.textContent=t('背景','Background')+' · '+color[1];
+ paletteNote.textContent=canReplace()?t('衣装だけの背景を選べます。','Choose a background behind the costume.'):t('この角度・平置きは元画像を残し、台紙の色を変更します。','The original image is preserved; colors change the surrounding mat.');
+}
+const buttons=colors.map(([key,label,fill])=>{
+ const b=el('button','kx-photo-swatch');b.type='button';b.title=label;b.setAttribute('aria-label',label);const icon=el('span','kx-photo-color');if(key==='original')icon.classList.add('kx-photo-original');else if(key==='clear')icon.classList.add('kx-photo-clear');else icon.style.background=fill;
+ b.append(icon,el('small','',key==='clear'?t('透明','Clear'):label));b.onclick=()=>{background=key;render()};swatches.append(b);return[key,b]
+});
+// The source-alpha register is produced by the existing thumbnail verification.
+// Never assume an opaque image is a cutout, and never regenerate it just to change the mat.
+fetch('/kpp/tools/thumbnail-standard.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(spec=>{
+ const record=spec?.items?.find(x=>x.slug===slug&&x.method==='reviewed-alpha');
+ if(record?.sourceAlpha&&/^assets\/(collection-cutouts-hq|thumbnail-cutouts)\/[a-z0-9-]+\.webp$/.test(record.sourceAlpha)){
+  alphaPath='/kpp/'+record.sourceAlpha;updatePalette();if(background!=='original')render()
+ }
+}).catch(()=>{});
+function exportDisplay(){
+ if(!img.complete||!img.naturalWidth){photoStatus.textContent=t('画像を読み込んでいます。もう一度お試しください。','Image loading. Please try again.');photoBox.hidden=false;return}
+ const color=chosen(),turning=mode==='wear'&&angle>0;
+ const sw=turning?img.naturalWidth/3:img.naturalWidth,sh=img.naturalHeight,sx=turning?sw*(angle-1):0;
+ const edge=Math.min(2560,Math.max(1600,Math.round(Math.max(sw,sh)))),pic=document.createElement('canvas');pic.width=pic.height=edge;
+ const ctx=pic.getContext('2d');const mat=background!=='original'&&!canReplace(),margin=mat?.075:0;
+ if(background!=='clear'){ctx.fillStyle=color[2]||'#f7dde5';ctx.fillRect(0,0,edge,edge)}
+ const scale=Math.min(edge*(1-2*margin)/sw,edge*(1-2*margin)/sh),dw=sw*scale,dh=sh*scale;
+ ctx.drawImage(img,sx,0,sw,sh,(edge-dw)/2,(edge-dh)/2,dw,dh);
+ const url=pic.toDataURL('image/png'),name=slug+'-'+(mode==='flat'?'flat':['front','side-a','back','side-b'][angle])+'-'+background+'.png';
+ fileForShare=pngFile(url,name);if(exportURL)URL.revokeObjectURL(exportURL);exportURL=URL.createObjectURL(fileForShare);photoImg.src=url;photoDownload.href=exportURL;photoDownload.download=name;photoBox.hidden=false;photoStatus.textContent=t(edge+' × '+edge+' px　共有メニューで「画像を保存」を選ぶか、画像を長押ししてください。',edge+' × '+edge+' px · Choose Save Image in the share sheet, or hold the image.');
+ if(isTouchDevice())shareFile(fileForShare,photoStatus);else photoDownload.click();
+ photoBox.scrollIntoView({block:'nearest',behavior:'instant'});
+}
+exportBtn.onclick=()=>{try{exportDisplay()}catch{photoBox.hidden=false;photoStatus.textContent=t('画像を準備できませんでした。再読み込みしてお試しください。','Could not prepare the image. Reload and try again.')}};
+
 const ctrl=controls(modeOptions,m=>{mode=m;save(modeKey,m);angle=0;scale=1;render()});
 const angleCtrl=controls([[0,t('正面','Front')],[1,t('横 A','Side A')],[2,t('背面','Back')],[3,row.mirroredSide?t('横 B（推定）','Side B (estimated)'):t('横 B','Side B')]],a=>{angle=a;scale=1;render()});
 ctrl.group.setAttribute('aria-label',t('展示方法','Display mode'));
@@ -192,10 +288,10 @@ if(upper){const toc=el('nav','kx-detail-toc');toc.setAttribute('aria-label',t('�
   if(id!=='kx-exhibit'&&!document.getElementById(id))continue;const a=el('a','',t(ja,en));a.href='#'+id;toc.append(a);
  }upper.after(toc);}
 
-function render(){ctrl.set(mode);angleCtrl.set(angle);angleCtrl.group.hidden=mode==='flat';const turning=mode==='wear'&&angle>0;figure.classList.toggle('kx-ex-turn',turning);figure.style.setProperty('--kx-angle',angle-1);figure.style.setProperty('--kx-ratio',row.turnRatio||2/3);img.src=root+slug+'/'+(turning?'turn':mode)+'.webp';img.alt=(lang&&row.titleEn?row.titleEn:row.title)+' '+(lang&&row.lookEn?row.lookEn:row.look)+' '+(mode==='flat'?t('平置き展示','Flat lay'):t('着用展示','Worn display'));img.style.transform='scale('+scale+')';zout.disabled=scale<=1;zin.disabled=scale>=3;}
+function render(){ctrl.set(mode);angleCtrl.set(angle);angleCtrl.group.hidden=mode==='flat';const turning=mode==='wear'&&angle>0;figure.classList.toggle('kx-ex-turn',turning);figure.style.setProperty('--kx-angle',angle-1);figure.style.setProperty('--kx-ratio',row.turnRatio||2/3);updatePalette();img.src=canReplace()&&background!=='original'?alphaPath:root+slug+'/'+(turning?'turn':mode)+'.webp';img.alt=(lang&&row.titleEn?row.titleEn:row.title)+' '+(lang&&row.lookEn?row.lookEn:row.look)+' '+(mode==='flat'?t('平置き展示','Flat lay'):t('着用展示','Worn display'));img.style.transform='scale('+scale+')';zout.disabled=scale<=1;zin.disabled=scale>=3;}
 zin.onclick=()=>{scale=Math.min(3,scale+.5);render()};zout.onclick=()=>{scale=Math.max(1,scale-.5);render()};figure.addEventListener('pointermove',e=>{if(scale<=1)return;const b=figure.getBoundingClientRect();img.style.transformOrigin=((e.clientX-b.left)/b.width*100)+'% '+((e.clientY-b.top)/b.height*100)+'%'});
 let touch=null;figure.addEventListener('pointerdown',e=>{touch=e.clientX});figure.addEventListener('pointerup',e=>{if(mode==='wear'&&scale===1&&touch!==null&&Math.abs(e.clientX-touch)>35){angle=(angle+(e.clientX>touch?3:1))%4;render()}touch=null});
-const tools=el('div','kx-ex-tools');tools.append(heading,ctrl.group,angleCtrl.group,jump,note);panel.append(tools,visual);if(exhibitPager)panel.append(exhibitPager());room.before(panel);render();
+const tools=el('div','kx-ex-tools');tools.append(heading,ctrl.group,angleCtrl.group,palette,exportBtn,jump,note);panel.append(tools,visual,photoBox);if(exhibitPager)panel.append(exhibitPager());room.before(panel);render();
 if(location.hash==='#kx-exhibit'){
  const showExhibit=()=>requestAnimationFrame(()=>panel.scrollIntoView({block:'start',behavior:'instant'}));
  showExhibit();
