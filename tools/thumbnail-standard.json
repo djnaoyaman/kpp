@@ -3196,6 +3196,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/heavens-door-angel-2014-2k.webp",
       "alphaSHA256": "d943960401141e0899cde280ea636728ba73f536084db272d8a9472f22d84b65",
       "alphaTask": "1823ce7b-ca73-4fc4-9c99-d27d733446ef"
+    },
+    {
+      "slug": "space-theater-earth-2013",
+      "path": "space-theater-earth-2013.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        253,
+        14,
+        1460,
+        2523
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.1753686727779992,
+      "subject": [
+        211,
+        440
+      ],
+      "placement": [
+        135,
+        20
+      ],
+      "wear": "assets/exhibition/space-theater-earth-2013/wear.webp",
+      "wearSHA256": "6f92aa3daa338cae9bbc5bf6f8ee78edf487b88c9c200bdcbc33fc24e46d3bc2",
+      "thumbnailSHA256": "4109cf24d9b678d289aed8d5a6a375f4317ccfc241e98bb42c5f7434cfce4c08",
+      "sourceAlpha": "assets/collection-cutouts-hq/space-theater-earth-2013-2k.webp",
+      "alphaSHA256": "c1a0ed2eda1bca0cfc4c27f6aac55f5e843eb538fb73e2ebf260448470cca74a",
+      "alphaTask": "664a17c2-eafa-47fb-81da-141fa1b14607"
     }
   ]
 }

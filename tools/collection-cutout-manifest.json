@@ -1060,6 +1060,25 @@
       "sourceTask": "5e764dcc-fc3c-4437-abae-5edf41b33870",
       "alphaTask": "1823ce7b-ca73-4fc4-9c99-d27d733446ef",
       "solidRGBMeanDifference": 0.04013585
+    },
+    {
+      "slug": "space-theater-earth-2013",
+      "source": "space-theater-earth-2013.webp",
+      "sourceSHA256": "4109cf24d9b678d289aed8d5a6a375f4317ccfc241e98bb42c5f7434cfce4c08",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/space-theater-earth-2013/wear.webp",
+      "alphaSourceSHA256": "6f92aa3daa338cae9bbc5bf6f8ee78edf487b88c9c200bdcbc33fc24e46d3bc2",
+      "transparent": "assets/collection-cutouts-hq/space-theater-earth-2013-2k.webp",
+      "transparentSHA256": "c1a0ed2eda1bca0cfc4c27f6aac55f5e843eb538fb73e2ebf260448470cca74a",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "53db7900-227e-4973-9ac4-0b6f0559e0d8",
+      "alphaTask": "664a17c2-eafa-47fb-81da-141fa1b14607",
+      "solidRGBMeanDifference": 0.09720006
     }
   ]
 }

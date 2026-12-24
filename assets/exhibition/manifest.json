@@ -839,5 +839,15 @@
     "ready": true,
     "turnRatio": 0.6666666666666666,
     "mirroredSide": true
+  },
+  {
+    "slug": "space-theater-earth-2013",
+    "source": "/kpp/space-theater-earth-2013.webp",
+    "title": "なんだこれくしょんツアー〜きゃりーぱみゅぱみゅの宇宙シアター〜",
+    "titleEn": "Nanda Collection Tour: Kyary Pamyu Pamyu’s Space Theater",
+    "look": "地球を包む青いドレス",
+    "lookEn": "A blue dress for planet Earth",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]
