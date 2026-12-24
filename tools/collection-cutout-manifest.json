@@ -1003,6 +1003,25 @@
       "sourceTask": "25c60a50-0e99-446c-85f0-17fec157920e",
       "alphaTask": "65218bb1-69d2-4eb8-ab10-72cd669476ef",
       "solidRGBMeanDifference": 0.05177
+    },
+    {
+      "slug": "toybox-strawberry-2014",
+      "source": "toybox-strawberry-2014.webp",
+      "sourceSHA256": "8f658da539a36ce4e9a6506022f41fcd6d2f8ea27918636cecfdb448ac4bb1e5",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/toybox-strawberry-2014/wear.webp",
+      "alphaSourceSHA256": "21df214818756974fe8cee37364cdcff3342b6a1815086a42069ac72168902f2",
+      "transparent": "assets/collection-cutouts-hq/toybox-strawberry-2014-2k.webp",
+      "transparentSHA256": "03ca49c53b3bee1570eb72874fb9faa8db5a329209b608d3e64701d06a90a11d",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "7858f466-e580-4788-a184-b6a59d6a6d74",
+      "alphaTask": "c38f8489-64d5-4a43-9b2a-d02a41eb65f3",
+      "solidRGBMeanDifference": 0.046785964
     }
   ]
 }

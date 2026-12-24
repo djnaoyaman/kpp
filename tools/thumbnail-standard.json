@@ -3082,6 +3082,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/aquos-ushiwakamaru-2016-2k.webp",
       "alphaSHA256": "08b254f15ef52c2b7db0217d1133e8ec6bba8625353d0b70ef7befd31248dbae",
       "alphaTask": "65218bb1-69d2-4eb8-ab10-72cd669476ef"
+    },
+    {
+      "slug": "toybox-strawberry-2014",
+      "path": "toybox-strawberry-2014.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        284,
+        12,
+        1493,
+        2543
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17384433030422758,
+      "subject": [
+        210,
+        440
+      ],
+      "placement": [
+        135,
+        20
+      ],
+      "wear": "assets/exhibition/toybox-strawberry-2014/wear.webp",
+      "wearSHA256": "21df214818756974fe8cee37364cdcff3342b6a1815086a42069ac72168902f2",
+      "thumbnailSHA256": "8f658da539a36ce4e9a6506022f41fcd6d2f8ea27918636cecfdb448ac4bb1e5",
+      "sourceAlpha": "assets/collection-cutouts-hq/toybox-strawberry-2014-2k.webp",
+      "alphaSHA256": "03ca49c53b3bee1570eb72874fb9faa8db5a329209b608d3e64701d06a90a11d",
+      "alphaTask": "c38f8489-64d5-4a43-9b2a-d02a41eb65f3"
     }
   ]
 }
