@@ -3287,29 +3287,29 @@
         0
       ],
       "box": [
-        213,
-        15,
-        1488,
+        239,
+        19,
+        1462,
         2525
       ],
       "flag": "reviewed-alpha",
       "method": "reviewed-alpha",
       "qualityReview": "thumbnail-reviewed",
-      "scale": 0.1752988047808765,
+      "scale": 0.17557861133280128,
       "subject": [
-        223,
+        214,
         440
       ],
       "placement": [
-        129,
+        133,
         20
       ],
       "wear": "assets/exhibition/magical-castle-light-pink-2014/wear.webp",
-      "wearSHA256": "84a35dbade85880a107020c89135d2cdd9aee49d908f86b990dff5b735e90c99",
-      "thumbnailSHA256": "b6e0f75e7ba05670fea68f7fb77132de3109d4cfeddeded847b6815cfc087498",
+      "wearSHA256": "f90a5794e1e71343f709b8418b5f7d52ead8a9131c698384831077764e91a595",
+      "thumbnailSHA256": "a80a925371874e2d84bcdc2f31b85958cecd22e7fa08558fd42cd150ac920890",
       "sourceAlpha": "assets/collection-cutouts-hq/magical-castle-light-pink-2014-2k.webp",
-      "alphaSHA256": "cd94d5a3ed7c3f98d136b38559fdfd6c63df3d9b1abdd0b51c43e3e649525c08",
-      "alphaTask": "b2e2e1b0-8bf8-454f-bbf6-7a7a16364f4e"
+      "alphaSHA256": "36b406229515640fae88399861a09f4d8fa69773289c744c67124edab458ffe1",
+      "alphaTask": "14c31f66-5822-40ea-9ced-1e3eb516e0f2"
     }
   ]
 }

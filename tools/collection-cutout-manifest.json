@@ -1102,21 +1102,21 @@
     {
       "slug": "magical-castle-light-pink-2014",
       "source": "magical-castle-light-pink-2014.webp",
-      "sourceSHA256": "b6e0f75e7ba05670fea68f7fb77132de3109d4cfeddeded847b6815cfc087498",
+      "sourceSHA256": "a80a925371874e2d84bcdc2f31b85958cecd22e7fa08558fd42cd150ac920890",
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/magical-castle-light-pink-2014/wear.webp",
-      "alphaSourceSHA256": "84a35dbade85880a107020c89135d2cdd9aee49d908f86b990dff5b735e90c99",
+      "alphaSourceSHA256": "f90a5794e1e71343f709b8418b5f7d52ead8a9131c698384831077764e91a595",
       "transparent": "assets/collection-cutouts-hq/magical-castle-light-pink-2014-2k.webp",
-      "transparentSHA256": "cd94d5a3ed7c3f98d136b38559fdfd6c63df3d9b1abdd0b51c43e3e649525c08",
+      "transparentSHA256": "36b406229515640fae88399861a09f4d8fa69773289c744c67124edab458ffe1",
       "dimensions": [
         1712,
         2560
       ],
       "qualityReview": "2k-reviewed",
-      "resolutionTreatment": "verified original 2K master",
-      "sourceTask": "03c44ec2-ac5b-4918-bde4-230e27ca701a",
-      "alphaTask": "b2e2e1b0-8bf8-454f-bbf6-7a7a16364f4e",
-      "solidRGBMeanDifference": 0.048385567860594864
+      "resolutionTreatment": "verified original 2K correction against PONPONPON; same costume",
+      "sourceTask": "37022f7f-9d6c-43a3-9d38-2242d3442df5",
+      "alphaTask": "14c31f66-5822-40ea-9ced-1e3eb516e0f2",
+      "solidRGBMeanDifference": 0.009274428652874684
     }
   ]
 }
