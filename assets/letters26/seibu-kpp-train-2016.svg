@@ -1,1 +1,723 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="232" viewBox="0 0 1150 232"><g fill="#37b8d5" stroke="#745a68" stroke-width="1.5" paint-order="stroke" font-family="sans-serif" font-weight="900" text-anchor="middle"><text x="575" y="100" font-size="104" letter-spacing="5">SEIBU KPP</text><text x="575" y="212" font-size="114" letter-spacing="3">TRAIN</text></g></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1200"
+   height="304"
+   viewBox="0 0 1200 304"
+   role="img"
+   aria-label="SEIBU KPP TRAIN"
+   version="1.1"
+   id="svg113"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <title
+     id="title1">SEIBU KPP TRAIN</title>
+  <defs
+     id="defs2">
+    <clipPath
+       id="pinkcar">
+      <rect
+         x="44"
+         y="61"
+         width="405"
+         height="179"
+         rx="40"
+         id="rect1" />
+    </clipPath>
+    <clipPath
+       id="bluecar">
+      <rect
+         x="477"
+         y="61"
+         width="680"
+         height="179"
+         rx="45"
+         id="rect2" />
+    </clipPath>
+  </defs>
+  <g
+     stroke="#324e78"
+     stroke-width="5"
+     fill="#fcddf0"
+     id="g4">
+    <rect
+       x="44"
+       y="61"
+       width="405"
+       height="179"
+       rx="40"
+       id="rect3" />
+    <rect
+       x="477"
+       y="61"
+       width="680"
+       height="179"
+       rx="45"
+       fill="#d4f0fa"
+       id="rect4" />
+  </g>
+  <g
+     clip-path="url(#pinkcar)"
+     fill="#eea1c7"
+     id="g14">
+    <path
+       d="M-90 60 L-74 60 L40 241 L24 241Z"
+       id="path4" />
+    <path
+       d="M-38 60 L-22 60 L92 241 L76 241Z"
+       id="path5" />
+    <path
+       d="M14 60 L30 60 L144 241 L128 241Z"
+       id="path6" />
+    <path
+       d="M66 60 L82 60 L196 241 L180 241Z"
+       id="path7" />
+    <path
+       d="M118 60 L134 60 L248 241 L232 241Z"
+       id="path8" />
+    <path
+       d="M170 60 L186 60 L300 241 L284 241Z"
+       id="path9" />
+    <path
+       d="M222 60 L238 60 L352 241 L336 241Z"
+       id="path10" />
+    <path
+       d="M274 60 L290 60 L404 241 L388 241Z"
+       id="path11" />
+    <path
+       d="M326 60 L342 60 L456 241 L440 241Z"
+       id="path12" />
+    <path
+       d="M378 60 L394 60 L508 241 L492 241Z"
+       id="path13" />
+    <path
+       d="M430 60 L446 60 L560 241 L544 241Z"
+       id="path14" />
+  </g>
+  <g
+     clip-path="url(#bluecar)"
+     fill="#8ed0e6"
+     id="g28">
+    <path
+       d="M355 60 L370 60 L485 241 L470 241Z"
+       id="path15" />
+    <path
+       d="M413 60 L428 60 L543 241 L528 241Z"
+       id="path16" />
+    <path
+       d="M471 60 L486 60 L601 241 L586 241Z"
+       id="path17" />
+    <path
+       d="M529 60 L544 60 L659 241 L644 241Z"
+       id="path18" />
+    <path
+       d="M587 60 L602 60 L717 241 L702 241Z"
+       id="path19" />
+    <path
+       d="M645 60 L660 60 L775 241 L760 241Z"
+       id="path20" />
+    <path
+       d="M703 60 L718 60 L833 241 L818 241Z"
+       id="path21" />
+    <path
+       d="M761 60 L776 60 L891 241 L876 241Z"
+       id="path22" />
+    <path
+       d="M819 60 L834 60 L949 241 L934 241Z"
+       id="path23" />
+    <path
+       d="M877 60 L892 60 L1007 241 L992 241Z"
+       id="path24" />
+    <path
+       d="M935 60 L950 60 L1065 241 L1050 241Z"
+       id="path25" />
+    <path
+       d="M993 60 L1008 60 L1123 241 L1108 241Z"
+       id="path26" />
+    <path
+       d="M1051 60 L1066 60 L1181 241 L1166 241Z"
+       id="path27" />
+    <path
+       d="M1109 60 L1124 60 L1239 241 L1224 241Z"
+       id="path28" />
+  </g>
+  <path
+     d="M450 173 H477"
+     stroke="#354d76"
+     stroke-width="12"
+     stroke-linecap="round"
+     id="path29" />
+  <g
+     transform="translate(105.00 91) scale(1.0070 0.9597)"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g36">
+    <g
+       stroke="#fff7ed"
+       stroke-width="31"
+       id="g31">
+      <path
+         d="M14 10 V112"
+         id="path30" />
+      <path
+         d="M85 12 L15 66 L86 112"
+         id="path31" />
+    </g>
+    <g
+       stroke="#344668"
+       stroke-width="24"
+       id="g33">
+      <path
+         d="M14 10 V112"
+         id="path32" />
+      <path
+         d="M85 12 L15 66 L86 112"
+         id="path33" />
+    </g>
+    <g
+       stroke="#d94286"
+       stroke-width="17"
+       id="g35">
+      <path
+         d="M14 10 V112"
+         id="path34" />
+      <path
+         d="M85 12 L15 66 L86 112"
+         id="path35" />
+    </g>
+  </g>
+  <g
+     transform="translate(208.73 91) scale(1.0070 0.9597)"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g40">
+    <g
+       stroke="#fff7ed"
+       stroke-width="31"
+       id="g37">
+      <path
+         d="M14 112 V12 H54 C94 12 94 66 54 66 H14"
+         id="path36" />
+    </g>
+    <g
+       stroke="#344668"
+       stroke-width="24"
+       id="g38">
+      <path
+         d="M14 112 V12 H54 C94 12 94 66 54 66 H14"
+         id="path37" />
+    </g>
+    <g
+       stroke="#d94286"
+       stroke-width="17"
+       id="g39">
+      <path
+         d="M14 112 V12 H54 C94 12 94 66 54 66 H14"
+         id="path38" />
+    </g>
+  </g>
+  <g
+     transform="translate(305.40 91) scale(1.0070 0.9597)"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g44">
+    <g
+       stroke="#fff7ed"
+       stroke-width="31"
+       id="g41">
+      <path
+         d="M14 112 V12 H54 C94 12 94 66 54 66 H14"
+         id="path40" />
+    </g>
+    <g
+       stroke="#344668"
+       stroke-width="24"
+       id="g42">
+      <path
+         d="M14 112 V12 H54 C94 12 94 66 54 66 H14"
+         id="path41" />
+    </g>
+    <g
+       stroke="#d94286"
+       stroke-width="17"
+       id="g43">
+      <path
+         d="M14 112 V12 H54 C94 12 94 66 54 66 H14"
+         id="path42" />
+    </g>
+  </g>
+  <g
+     transform="translate(560.00 91) scale(1.2742 0.9597)"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g50">
+    <g
+       stroke="#fff7ed"
+       stroke-width="31"
+       id="g45">
+      <path
+         d="M8 12 H70"
+         id="path44" />
+      <path
+         d="M39 12 V112"
+         id="path45" />
+    </g>
+    <g
+       stroke="#344668"
+       stroke-width="24"
+       id="g47">
+      <path
+         d="M8 12 H70"
+         id="path46" />
+      <path
+         d="M39 12 V112"
+         id="path47" />
+    </g>
+    <g
+       stroke="#237ca7"
+       stroke-width="17"
+       id="g49">
+      <path
+         d="M8 12 H70"
+         id="path48" />
+      <path
+         d="M39 12 V112"
+         id="path49" />
+    </g>
+  </g>
+  <g
+     transform="translate(673.41 91) scale(1.2742 0.9597)"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g56">
+    <g
+       stroke="#fff7ed"
+       stroke-width="31"
+       id="g51">
+      <path
+         d="M14 112 V12 H52 C92 12 92 65 52 65 H14"
+         id="path50" />
+      <path
+         d="M52 65 L80 112"
+         id="path51" />
+    </g>
+    <g
+       stroke="#344668"
+       stroke-width="24"
+       id="g53">
+      <path
+         d="M14 112 V12 H52 C92 12 92 65 52 65 H14"
+         id="path52" />
+      <path
+         d="M52 65 L80 112"
+         id="path53" />
+    </g>
+    <g
+       stroke="#237ca7"
+       stroke-width="17"
+       id="g55">
+      <path
+         d="M14 112 V12 H52 C92 12 92 65 52 65 H14"
+         id="path54" />
+      <path
+         d="M52 65 L80 112"
+         id="path55" />
+    </g>
+  </g>
+  <g
+     transform="translate(800.83 91) scale(1.2742 0.9597)"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g62">
+    <g
+       stroke="#fff7ed"
+       stroke-width="31"
+       id="g57">
+      <path
+         d="M8 112 L43 10 L81 112"
+         id="path56" />
+      <path
+         d="M24 78 H65"
+         id="path57" />
+    </g>
+    <g
+       stroke="#344668"
+       stroke-width="24"
+       id="g59">
+      <path
+         d="M8 112 L43 10 L81 112"
+         id="path58" />
+      <path
+         d="M24 78 H65"
+         id="path59" />
+    </g>
+    <g
+       stroke="#237ca7"
+       stroke-width="17"
+       id="g61">
+      <path
+         d="M8 112 L43 10 L81 112"
+         id="path60" />
+      <path
+         d="M24 78 H65"
+         id="path61" />
+    </g>
+  </g>
+  <g
+     transform="translate(928.25 91) scale(1.2742 0.9597)"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g66">
+    <g
+       stroke="#fff7ed"
+       stroke-width="31"
+       id="g63">
+      <path
+         d="M17 12 V112"
+         id="path62" />
+    </g>
+    <g
+       stroke="#344668"
+       stroke-width="24"
+       id="g64">
+      <path
+         d="M17 12 V112"
+         id="path63" />
+    </g>
+    <g
+       stroke="#237ca7"
+       stroke-width="17"
+       id="g65">
+      <path
+         d="M17 12 V112"
+         id="path64" />
+    </g>
+  </g>
+  <g
+     transform="translate(986.87 91) scale(1.2742 0.9597)"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g70">
+    <g
+       stroke="#fff7ed"
+       stroke-width="31"
+       id="g67">
+      <path
+         d="M13 112 V12 L75 112 V12"
+         id="path66" />
+    </g>
+    <g
+       stroke="#344668"
+       stroke-width="24"
+       id="g68">
+      <path
+         d="M13 112 V12 L75 112 V12"
+         id="path67" />
+    </g>
+    <g
+       stroke="#237ca7"
+       stroke-width="17"
+       id="g69">
+      <path
+         d="M13 112 V12 L75 112 V12"
+         id="path68" />
+    </g>
+  </g>
+  <g
+     id="g71">
+    <rect
+       x="433"
+       y="9"
+       width="334"
+       height="49"
+       rx="15"
+       fill="#334e78"
+       stroke="#fff2ed"
+       stroke-width="3"
+       id="rect70" />
+    <path
+       d="m 550.35107,19.288086 v 5.400391 q -2.10205,-0.939942 -4.10156,-1.418457 -1.99951,-0.478516 -3.77685,-0.478516 -2.3584,0 -3.48633,0.649414 -1.12793,0.649414 -1.12793,2.016602 0,1.02539 0.75195,1.606445 0.76904,0.563965 2.76856,0.974121 l 2.80273,0.563965 q 4.25537,0.854492 6.04981,2.597656 1.79443,1.743164 1.79443,4.956055 0,4.221191 -2.51221,6.289062 -2.49512,2.050781 -7.63916,2.050781 -2.42676,0 -4.8706,-0.461425 -2.44385,-0.461426 -4.8877,-1.367188 v -5.554199 q 2.44385,1.298828 4.7168,1.965332 2.29004,0.649414 4.40918,0.649414 2.15332,0 3.29834,-0.717773 1.14502,-0.717774 1.14502,-2.050782 0,-1.196289 -0.78614,-1.845703 -0.76904,-0.649414 -3.09326,-1.162109 l -2.54638,-0.563965 q -3.82813,-0.820312 -5.60547,-2.614746 -1.76026,-1.794434 -1.76026,-4.836426 0,-3.811035 2.46094,-5.861816 2.46094,-2.050782 7.0752,-2.050782 2.10205,0 4.32373,0.324708 2.22168,0.307617 4.59716,0.939941 z m 13.45118,-0.803223 h 17.75634 v 4.973145 h -11.17675 v 4.750976 h 10.51025 v 4.973145 h -10.51025 v 5.844726 h 11.55273 V 44 h -18.13232 z m 29.90869,0 h 6.57959 V 44 h -6.57959 z m 29.24218,9.87793 q 1.55518,0 2.3584,-0.683594 0.80323,-0.683594 0.80323,-2.016601 0,-1.315918 -0.80323,-1.999512 -0.80322,-0.700684 -2.3584,-0.700684 h -3.64013 v 5.400391 z m 0.22217,11.159668 q 1.98242,0 2.97364,-0.837402 1.0083,-0.837403 1.0083,-2.529297 0,-1.657715 -0.99121,-2.478028 -0.99122,-0.837402 -2.99073,-0.837402 h -3.8623 v 6.682129 z m 6.11817,-9.177246 q 2.11914,0.615234 3.28125,2.272949 1.16211,1.657715 1.16211,4.067383 0,3.691406 -2.49512,5.50293 Q 628.74658,44 623.65381,44 H 612.7334 V 18.484863 h 9.87793 q 5.31494,0 7.69043,1.606446 2.39258,1.606445 2.39258,5.144043 0,1.862793 -0.87159,3.17871 -0.87158,1.298829 -2.52929,1.931153 z m 16.11718,-11.860352 h 6.57959 v 15.29541 q 0,3.161622 1.02539,4.528809 1.04249,1.350098 3.38379,1.350098 2.3584,0 3.38379,-1.350098 1.04248,-1.367187 1.04248,-4.528809 v -15.29541 h 6.57959 v 15.29541 q 0,5.417481 -2.71728,8.066407 -2.71729,2.648925 -8.28858,2.648925 -5.5542,0 -8.27148,-2.648925 -2.71729,-2.648926 -2.71729,-8.066407 z"
+       id="text70"
+       style="font-weight:bold;font-size:35px;font-family:'DejaVu Sans';letter-spacing:6;text-anchor:middle;fill:#ffffff"
+       aria-label="SEIBU" />
+  </g>
+  <circle
+     cx="125"
+     cy="249"
+     r="17"
+     fill="#344d71"
+     stroke="#eef8ff"
+     stroke-width="4"
+     id="circle71" />
+  <circle
+     cx="125"
+     cy="249"
+     r="6"
+     fill="#88afc5"
+     id="circle72" />
+  <circle
+     cx="371"
+     cy="249"
+     r="17"
+     fill="#344d71"
+     stroke="#eef8ff"
+     stroke-width="4"
+     id="circle73" />
+  <circle
+     cx="371"
+     cy="249"
+     r="6"
+     fill="#88afc5"
+     id="circle74" />
+  <circle
+     cx="570"
+     cy="249"
+     r="17"
+     fill="#344d71"
+     stroke="#eef8ff"
+     stroke-width="4"
+     id="circle75" />
+  <circle
+     cx="570"
+     cy="249"
+     r="6"
+     fill="#88afc5"
+     id="circle76" />
+  <circle
+     cx="1060"
+     cy="249"
+     r="17"
+     fill="#344d71"
+     stroke="#eef8ff"
+     stroke-width="4"
+     id="circle77" />
+  <circle
+     cx="1060"
+     cy="249"
+     r="6"
+     fill="#88afc5"
+     id="circle78" />
+  <path
+     d="M40 277 H1160 M40 291 H1160"
+     stroke="#476886"
+     stroke-width="4"
+     stroke-linecap="round"
+     id="path78" />
+  <path
+     d="M50 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path79" />
+  <path
+     d="M82 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path80" />
+  <path
+     d="M114 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path81" />
+  <path
+     d="M146 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path82" />
+  <path
+     d="M178 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path83" />
+  <path
+     d="M210 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path84" />
+  <path
+     d="M242 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path85" />
+  <path
+     d="M274 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path86" />
+  <path
+     d="M306 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path87" />
+  <path
+     d="M338 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path88" />
+  <path
+     d="M370 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path89" />
+  <path
+     d="M402 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path90" />
+  <path
+     d="M434 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path91" />
+  <path
+     d="M466 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path92" />
+  <path
+     d="M498 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path93" />
+  <path
+     d="M530 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path94" />
+  <path
+     d="M562 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path95" />
+  <path
+     d="M594 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path96" />
+  <path
+     d="M626 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path97" />
+  <path
+     d="M658 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path98" />
+  <path
+     d="M690 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path99" />
+  <path
+     d="M722 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path100" />
+  <path
+     d="M754 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path101" />
+  <path
+     d="M786 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path102" />
+  <path
+     d="M818 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path103" />
+  <path
+     d="M850 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path104" />
+  <path
+     d="M882 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path105" />
+  <path
+     d="M914 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path106" />
+  <path
+     d="M946 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path107" />
+  <path
+     d="M978 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path108" />
+  <path
+     d="M1010 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path109" />
+  <path
+     d="M1042 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path110" />
+  <path
+     d="M1074 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path111" />
+  <path
+     d="M1106 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path112" />
+  <path
+     d="M1138 274 v20"
+     stroke="#9aa6b1"
+     stroke-width="5"
+     stroke-linecap="round"
+     id="path113" />
+</svg>
