@@ -1,6 +1,6 @@
 # きゃりーぱみゅぱみゅ衣装研究
 
-> きゃりーぱみゅぱみゅの衣装79着を360°で。シングル編32着と衣装別冊47着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
+> きゃりーぱみゅぱみゅの衣装80着を360°で。シングル編32着と衣装別冊48着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
 
 - [English guide and index](https://djnaoyaman.github.io/kpp/en/)
 - [全衣装を探す](https://djnaoyaman.github.io/kpp/#indexPane)
@@ -79,6 +79,7 @@
 - [アイスの実｜「み」篇の妖精のドレス](https://djnaoyaman.github.io/kpp/icenomi-mi/)　2013年 広告
 - [PAMYU FES 2026｜赤い女王のドレス](https://djnaoyaman.github.io/kpp/pamyu-fes-red-queen/)　2026年 公演
 - [KURU KURU HARAJUKU｜白いトゲのパファーコート](https://djnaoyaman.github.io/kpp/kuru-kuru-harajuku-mv-2026/)　2026年 MV
+- [からふるぱにっくTOY BOX｜紙飾りと鞠のおもちゃ箱](https://djnaoyaman.github.io/kpp/toybox-honeycomb-2014/)　2014年 公演
 - [第54回日本レコード大賞｜エメラルドグリーンのタキシード](https://djnaoyaman.github.io/kpp/record-awards-2012-green-tuxedo/)　2012年 公演
 - [JAPAN EXPO 2012｜パリの青い幾何学模様のドレス](https://djnaoyaman.github.io/kpp/japan-expo-2012-paris/)　2012年 公演
 - [ぱみゅぱみゅ革命 in ラフォーレ原宿｜キューブのキルティングドレス](https://djnaoyaman.github.io/kpp/cubic-2012-laforet/)　2012年 公演

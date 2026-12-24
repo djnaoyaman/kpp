@@ -3006,6 +3006,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/record-awards-2012-green-tuxedo-2k.webp",
       "alphaSHA256": "41556a5288a59ea73a51013f4b37d8471a873d18d5e35f13bd9e6a0b0c2666c8",
       "alphaTask": "1ba81dbd-8d1e-44e3-8d5f-c17fa6d4ba93"
+    },
+    {
+      "slug": "toybox-honeycomb-2014",
+      "path": "toybox-honeycomb-2014.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        317,
+        8,
+        1340,
+        2525
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17481128327373857,
+      "subject": [
+        178,
+        440
+      ],
+      "placement": [
+        151,
+        20
+      ],
+      "wear": "assets/exhibition/toybox-honeycomb-2014/wear.webp",
+      "wearSHA256": "b4b17c4c2099a89e4307e15600d0922b6ee3607505f558c8440ba1d4ab19b142",
+      "thumbnailSHA256": "79535a3f49f00dbbe867f50fbe68337c314fb3c75fd79b809f0fd4e20075e7df",
+      "sourceAlpha": "assets/collection-cutouts-hq/toybox-honeycomb-2014-2k.webp",
+      "alphaSHA256": "812024b53edff1d0504fedf11681018cf16145bb0147454fd0f6c429893eb95c",
+      "alphaTask": "ec5c0553-32ae-425d-8891-78d8a2bb9a71"
     }
   ]
 }

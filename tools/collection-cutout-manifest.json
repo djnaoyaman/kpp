@@ -965,6 +965,25 @@
       "sourceTask": "9ca8dd80-338e-47f7-8d14-851d0af85581",
       "alphaTask": "1ba81dbd-8d1e-44e3-8d5f-c17fa6d4ba93",
       "solidRGBMeanDifference": 0.00775
+    },
+    {
+      "slug": "toybox-honeycomb-2014",
+      "source": "toybox-honeycomb-2014.webp",
+      "sourceSHA256": "79535a3f49f00dbbe867f50fbe68337c314fb3c75fd79b809f0fd4e20075e7df",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/toybox-honeycomb-2014/wear.webp",
+      "alphaSourceSHA256": "b4b17c4c2099a89e4307e15600d0922b6ee3607505f558c8440ba1d4ab19b142",
+      "transparent": "assets/collection-cutouts-hq/toybox-honeycomb-2014-2k.webp",
+      "transparentSHA256": "812024b53edff1d0504fedf11681018cf16145bb0147454fd0f6c429893eb95c",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "0f6bf533-6ff1-421e-9275-37fb06da4633",
+      "alphaTask": "ec5c0553-32ae-425d-8891-78d8a2bb9a71",
+      "solidRGBMeanDifference": 0.058922
     }
   ]
 }
