@@ -507,7 +507,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  if(lite){const bodyGrid=part==='posedArm'&&n===34&&m===33||part==='posedHand';n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -657,10 +657,42 @@ function bow(x,y,z,s,c){
  }
  oval(x,y,z+.3*s,1.53*s,1.78*s,1.63*s,c,.4)
 }
+// PONPONPON arm dimensions fitted to the original sleeve's centerline.
+// Preserve the existing cuff/wrist position and clothing; only the concealed upper endpoint may move.
+function posedSleeveArm(side,guide,W,skin=porcelain,free=false,guideEnd=1){
+  const restRows=[[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]];
+  const rest=t=>{const [y,x,z,rx,rz]=interp(restRows,t),a=sat((y+21)/42);return [x*.827-(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a,rx*.827,rz*.817]};
+
+ const curve=t=>t<.16?add([side*3,-36,0],sub(guide(0),[side*3,-36,0]),t/.16):t<.88?guide((t-.16)/.72*guideEnd):add(guide(guideEnd),sub(W,guide(guideEnd)),(t-.88)/.12);
+ const M=lite?14:33,arc=f=>{let total=0,q=f(0);for(let j=1;j<=M;j++){const r=f(j/M);total+=hypot(r[0]-q[0],r[1]-q[1],r[2]-q[2]);q=r}return total};
+ const desired=arc(rest),sample=start=>t=>curve(start+(1-start)*t);
+ if(arc(curve)<desired)throw Error('Sleeve path too short for PONPONPON arm');
+ let lo=0,hi=1;for(let j=0;j<48;j++){const mid=(lo+hi)/2;if(arc(sample(mid))>desired)lo=mid;else hi=mid;}
+ const start=(lo+hi)/2,pose=sample(start);
+ part='posedArm';
+ grid(34,33,(a,t)=>{const P=pose(t),[,,,rx,rz]=rest(t),K=norm(sub(pose(min(1,t+.001)),pose(max(0,t-.001)))),X=norm(cross(K,abs(K[2])>.997?[0,1,0]:[0,0,1])),B=cross(X,K);return [...add(add(P,X,rx*sin(a)),B,rz*cos(a)),a/TAU,t,1];},skin,0,.17);
+ // The narrow textile is opaque: keep the complete measured body mesh, but do not paint covered skin before the cuff.
+ groups.at(-1).concealedUntil=max(0,(.88-start)/(1-start)-.08);
+ if(free){
+ part='posedHand';const origin=pose(1),prev=pose(.96),K=norm(sub(origin,prev)),keepMirror=mirror;mirror=side;
+  // Rigidly orient PONPONPON’s free hand to the retained gesture.
+      const rf=rest(1).slice(0,3),rp=rest(.96).slice(0,3);rf[0]*=side;rp[0]*=side;
+      const refK=norm(sub(rf,rp)),refX=norm(cross(refK,[0,0,1])),refB=cross(refX,refK),targetK=K,targetX=norm(cross(targetK,[0,0,1])),targetB=cross(targetX,targetK);
+      const dot3=(a,b)=>a.reduce((sum,x,i)=>sum+x*b[i],0);
+  const canonicalPalm=(x,y,z)=>{const P=[side*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x],X=P[0],Y=P[1],Z=P[2],S=X<0?-1:1;const q=sub([S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)],rf);return add(add(add(origin,targetK,dot3(q,refK)),targetX,dot3(q,refX)),targetB,dot3(q,refB))};
+  shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],skin,.13,34,3,canonicalPalm);
+  for(let j=0;j<4;j++){
+    const u=-2.34+j*1.69,r=[.87,.91,.83,.72][j],v=[13.7,14.45,13.95,12.1][j],ang=(j-1.6)*.35;
+    shape([[6.81,u,0,r*1.08,1.37],[8.47,u,0,r,1.01],[11.1,u+ang*.55,-.25,r*.91,.94],[v-1.43,u+ang-.19,-.81,r*.78,.79],[v-.42,u+ang-.22,-1.22,r*.62,.62],[v,u+ang-.3,-1.43,.28,.29]],skin,.12,14,2,canonicalPalm)
+  }
+  shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],skin,.09,18,3,canonicalPalm);
+ mirror=keepMirror;
+ }
+}
+
 function arms(s,E,W,hand=porcelain,flag=false){
  part='limb';
  let [x,y,z]=W;
- sweep(t=>add(E,sub(W,E),t),t=>3.65+.57*sin(t*4.7)-.68*t,hand,.075,19,30)
  const h=[x+3.55*s,y+.45,z+2.02]
  oval(...h,3.79,3.42,2.92,hand,.099,32)
  for(let n=0;n<4;n++){
@@ -831,13 +863,8 @@ function platforms(base,top,lace,type=0){
  },i===0?tea:0xffc5d6,0,.23)
  }
  sweep(t=>guide(.858+.134*t),t=>5.66-t*.78,trimPink,.21,22,38)
- let W=guide(1);if(s===1){let A=arms(s,guide(.99),[s*33.55,W[1]-2.65,W[2]+3.9]);mic(A,bone)}
- else{
- part='limb';oval(-32.7,W[1]+.68,28.75,3.12,2.84,4.76,porcelain,.12,33)
- for(let i=0;i<4;i++){let x=-35.25+1.55*i;
- sweep(t=>[x+(i-2)*t*.46,W[1]+1.21+2.71*t*t,30.66+(6.63-abs(i-1.81))*sin(PI*t*.49)],t=>.87-.26*t,porcelain,.07,17)}
- sweep(t=>[-30.77+2.45*t,W[1]+1.88*t,28.15+4.29*t],t=>1.13-.45*t,porcelain,.12,15)
- }
+ let W=guide(1);if(s===1){const wrist=[s*33.55,W[1]-2.65,W[2]+3.9];posedSleeveArm(s,guide,wrist);let A=arms(s,guide(.99),wrist);mic(A,bone)}
+ else{const wrist=add(W,[0,.7,3.5]);posedSleeveArm(s,guide,wrist,porcelain,true)}
  }
  topHair(0xed8897,0xff9a9f,0xc86677)
  part='tails'
@@ -907,7 +934,7 @@ function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
  const count=v.length/9, d=model.screen||(model.screen=new Float32Array(count*7));
  let depth=(model.depth?.length===W*H)?model.depth:(model.depth=new Float32Array(W*H));
  depth.fill(-1e8);pixels.fill(0);
- for(const {offset,last,first,end,material,mode,shine,layer,part} of groups){
+ for(const {offset,last,first,end,material,mode,shine,layer,part,concealedUntil=0} of groups){
   if(!shifts[layer])continue;
   const [ox,oy,oz]=shifts[layer];
   for(let n=offset;n<last;n++){
@@ -920,6 +947,7 @@ function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
     d[o+3]=v[i+6];d[o+4]=v[i+7];d[o+5]=light*v[i+8];d[o+6]=spec*205*v[i+8];
   }
   for(let i=first;i<end;i+=3){
+    if(concealedUntil&&max(v[f[i]*9+7],v[f[i+1]*9+7],v[f[i+2]*9+7])<concealedUntil)continue;
     const a=f[i]*7,b=f[i+1]*7,c=f[i+2]*7,ax=d[a],ay=d[a+1],bx=d[b],by=d[b+1],cx=d[c],cy=d[c+1],ux=bx-ax,uy=by-ay,vx=cx-ax,vy=cy-ay;
     const det=ux*vy-vx*uy;if(abs(det)<.000001)continue;
     const xmin=max(0,ceil(min(ax,bx,cx))),xmax=min(W-1,floor(max(ax,bx,cx))),ymin=max(0,ceil(min(ay,by,cy))),ymax=min(H-1,floor(max(ay,by,cy)));
@@ -1061,12 +1089,13 @@ if(style==5){L*=.982+.045*cos(u*207.3451+t*.67)+.036*sin(u*628.31)+.043*sin(u*13
   g.uniform4f(props.size,W,H,S,dy);
   g.uniform2f(props.yaw,Math.cos(deg*Math.PI/180),Math.sin(deg*Math.PI/180));
   let prevLayer=-1;
-  for(const {first,end,material,mode,shine,layer,part} of model.groups){
+  for(const {first,end,material,mode,shine,layer,part,concealedUntil=0} of model.groups){
    if(!shifts[layer])continue;
    if(prevLayer!==layer){g.uniform3fv(props.translation,shifts[layer]);prevLayer=layer}
    g.uniform1i(props.style,mode);g.uniform1f(props.shine,shine);
    g.uniform3f(props.albedo,(material>>16)/255,(material>>8&255)/255,(material&255)/255);
-   g.drawElements(g.TRIANGLES,end-first,g.UNSIGNED_INT,first*4);
+   let visible=first;while(visible<end&&concealedUntil&&Math.max(model.v[model.f[visible]*9+7],model.v[model.f[visible+1]*9+7],model.v[model.f[visible+2]*9+7])<concealedUntil)visible+=3;
+   g.drawElements(g.TRIANGLES,end-visible,g.UNSIGNED_INT,visible*4);
   }
   if(g.getError()!==g.NO_ERROR)throw new Error('3D frame');
   return source;
