@@ -889,5 +889,15 @@
     "lookEn": "Silver-haired alien and striped trousers",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "lec-solar-flare-2024",
+    "source": "/kpp/lec-solar-flare-2024.webp",
+    "title": "LIVE EMPOWER CHILDREN 2024",
+    "titleEn": "LIVE EMPOWER CHILDREN 2024",
+    "look": "太陽フレアの蛍光イエロードレス",
+    "lookEn": "Neon-yellow solar flare dress",
+    "ready": true,
+    "turnRatio": 0.6670560747663551
   }
 ]

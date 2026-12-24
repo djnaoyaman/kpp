@@ -3386,6 +3386,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/gu-fashion-invader-2013-2k.webp",
       "alphaSHA256": "996fc1da36be86bccbdf3efcd73a82bcdf5e4188050e6a2e9dc12bd1c06cc235",
       "alphaTask": "3bb7c144-a202-438d-afd8-66f6e0692fab"
+    },
+    {
+      "slug": "lec-solar-flare-2024",
+      "path": "lec-solar-flare-2024.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        364,
+        2,
+        1293,
+        2505
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17578905313623652,
+      "subject": [
+        163,
+        440
+      ],
+      "placement": [
+        159,
+        20
+      ],
+      "wear": "assets/exhibition/lec-solar-flare-2024/wear.webp",
+      "wearSHA256": "9a52cda67ffa2272ede132e5d44236d138c3ccb7c92f1122436074b8df2b109e",
+      "thumbnailSHA256": "dc7fad8a48ae5d4d7446248e1a9209d09fe51b153c445d2b20d2f6355ed45e15",
+      "sourceAlpha": "assets/collection-cutouts-hq/lec-solar-flare-2024-2k.webp",
+      "alphaSHA256": "f8db52b34e4c787c38ff2d216f6236e578f7e35cfc7a935e385b5118a94a2c0e",
+      "alphaTask": "c8e8f209-b342-448d-a762-bbdc1d3c5ccb"
     }
   ]
 }

@@ -1227,6 +1227,44 @@
         "turnSHA256": "51495ba99fbeba8266f7942240140ec5d3c4a1ba54bd873a533c74afa1365907",
         "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; headpiece is prosthetic accessory. Underlying full/lite body head neck arms hands legs exact vertex coordinates; glove colors only change. Not claiming mathematical 2D equality. 5方向full/lite・PC1440/SP390/320、背景三色の輪郭と布飾り、レースのない衣装の輪郭を原寸で確認。素材に映った桃色の反射は微量残るが、外周の影や背景矩形・大きな欠落なし。PNGは2560×2560のブラウザ生成検証。"
       }
+    },
+    {
+      "slug": "lec-solar-flare-2024",
+      "source": "lec-solar-flare-2024.webp",
+      "sourceSHA256": "dc7fad8a48ae5d4d7446248e1a9209d09fe51b153c445d2b20d2f6355ed45e15",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/lec-solar-flare-2024/wear.webp",
+      "alphaSourceSHA256": "9a52cda67ffa2272ede132e5d44236d138c3ccb7c92f1122436074b8df2b109e",
+      "transparent": "assets/collection-cutouts-hq/lec-solar-flare-2024-2k.webp",
+      "transparentSHA256": "f8db52b34e4c787c38ff2d216f6236e578f7e35cfc7a935e385b5118a94a2c0e",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "Original 2K wearable reference; fixed PONPONPON body, empty flat garment transfer; three-background matte inspection",
+      "sourceTask": "6a8255d4-b3b1-4615-a278-ab1aac3de9fd",
+      "alphaTask": "c8e8f209-b342-448d-a762-bbdc1d3c5ccb",
+      "solidRGBMeanDifference": 1.4926753096984549,
+      "wornBodyProvenance": {
+        "status": "visual-alignment-verified",
+        "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+        "bodyMasterSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+        "garmentOnlyReference": "assets/exhibition/lec-solar-flare-2024/flat.webp",
+        "garmentOnlySHA256": "7e4cf528299cccedfd8c4c0756d5cea2fab42a415a2f7da349cec66b5e232223",
+        "initialTransferTask": "6a8255d4-b3b1-4615-a278-ab1aac3de9fd",
+        "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
+        "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
+        "turnTask": "a2902abb-4160-4d02-9eae-e6e8a8ac3a4a",
+        "turnPanelOrder": [
+          "sideA-profile-inward",
+          "back",
+          "sideB-profile-inward"
+        ],
+        "turnReview": "実画像で左側面は右向き、中央背面、右側面は左向き、白い非対称巻布、靴下、ブーツ、ボンネットと髪の整合を確認。",
+        "turnSHA256": "1760a007469cae3afc2d21469a838e5456e02f3d8f3334e4d64cde21228232f5",
+        "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; garment shoulders are actual folded sleeves, not body width. Underlying full/lite body head neck arms hands legs exact vertex coordinates. Not claiming mathematical 2D equality."
+      }
     }
   ]
 }

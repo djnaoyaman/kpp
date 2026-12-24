@@ -1501,6 +1501,35 @@
         "desktopMobile": true
       },
       "visualReview": "公式資料と新ロゴの当時写真を照合、SVG文字・配色・輪郭を実画面で確認。PC1440、日本語SP320と英語SP390の題字・3D・画像表示・水平スクロール、透明背景、OGPの確認済み。"
+    },
+    {
+      "slug": "lec-solar-flare-2024",
+      "asset": "assets/letters26/lec-solar-flare-official-2024.webp",
+      "artSHA256": "240aeffe4068cb77a7cc4b1d3888bd9e182373b857a4a362c3b8c40016337749",
+      "status": "approved-exact",
+      "sourcePage": "https://prtimes.jp/main/html/rd/p/000000012.000108405.html",
+      "sourceImage": "https://prcdn.freetls.fastly.net/release_image/108405/12/108405-12-dccf039aa005e56f234770472004d45b-1920x1080.png",
+      "sourceOwner": "一般社団法人 Empower Children／エイベックス・ヘルスケアエンパワー合同会社",
+      "edition": "2024年1月19日公式出演発表の当該公演告知ポスター",
+      "position": "公式ポスター中央のLIVE EMPOWER CHILDREN 2024と大きなLEC音符マーク。協賛名、写真、背景は除外。",
+      "observed": "LIVEの桃色、EMPOWERと2024の黒、CHILDRENの橙、桃・黒・橙の大きなLECとハート入り音符。",
+      "referenceSHA256": "74ba51e8aa8892af7d214af98b9ae48acd7f886bd3e5776c6792d5ad38f3330c",
+      "reason": "主催者公演告知ポスターの実在題字と印を参照した高精細非公式再現。",
+      "generationTask": "1ff84cc6-b354-45dc-ad50-256de2f93289",
+      "reviewedAt": "2026-12-25T06:17:40+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "当年の公式発表ポスターの題字と印を参考にした非公式の再現。",
+      "comparison": "原図と2K透過生成を同寸で比較。全字、4行、色の区分、LECの字形と音符のハートを確認。輪郭の微差は残る。協賛表示は除外。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      },
+      "visualReview": "原図と2K透過題字を同寸比較し、PC1440/SP390/320日英表示、OGPを目視、横溢れなし。"
     }
   ]
 }
