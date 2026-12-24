@@ -1610,6 +1610,35 @@
         "desktopMobile": true
       },
       "visualReview": "原図と2K透過題字を同寸で照合し、白文字の可読性のため表示UIの背景を紺色に統一。PC1440/SP390/320日英実画面・OGP、全4着用方向・PNG保存を目視。"
+    },
+    {
+      "slug": "rock-in-japan-2025-cream",
+      "asset": "assets/letters26/rock-in-japan-2025-official.webp",
+      "artSHA256": "cf0ba427ca79ec8b8df8a2982b0e6d78fca5f98bc75c6d18a6b2b9c93ec2083a",
+      "status": "approved-exact",
+      "sourcePage": "https://realsound.jp/2025/06/post-2051958.html",
+      "sourceImage": "https://realsound.jp/wp-content/uploads/2025/06/20250611-rijf-99.jpg",
+      "sourceOwner": "ロッキング・オン・ジャパン（主催者の告知題字をリアルサウンドが掲載）",
+      "edition": "ROCK IN JAPAN FESTIVAL 2025、2025年6月11日タイムテーブル発表時の公式告知",
+      "position": "公式告知中央の赤い4行の題字、rockin’on presents／ROCK／IN JAPAN FES.／2025。空・雲・虹を除外。",
+      "observed": "赤の太い幾何学字形ROCK、IN JAPAN FES.、2025、左上rockin’on presents。",
+      "referenceSHA256": "7e80327e42e4ce883082b0ee261ce58f0a13196e53dfc9a44e6a5986c0ac2b50",
+      "reason": "主催者による当年公式告知の実在題字を直接参照した2K非公式再現。",
+      "generationTask": "78efcdbb-7ab3-4bf9-9f5a-bb8832b0ee55",
+      "reviewedAt": "2026-12-25T07:18:36+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "当年の主催者公式告知題字を参考にした非公式の再現。",
+      "comparison": "原図と2K透過生成を比較。ROCK / IN JAPAN FES. / 2025、rockin’on presentsの全字、句点、赤単色・透明な内抜きを確認。文字の輪郭と比率に微差あり。空・虹は除外。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      },
+      "visualReview": "2025年の元資料と2K透過題字を同寸比較。文字・句点・赤単色、PC1440/SP390/320日英の表示、OGP、4方向・PNG保存を実画面確認。"
     }
   ]
 }

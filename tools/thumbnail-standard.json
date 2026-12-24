@@ -3500,6 +3500,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/countdown-japan-2526-pink-2k.webp",
       "alphaSHA256": "8ae2e504345ac307c11449e2dfc490f0d48e50bc5e1d58067dcc56ca6a380224",
       "alphaTask": "8fc8cf9d-c137-4bc0-a2a8-dadc9ccb5aa7"
+    },
+    {
+      "slug": "rock-in-japan-2025-cream",
+      "path": "rock-in-japan-2025-cream.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        218,
+        25,
+        1252,
+        2515
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17670682730923695,
+      "subject": [
+        183,
+        440
+      ],
+      "placement": [
+        149,
+        20
+      ],
+      "wear": "assets/exhibition/rock-in-japan-2025-cream/wear.webp",
+      "wearSHA256": "a4a0b87f0b3a9cb9d4a5686e6682b63f0df9df7824c3f33ead48853a73bf89cb",
+      "thumbnailSHA256": "61516837ad8cac46c881153b4b69073fdd976eba213d9f0caa4c923eda2c2ddd",
+      "sourceAlpha": "assets/collection-cutouts-hq/rock-in-japan-2025-cream-2k.webp",
+      "alphaSHA256": "a92c56cde290a79c0ed538c62e01ccd140bb46c5e2893b75928d5c4463d1f77b",
+      "alphaTask": "3915e491-3a01-44a4-8032-97032ebad241"
     }
   ]
 }

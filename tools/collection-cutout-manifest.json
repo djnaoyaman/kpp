@@ -1341,6 +1341,45 @@
         "turnSHA256": "5606492e04f305c2719e329c6ff104b1aaca5b346a8fcf42fd7b16bae61fc18f",
         "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; garment shoulders are actual rosette and balloon sleeves, not body width. Underlying full/lite body head neck arms hands legs exact vertex coordinates. Not claiming mathematical 2D equality."
       }
+    },
+    {
+      "slug": "rock-in-japan-2025-cream",
+      "source": "rock-in-japan-2025-cream.webp",
+      "sourceSHA256": "61516837ad8cac46c881153b4b69073fdd976eba213d9f0caa4c923eda2c2ddd",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/rock-in-japan-2025-cream/wear.webp",
+      "alphaSourceSHA256": "a4a0b87f0b3a9cb9d4a5686e6682b63f0df9df7824c3f33ead48853a73bf89cb",
+      "transparent": "assets/collection-cutouts-hq/rock-in-japan-2025-cream-2k.webp",
+      "transparentSHA256": "a92c56cde290a79c0ed538c62e01ccd140bb46c5e2893b75928d5c4463d1f77b",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "Original 2K wearable reference; fixed PONPONPON body, empty flat garment transfer; three-background matte inspection",
+      "sourceTask": "257fe264-f868-4696-a8ae-c598cc92c17f",
+      "alphaTask": "3915e491-3a01-44a4-8032-97032ebad241",
+      "solidRGBMeanDifference": 1.2809622976112827,
+      "wornBodyProvenance": {
+        "status": "visual-alignment-verified",
+        "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+        "bodyMasterSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+        "garmentOnlyReference": "assets/exhibition/rock-in-japan-2025-cream/flat.webp",
+        "garmentOnlySHA256": "86909ff8e240b53e0fe8c23689a27ded81854ad9fd22a5b07975eddc6b499b78",
+        "initialTransferTask": "df7c61ba-e1f6-47de-ba20-98fce53107ab",
+        "limitedCorrectionTask": "257fe264-f868-4696-a8ae-c598cc92c17f",
+        "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
+        "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
+        "turnTask": "0d02e71b-35a8-486f-93c1-dc62fc1f8491",
+        "turnPanelOrder": [
+          "sideA-profile-inward",
+          "back",
+          "sideB-profile-inward"
+        ],
+        "turnReview": "実画像で左側面は右向き、中央背面、右側面は左向き、生成りの段違いの裾と短い側のレースパンツ、金色髪飾り、白厚底靴の整合を確認。",
+        "turnSHA256": "e54d576a8a3ad4ed68ff867c81afcedf929e1ecc796532162083e2a14af7dd87",
+        "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; garment shoulders are actual puff sleeves, not body width; lengthy loose hair corrected only after first PON transfer to match source. Underlying full/lite body head neck arms hands legs exact vertex coordinates. Not claiming mathematical 2D equality."
+      }
     }
   ]
 }
