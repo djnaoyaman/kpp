@@ -5,7 +5,7 @@
     {
       "slug": "aquos-kimono-ballroom-2015",
       "source": "aquos-kimono-ballroom-2015.webp",
-      "sourceSHA256": "36c105f96d76cc53ccc25a42acd0a0b6b887761167aa00e86143f3ae45d05014",
+      "sourceSHA256": "7778dd8dd2a8f8d5c8b683dc03d9ea9bf43d93d8dc49f1e39aebce8bd1d5d710",
       "mask": "assets/collection-cutouts/aquos-kimono-ballroom-2015.svg",
       "maskSHA256": "63a46aebc62d397a830ae7041c624b067894320b3d8de3ebeac273fb9024bdca",
       "status": "high-precision-alpha",
@@ -26,7 +26,7 @@
     {
       "slug": "au-christmas-red-dress-2013",
       "source": "au-christmas-red-dress-2013.webp",
-      "sourceSHA256": "522796fe027b6cd6dbfe3ce034c3808a0fe572fd987c283694acacfcf33fddaf",
+      "sourceSHA256": "a7a402631d6aede0d9f232b191f1141b3ed92c59c0e519178bb243c59c7bd01e",
       "mask": "assets/collection-cutouts/au-christmas-red-dress-2013.svg",
       "maskSHA256": "7f6beca46069657b1d6d41d6e7cc2a7f9d5e08a9b65d6f32b269217193ddeebd",
       "status": "high-precision-alpha",
@@ -47,7 +47,7 @@
     {
       "slug": "best-dresser",
       "source": "best-dresser.webp",
-      "sourceSHA256": "4e02caa1c5875e0b3e8f5bcb6f8a63ac14e208d9c2b753c2f68856279905b776",
+      "sourceSHA256": "6fd290cb184d0f5d66a292d1dc38dfbba9de8f31f69ba90380f4b8f0ed46b3e7",
       "mask": "assets/collection-cutouts/best-dresser.svg",
       "maskSHA256": "21c33ff4a0151fe61274dbc581fdfa64cc05e5a900625b3bba7491212883853a",
       "status": "high-precision-alpha",
@@ -68,7 +68,7 @@
     {
       "slug": "budokan-fairy",
       "source": "budokan-fairy.webp",
-      "sourceSHA256": "b3280ad339eb98c803eb9a4159580ee4a2b25819426b610794237bb7c14018a6",
+      "sourceSHA256": "1f296ad9221272b46c9c33dc3df4104f8e0599fe43301da36df20e66fbbfdd46",
       "mask": "assets/collection-cutouts/budokan-fairy.svg",
       "maskSHA256": "f605557e1b997cd7c302bf117adfb19d154e9538fd87169364475e34bf391761",
       "status": "high-precision-alpha",
@@ -88,7 +88,7 @@
     {
       "slug": "budokan-patchwork",
       "source": "budokan-patchwork.webp",
-      "sourceSHA256": "0da0723276dda7cf6c9d7fafe36df0fb700a2510a535aa95d94dcafa8a496e58",
+      "sourceSHA256": "a38343b8163fab414a56e7ecd4d3e55c92245f5564352b7160e5f67dc2f18f8a",
       "mask": "assets/collection-cutouts/budokan-patchwork.svg",
       "maskSHA256": "33eca0121119ab62645d7c0ccccf2e1bc1f8260aa93e3c7c5c0f1e2a574f2d55",
       "status": "high-precision-alpha",
@@ -109,7 +109,7 @@
     {
       "slug": "budokan-pierrot",
       "source": "budokan-pierrot.webp",
-      "sourceSHA256": "72d636bd58ac8b606593db01f2ca1c08d4bc8859d2b9f285abc6c952075cce39",
+      "sourceSHA256": "94e84023af8fd7e16d2c64aa080988a29a0138caafe588549f0da885eea642ba",
       "mask": "assets/collection-cutouts/budokan-pierrot.svg",
       "maskSHA256": "a6dc701b3f6a11bd734f9e16ca5ff80a3b98ab9c93a4e4e653912338ce6da383",
       "status": "high-precision-alpha",
@@ -130,7 +130,7 @@
     {
       "slug": "budokan-uma",
       "source": "budokan-uma.png",
-      "sourceSHA256": "63f9cefff670906d1388c554a63a355f1d522b7e35f0aad31ed08441021dca75",
+      "sourceSHA256": "076d7fc897d3356fe38a7a1121d1cd36745e83b3a3b3b6cd1de882f4b4ada899",
       "mask": "assets/collection-cutouts/budokan-uma.svg",
       "maskSHA256": "386c36b7348a74c1b9e624c744e1aa848a4a91449c39253e4c59bf0f0640975a",
       "status": "high-precision-alpha",
@@ -150,7 +150,7 @@
     {
       "slug": "candy-wave-rose-2022",
       "source": "candy-wave-rose-2022.webp",
-      "sourceSHA256": "779d0b90f91fb3bfb050d0f2d4482a6e2567886706a1277a1b3b146c8913f0ad",
+      "sourceSHA256": "0fe30de2b8d2d80a5090e0b327c19170434f5c059702c9355afb904e11c114af",
       "mask": "assets/collection-cutouts/candy-wave-rose-2022.svg",
       "maskSHA256": "afb06aa429b75a20669f24edca769aa24096693f1a1c540f751eebd98c863ee9",
       "status": "high-precision-alpha",
@@ -171,7 +171,7 @@
     {
       "slug": "cherry-gown",
       "source": "cherry-gown.webp",
-      "sourceSHA256": "36edac96f0ae416487fb0fa7c92594ad0f378f021bfba32f870a28f3096779d6",
+      "sourceSHA256": "171e23bad28014ae47f3b541cf34212bf6995a2c4d4a65fa49e5d60147e8becb",
       "mask": "assets/collection-cutouts/cherry-gown.svg",
       "maskSHA256": "dbaf8b7a4ab17d7dd9c68f598cbd1e23c0d07c88d3a51cbb3a1d77de70e6050b",
       "status": "high-precision-alpha",
@@ -192,7 +192,7 @@
     {
       "slug": "coachella-stars",
       "source": "coachella-stars.webp",
-      "sourceSHA256": "8ce1778f5347ee7191f0bc2b6afaab83a52f5683aedec8840cbe2fc522625c90",
+      "sourceSHA256": "7ba51b9583e3ce3be14e40fb2e4bec0a54942aad5d778d6ef6cb6e205df6a72d",
       "mask": "assets/collection-cutouts/coachella-stars.svg",
       "maskSHA256": "70e5486672b48cc1522ad11cf47b412400237d522639895a43803e8c133174a9",
       "status": "high-precision-alpha",
@@ -213,7 +213,7 @@
     {
       "slug": "coca-cola-halloween-pumpkin-2015",
       "source": "coca-cola-halloween-pumpkin-2015.webp",
-      "sourceSHA256": "2aa9c7b0483d632cc0c2392d20a8df3b52766a00f2024e6b50d3c1823da3e799",
+      "sourceSHA256": "658a1c00b9345f999223ea842d808b99541d23cf44ed10a35ef0837ad61b7c78",
       "mask": "assets/collection-cutouts/coca-cola-halloween-pumpkin-2015.svg",
       "maskSHA256": "42dda567f590f5e140d584be99cbc0bfed1c61f82df4eddc0f0aca2b9e70f4c7",
       "status": "high-precision-alpha",
@@ -233,7 +233,7 @@
     {
       "slug": "coca-cola-halloween-reporter-2015",
       "source": "coca-cola-halloween-reporter-2015.webp",
-      "sourceSHA256": "5b641d6cfe1b99f96fd4a94117f59178aa5ae1500e45f1ff7725ef6a97580023",
+      "sourceSHA256": "9d18cf9f69ad837c1ee7185288a54ead6e65cafc19344a15231e8c895c6e33d6",
       "mask": "assets/collection-cutouts/coca-cola-halloween-reporter-2015.svg",
       "maskSHA256": "2452997449e487cf9eaa009b4b0c724996052f0a4411365b215eeaf274862273",
       "status": "high-precision-alpha",
@@ -254,7 +254,7 @@
     {
       "slug": "crazy-party-night-birdcage-2015",
       "source": "crazy-party-night-birdcage-2015.webp",
-      "sourceSHA256": "3f4cb20af0b4cc9e44eb3e08281fee8bbdc5e7418e0ec238f2d3df31a1829b0e",
+      "sourceSHA256": "06dc8744ae2c4f9209bb0cb53eb5f1affee94870bd6123db928ececbc26e22c0",
       "mask": "assets/collection-cutouts/crazy-party-night-birdcage-2015.svg",
       "maskSHA256": "db60a748329e5910cb0adc9660a075413adc7eeb821f2f76fafdf093576cbc1c",
       "status": "high-precision-alpha",
@@ -275,7 +275,7 @@
     {
       "slug": "cubic-2012-laforet",
       "source": "cubic-2012-laforet.webp",
-      "sourceSHA256": "ca56d83a75084c97bd175cb1c2295eab87427ecc9dc2cd823fd558ffd420415d",
+      "sourceSHA256": "4a322c88b31904ed6cbe3e666b2ebaec96732ac0a482202803d02382a9889cd7",
       "mask": "assets/collection-cutouts/cubic-2012-laforet.svg",
       "maskSHA256": "66e1a7d4171ec4ce8d3dcf57bf53d58f0f0135643caa0efd7ae82caf2e8677a6",
       "status": "high-precision-alpha",
@@ -296,7 +296,7 @@
     {
       "slug": "dreamin-dreamin-apron-2025",
       "source": "dreamin-dreamin-apron-2025.webp",
-      "sourceSHA256": "9c1ca739f2ac0d12582e7531e66e4051537957c7832b5b3b9a6e6d3f3247cf58",
+      "sourceSHA256": "ca0f91cbdcb52b06b90ac29896804c6dce8ad1df5e079dd87740079b6c2d68fc",
       "mask": "assets/collection-cutouts/dreamin-dreamin-apron-2025.svg",
       "maskSHA256": "ca48d69dbc1609462d26523db8972f564f8248b9ffee96b6af7ba2beb95d264b",
       "status": "high-precision-alpha",
@@ -317,7 +317,7 @@
     {
       "slug": "family-silver",
       "source": "family-silver.webp",
-      "sourceSHA256": "668107fe2969fb0cc6cb6c691e845d666bfee05de9a9c2fb5274fe035e55bcd7",
+      "sourceSHA256": "5e454812bef6cb74849c30daa5fc86de109fdb492210fecbf8d3db2acaab6323",
       "mask": "assets/collection-cutouts/family-silver.svg",
       "maskSHA256": "fdf4526ead24a27a9530d006ac5ec5413e5eec0ade9798da8d9127fec2fd80ab",
       "status": "high-precision-alpha",
@@ -338,7 +338,7 @@
     {
       "slug": "family-sports",
       "source": "family-sports.webp",
-      "sourceSHA256": "43c52e6b913e0242849c7cee056f49952c818436d378019adf17b0d881a56209",
+      "sourceSHA256": "fa36a4c13ecdaf08fd06d2b02effa0e2596409c50e45ba045274d426cf881699",
       "mask": "assets/collection-cutouts/family-sports.svg",
       "maskSHA256": "d672603a9229864bcc0326f329381dd2b092947acc069909fde2469b31a04ec5",
       "status": "high-precision-alpha",
@@ -359,7 +359,7 @@
     {
       "slug": "full-control-tokyo-2013",
       "source": "full-control-tokyo-2013.webp",
-      "sourceSHA256": "8f36e5c5858e1788ada1404f3b2946f9684c61a28b06fcf75c89ef82842580fa",
+      "sourceSHA256": "9fc6831a7ec7b9636dd41d224ee3a614918c0e096cf8306ef2425c511be90738",
       "mask": "assets/collection-cutouts/full-control-tokyo-2013.svg",
       "maskSHA256": "546d3aad289817834226dc8da34b4d9abd11c86cdb17d9e75d43c7af296ff5ac",
       "status": "high-precision-alpha",
@@ -380,7 +380,7 @@
     {
       "slug": "harajuku-ambassador",
       "source": "harajuku-ambassador.webp",
-      "sourceSHA256": "ee557b898e90f3edd572d37e788c9395a8382fb62ff985197bb13f08e39e19f4",
+      "sourceSHA256": "526e5b00d68d9906af976fc94df9ed4d0840367498ebe6cc4290b2d25300f076",
       "mask": "assets/collection-cutouts/harajuku-ambassador.svg",
       "maskSHA256": "543f191221743782d6c2bb324831c28b8cbedd8740e5702af3598e860e381115",
       "status": "high-precision-alpha",
@@ -401,7 +401,7 @@
     {
       "slug": "icenomi-junihitoe-2015",
       "source": "icenomi-junihitoe-2015.webp",
-      "sourceSHA256": "51cfb7677fad319b88d6db351acb6e9f3d185203eda8d618a6e5ecbccc72f330",
+      "sourceSHA256": "37db11bd6a19b1b4f0a8f9e72bc78c2b27d67348b58ca480f1adf90620ff50aa",
       "mask": "assets/collection-cutouts/icenomi-junihitoe-2015.svg",
       "maskSHA256": "046f9c552fe828d5e8ec5e3bb9ac52a33b53b74963db6ff1dcefc5812178fcc6",
       "status": "high-precision-alpha",
@@ -422,7 +422,7 @@
     {
       "slug": "icenomi-mi",
       "source": "icenomi-mi.png",
-      "sourceSHA256": "fdc418e51d8ac615fc115ae9447c2dd3629f420545396b54e8be9217b2cbffd8",
+      "sourceSHA256": "f270e09cbb076b7b2e251f0ad08264c93ebad19a9323394195ae22c9602538da",
       "mask": "assets/collection-cutouts/icenomi-mi.svg",
       "maskSHA256": "15d83e1ef4bbb1871692153bc53933ddac68193abdf2af7c8e7db7db04535892",
       "status": "high-precision-alpha",
@@ -443,7 +443,7 @@
     {
       "slug": "izumo-oshaka-kawaii-2019",
       "source": "izumo-oshaka-kawaii-2019.webp",
-      "sourceSHA256": "017f4f9737bdd71d351b1a355fa1281de5dc1045f28816d0e30d02327ff61b05",
+      "sourceSHA256": "869b6a7c88d03d83d48225b4ef2e8ec64a5bb3bf0671bc959862051d8f08ae77",
       "mask": "assets/collection-cutouts/izumo-oshaka-kawaii-2019.svg",
       "maskSHA256": "8343c32ab932884d63efc9d3ccf7a29c0dedc13158aac5224754c41947b68432",
       "status": "high-precision-alpha",
@@ -463,7 +463,7 @@
     {
       "slug": "izumo-otohime-2019",
       "source": "izumo-otohime-2019.webp",
-      "sourceSHA256": "46c17ca29a9f1436f3d1962377454557c9d3c009db340c1098ed4a21ec7f43b9",
+      "sourceSHA256": "1648465182c777d18841d19b2323010cab04e77b8d0fcf0529d4342440a57935",
       "mask": "assets/collection-cutouts/izumo-otohime-2019.svg",
       "maskSHA256": "bf5eccb734cd78c7646edea038e814a2af84ac971ee4e0fb6f8496b1a4daafd4",
       "status": "high-precision-alpha",
@@ -484,7 +484,7 @@
     {
       "slug": "kabuki-bukkaeri-2019",
       "source": "kabuki-bukkaeri-2019.webp",
-      "sourceSHA256": "28e9a52ecf6b0461c522a5538e3bbc9bd15a78d8c9c6a34fca65b4e4b42fdd0d",
+      "sourceSHA256": "eb00d0dbdb325aa4907528494402ec841faa6851c8f67d8ed28e712d37af6788",
       "mask": "assets/collection-cutouts/kabuki-bukkaeri-2019.svg",
       "maskSHA256": "ecd771dafcd85a5da027c1740562f1c0169c2bcd22d0ee13eb032d56f1eb7df8",
       "status": "high-precision-alpha",
@@ -505,7 +505,7 @@
     {
       "slug": "kabuki-izumo-okuni-2019",
       "source": "kabuki-izumo-okuni-2019.webp",
-      "sourceSHA256": "091e2f9a69e912b89676842a0cc8911ee5a91c4287f713866af333076752585e",
+      "sourceSHA256": "f69599f2b5be514d1b504cde10846f62cce347dd26eb47c038f8bd91903d8985",
       "mask": "assets/collection-cutouts/kabuki-izumo-okuni-2019.svg",
       "maskSHA256": "bd5a48ee122e79276030fdc3b1f14e928f6c50a7a716fd4210458866c981f862",
       "status": "high-precision-alpha",
@@ -526,7 +526,7 @@
     {
       "slug": "kohaku-hime",
       "source": "kohaku-hime.png",
-      "sourceSHA256": "9804811fb42ba6023f99c9b8f2513203a6498289f7cbd348eba5fcef32aecee9",
+      "sourceSHA256": "a8710ff00d6b57969c2c09c6d0349013179dd672a9eab27b4c1768a24f5084f3",
       "mask": "assets/collection-cutouts/kohaku-hime.svg",
       "maskSHA256": "d57e82ae0d97b47ffd3dcc0730d6a7cbdafbac1efd67bbb417e3309fc7a3b5c6",
       "status": "high-precision-alpha",
@@ -547,7 +547,7 @@
     {
       "slug": "kuru-kuru-harajuku-mv-2026",
       "source": "kuru-kuru-harajuku-mv-2026.webp",
-      "sourceSHA256": "3b6654aa233beda3473d6e955d1a03d97f7837fe0535ca5f6d3fd854c0d57dfa",
+      "sourceSHA256": "9fd80374630c7b213760ca7626aecff570cda4deb5d16248e16fbf92862f003a",
       "mask": "assets/collection-cutouts/kuru-kuru-harajuku-mv-2026.svg",
       "maskSHA256": "30828eb59010a2077d9d88c0df660097d7cd75e24e2083e9adda13d9a42af309",
       "status": "high-precision-alpha",
@@ -568,7 +568,7 @@
     {
       "slug": "kyoto-trains",
       "source": "kyoto-trains.webp",
-      "sourceSHA256": "4f31899647fd0fd5a3fcd5f87dec3bc39dd95c0194e0fd4e3d253ce61a6d4a54",
+      "sourceSHA256": "fda2f8b0351a1c760fe893c9d71f9e4154d4b984f4ff690ec50d7de30410e863",
       "mask": "assets/collection-cutouts/kyoto-trains.svg",
       "maskSHA256": "33f5ebfa0bf1c6be1cace20f7c00265a3d30697529fbeeef36964be9a5716970",
       "status": "high-precision-alpha",
@@ -589,7 +589,7 @@
     {
       "slug": "london-nanda",
       "source": "london-nanda.png",
-      "sourceSHA256": "b64f600c8abeb60cef0ac30573c0618217fddf3f7ab9ae846392dbaaf0ea6380",
+      "sourceSHA256": "6807a1896263ad17ae9abed0e6c184aa8b5fd88fdbfd10f1e6ee1e5b266bd8a6",
       "mask": "assets/collection-cutouts/london-nanda.svg",
       "maskSHA256": "a87d19d3d058a06bbadbb1e730db16326eff2066e36548193a22fc79f6e7f4b8",
       "status": "high-precision-alpha",
@@ -610,7 +610,7 @@
     {
       "slug": "midnight-sun-2023",
       "source": "midnight-sun-2023.webp",
-      "sourceSHA256": "b8400e1d52af1ba8570468d19c97e5c20e811ce64aa44f9bcc2cb028328c1ca0",
+      "sourceSHA256": "5672ce2be3a87073354d9b2b445e784936e4df620f7eaab8028f705ce0726aa9",
       "mask": "assets/collection-cutouts/midnight-sun-2023.svg",
       "maskSHA256": "7172292e2a0dea8a930f5c44fdd7aa4fff895764512c3d825bdd074f44a8eb33",
       "status": "high-precision-alpha",
@@ -631,7 +631,7 @@
     {
       "slug": "mottai-curls",
       "source": "mottai-curls.webp",
-      "sourceSHA256": "1bf0bed4a5d08e0a98aee4f0d68538ea2a9e6f45a1afc44c57d5b89307aa46de",
+      "sourceSHA256": "f541a54cfc05f876c650ab8d3ef8068877189a55913dd1cf770974c2cdbde52b",
       "mask": "assets/collection-cutouts/mottai-curls.svg",
       "maskSHA256": "53bbc629b98840b7550536586f4d5e6c89471bb5e361504f4d95dd87700e7ebe",
       "status": "high-precision-alpha",
@@ -652,7 +652,7 @@
     {
       "slug": "mottai-pajamas",
       "source": "mottai-pajamas.webp",
-      "sourceSHA256": "697aa21b8bad1318336c988a954527423555f1056e0af2e07038692f1dd196ac",
+      "sourceSHA256": "47f78977f129fb26a93884feed098fa3b95ab162d57fa37a3e98bd352811a89d",
       "mask": "assets/collection-cutouts/mottai-pajamas.svg",
       "maskSHA256": "831370f25d74088cbe240556d74a1ffc99c28ba8515cb992b1bd91ec1edbd43f",
       "status": "high-precision-alpha",
@@ -673,7 +673,7 @@
     {
       "slug": "ninjari-princess",
       "source": "ninjari-princess.webp",
-      "sourceSHA256": "9b1d5416e552d9fedc8873a30a7b63eb7d4e81065c28e9f720aa98ed92510892",
+      "sourceSHA256": "afdd64428e6ef2e84b0cbc16ee48be9feff434863be78ead650433653d008a99",
       "mask": "assets/collection-cutouts/ninjari-princess.svg",
       "maskSHA256": "33a5698797748aabdc0aaef5c46843ae1fa97ad5bf21d2e69baf62869a5adf6d",
       "status": "high-precision-alpha",
@@ -694,7 +694,7 @@
     {
       "slug": "nisshinbo-dog-theater-2016",
       "source": "nisshinbo-dog-theater-2016.webp",
-      "sourceSHA256": "306fbc4a4c081cb899e97f0e16b72bf24e33307028384dc9feb27d1541807447",
+      "sourceSHA256": "38d7a2d5481b39e6ccca455126e3b8fddab2278fdd431538b8f578703aba193d",
       "mask": "assets/collection-cutouts/nisshinbo-dog-theater-2016.svg",
       "maskSHA256": "3792995cf2c1691139b39cb6b946dc38b4a961d4e6a1b7f9f4858f19bda8e5b4",
       "status": "high-precision-alpha",
@@ -715,7 +715,7 @@
     {
       "slug": "oto-daimyo",
       "source": "oto-daimyo.webp",
-      "sourceSHA256": "0233f0314160bfeff7c4197dabd9a5004cc8087d3a766e52731ed4ab5767977a",
+      "sourceSHA256": "046f17f1cb2ff105cf56028bcd2569c98e49b98f45fb8bb64ce9e0a24519e63f",
       "mask": "assets/collection-cutouts/oto-daimyo.svg",
       "maskSHA256": "072d22771a567ba7330925335e88c1122c02f0f0261852d11f98ae1fb5052b6b",
       "status": "high-precision-alpha",
@@ -736,7 +736,7 @@
     {
       "slug": "oto-ikki",
       "source": "oto-ikki.webp",
-      "sourceSHA256": "9632c4e4b09369132ab8addcb03a87b567b4c93df9691aa7e3d52ebff699cd7b",
+      "sourceSHA256": "a913bcd37467a99915646916a049975245561d412b8af2f032363396853edd50",
       "mask": "assets/collection-cutouts/oto-ikki.svg",
       "maskSHA256": "ec41109b80061822cbbb3c7c14a6e5b5f8f637f8920861a80cbd9bc675789fe1",
       "status": "pending"
@@ -744,7 +744,7 @@
     {
       "slug": "oto-princess",
       "source": "oto-princess.webp",
-      "sourceSHA256": "4cc8ed647f277bf7e1b774bcde4411ea8b2d53799e1508ab313419ee657678af",
+      "sourceSHA256": "beac17f88fb409b3f58e5fd40ba0896aa000c49e031d0a0bb024c043d44105ae",
       "mask": "assets/collection-cutouts/oto-princess.svg",
       "maskSHA256": "c25bb134891651ce472172f6f43706632de4b85e4011e96a4c2fd6d81805b4fe",
       "status": "high-precision-alpha",
@@ -765,7 +765,7 @@
     {
       "slug": "pamyu-fes-red-queen",
       "source": "pamyu-fes-red-queen.webp",
-      "sourceSHA256": "3e1c734fb28669240c2f46fde32fcdca43042f83613d39f49ed5b8a4aff659fa",
+      "sourceSHA256": "bc3a6ea0929641094adf389b631e5347e4a89eec1bf860c5a8800effb042c24e",
       "mask": "assets/collection-cutouts/pamyu-fes-red-queen.svg",
       "maskSHA256": "3aeac0ee911495f8a81d4bcceec8b470a90c8e19659467bff301fbfedb14643a",
       "status": "high-precision-alpha",
@@ -786,7 +786,7 @@
     {
       "slug": "poppp-la",
       "source": "poppp-la.webp",
-      "sourceSHA256": "a9bf78c00da02396dd23af4d9794bad53173587280f6cef5a7e5f51dde1d0f07",
+      "sourceSHA256": "68692650350edbfdf9079dd53a0e4b944dd13201db6600b1f14e4ee8ff2fd860",
       "mask": "assets/collection-cutouts/poppp-la.svg",
       "maskSHA256": "1b61ecd8a4c5c8a23ac8295ac896f1172f408b0957cdc1d14f61a3747a622b51",
       "status": "high-precision-alpha",
@@ -806,7 +806,7 @@
     {
       "slug": "seibu-kpp-train-2016",
       "source": "seibu-kpp-train-2016.webp",
-      "sourceSHA256": "609fca148dd5ef57c24a5bc5506da3bdbdda0d0dc879cf4ad2b228fff21ccd5c",
+      "sourceSHA256": "298c9d25f4dc9a5134987f69bb3b0a3fe82419640bb0d40c5fdc0bbbb6704183",
       "mask": "assets/collection-cutouts/seibu-kpp-train-2016.svg",
       "maskSHA256": "f10920ae7a3bbcc6cf4e4fe49a6cd1ab3da1d5a287506230b602b3dffedc4edc",
       "status": "high-precision-alpha",
@@ -826,7 +826,7 @@
     {
       "slug": "shibuya-furisode",
       "source": "shibuya-furisode.webp",
-      "sourceSHA256": "d65083fade33a8094da2958cebe136c64f783c1f43ebc22b5a2fcfffee12f205",
+      "sourceSHA256": "f53bbc66a23872c0d694ba96f134b23c1df8decb262679358471d62dfbf15f9b",
       "mask": "assets/collection-cutouts/shibuya-furisode.svg",
       "maskSHA256": "65ff16cab30e659a91399cbce20714c030dce42e2dde82464c58c274053cfe04",
       "status": "high-precision-alpha",
@@ -847,7 +847,7 @@
     {
       "slug": "shibuya-stage",
       "source": "shibuya-stage.webp",
-      "sourceSHA256": "c80cc03c2d93479469e79c1de18c22b593b3b2cfd4ea52da820a4a0efe150745",
+      "sourceSHA256": "11b1fdcafa523e99107835932dc709dcc43ebfdb196a53ae9ebb9a53336e8f23",
       "mask": "assets/collection-cutouts/shibuya-stage.svg",
       "maskSHA256": "cb2882c31ba3cefe825d5ecfb31e0dfdca01924b6cb2d58dcbeca679731425c6",
       "status": "high-precision-alpha",
@@ -868,7 +868,7 @@
     {
       "slug": "space-shower-awards-2016",
       "source": "space-shower-awards-2016.webp",
-      "sourceSHA256": "811cef49929721a1967a721e01fc80fadadb4c17ca35126f2399940a496613fb",
+      "sourceSHA256": "9e2608356ddef50aef3aa73facd66af7b769a1b4992ae4a43e0fc73c75673e13",
       "mask": "assets/collection-cutouts/space-shower-awards-2016.svg",
       "maskSHA256": "034666100e8d226c2e13f7dd2f6aef3219e3660cdc4a14141d9c0f2eeafb6e78",
       "status": "high-precision-alpha",
@@ -889,7 +889,7 @@
     {
       "slug": "tokyo-highway",
       "source": "tokyo-highway.webp",
-      "sourceSHA256": "a3f653ea45854c9deead2a3893a772c92ea4bf4ee42f43cf24c5ff37978e02d0",
+      "sourceSHA256": "30889322cef64e2a229a95303a7c9529526e28688f8d9d7fa289cb16f2a27a05",
       "mask": "assets/collection-cutouts/tokyo-highway.svg",
       "maskSHA256": "6e708816d482457dab0e07dfbd1df7737c57ce3968ee1c4c4be91ecf4690ffdf",
       "status": "high-precision-alpha",
@@ -910,7 +910,7 @@
     {
       "slug": "usj-hakama",
       "source": "usj-hakama.webp",
-      "sourceSHA256": "87e0011c8a79c80c35e61a291cd9093a40685556c43d8c5ce03843225b993736",
+      "sourceSHA256": "bd7e35f57895d657851db9c7b224fca09d08fdfd71b81800b52bffe3be332957",
       "mask": "assets/collection-cutouts/usj-hakama.svg",
       "maskSHA256": "d9f6294ad863b6329e870764d6c8c6313640d94ffb9f7da8891399e986a6738c",
       "status": "high-precision-alpha",
