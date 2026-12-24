@@ -859,5 +859,15 @@
     "lookEn": "White costume with crystal jewels",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "magical-castle-light-pink-2014",
+    "source": "/kpp/magical-castle-light-pink-2014.webp",
+    "title": "マジカルワンダーキャッスル",
+    "titleEn": "Magical Wonder Castle",
+    "look": "光をまとう桃色のドレス",
+    "lookEn": "The glowing pink dress",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

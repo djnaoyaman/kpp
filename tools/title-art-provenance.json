@@ -1106,6 +1106,35 @@
         "desktopMobile": true
       },
       "previousGenerationTask": "f0d2b96c-a6b9-4da0-b2ea-627663c0e2e1"
+    },
+    {
+      "slug": "magical-castle-light-pink-2014",
+      "asset": "assets/letters26/magical-wonder-castle-2014.webp",
+      "artSHA256": "991e927bd85a2df508c26de5e9c92595ed1f4f373113a6b5dd0a281bca056e1a",
+      "status": "approved-exact",
+      "sourcePage": "https://wmg.jp/kyary/discography/12373",
+      "sourceImage": "https://prod-v2-assets.wmg.jp/uploads/wpbl000090297_LLL_73c3d615d3.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン",
+      "edition": "2014年6月11日 DVD、2014年1月18日・19日の横浜アリーナ公演を収録",
+      "position": "ジャケット上部の白い2行文字",
+      "observed": "白い独特の手書き泡形文字、細い桃色の輪郭、2行組。写真背景を除く。",
+      "referenceSHA256": "d924c3fbaecc07f3ae4068a018192240a1cfe1c21928bce119a987d3f76137cd",
+      "reason": "同一公演の公式DVD題字を参照した高精細再現。",
+      "reviewedAt": "2026-12-25T03:10:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "実在公式DVDの題字をもとにした非公式の生成再現。",
+      "comparison": "原図と同寸比較して白い字形、桃色の線、2行構成を照合。輪郭・色味の微細な差は残る。",
+      "generationTask": "a9dcae9e-3038-4375-a0e6-66807f90a0d3",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      },
+      "visualReview": "2026-12-25 03:14 原図同寸・PC1440/390/320・日本語/英語の実ブラウザ、2行字形と輪郭、透過素材、出典、OGP確認。公式印刷物そのものではなく微細な差を含む。"
     }
   ]
 }
