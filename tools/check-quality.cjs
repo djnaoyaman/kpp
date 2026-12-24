@@ -14,5 +14,5 @@ for(const file of htmls){const s=fs.readFileSync(file,'utf8'),name=path.relative
   need(/class="songMark"[\s\S]*?<img[^>]+width="\d+" height="\d+"/.test(s),'title art dimensions');art++;need(s.includes('"@type":"ImageObject"'),'image schema')}
  if(/id="movie"/.test(s)&&/<iframe/.test(s)){videos++;need(/film22\.js\?v=32/.test(s),'audio player');need(/id="filmSound"/.test(s),'gesture fallback')}
 }
-assert.equal(looks,85);assert.equal(images,85);assert.equal(art,85);console.log({pages:htmls.length,looks,images,art,videos,readings:Object.keys(dict).length});
+assert.equal(looks,86);assert.equal(images,86);assert.equal(art,86);console.log({pages:htmls.length,looks,images,art,videos,readings:Object.keys(dict).length});
 

@@ -1079,6 +1079,25 @@
       "sourceTask": "53db7900-227e-4973-9ac4-0b6f0559e0d8",
       "alphaTask": "664a17c2-eafa-47fb-81da-141fa1b14607",
       "solidRGBMeanDifference": 0.09720006
+    },
+    {
+      "slug": "space-theater-white-2013",
+      "source": "space-theater-white-2013.webp",
+      "sourceSHA256": "e66985fe2794689159d2ef5a2e7e9705053366cf04c818bc8021e5507679d90d",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/space-theater-white-2013/wear.webp",
+      "alphaSourceSHA256": "f06d676e6d7b0231a7064dca1910a17bee0f592b35a23f9587580293e4593cc7",
+      "transparent": "assets/collection-cutouts-hq/space-theater-white-2013-2k.webp",
+      "transparentSHA256": "db183a417ec91cabacc5fd78ea33c016ecce7b58a8300aacc26956bb1cd6fe9d",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "b6b993c8-6354-49e2-a6bf-4c89cd6d35b6",
+      "alphaTask": "bd3d5760-ba86-41d5-9c0b-3dc552d0d4c4",
+      "solidRGBMeanDifference": 0.06781452256
     }
   ]
 }

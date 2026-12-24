@@ -3234,6 +3234,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/space-theater-earth-2013-2k.webp",
       "alphaSHA256": "c1a0ed2eda1bca0cfc4c27f6aac55f5e843eb538fb73e2ebf260448470cca74a",
       "alphaTask": "664a17c2-eafa-47fb-81da-141fa1b14607"
+    },
+    {
+      "slug": "space-theater-white-2013",
+      "path": "space-theater-white-2013.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        426,
+        13,
+        1255,
+        2511
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17614091273018415,
+      "subject": [
+        146,
+        440
+      ],
+      "placement": [
+        167,
+        20
+      ],
+      "wear": "assets/exhibition/space-theater-white-2013/wear.webp",
+      "wearSHA256": "f06d676e6d7b0231a7064dca1910a17bee0f592b35a23f9587580293e4593cc7",
+      "thumbnailSHA256": "e66985fe2794689159d2ef5a2e7e9705053366cf04c818bc8021e5507679d90d",
+      "sourceAlpha": "assets/collection-cutouts-hq/space-theater-white-2013-2k.webp",
+      "alphaSHA256": "db183a417ec91cabacc5fd78ea33c016ecce7b58a8300aacc26956bb1cd6fe9d",
+      "alphaTask": "bd3d5760-ba86-41d5-9c0b-3dc552d0d4c4"
     }
   ]
 }

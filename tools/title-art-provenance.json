@@ -1030,6 +1030,35 @@
         "desktopMobile": true,
         "nonOfficial": true
       }
+    },
+    {
+      "slug": "space-theater-white-2013",
+      "asset": "assets/letters26/london-r2.svg",
+      "artSHA256": "da9b0d4d2e45aa7f7f6a7a2115f07968d6f762897947bce3cb64f503660494a7",
+      "status": "approved-related",
+      "sourcePage": "https://wmg.jp/kyary/discography/10090",
+      "sourceImage": "https://prod-v2-assets.wmg.jp/uploads/wpzl000030633_LLL_5f5fb7903c.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン",
+      "edition": "2013年初回盤（同アルバム発売記念ツアー関連資料）",
+      "position": "ジャケット上部",
+      "observed": "白一色、ごく細い黒縁、一筆書きに近い丸い輪郭と独特な連結",
+      "reason": "現物のツアー専用ロゴの原図未確認。実在の関連アルバムロゴを使用し、参照資料欄で区別。",
+      "referenceSHA256": "e77bfd557dadbaae9a2083dd6d54d4cea02b6fc6e2c7779baf58393ec2368c55",
+      "reviewedAt": "2026-12-25T02:23:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "2013年初回盤『なんだこれくしょん』の題字。ツアー専用のロゴではありません。",
+      "comparison": "2013年公式初回盤の題字を再現した検品済SVGを同公演の青衣装と共有。元資料と同一字形、ツアー専用図案でない。",
+      "relatedScope": "2013年6月発売のアルバムを引っ提げた全国ツアーの関連資料。ツアー専用ロゴではない。",
+      "visualReview": "2026-12-25 原図と再制作素材を確認し関連資料として共有。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     }
   ]
 }
