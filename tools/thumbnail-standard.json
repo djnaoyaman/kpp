@@ -3538,6 +3538,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/rock-in-japan-2025-cream-2k.webp",
       "alphaSHA256": "a92c56cde290a79c0ed538c62e01ccd140bb46c5e2893b75928d5c4463d1f77b",
       "alphaTask": "3915e491-3a01-44a4-8032-97032ebad241"
+    },
+    {
+      "slug": "countdown-japan-2122-red",
+      "path": "countdown-japan-2122-red.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        431,
+        19,
+        1248,
+        2509
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17670682730923695,
+      "subject": [
+        144,
+        440
+      ],
+      "placement": [
+        168,
+        20
+      ],
+      "wear": "assets/exhibition/countdown-japan-2122-red/wear.webp",
+      "wearSHA256": "1608ef59b6caf04c3efd719a889d07dfa972b78ce716342af85c3c62b50e0b16",
+      "thumbnailSHA256": "32deb345c0d7e080e6d08556adc4da0eab691509d55d4af2242d538aa405905a",
+      "sourceAlpha": "assets/collection-cutouts-hq/countdown-japan-2122-red-2k.webp",
+      "alphaSHA256": "7bef3ba0d7a41f1d424320e75aad556a34049f8b36a31d017c3d9dcd054292d9",
+      "alphaTask": "3de2877f-d049-4638-bab6-ee45ee564f27"
     }
   ]
 }

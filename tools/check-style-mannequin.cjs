@@ -10,7 +10,7 @@ function xyz(model,part,slug,lite){
  if(part==='head')g=g.slice(0,1);
  return g.flatMap(g=>Array.from({length:Math.min(size,g.last-g.offset)},(_,i)=>Array.from(model.v.slice(9*(i+g.offset),9*(i+g.offset)+3))).flat());
 }
-const slugs=['rock-in-japan-2025-cream','countdown-japan-2526-pink','luckyfes-orange-2026','lec-solar-flare-2024','gu-fashion-invader-2013','pamyu-fes-red-queen','kuru-kuru-harajuku-mv-2026','izumo-otohime-2019','midnight-sun-2023','dreamin-dreamin-apron-2025','izumo-oshaka-kawaii-2019','kabuki-bukkaeri-2019','kabuki-izumo-okuni-2019','icenomi-junihitoe-2015','full-control-tokyo-2013','seibu-kpp-train-2016','space-shower-awards-2016','crazy-party-night-birdcage-2015','aquos-kimono-ballroom-2015','coca-cola-halloween-pumpkin-2015','au-christmas-red-dress-2013','coca-cola-halloween-reporter-2015','nisshinbo-dog-theater-2016'];
+const slugs=['countdown-japan-2122-red','rock-in-japan-2025-cream','countdown-japan-2526-pink','luckyfes-orange-2026','lec-solar-flare-2024','gu-fashion-invader-2013','pamyu-fes-red-queen','kuru-kuru-harajuku-mv-2026','izumo-otohime-2019','midnight-sun-2023','dreamin-dreamin-apron-2025','izumo-oshaka-kawaii-2019','kabuki-bukkaeri-2019','kabuki-izumo-okuni-2019','icenomi-junihitoe-2015','full-control-tokyo-2013','seibu-kpp-train-2016','space-shower-awards-2016','crazy-party-night-birdcage-2015','aquos-kimono-ballroom-2015','coca-cola-halloween-pumpkin-2015','au-christmas-red-dress-2013','coca-cola-halloween-reporter-2015','nisshinbo-dog-theater-2016'];
 for(const slug of slugs){
  const h=read(slug),covered=['pamyu-fes-red-queen','icenomi-junihitoe-2015'].includes(slug);
  for(const [i,lite] of [true,false].entries()){

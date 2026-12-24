@@ -929,5 +929,15 @@
     "lookEn": "Ivory asymmetric ruffles and gold hair ornaments",
     "ready": true,
     "turnRatio": 0.6670560747663551
+  },
+  {
+    "slug": "countdown-japan-2122-red",
+    "source": "/kpp/countdown-japan-2122-red.webp",
+    "title": "COUNTDOWN JAPAN 21/22",
+    "titleEn": "COUNTDOWN JAPAN 21/22",
+    "look": "赤いレザードレスと猫耳ヘッドフォン",
+    "lookEn": "Red leather dress and cat-ear headphones",
+    "ready": true,
+    "turnRatio": 0.6670560747663551
   }
 ]

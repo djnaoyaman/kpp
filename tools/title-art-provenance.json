@@ -1639,6 +1639,35 @@
         "desktopMobile": true
       },
       "visualReview": "2025年の元資料と2K透過題字を同寸比較。文字・句点・赤単色、PC1440/SP390/320日英の表示、OGP、4方向・PNG保存を実画面確認。"
+    },
+    {
+      "slug": "countdown-japan-2122-red",
+      "asset": "assets/letters26/countdown-japan-2122-official.webp",
+      "artSHA256": "5d5915d2cf66aaf9accc0720c8d948fb67f2980065018d28457549cea43a5f08",
+      "status": "approved-exact",
+      "sourcePage": "https://rockinon.com/news/detail/201039",
+      "sourceImage": "https://rockinon.com/images/entry/width:1200/201039/1",
+      "sourceOwner": "ロッキング・オン・ジャパン（主催者）",
+      "edition": "COUNTDOWN JAPAN 21/22、2021年12月28–31日 当年公式告知",
+      "position": "公式告知中央の白いrockin’on presents、COUNTDOWN JAPANと2122の青い長方形の題字装置。空・雲・星は除外。",
+      "observed": "白い細めのCOUNTDOWN JAPAN、左上rockin’on presents、青い矩形内の白い超太字2122と右下に伸びる濃色の影。矩形と影は元資料の題字固有。",
+      "referenceSHA256": "afbe00208e260e45cdcf5eb967ecf26e23bc182b7fa0c53fe4001c73a07f87de",
+      "reason": "主催者による当年公式告知の実在題字を直接参照した2K非公式再現。",
+      "generationTask": "9e33f324-581e-4894-a246-3f4c57c1b4fe",
+      "reviewedAt": "2026-12-25T07:29:21+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "当年の主催者公式告知題字を参考にした非公式の再現。",
+      "comparison": "原図と2K透過生成を比較。COUNTDOWN JAPAN、rockin’on presents、2122の字形・青地・濃色の斜め影と文字の白を確認。基準線、文字の微細な幅、細い輪郭に微差あり。外側の空・雲・星を除外。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      },
+      "visualReview": "当年の公式告知と2K透過素材を同寸比較。白い題字と青い題字枠、影、2122の字形、濃紺表示台紙の可読性、PC1440/SP390/320日英画面、OGP、4方向、PNG保存を目視。"
     }
   ]
 }
