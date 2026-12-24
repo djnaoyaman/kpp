@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "reference": "ponponpon",
+  "scope": "New or corrected 3D costume meshes must preserve the exact canonical body and pass an independent three-perspective review of garment fit, 5-angle rotation and design fidelity. Coordinate equality alone is not approval.",
+  "items": [
+    {
+      "slug": "lec-solar-flare-2024",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -14.5,
+      "rendererSHA256": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
+      "source": "https://www.nikkansports.com/entertainment/photonews/photonews_nsInc_202402150001431-0.html",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 角のある蛍光黄色の構築袖を保持し、袖根元・袖口を原型腕に合わせた。",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "slug": "luckyfes-orange-2026",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -4.9,
+      "rendererSHA256": "e8685ce87ef2f1ca29d3f0497f292609152932c1b33a9bc467c3b5f7f9579ca9",
+      "source": "https://barks.jp/news/1082041",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. オーガンジー袖を横に膨らむ半球から上腕に縦に沿う形に修正。",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "slug": "countdown-japan-2526-pink",
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": 20.5,
+      "rendererSHA256": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
+      "source": "https://rockinon.com/quick/cdj2526/detail/213984",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 立体花飾りは不変、袖口をPON手首中心へ合わせた。",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "slug": "rock-in-japan-2025-cream",
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": 9.3,
+      "rendererSHA256": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5",
+      "source": "https://rockinon.com/quick/rijf2025/detail/213218",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 肩に沿う縦長のパフ袖と既存の下袖を接続。",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "slug": "countdown-japan-2122-red",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -11.2,
+      "rendererSHA256": "75cfc823d1c18722be7a4bd4ca59cb5b9d78ec18c4e0890ecca0ab222192d276",
+      "source": "https://rockinon.com/quick/cdj2122/detail/201084",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 角を保った光沢のある折り袖、黒袖口帯、原型腕軸への接続（角の指数.42）。",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "slug": "countdown-japan-2223-gingham",
+      "sleeveParts": [
+        "sleeves"
+      ],
+      "rootParts": [
+        "sleeves"
+      ],
+      "cuffY": -12.6,
+      "rendererSHA256": "d5db96b6b5a11354ae66b92bb7c4dffca10b1a479ecefae8b59d154faa5178f7",
+      "source": "https://rockinon.com/quick/cdj2223/detail/205092",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 肩根元の高さと接続、袖口を調整。白レース襟の全面忠実化は別課題。",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass"
+        }
+      ]
+    }
+  ],
+  "legacyUnreviewedSlugs": [
+    "ponponpon",
+    "tsukematsukeru",
+    "candy-candy",
+    "fashion-monster",
+    "kimi-100",
+    "furisodation",
+    "ninjari-ban-ban",
+    "invader-invader",
+    "mottai-nightland",
+    "yume-no-hajima-ring-ring",
+    "family-party",
+    "kira-kira-killer",
+    "mondai-girl",
+    "crazy-party-night",
+    "sai-and-kou",
+    "harajuku-iyahoi",
+    "easta",
+    "kimi-no-mikata",
+    "kimi-ga-iine-kuretara",
+    "kamaitachi",
+    "ninjari-steve-aoki-remix",
+    "gum-gum-girl",
+    "genten-kaihi",
+    "maybe-baby",
+    "isshindoutai",
+    "oedoedo",
+    "kuru-kuru-harajuku",
+    "dreamin-dreamin",
+    "genjitsu-tohi",
+    "focus-focus",
+    "tsukihime",
+    "pang-pang-pang",
+    "ninjari-princess",
+    "mottai-pajamas",
+    "mottai-curls",
+    "family-sports",
+    "family-silver",
+    "oto-princess",
+    "oto-daimyo",
+    "oto-ikki",
+    "budokan-patchwork",
+    "budokan-fairy",
+    "budokan-pierrot",
+    "cherry-gown",
+    "tokyo-highway",
+    "kyoto-trains",
+    "coachella-stars",
+    "poppp-la",
+    "harajuku-ambassador",
+    "usj-hakama",
+    "best-dresser",
+    "shibuya-furisode",
+    "shibuya-stage",
+    "budokan-uma",
+    "london-nanda",
+    "kohaku-hime",
+    "icenomi-mi",
+    "pamyu-fes-red-queen",
+    "kuru-kuru-harajuku-mv-2026",
+    "izumo-otohime-2019",
+    "midnight-sun-2023",
+    "dreamin-dreamin-apron-2025",
+    "izumo-oshaka-kawaii-2019",
+    "kabuki-bukkaeri-2019",
+    "kabuki-izumo-okuni-2019",
+    "icenomi-junihitoe-2015",
+    "full-control-tokyo-2013",
+    "seibu-kpp-train-2016",
+    "space-shower-awards-2016",
+    "crazy-party-night-birdcage-2015",
+    "aquos-kimono-ballroom-2015",
+    "coca-cola-halloween-pumpkin-2015",
+    "au-christmas-red-dress-2013",
+    "coca-cola-halloween-reporter-2015",
+    "nisshinbo-dog-theater-2016",
+    "candy-wave-rose-2022",
+    "cubic-2012-laforet",
+    "japan-expo-2012-paris",
+    "record-awards-2012-green-tuxedo",
+    "toybox-honeycomb-2014",
+    "aquos-ushiwakamaru-2016",
+    "toybox-strawberry-2014",
+    "pamyu-revo-pompon-2012",
+    "heavens-door-angel-2014",
+    "space-theater-earth-2013",
+    "space-theater-white-2013",
+    "magical-castle-light-pink-2014",
+    "rune-boutique-runway-2011",
+    "gu-fashion-invader-2013"
+  ],
+  "legacyRendererSHA256": {
+    "ponponpon": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
+    "tsukematsukeru": "78014f2326c486d5bb42dba27f3df698b7302a706ef0fa713ad590d1c3d82389",
+    "candy-candy": "508e1fb2b2c0def898ef4ba0dcf6a3650cae3216b31f82c538f561d807d52d42",
+    "fashion-monster": "998320e454565867976cc2e3e74a9bde4e3e60ce131dab4f6e7cc258dfcd5722",
+    "kimi-100": "ac07ed329c141671f15d89d39f00a3778b8af54c50ebcdcd34db4a5c107ab57c",
+    "furisodation": "5211334aee3852b9a6fa16d697c16677690a0dc09436c9d1aa731cdf6630b967",
+    "ninjari-ban-ban": "b4f9790d99b7630a645445bbcc315d201119884c20af0eb7803c9ada2fa18f8a",
+    "invader-invader": "9dea24402746af190a5c72334ed23d3a37a9086ef1446a072f485127e0b073e9",
+    "mottai-nightland": "3393406b32065d02e7a72c8a6fe7a9095b3411afba07bfc36c0ad5a0e87e2cb5",
+    "yume-no-hajima-ring-ring": "ff395950376a939c1f08724ec29db9eb3816220ae8282c6cec43625772b48f26",
+    "family-party": "aea9f779ab299fe08a2c8b7705e5fc2fe1d0270675d47bd1ceece3effd667a05",
+    "kira-kira-killer": "470871b28cfe31764e8775e3f11990d7ffd5e43a521b77e7a0b7a9507c15b3cf",
+    "mondai-girl": "0bce101980c9c15b419695688102fbe6421e2246af0d5eb84e7b97b13bd5928b",
+    "crazy-party-night": "12bd7402c4088deb9fefe91e5d9211c3cb9cfacfe70fc4c290f0609a0e15130f",
+    "sai-and-kou": "2817abb7113c964803b564a925298d2b59df45e1ec1ac777481dff81ae2ad49d",
+    "harajuku-iyahoi": "f905ad5f594ffed53d2d16cea7b1fafcf2453fc8b74eb7c49341829340fb61c6",
+    "easta": "c91da9fff5168647b4b3f2ce65979c401658576e77d96f4c897a27da7bd382c0",
+    "kimi-no-mikata": "33fe947a2d5aed05f924898f0d805939568cc6d56333f0288baeb8325c5cbc62",
+    "kimi-ga-iine-kuretara": "42cdc30289e5a57e264ba29353b5573d1a990efb814cd78da8c4287d9c3a5429",
+    "kamaitachi": "197b60817d2b25a34f3184ed2c0ef98ca5b484f92e42c775eaa8d2e5f221a926",
+    "ninjari-steve-aoki-remix": "ed6698349a69f54a3bd5b3da514f457f9b04d143bf17ab6334b08e2b92ca5e1b",
+    "gum-gum-girl": "80294a761a6ce5ad28a319a718c6e52671c24cde0804bce5d71c4f491ba751b1",
+    "genten-kaihi": "284bbd2aeb7033537422b414a5df11d8bcefbc21ec3499937975c53613571497",
+    "maybe-baby": "6c92454dfdcc699853651b95030b3e4657e99210310936323f17e6059d35717a",
+    "isshindoutai": "356ae4d4d80cb88edb18cbcaa0b005529f874f357788cc5b623dc9bd7399e2d9",
+    "oedoedo": "71cfcd3b47e2eea82ba75dac5a649ffc3aac1b075adbaccc24804d359ed4d23d",
+    "kuru-kuru-harajuku": "c2a2c6afc4901a3ea987aa446677933d4d48b4259ad287794a6ae9bb25e6cfe2",
+    "dreamin-dreamin": "424a3ae6daf0887dea6aaac8537102449b89d6fa9f3b2dc63fbb65d7fd2a82b8",
+    "genjitsu-tohi": "7d6fed6be2369c0effd616802c0e07c3d7d25ed89834761207e8c32f6c6aff19",
+    "focus-focus": "e691039eda6f7d6e4a8094e6caded4fbbc3dfeec8a4aef28c20fc1623397d9c4",
+    "tsukihime": "73ea60fdd1adc3e212e29712f9e50875fb3c4999def423017134d0c17083311f",
+    "pang-pang-pang": "fa1378021a3637c1a3cf4afb52e65ad356f289ef295d2bed4a33dfde83ecaa2e",
+    "ninjari-princess": "22e2fd26e119ed9f1a4152fed47ebd91709222260d62b37831902e5e617fc98d",
+    "mottai-pajamas": "ef11bab2f53e3b35f50d7dc67e8f27590441f02e26fdf0fb56fe6801ffd2414f",
+    "mottai-curls": "cb1fb09984eca413c8a195dbe9cbc28cf270be138837f6d03a3f29867951c38f",
+    "family-sports": "a326d176bd2a57d19e3ae24598af973dcacf667ee43d591297bffe856147a7ea",
+    "family-silver": "d143445d56d49e9e94c62e54cb4ec2e97c8245958e2525385ec4f80b8ed70c86",
+    "oto-princess": "b5ee0051f2d39f7804fbe1583bb0df0531528c9b4a0bdb9aa612db0fdc9f0ed4",
+    "oto-daimyo": "c0c6fc3f2d028c0db7d89e8bdad097182446cece39a85e5a4a9fc632f61ad5d5",
+    "oto-ikki": "c1099fd9ad799b364b5d61cbf13431bd685f561ee375d1d34b91d6c047bec315",
+    "budokan-patchwork": "2373d2f70a94f01cb81e7328000229fa2d74a577ef2fd5c981b21bfe97a4ad8d",
+    "budokan-fairy": "f52dc15ca1f581cb1e2ef71936eb9c4ada0a7b250ecbcb865a2d8c524b6952e5",
+    "budokan-pierrot": "b904952e52a8313f0a320e7dbcb7910f762d384c51a54034363ba8ebaaeb6c25",
+    "cherry-gown": "bf427bd9f654a6341e71aac5725602787552c5a8079b962be1ff0641959992a4",
+    "tokyo-highway": "df743ec2e8b851a2455dfe69d0f5638e4486fb71029753cc9c8b9e41e1f9434a",
+    "kyoto-trains": "200933fe1d94630a5d7c42c66b848874ac5240a37504f5a91d5c1c837cb24cd5",
+    "coachella-stars": "170265fd636660ffa579eec8f19ad6b8a430d718f26e1b07d54bc4c4ed0b7e88",
+    "poppp-la": "12ab900f517f3321d2b708708d4c7567252da47afc7a448eb4ccca37512c7307",
+    "harajuku-ambassador": "5449033ebcf5ed5a0e10bf5b0d2efc862fcae34f04342493ddf74c8b73cc5451",
+    "usj-hakama": "8755bf90fc4ba7e7acad2dd7d0c6c817120d18de86e62b2dd6a93fd5c72e88d7",
+    "best-dresser": "656b4326da885b14122d375116a0041a76ad28ca5dcef6ee12b705b65349df94",
+    "shibuya-furisode": "0d5747e1fd68ef0faf1ed482378309f693e900bd5b7b56535d4ee09166213c42",
+    "shibuya-stage": "97325ae46d1ad0b48df0072e59b2615c8b73bc3d1014d75d27714db3047e9b71",
+    "budokan-uma": "aaa3cb87543b4c7680a54e7fd15e5bccf18343e628b6162913fbb001590ca95b",
+    "london-nanda": "dbbb2e8c21692978dbbc2e99af80ddd9ce3e2cf2b4c4f89c45e699b3c2314873",
+    "kohaku-hime": "e3c5f53b3fdf68a240164ad4991751425752af78fc628e97083941aec599b823",
+    "icenomi-mi": "5376c736b07721c01ab8d088fc938299462865f8566dbb496970610b8754b435",
+    "pamyu-fes-red-queen": "a10e86313d958ffc41e01f30b19d77b814c80849b4c3afc52671f662872f7ffd",
+    "kuru-kuru-harajuku-mv-2026": "9c5115501529e9cbdb0eb9db00941e32cb5c2d8fae9dc29be00e33344228a13a",
+    "izumo-otohime-2019": "c8425cef9a99808d3d65aaa8141b8caba3f476f549d28f53172bdd8c2307f9ce",
+    "midnight-sun-2023": "8f13ca86e6a9b562405ef1256adedae480c97bd885b9ca621952b73998ecaf9f",
+    "dreamin-dreamin-apron-2025": "164c7fd3c0d77f16ad2bcbecc5b410e3869fd6b9f0640015b3bb24b066b2c1c8",
+    "izumo-oshaka-kawaii-2019": "e986fc7e3d431cd9b16c4440246f9d69305dfaed82b8f7f2b9b6c6a7bed6eecc",
+    "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
+    "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
+    "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
+    "full-control-tokyo-2013": "d8e299cd2b63662cd2b9febe2e0b8365c97f85598d4ea5cf43a30aaefb7394ea",
+    "seibu-kpp-train-2016": "da507a7b275effc2342b08d500deda41fb510f508fb65be09fdd131119c5d01f",
+    "space-shower-awards-2016": "466af89a24c3499098c6794166ec2f2f4fc58fb5225ab0e595be3046db2a2ef6",
+    "crazy-party-night-birdcage-2015": "ec31de3b5ac7235c3e5083009a1948b8b1e5c463974e933877deaf3dad202b03",
+    "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac",
+    "coca-cola-halloween-pumpkin-2015": "4aa875ba8817dee4018f5df0a83593ea0c3225e58de5337e27be3a08b5220bd1",
+    "au-christmas-red-dress-2013": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
+    "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
+    "nisshinbo-dog-theater-2016": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
+    "candy-wave-rose-2022": "7927ed1ad43541b9d5391f6c6dad9eb3676433a00e64c6d794594ff02a13d18f",
+    "cubic-2012-laforet": "c42ad93ee68de0ca0208ed06f5a652082c450a521c58dc9355c0a89df0201ea3",
+    "japan-expo-2012-paris": "141da9facc50fb3be3589408c7e37ea26c89af497be34bb2770eda749db2e482",
+    "record-awards-2012-green-tuxedo": "d36e8ecdf7731c2d976cda972ca441bb4fb04da2dfb687ba3d4c5359eabfc33d",
+    "toybox-honeycomb-2014": "4182e251ec12938f50f76448f6f398c4575b19628d2801551bc2bbf10537d18f",
+    "aquos-ushiwakamaru-2016": "2a8e9aa0306a231e44a8441502a93ee2f652dc51d8c0a8f025c46e8f80e03382",
+    "toybox-strawberry-2014": "92f74ca9c0cb5843dc353ea7cb559cf981de4f086db315e935f655bca980b16a",
+    "pamyu-revo-pompon-2012": "4b5710b3bd72d66d32ad71c92fab8d58216b2dd9618522a38d9f2044d2d86e19",
+    "heavens-door-angel-2014": "73fd350aafe94556319c1677fd69920c67d5f2068ec5583bbcf056bda24ba73d",
+    "space-theater-earth-2013": "7e6697eee496256535f75b044c8c6d684793837dd2463b291daf4777fbb1a5f1",
+    "space-theater-white-2013": "7da6fabad4ba5623c00ddfc2ef23b383662b3298e0016ae3ca45a1bc4a41c84b",
+    "magical-castle-light-pink-2014": "d299b5ab861f6ae2842a6ce085940b4e104d558a8c50631835780b0298469845",
+    "rune-boutique-runway-2011": "8f8080d5770c6449f6e1d01c2343fcebfab218d125232c9a9bc3843e77aadfcb",
+    "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5"
+  }
+}

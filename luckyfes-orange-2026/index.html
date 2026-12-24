@@ -501,7 +501,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max(body?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
+  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max((body||['ruff','sleeve','sleeves','cuff'].includes(part))?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -693,8 +693,10 @@ function makeCostume(lite){
  for(let j=0;j<19;j++){let q=-1.32+j*2.64/18;oval(6.6*sin(q),-35.9,6.65*cos(q),.37,.42,.31,0xfbf2e3,.34,18)}
  // Translucent organza balloon sleeves with round folded neck and elbow gathers.
  for(const s of [-1,1]){
- part='ruff';layer=4;const puff=(a,t)=>{let r=5.9+6.8*sin(PI*t)**.63,w=.94+.10*cos(7*a+3*t)+.03*cos(13*a-2*t);return[s*(15.9+8.3*t)+r*w*sin(a),-29.4+24.1*t+1.65*sin(8*a)*sin(PI*t),.0+9.15*(.46+.54*sin(PI*t)**.7)*cos(a),a/TAU,t,1]};
- grid(108,66,puff,apricot,0,.29);grid(103,20,(a,t)=>{let p=puff(a,.88+.12*t);p[0]+=s*.3*t;p[1]+=1.3*sin(17*a)*t;return p},orangeLight,15,.27);
+ part='ruff';layer=4;const shoulderSections=[[-34.2,13.55,1.85,2.35],[-30.0,16.1,4.1,4.75],[-24.2,18.1,7.1,7.45],[-16.8,19.9,8.15,8.1],[-9.1,21.55,6.9,7.0],[-4.9,22.45,3.45,3.55]];
+ const puff=(a,t)=>{let[y,x,rx,rz]=interp(shoulderSections,t),w=1+.09*cos(7*a+3*t)+.035*cos(13*a-2*t),u=rx*w*sin(a);return[s*x+u,y-.23*s*u*sin(PI*t)+.57*sin(8*a)*sin(PI*t),rz*w*cos(a),a/TAU,t,1]};
+ grid(108,66,puff,apricot,0,.29);grid(103,20,(a,t)=>{let p=puff(a,.91+.09*t);p[0]+=s*.13*t;p[1]+=.75*sin(17*a)*t;return p},orangeLight,15,.27);
+ grid(92,12,(a,t)=>{let p=puff(a,1);p[0]+=.22*sin(a)*(1-t)+s*.12*t;p[1]+=.8*t;p[2]+=.22*cos(a)*(1-t);return p},orangeDark,15,.24);
 
  }
  part='belt';layer=0;grid(100,20,(a,t)=>[13.25*sin(a),-4.1+6.8*t,10.4*cos(a),a/TAU,t,1],belt,15,.25);
@@ -971,8 +973,9 @@ function refit(model,head,hair,shoulder,waist,width,caliber=0){
      if(part==='tails'){
       dy+=hair*.021*Math.max(0,y+62);
      }
-    }else if(part==='ruff'){
-     sx=1+.01*shoulder;
+    }else if(['ruff','sleeve','sleeves','cuff'].includes(part)){
+     const a=clamp((y+21)/38);
+     dx=s*(shoulder*(.177-.042*a)+width*.18*a);
      }else if(part==='bodice'){
      dy=-waist*.31*clamp((y+26)/21);
      sx=1+.004*shoulder*clamp((-y-6)/15);

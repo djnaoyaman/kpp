@@ -65,3 +65,5 @@ node tools/check-archive.cjs
 ~~~
 
 HTML中のスクリプト、JSON、正規URL、内部参照、フラグメント、衣装数、検索語、サイトマップを検査します。公開後はスマホ幅で該当語検索、関連衣装への移動、部位拡大から記事への復帰、言語切り替えを確認します。
+
+3D新規・修正：PONPONPON素体を固定し、肩と袖口の接続を 5 方向で着用展示・現物と照合。造形・回転・衣装様式の三者独立AI検品を行い、`tools/shoulder-fit-audit.json` に記録してください。`node tools/check-shoulder-fit.cjs --slug SLUG` と `node tools/check-framing.cjs --check SLUG` を必須とします。詳細は QUALITY.md。

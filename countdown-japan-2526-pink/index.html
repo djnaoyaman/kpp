@@ -501,7 +501,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max(body?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
+  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max((body||['ruff','sleeve','sleeves','cuff'].includes(part))?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -689,10 +689,10 @@ function makeCostume(lite){
  // Sheer gathered balloon fabric over the exact arms, no altered shoulder or wrist.
  for(const sign of [-1,1]){
   part='sleeve';layer=4;
-  const sections=[[-29,17.2,0,5.6,6.2],[-23,19.7,0,7.1,7.6],[-14,23.2,0,7.5,7.4],[-4,27.5,0,6.9,6.5],[7,31.1,1.7,5.0,5.1],[16.5,34.6,3.8,3.2,3.1],[20.5,35.4,4.2,3.1,2.9]];
+  const sections=[[-34,13.7,0,2.4,3.1],[-29,16.1,0,4.7,5.6],[-23,17.5,.02,6.1,6.9],[-14,19.55,.08,6.6,6.9],[-4,22.65,-.07,5.8,5.9],[7,26.9,1.5,4.5,4.8],[16.5,30.47,3.7,3.0,3.0],[20.5,31.77,4.22,2.5,2.45]];
   function sleeve(a,t){let[y,x,z,rx,rz]=interp(sections,t),v=(.52*sin(9*a+5*t)+.28*cos(15*a))*sin(PI*t);return[sign*x+(rx+v)*sin(a),y,z+(rz+v)*cos(a),a/TAU,t,1]}
   grid(104,72,sleeve,pale,0,.24);
-  part='cuff';grid(96,28,(a,t)=>{let q=sleeve(a,.93+.07*t);q[0]+=(.35+1.1*t+.44*sin(13*a)*t)*sin(a);q[2]+=(.35+1.1*t+.44*sin(13*a)*t)*cos(a);q[1]+=2.1*t;return q},whiteL,15,.18);
+  part='cuff';grid(96,28,(a,t)=>{let q=sleeve(a,.93+.07*t);q[0]+=(.35+1.1*t+.44*sin(13*a)*t)*sin(a);q[2]+=(.35+1.1*t+.44*sin(13*a)*t)*cos(a);q[1]+=1.1*t;q[0]+=sign*.3*t;return q},whiteL,15,.18);
  }
  // Three-dimensional gathered organza rosettes. Continuous folded spiral ribbon, contrasting thin piped hem.
  function bloom(cx,cy,cz,R,tilt,back){
@@ -741,7 +741,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:55,scale:Math.min(H/64,W/75),shifts}}
  shifts[0]=shifts[4]=shifts[5]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-4,213,100],[5,100,104],[-36,112,108],[55,100,80],[-83,64,68]][focus];
+ const [dy,h,w]=[[-15.9,188,110],[5,100,104],[-36,112,108],[55,100,80],[-83,64,68]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){
@@ -930,6 +930,9 @@ function refit(model,head,hair,shoulder,waist,width,caliber=0){
      }
     }else if(part==='ruff'){
      sx=1+.01*shoulder;
+    }else if(['sleeve','sleeves','cuff'].includes(part)){
+     const a=clamp((y+21)/38);
+     dx=s*(shoulder*(.177-.042*a)+width*.18*a);
      }else if(part==='bodice'){
      dy=-waist*.31*clamp((y+26)/21);
      sx=1+.004*shoulder*clamp((-y-6)/15);

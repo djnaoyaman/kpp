@@ -501,7 +501,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max(body?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
+  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max((body||['ruff','sleeve','sleeves','cuff'].includes(part))?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -694,11 +694,11 @@ function makeCostume(lite){
  for(const s of [-1,1]){
   part='ruff';layer=4;
   // Angular sewn, folded lantern sleeves, black inner lining, not larger mannequin shoulders.
-  const S=[[-27.4,15.1,0,4.9,5.2],[-25.0,17.5,-.1,7.8,7.8],[-19.8,19.6,-.1,8.1,8.1],[-15.0,20.9,0,6.7,6.6],[-11.0,20.6,.1,4.2,4.35]];
-  function puff(a,t){let[y,x,z,rx,rz]=interp(S,t),fold=(1+.17*cos(4*a+.4))*(1+.06*sin(12*a+2*t));return[s*x+rx*fold*sin(a),y+1.15*cos(4*a+.4)*sin(PI*t),z+rz*fold*cos(a),a/TAU,t,1]}
+  const S=[[-34.1,13.4,0,2.0,2.65],[-31.0,16.9,-.1,5.9,6.0],[-26.5,19.0,-.1,7.5,7.3],[-21.2,19.55,-.05,7.45,7.1],[-15.6,20.25,0,6.0,5.9],[-11.2,20.47,.1,4.0,4.1]];
+  function puff(a,t){let q=t*(S.length-1),i=min(S.length-2,Math.floor(q)),f=q-i,[y,x,z,rx,rz]=S[i].map((v,k)=>lerp(v,S[i+1][k],f)),fold=(1+.075*cos(4*a+.4))*(1+.035*sin(12*a+2*t)),sq=v=>Math.sign(v)*Math.pow(abs(v),.42),u=rx*fold*sq(sin(a));return[s*x+u,y-.28*s*u*sin(PI*t)+1.08*cos(4*a+.4)*sin(PI*t),z+rz*fold*sq(cos(a)),a/TAU,t,1]}
   grid(92,55,puff,vermilion,15,.53);
   grid(92,25,(a,t)=>{let p=puff(a,.88+.12*t);p[1]+=1.5*t;p[0]-=.6*t*sin(a);p[2]-=.58*t*cos(a);return p},redDark,15,.38);
-  grid(92,13,(a,t)=>{let p=puff(a,1);p[1]+=1.5*t;p[0]-=1.12*t*sin(a);p[2]-=1.12*t*cos(a);return p},black3,15,.22);
+  grid(92,18,(a,t)=>{let p=puff(a,1);p[1]+=1.8*t;p[0]-=.48*t*sin(a);p[2]-=.47*t*cos(a);return p},black3,15,.22);
  }
  part='belt';layer=0;grid(106,14,(a,t)=>[11.9*sin(a),-.7+3.2*t,9.25*cos(a),a/TAU,t,1],vermilion,15,.43);
  part='skirt';layer=0;
@@ -730,7 +730,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:55,scale:Math.min(H/64,W/75),shifts}}
  shifts[0]=shifts[4]=shifts[5]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-7,211,100],[8,100,104],[-23,93,95],[58,92,80],[-79,65,75]][focus];
+ const [dy,h,w]=[[-13.9,191,110],[8,100,104],[-23,93,95],[58,92,80],[-79,65,75]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){
@@ -917,8 +917,9 @@ function refit(model,head,hair,shoulder,waist,width,caliber=0){
      if(part==='tails'){
       dy+=hair*.021*Math.max(0,y+62);
      }
-    }else if(part==='ruff'){
-     sx=1+.01*shoulder;
+    }else if(['ruff','sleeve','sleeves','cuff'].includes(part)){
+     const a=clamp((y+21)/38);
+     dx=s*(shoulder*(.177-.042*a)+width*.18*a);
      }else if(part==='bodice'){
      dy=-waist*.31*clamp((y+26)/21);
      sx=1+.004*shoulder*clamp((-y-6)/15);
