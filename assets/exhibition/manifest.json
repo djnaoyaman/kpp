@@ -939,5 +939,15 @@
     "lookEn": "Red leather dress and cat-ear headphones",
     "ready": true,
     "turnRatio": 0.6670560747663551
+  },
+  {
+    "slug": "countdown-japan-2223-gingham",
+    "source": "/kpp/countdown-japan-2223-gingham.webp",
+    "title": "COUNTDOWN JAPAN 22/23",
+    "titleEn": "COUNTDOWN JAPAN 22/23",
+    "look": "赤白ギンガムのワンピース",
+    "lookEn": "Red and ivory gingham dress",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

@@ -3576,6 +3576,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/countdown-japan-2122-red-2k.webp",
       "alphaSHA256": "7bef3ba0d7a41f1d424320e75aad556a34049f8b36a31d017c3d9dcd054292d9",
       "alphaTask": "3de2877f-d049-4638-bab6-ee45ee564f27"
+    },
+    {
+      "slug": "countdown-japan-2223-gingham",
+      "path": "countdown-japan-2223-gingham.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        389,
+        23,
+        1277,
+        2512
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.176777822418642,
+      "subject": [
+        157,
+        440
+      ],
+      "placement": [
+        162,
+        20
+      ],
+      "wear": "assets/exhibition/countdown-japan-2223-gingham/wear.webp",
+      "wearSHA256": "769f383e46355f109498fe5c27febbd95fda25adda213bf680360bc77eda2e22",
+      "thumbnailSHA256": "699704e888644b750f351304fa5b0b2f57a8ee21c11503c401a2a0922921ef6a",
+      "sourceAlpha": "assets/collection-cutouts-hq/countdown-japan-2223-gingham-2k.webp",
+      "alphaSHA256": "c90fafdb4d1cffc0c7b138c0b98063baf722b5ebf6e0966cf54cceb8ec67711d",
+      "alphaTask": "e3d0fed3-18a1-42d5-be13-4eb04c6a409f"
     }
   ]
 }

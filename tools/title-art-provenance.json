@@ -1668,6 +1668,34 @@
         "desktopMobile": true
       },
       "visualReview": "当年の公式告知と2K透過素材を同寸比較。白い題字と青い題字枠、影、2122の字形、濃紺表示台紙の可読性、PC1440/SP390/320日英画面、OGP、4方向、PNG保存を目視。"
+    },
+    {
+      "slug": "countdown-japan-2223-gingham",
+      "asset": "assets/letters26/countdown-japan-2223-official.webp",
+      "artSHA256": "d2f95e10f0be3f37c6a7e272d748870cf1c03531a2717d2f118e7dd0932f866a",
+      "status": "approved-exact",
+      "sourcePage": "https://countdownjapan.jp/2526/history/",
+      "sourceImage": "https://countdownjapan.s3.amazonaws.com/2223/img/logo/cdj2223_logo_2line_b.svg",
+      "sourceOwner": "ロッキング・オン・ジャパン（主催者）",
+      "edition": "COUNTDOWN JAPAN 22/23、2022年12月28–31日、公式ヒストリー掲載の横組み2行版",
+      "position": "公式ヒストリー2022/23の見出し、黒いrockin’on presents、COUNTDOWN JAPANと2223を横組み2行で構成。",
+      "observed": "黒い幾何学的細字のCOUNTDOWN JAPAN、左上rockin’on presentsと大きい黒字2223、透明背景。2022年9月21日の当年公式告知は三段レイアウトで、同じ数字字形。",
+      "referenceSHA256": "1106a533e1d240386583b9ed2005aa7915e2944ba2f1ce711e3aafbe22b5bd23",
+      "reason": "当該年の公式アーカイブにある2行版の実在題字形状を高精細の透明ラスターに描画し、当年告知と照合した非公式展示用再現。Runway再発注なし。",
+      "renderMethod": "公式アーカイブの字形マスクを2048pxでレンダリングし、独立した黒色透明画像として正規化。2022年当年の三段告知との差は明記。",
+      "reviewedAt": "2026-12-25T08:11:46+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "当該年の主催者公式ヒストリー題字の横組み2行版に基づく非公式の再現。当年告知とは行組みが異なる。",
+      "comparison": "当年告知の実字形と公式ヒストリー横組み2行版を確認。文字の形・黒色の2223、比率、rockin’on表記を維持、写真背景なし、高精細。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      }
     }
   ]
 }
