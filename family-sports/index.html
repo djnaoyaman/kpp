@@ -527,7 +527,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){n=max(7,Math.round(n*.42));m=max(3,Math.round(m*.45))}
+  if(lite){const bodyGrid=part==='posedArm'&&n===34&&m===33||part==='posedHand'||(part==='calf'&&n===42&&m===42);n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -582,6 +582,52 @@ function makeCostume(lite){
   oval(sign*8.42,-54.22,-.25,.85,2.23,1.52,porcelain);
  }
  mirror=1;layer=0;part="base";
+// PONPONPON arm dimensions fitted to the original sleeve's centerline.
+// Preserve the existing cuff/wrist position and clothing; only the concealed upper endpoint may move.
+function posedSleeveArm(side,guide,W,skin=porcelain,free=false,guideEnd=1,opaque=false){
+  const restRows=[[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]];
+  const rest=t=>{const [y,x,z,rx,rz]=interp(restRows,t),a=sat((y+21)/42);return [x*.827-(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a,rx*.827,rz*.817]};
+
+ const curve=t=>t<.16?add([side*3,-36,0],sub(guide(0),[side*3,-36,0]),t/.16):t<.88?guide((t-.16)/.72*guideEnd):add(guide(guideEnd),sub(W,guide(guideEnd)),(t-.88)/.12);
+ const M=lite?14:33,arc=f=>{let total=0,q=f(0);for(let j=1;j<=M;j++){const r=f(j/M);total+=hypot(r[0]-q[0],r[1]-q[1],r[2]-q[2]);q=r}return total};
+ const desired=arc(rest),sample=start=>t=>curve(start+(1-start)*t);
+ if(arc(curve)<desired)throw Error('Sleeve path too short for PONPONPON arm');
+ let lo=0,hi=1;for(let j=0;j<48;j++){const mid=(lo+hi)/2;if(arc(sample(mid))>desired)lo=mid;else hi=mid;}
+ const start=(lo+hi)/2,pose=sample(start);
+ part='posedArm';
+ grid(34,33,(a,t)=>{const P=pose(t),[,,,rx,rz]=rest(t),K=norm(sub(pose(min(1,t+.001)),pose(max(0,t-.001)))),X=norm(cross(K,abs(K[2])>.997?[0,1,0]:[0,0,1])),B=cross(X,K);return [...add(add(P,X,rx*sin(a)),B,rz*cos(a)),a/TAU,t,1];},skin,0,.17);
+ if(opaque)groups.at(-1).concealedUntil=max(0,(.88-start)/(1-start)-.08);
+ if(free){
+ part='posedHand';const origin=pose(1),prev=pose(.96),K=norm(sub(origin,prev)),keepMirror=mirror;mirror=side;
+  // Rigidly orient PONPONPON’s free hand to the retained gesture.
+      const rf=rest(1).slice(0,3),rp=rest(.96).slice(0,3);rf[0]*=side;rp[0]*=side;
+      const refK=norm(sub(rf,rp)),refX=norm(cross(refK,[0,0,1])),refB=cross(refX,refK),targetK=K,targetX=norm(cross(targetK,[0,0,1])),targetB=cross(targetX,targetK);
+      const dot3=(a,b)=>a.reduce((sum,x,i)=>sum+x*b[i],0);
+  const canonicalPalm=(x,y,z)=>{const P=[side*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x],X=P[0],Y=P[1],Z=P[2],S=X<0?-1:1;const q=sub([S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)],rf);return add(add(add(origin,targetK,dot3(q,refK)),targetX,dot3(q,refX)),targetB,dot3(q,refB))};
+  shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],skin,.13,34,3,canonicalPalm);
+  for(let j=0;j<4;j++){
+    const u=-2.34+j*1.69,r=[.87,.91,.83,.72][j],v=[13.7,14.45,13.95,12.1][j],ang=(j-1.6)*.35;
+    shape([[6.81,u,0,r*1.08,1.37],[8.47,u,0,r,1.01],[11.1,u+ang*.55,-.25,r*.91,.94],[v-1.43,u+ang-.19,-.81,r*.78,.79],[v-.42,u+ang-.22,-1.22,r*.62,.62],[v,u+ang-.3,-1.43,.28,.29]],skin,.12,14,2,canonicalPalm)
+  }
+  shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],skin,.09,18,3,canonicalPalm);
+ mirror=keepMirror;
+ }
+}
+
+function canonicalBodyLeg(s,skin=porcelain,cover=false,extension=null){
+ const save=mirror;mirror=s;part='calf';
+   const canonicalLeg=(x,y,z)=>{x*=s;const S=x<0?-1:1,h=sat((y-25)/55),m=10+2.82*h;
+    const slim=.804+.023*bell(y-53,7)-.03*bell(y-77,6),w=(.893-.068*bell(y-49,12)-.047*bell(y-64,10))*slim;
+    const axis=8.56+.28*h-.54*bell(y-48,15),cz=.98*bell(y-55,7)-.96*bell(y-70,8);
+    return [S*axis+(x-S*m)*w,y-2.4*bell(y-45,14),cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7))]};
+ const core=[[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]];
+ shape(core,skin,.08,42,3,canonicalLeg);
+ if(cover)groups.at(-1).concealedUntil=2;
+ if(extension){const ankle=canonicalLeg(12.78,89,0),last=extension;mirror=1;
+ shape([[89,ankle[0],ankle[2],2.48,2.78],[92,lerp(ankle[0],last[1],.5),lerp(ankle[2],last[2],.5),2.72,3.1],last],skin,.10,42,3);}
+ mirror=save;
+}
+
  const norm=v=>{let s=hypot(...v)||1;return v.map(x=>x/s)};
  const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
  const sub=(a,b)=>a.map((v,i)=>v-b[i]), add=(a,b,s=1)=>a.map((v,i)=>v+b[i]*s);
@@ -678,12 +724,14 @@ function makeCostume(lite){
  for(const s of [-1,1]){
    part='limb';
    // Elbows gently bent for display. Hands wrap around two removable handles.
+   const armRows=[[15,-30,.2,4.4],[20,-24,.02,4.66],[25.9,-16,-.04,3.92],[29.8,-9.89,.08,3.26],[32.1,-7.61,.93,3.02],[35.6,-6.34,3.6,3.35],[39.43,-5.76,6.16,2.74],[43.74,-5.62,8.53,2.21],[45.35,-5.9,9.45,2.38]];
    const arm=(a,t,d=0)=>{
-     const [x,y,z,r]=interp([[15,-30,.2,4.4],[20,-24,.02,4.66],[25.9,-16,-.04,3.92],[29.8,-9.89,.08,3.26],[32.1,-7.61,.93,3.02],[35.6,-6.34,3.6,3.35],[39.43,-5.76,6.16,2.74],[43.74,-5.62,8.53,2.21],[45.35,-5.9,9.45,2.38]],t);
+     const [x,y,z,r]=interp(armRows,t);
      const ang=.562+.914*sat((t-.31)*2.86),tilt=.565*sat((t-.28)*2.21),u=sin(s*a)*(r+d),v=cos(a)*(r+d);
      return [s*(x+u*cos(ang)-v*sin(ang)*sin(tilt)),y-u*sin(ang)-v*cos(ang)*sin(tilt),z+v*cos(tilt),a/TAU,t,.98-.08*bell(t-.44,.05)]
    };
-   grid(42,66,arm,porcelain,0,.075);
+   const guide=t=>{const [x,y,z]=interp(armRows,t);return [s*x,y,z]};
+   posedSleeveArm(s,guide,guide(1),porcelain,false,.96);
    part='sleeve';
    const puff=(a,t,lift=0)=>{
      const [x,y,r]=interp([[10.6,-32.4,2.2],[15.75,-30.2,5.89],[18.61,-27.33,7.44],[21.85,-23,8.63],[24.46,-19.76,8.19],[25.73,-17.6,7.84],[26.9,-16.09,8.06]],t);
@@ -782,7 +830,7 @@ function makeCostume(lite){
    trim(t=>shorts(t*TAU,.91,.225),.192,pearl,.09,62);
    part='calf';
    mirror=s;
-   shape([[24.13,9.43,0,6.78,6.9],[33.15,9.32,0,6.39,6.89],[37.86,9.35,.41,5.48,5.81],[46.7,9.43,.42,4.32,4.62],[50.23,9.62,1.02,4.11,4.39],[53.48,9.66,.19,3.94,4.04],[60.45,9.74,-.91,4.69,4.82],[64.61,9.78,-1.27,4.43,4.85],[73.4,9.83,-.56,3.14,3.61],[85.33,9.88,-.41,2.78,3.41]],porcelain,.095,44,4,(x,y,z)=>[s*x,y,z]);
+   canonicalBodyLeg(s,porcelain);
    mirror=1;
    const sock=(a,t,d=0)=>{
      const y=71.31+17.15*t,r=3.61+.22*bell(t,.08)+.083*sin(33*t+.86*sin(3*a))+.21*bell(t-.67,.19)+d;
