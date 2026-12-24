@@ -1004,8 +1004,8 @@
     },
     {
       "slug": "space-theater-earth-2013",
-      "asset": "assets/letters26/space-theater-programme-2013.webp",
-      "artSHA256": "ac442384b153c2faaa7d8a6ce625aedca1a4c0aa28fc507906b6c5fd8deed316",
+      "asset": "assets/letters26/space-theater-programme-2013-v2.webp",
+      "artSHA256": "40a3ab221269023e0626428292ed980bab47daad1862be282841ef5a854d0686",
       "status": "approved-exact",
       "sourcePage": "https://mirokristel.hatenablog.com/entry/2013/09/09/001745",
       "sourceImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/mirokristel/20250502/20250502220018.jpg",
@@ -1015,12 +1015,12 @@
       "observed": "なんだこれくしょん／ツアーは黄緑の立体黒縁、きゃりー／ぱみゅぱみゅは紫・黄の影、のは黄、宇宙シアターは赤。星と煙の装飾を有する。",
       "reason": "本人の題字修正指示に従い、既存の関連アルバム題字を実物プログラムに差替。",
       "referenceSHA256": "ed4606d547f28dd61aa8b5211d90fb69f8803e1588378e561f162dccb0b22896",
-      "reviewedAt": "2026-12-25T02:41:00+09:00",
+      "reviewedAt": "2026-12-25T02:50:00+09:00",
       "reviewer": "KPP編集・視覚資料照合",
       "nonOfficialNotice": "公演パンフレットの題字をもとに生成した非公式再現。実物の図版の無断転載ではない。",
-      "comparison": "実物資料と生成透過素材を同寸比較。全字と緑／紫／黄色／赤、黒縁、段組、星と煙の意匠を照合。原図の細部配置と写真の色味には再現差がある。旧白字ロゴではなく当該公演の題字。",
-      "visualReview": "2026-12-25 02:43 実物との同寸比較、2K原版透明背景、PC1440・SP390/320で題字全字・輪郭・縮尺・余白・コントラスト・画面幅・OGPを目視。微細な筆画や星の間隔の差は非公式生成再現として明記。",
-      "generationTask": "f0d2b96c-a6b9-4da0-b2ea-627663c0e2e1",
+      "comparison": "原図・1稿・2稿を同寸比較。原図の抑制された緑と紫、赤字の白い光沢、黄緑の立体側面にある矩形の模様、細い黒茶の縁、字間・傾き、星と煙をより忠実に再現。全文字を照合。原図との近似であって同一印刷物そのものではない。",
+      "visualReview": "2026-12-25 02:52 原図・初稿・修正版を同寸比較。修正版を選定、PC1440/SP390・320/OGP両着の画像表示・画面幅と文字を検品。日英の構成・参照は初回改修と同一。",
+      "generationTask": "1fed034d-28d1-4b2d-9416-2ff170a0cefd",
       "checks": {
         "workAndEdition": true,
         "text": true,
@@ -1029,12 +1029,13 @@
         "proportions": true,
         "nonOfficial": true,
         "desktopMobile": true
-      }
+      },
+      "previousGenerationTask": "f0d2b96c-a6b9-4da0-b2ea-627663c0e2e1"
     },
     {
       "slug": "space-theater-white-2013",
-      "asset": "assets/letters26/space-theater-programme-2013.webp",
-      "artSHA256": "ac442384b153c2faaa7d8a6ce625aedca1a4c0aa28fc507906b6c5fd8deed316",
+      "asset": "assets/letters26/space-theater-programme-2013-v2.webp",
+      "artSHA256": "40a3ab221269023e0626428292ed980bab47daad1862be282841ef5a854d0686",
       "status": "approved-exact",
       "sourcePage": "https://mirokristel.hatenablog.com/entry/2013/09/09/001745",
       "sourceImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/mirokristel/20250502/20250502220018.jpg",
@@ -1044,12 +1045,12 @@
       "observed": "なんだこれくしょん／ツアーは黄緑の立体黒縁、きゃりー／ぱみゅぱみゅは紫・黄の影、のは黄、宇宙シアターは赤。星と煙の装飾を有する。",
       "reason": "本人の題字修正指示に従い、既存の関連アルバム題字を実物プログラムに差替。",
       "referenceSHA256": "ed4606d547f28dd61aa8b5211d90fb69f8803e1588378e561f162dccb0b22896",
-      "reviewedAt": "2026-12-25T02:41:00+09:00",
+      "reviewedAt": "2026-12-25T02:50:00+09:00",
       "reviewer": "KPP編集・視覚資料照合",
       "nonOfficialNotice": "公演パンフレットの題字をもとに生成した非公式再現。実物の図版の無断転載ではない。",
-      "comparison": "実物資料と生成透過素材を同寸比較。全字と緑／紫／黄色／赤、黒縁、段組、星と煙の意匠を照合。原図の細部配置と写真の色味には再現差がある。旧白字ロゴではなく当該公演の題字。",
-      "visualReview": "2026-12-25 02:43 実物との同寸比較、2K原版透明背景、PC1440・SP390/320で題字全字・輪郭・縮尺・余白・コントラスト・画面幅・OGPを目視。微細な筆画や星の間隔の差は非公式生成再現として明記。",
-      "generationTask": "f0d2b96c-a6b9-4da0-b2ea-627663c0e2e1",
+      "comparison": "原図・1稿・2稿を同寸比較。原図の抑制された緑と紫、赤字の白い光沢、黄緑の立体側面にある矩形の模様、細い黒茶の縁、字間・傾き、星と煙をより忠実に再現。全文字を照合。原図との近似であって同一印刷物そのものではない。",
+      "visualReview": "2026-12-25 02:52 原図・初稿・修正版を同寸比較。修正版を選定、PC1440/SP390・320/OGP両着の画像表示・画面幅と文字を検品。日英の構成・参照は初回改修と同一。",
+      "generationTask": "1fed034d-28d1-4b2d-9416-2ff170a0cefd",
       "checks": {
         "workAndEdition": true,
         "text": true,
@@ -1058,7 +1059,8 @@
         "proportions": true,
         "nonOfficial": true,
         "desktopMobile": true
-      }
+      },
+      "previousGenerationTask": "f0d2b96c-a6b9-4da0-b2ea-627663c0e2e1"
     }
   ]
 }
