@@ -11,18 +11,15 @@ html[lang=ja] .kx-en,html[lang=en] .kx-ja{display:none!important}
 .kx-tools{display:flex;gap:10px;align-items:center;justify-content:center;font-size:14px;font-weight:800;padding:20px 5%;flex-wrap:wrap}
 .kx-tools a{background:white}
 .kx-tools a:hover,.kx-header nav a:hover{background:#ffe0ed}
-.kx-board{margin:26px var(--side) 38px;display:grid;grid-template-columns:1.45fr 1fr;gap:22px}
+.kx-board{margin:26px var(--side) 38px;display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start}
 .kx-banner{border:2px solid;border-radius:22px;box-shadow:4px 4px;overflow:hidden;position:relative;background:repeating-linear-gradient(100deg,#b4edfa 0 27px,#c5f1f9 27px 54px);display:flex;flex-direction:column}
-.kx-banner>a{position:relative;display:flex;align-items:center;gap:8px;padding:22px 0 19px 5%;flex:1;min-height:172px;isolation:isolate}
-.kx-banner .kx-text{width:55%;z-index:2}.kx-board b,.kx-updates b{font-size:clamp(18px,1.85vw,29px);line-height:1.45;display:block;letter-spacing:.01em;margin:.35em 0;overflow-wrap:anywhere}
+.kx-banner>a{position:relative;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;gap:clamp(14px,3vw,44px);padding:clamp(18px,3vw,40px);isolation:isolate}
+.kx-banner .kx-text{min-width:0;z-index:2}.kx-board b,.kx-updates b{font-size:clamp(18px,1.85vw,29px);line-height:1.45;display:block;letter-spacing:.01em;margin:.35em 0;overflow-wrap:anywhere}
 .kx-board small,.kx-updates time,.kx-related .kx-caption{font:900 12px/1.4 Arial,sans-serif;color:#871745;letter-spacing:.095em}
 .kx-board em{font-size:13px;font-style:normal;font-weight:800;line-height:1.6}
-.kx-fig{position:absolute;inset:0 1% 0 54%;display:flex;align-items:center;justify-content:center;pointer-events:none}
-.kx-fig img{position:absolute;width:65%;height:87%;object-fit:contain;filter:drop-shadow(0 4px 0 #64333b20)}
-.kx-fig img:first-child{transform:translate(-38%,7%) rotate(-8deg)}
-.kx-fig img:last-child{transform:translate(38%,7%) rotate(8deg)}
-.kx-fig img:nth-child(2){transform:scale(1.14);z-index:1}
-.kx-banner>nav{background:#fff9ea;display:flex;justify-content:space-between;padding:10px 5%;border-top:2px solid;font-size:14px;font-weight:900;gap:12px}
+.kx-fig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(5px,1.15vw,16px);align-items:center;min-width:0;pointer-events:none}
+.kx-fig img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border:2px solid #38102e;border-radius:12px;box-shadow:3px 4px #38102e;filter:none}
+.kx-banner>nav{background:#fff9ea;display:flex;justify-content:space-between;padding:0 clamp(18px,3vw,40px);border-top:2px solid;font-size:14px;font-weight:900;gap:12px;align-items:center}.kx-banner>nav a{min-height:44px;display:flex;align-items:center}
 .kx-updates{background:#fff;border:2px solid;border-radius:22px;box-shadow:4px 4px;overflow:hidden;display:flex;flex-direction:column}
 .kx-updates>div{background:#ffdaea;border-bottom:2px solid;display:flex;align-items:center;justify-content:space-between;gap:6px;font-weight:900;padding:10px 5%;font-size:14px}
 .kx-updates>a{display:flex;align-items:center;padding:10px 4%;flex:1}
@@ -37,11 +34,19 @@ html[lang=ja] .kx-en,html[lang=en] .kx-ja{display:none!important}
 #indexPane .tools label{min-width:min(295px,100%)}
 #indexPane .indexHead{gap:16px}
 #wardrobe li[hidden],#nothing[hidden]{display:none!important}
-#wardrobe .kx-look{color:#66495c;letter-spacing:0;display:block;overflow-wrap:anywhere;font-size:12px;font-weight:600;line-height:1.45}
-#wardrobe li[data-group=extra] a{background:#f4fcff}
-#wardrobe li a:hover{background:#fff38c}
+#wardrobe .kx-look{color:#50253f;letter-spacing:0;display:block;overflow-wrap:anywhere;font-size:12px;font-weight:600;line-height:1.45}
+/* Exact backdrop of every standardized 480px worn-display thumbnail (RGB 237/169/185).
+   Match the whole card, not just its image, without modifying any artwork. */
+#wardrobe li a,#wardrobe li[data-group=extra] a{background:#eda9b9}
+#wardrobe li a>div{min-width:0;padding-inline-start:8px}
+#wardrobe li a span{color:#74133f}
+#wardrobe li a .kx-look{color:#50253f}
+#wardrobe li a:hover{background:#eda9b9;box-shadow:4px 4px #38102e}
+#wardrobe li a:hover b{text-decoration:underline;text-underline-offset:4px}
+#wardrobe li a:focus-visible{outline:3px solid #5924ca;outline-offset:3px}
 #wardrobe li{min-width:0}
-#wardrobe b{font-size:15px}#wardrobe span{font-size:11px}
+#wardrobe b{font-size:15px;line-break:strict;text-wrap:balance}
+#wardrobe a[href*="/ninjari-steve-aoki-remix/"] b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}#wardrobe span{font-size:11px}
 #nothing{padding:24px 0;line-height:2}
 #nothing button{border:2px solid;margin:5px}
 .kx-hints{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:16px;font-weight:700;font-size:13px}
@@ -82,7 +87,6 @@ body:has(#english:target) .kx-header .kx-en,body:has(#english:target) .kx-footer
 }
 @media(max-width:760px){
  .kx-board{grid-template-columns:1fr;gap:17px;margin:17px 5% 25px}
- .kx-banner>a{min-height:143px}
  .kx-updates>a img{width:28%;max-height:125px}
  .kx-updates>a{padding-block:6px}
  .kx-header,.kx-footer{font-size:12px;padding:9px 4%}
@@ -99,24 +103,23 @@ body:has(#english:target) .kx-header .kx-en,body:has(#english:target) .kx-footer
  .kx-home-en .mast h1 a{white-space:normal}
  .kx-banner>nav{font-size:13px}
 }
-@media(max-width:394px){.kx-fig img{width:78%}.kx-header nav a:last-child{padding:7px 9px}.kx-header img{width:66px}.kx-banner .kx-text{width:58%}.kx-board b{font-size:16px}.kx-board em{font-size:12px}.kx-board small{font-size:11px}.kx-board .kx-fig{inset-inline-start:58%}}
-@media(prefers-reduced-motion:no-preference){.kx-fig img:nth-child(2){transition:transform .2s}.kx-banner>a:hover .kx-fig img:nth-child(2){transform:scale(1.2) translateY(-3%)}}
-.kx-updates nav.kx-recent{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#e6cad5}
-.kx-recent>a{background:white;display:flex;align-items:center;gap:3px;padding:6px 5% 6px 0;min-height:90px}
-.kx-recent>a:hover{background:#fff9ce}
-.kx-recent>a img{width:40%;height:88px;object-fit:contain;flex-shrink:0}
+@media(max-width:394px){.kx-header nav a:last-child{padding:7px 9px}.kx-header img{width:66px}.kx-board b{font-size:16px}.kx-board em{font-size:12px}.kx-board small{font-size:11px}}
+
+.kx-updates nav.kx-recent{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#b06c83}
+.kx-recent>a{background:#eda9b9;display:flex;align-items:center;gap:8px;padding:8px;min-height:86px;min-width:0}
+.kx-recent>a:hover{background:#eda9b9;box-shadow:inset 0 0 0 2px #38102e}
+.kx-recent>a img{width:34%;max-width:88px;height:auto;aspect-ratio:1;object-fit:contain;flex-shrink:0}
 .kx-recent>a b{font-size:clamp(13px,1.1vw,18px);line-height:1.45;margin:.2em 0 0}
-.kx-recent>a small{display:block;letter-spacing:.015em;font-size:11px;line-height:1.45}
-.kx-recent>a span{overflow-wrap:anywhere}
+.kx-recent>a small{color:#74133f;display:block;letter-spacing:.015em;font-size:11px;line-height:1.45}
+.kx-recent>a span{overflow-wrap:anywhere;min-width:0}
 #chapters.tabs a:nth-child(4),#scene4 .num{background:#ffbed9}
 @media(max-width:1200px){
- .kx-board{grid-template-columns:1.14fr 1fr}
  #indexPane .tools button{padding:10px 11px}
 }
+@media(max-width:1000px){.kx-updates nav.kx-recent{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){
  .kx-board{grid-template-columns:1fr}
- .kx-recent>a img{height:82px}
- .kx-recent>a{min-height:84px}
+ .kx-recent>a{min-height:80px}
  #indexPane .tools{flex-wrap:wrap;justify-content:flex-start}
 }
 @media(max-width:760px){
@@ -148,8 +151,33 @@ body:has(#english:target) .kx-header .kx-en,body:has(#english:target) .kx-footer
  #ppp-study .panel #focusGroup button span:last-child{font-size:11px;max-width:100%;overflow-wrap:anywhere}
  #indexPane .tools>div button:nth-child(n+4){flex-basis:40%}
  .kx-header nav{gap:7px;flex-wrap:wrap;justify-content:flex-end}
- .kx-recent>a{flex-direction:column;justify-content:center;text-align:center;padding:6px 4px}
- .kx-recent>a img{width:80%;height:76px}
  .kx-banner>nav{font-size:12px}
 }
 
+
+/* Feature board: separate editorial hero from the growing recent catalogue.
+   Keep all three exhibits visible at equal scale; do not stretch to catalogue height. */
+.kx-board .kx-banner .kx-text b{font-size:clamp(25px,3.4vw,48px);line-height:1.3;letter-spacing:.025em;margin:.42em 0;text-wrap:balance;overflow-wrap:normal;line-break:strict}
+.kx-board .kx-banner .kx-text em{font-size:clamp(14px,1.35vw,18px);display:block;line-height:1.65}
+.kx-board .kx-banner .kx-text small{font-size:13px}
+.kx-banner .kx-read{display:inline-block;min-height:42px;margin-top:18px;padding:7px 18px;border:2px solid #38102e;border-radius:99px;background:#ffed78;font-size:14px;line-height:1.75;font-weight:900;box-shadow:2px 2px #38102e}.kx-banner .kx-read>span{margin-inline-start:12px}
+.kx-banner>a:hover .kx-read{background:#fff}
+.kx-banner>a:focus-visible{outline-offset:-5px}
+@media(max-width:760px){
+ .kx-updates nav.kx-recent{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kx-banner>a{grid-template-columns:minmax(0,1fr);gap:20px;padding:22px 18px 24px}
+ .kx-board .kx-banner .kx-text b{font-size:clamp(26px,5.9vw,38px);text-wrap:pretty}
+ .kx-banner .kx-read{margin-top:13px;min-height:44px}
+ .kx-fig{gap:9px}
+ .kx-fig img{border-radius:9px;box-shadow:2px 3px #38102e}
+ .kx-banner>nav{padding-inline:18px}
+ .kx-recent>a{gap:6px;padding:6px;min-height:78px}
+ .kx-recent>a img{width:38%;max-width:76px}
+ .kx-recent>a b{font-size:13px}
+}
+@media(max-width:360px){
+ .kx-banner>a{padding-inline:13px}
+ .kx-fig{gap:6px}
+ .kx-recent>a{gap:4px;padding:5px}
+ .kx-recent>a b{font-size:12px}
+}
