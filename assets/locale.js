@@ -213,7 +213,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const art=one('#sources .artRef')
   if(art){
     const refs=Array.from(art.querySelectorAll('a'))
-    if(refs.length) art.replaceChildren('Our lettering was inspired by ',...refs.flatMap((a,i)=>i?[', ',a]:[a]),'.')
+    if(art.dataset.titleReferenceEn) art.replaceChildren(art.dataset.titleReferenceEn,' ',...refs.flatMap((a,i)=>i?[', ',a]:[a]),'.')
+    else if(refs.length) art.replaceChildren('Our lettering was inspired by ',...refs.flatMap((a,i)=>i?[', ',a]:[a]),'.')
     else if(slug==='budokan-uma')set(art,'The pyramid and flying saucer on stage inspired our lettering and decorations.')
     else set(art,'The lettering is an original design for this archive.')
   }
