@@ -11,10 +11,10 @@ for(const file of htmls){const s=fs.readFileSync(file,'utf8'),name=path.relative
  const need=(x,label)=>assert(x,name+' '+label);
  need(/<title>[^<]+<\/title>/.test(s),'title');need(/name="description" content="[^"]+"/.test(s),'description');
  for(const k of ['og:title','og:description','og:image','og:image:alt','og:image:width','og:image:height','twitter:card','twitter:image','twitter:image:alt'])need(new RegExp('(?:property|name)="'+k+'" content="[^"]+"').test(s),k);
- need(/rel="canonical"/.test(s),'canonical');need(/rel="apple-touch-icon"/.test(s),'touch icon');need(/rel="icon"/.test(s),'favicon');need(/assets\/readings\.js\?v=3[123]/.test(s),'readings');need(/assets\/enhance\.js\?v=3[23]/.test(s),'enhance');
+ need(/rel="canonical"/.test(s),'canonical');need(/rel="apple-touch-icon"/.test(s),'touch icon');need(/rel="icon"/.test(s),'favicon');need(/assets\/readings\.js\?v=3[1234]/.test(s),'readings');need(/assets\/enhance\.js\?v=3[234]/.test(s),'enhance');
  if(s.includes('id="lookEnglish"')){looks++;need(s.includes('きゃりーぱみゅぱみゅ「'),'artist in title');need(/class="costume-photo"><img src="https:\/\/djnaoyaman.github.io\/kpp\/[^"]+" alt="きゃりーぱみゅぱみゅ/.test(s),'research image');const pic=s.match(/class="costume-photo"><img src="([^"]+)"/)[1];need(sitemap.includes('<image:loc>'+pic+'</image:loc>'),'image sitemap');images++;
   need(/class="songMark"[\s\S]*?<img[^>]+width="\d+" height="\d+"/.test(s),'title art dimensions');art++;need(s.includes('"@type":"ImageObject"'),'image schema')}
  if(/id="movie"/.test(s)&&/<iframe/.test(s)){videos++;need(/film22\.js\?v=32/.test(s),'audio player');need(/id="filmSound"/.test(s),'gesture fallback')}
 }
-assert.equal(looks,87);assert.equal(images,87);assert.equal(art,87);console.log({pages:htmls.length,looks,images,art,videos,readings:Object.keys(dict).length});
+assert.equal(looks,88);assert.equal(images,88);assert.equal(art,88);console.log({pages:htmls.length,looks,images,art,videos,readings:Object.keys(dict).length});
 

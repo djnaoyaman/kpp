@@ -869,5 +869,15 @@
     "lookEn": "The glowing pink dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "rune-boutique-runway-2011",
+    "source": "/kpp/rune-boutique-runway-2011.webp",
+    "title": "ルネブティック ワールドデビューパーティー",
+    "titleEn": "Rune Boutique World Debut Party",
+    "look": "キャンディ柄のランウェイ衣装",
+    "lookEn": "Candy-colored runway outfit",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

@@ -1267,6 +1267,35 @@
         "desktopMobile": true
       },
       "visualReview": "2026-12-25 03:14 原図同寸・PC1440/390/320・日本語/英語の実ブラウザ、2行字形と輪郭、透過素材、出典、OGP確認。公式印刷物そのものではなく微細な差を含む。"
+    },
+    {
+      "slug": "rune-boutique-runway-2011",
+      "asset": "assets/letters26/rune-boutique-2011.webp",
+      "artSHA256": "5dc02938aa8fae4f61df58ae34c15f6e3b97dc9455f263b2db64e8ba7dc9798f",
+      "status": "approved-exact",
+      "sourcePage": "https://tokyofashion.com/rune-boutique-kyary-pamyu-pamyu-6dokidoki-america/",
+      "sourceImage": "https://tokyofashion.com/wp-content/uploads/2011/11/Rune-Boutique-World-Debut-11-001.jpg",
+      "sourceOwner": "Rune Boutique / event organizers (period flyer reproduced by TokyoFashion)",
+      "edition": "2011年12月9日 Royal/T、ワールドデビューパーティー告知チラシ",
+      "position": "チラシ右上の3行題字",
+      "observed": "RUNE BOUTIQUE と WORLD DEBUT PARTY の紫色のセリフ体、ROOTS OF KAWAII の赤い小型セリフ。左の猫モノグラム・会場情報は除外。",
+      "referenceSHA256": "4870ad3d9f96cc0094206ba90dd5b4b28e7360a40d5dbe30aaab32447065d990",
+      "reason": "当時の告知チラシの題字を直接参照。",
+      "reviewedAt": "2026-12-25T04:28:09+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "当時の告知チラシを参照した非公式の再現。",
+      "comparison": "原図との比較で3行の文字、セリフ書体、紫と赤の順序と組版を確認。細かな字形・比率の差はある。",
+      "generationTask": "de8ca254-6e94-4478-b6da-a027eb23e329",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      },
+      "visualReview": "原図と比較、実ブラウザ PC1440日本語、SP390英語、SP320日本語。題字全行の表示、透過、出典、3D・着用・平置きを確認。"
     }
   ]
 }

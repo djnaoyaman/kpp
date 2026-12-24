@@ -1130,6 +1130,38 @@
       "sourceTask": "37022f7f-9d6c-43a3-9d38-2242d3442df5",
       "alphaTask": "14c31f66-5822-40ea-9ced-1e3eb516e0f2",
       "solidRGBMeanDifference": 0.009274428652874684
+    },
+    {
+      "slug": "rune-boutique-runway-2011",
+      "source": "rune-boutique-runway-2011.webp",
+      "sourceSHA256": "15f1cfa0cb34f58978024c903ae5c2e8ab416bcb213d349e210cb7991c87126b",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/rune-boutique-runway-2011/wear.webp",
+      "alphaSourceSHA256": "e109ac236286cbdf5c48fb2896af4bef30491d261f326f0d14172d926b0c7c83",
+      "transparent": "assets/collection-cutouts-hq/rune-boutique-runway-2011-2k.webp",
+      "transparentSHA256": "26a7defd3093c6e97af617eea3c4103ac592c6534d4455bb899d83496f26c2b4",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "Original 2K wearable reference with original fixed PONPONPON body and flat garment-only transfer, precise upward hair correction, matte checked over three backgrounds",
+      "sourceTask": "33696ad3-5eaa-4c6a-b41f-4e087a978020",
+      "alphaTask": "a1738f5a-8cae-404e-80f1-4fd2172aeb6f",
+      "solidRGBMeanDifference": 0.10123788958397159,
+      "wornBodyProvenance": {
+        "status": "visual-alignment-verified",
+        "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+        "bodyMasterSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+        "garmentOnlyReference": "assets/exhibition/rune-boutique-runway-2011/flat.webp",
+        "garmentOnlySHA256": "1d28f4059407cef3dee822065b971f60bd965493349f16b5b203757d05d68e35",
+        "initialTransferTask": "9380e850-7e35-434f-bb11-49d9d6a7bfbc",
+        "localizedHairCorrectionTask": "33696ad3-5eaa-4c6a-b41f-4e087a978020",
+        "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
+        "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
+        "turnTask": "7b6b6681-9cb7-43bf-acb6-1422b1475763",
+        "review": "PONPONPON initial body primary plus empty garment-only flat. Front body compared at scale excluding taller hair; shoulders, arms, waist, head, knee and ankles visually aligned. Hair redirection only. PON initial turn base first. Underlying full and lite 3D vertex positions exact for head/neck/arms/hands/legs. No assertion of mathematical 2D equality."
+      }
     }
   ]
 }

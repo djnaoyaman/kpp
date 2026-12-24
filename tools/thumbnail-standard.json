@@ -3310,6 +3310,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/magical-castle-light-pink-2014-2k.webp",
       "alphaSHA256": "36b406229515640fae88399861a09f4d8fa69773289c744c67124edab458ffe1",
       "alphaTask": "14c31f66-5822-40ea-9ced-1e3eb516e0f2"
+    },
+    {
+      "slug": "rune-boutique-runway-2011",
+      "path": "rune-boutique-runway-2011.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        438,
+        15,
+        1225,
+        2535
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.1746031746031746,
+      "subject": [
+        137,
+        440
+      ],
+      "placement": [
+        172,
+        20
+      ],
+      "wear": "assets/exhibition/rune-boutique-runway-2011/wear.webp",
+      "wearSHA256": "e109ac236286cbdf5c48fb2896af4bef30491d261f326f0d14172d926b0c7c83",
+      "thumbnailSHA256": "15f1cfa0cb34f58978024c903ae5c2e8ab416bcb213d349e210cb7991c87126b",
+      "sourceAlpha": "assets/collection-cutouts-hq/rune-boutique-runway-2011-2k.webp",
+      "alphaSHA256": "26a7defd3093c6e97af617eea3c4103ac592c6534d4455bb899d83496f26c2b4",
+      "alphaTask": "a1738f5a-8cae-404e-80f1-4fd2172aeb6f"
     }
   ]
 }
