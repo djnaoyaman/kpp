@@ -71,13 +71,16 @@
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/budokan-uma/wear.webp",
       "alphaSourceSHA256": "eee1a693185d72de63e1e8f50ffd5573d2de3ed4775d5cb4fa168de9bf462d02",
-      "transparent": "assets/collection-cutouts-hq/budokan-uma.webp",
-      "transparentSHA256": "28d261ba97c2dfd4d3042859b98e7395a2be028eccb294857b70ccfa1d788584",
+      "transparent": "assets/collection-cutouts-hq/budokan-uma-2k.webp",
+      "transparentSHA256": "048df6968e080330716efffff5b140c80ed252f47049518ee62b0b7cb69248a9",
       "dimensions": [
-        768,
-        1024
+        1536,
+        2048
       ],
-      "qualityReview": "provisional-low-resolution"
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "faithful 2x source upscale",
+      "sourceTask": "1d1b3ea6-3f68-48c8-8027-03b4698331b0",
+      "alphaTask": "5edb42ba-3697-4193-93aa-3787c387fd6a"
     },
     {
       "slug": "candy-wave-rose-2022",
@@ -121,13 +124,16 @@
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/coca-cola-halloween-pumpkin-2015/wear.webp",
       "alphaSourceSHA256": "b30287217e482ce33fef3484268dc4e0160cc5de9ab24de7d18b4bbc8d16240e",
-      "transparent": "assets/collection-cutouts-hq/coca-cola-halloween-pumpkin-2015.webp",
-      "transparentSHA256": "17fd8defd4df12d5956a78119e7f3d6d6d42cbb79e4fe37719794b448bf02e25",
+      "transparent": "assets/collection-cutouts-hq/coca-cola-halloween-pumpkin-2015-2k.webp",
+      "transparentSHA256": "6e732c6e806b81d835d02b0ec9b9ca157ec1d02488b9d871c6658eadec6f2436",
       "dimensions": [
-        702,
-        1050
+        1712,
+        2560
       ],
-      "qualityReview": "provisional-low-resolution"
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master; alternate alpha",
+      "sourceTask": "bd4c147c-0176-4ea4-ab12-1bea819e3ece",
+      "alphaTask": "07d667e0-8ebf-457f-872f-c82fa99e8a5d"
     },
     {
       "slug": "coca-cola-halloween-reporter-2015",
@@ -218,13 +224,16 @@
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/izumo-oshaka-kawaii-2019/wear.webp",
       "alphaSourceSHA256": "807a033fbbd7587d8cd21d09a27c6b6967546bc0c0c8860b60875fa32dc8a9aa",
-      "transparent": "assets/collection-cutouts-hq/izumo-oshaka-kawaii-2019.webp",
-      "transparentSHA256": "71367c797ded377b8de1553499a86af420eccb8eddc5fa2a244350e264fc92c6",
+      "transparent": "assets/collection-cutouts-hq/izumo-oshaka-kawaii-2019-2k.webp",
+      "transparentSHA256": "2d661a2f6a990ecf6d708a31df2a9f0fbb682b7801e4b8fac2817912531267c1",
       "dimensions": [
-        702,
-        1050
+        1712,
+        2560
       ],
-      "qualityReview": "provisional-low-resolution"
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "2682848f-1f1d-4fc9-8c35-3a4fff4d1ead",
+      "alphaTask": "e386f5a8-0b88-4ca6-90c2-0b6666100458"
     },
     {
       "slug": "izumo-otohime-2019",
@@ -372,13 +381,16 @@
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/poppp-la/wear.webp",
       "alphaSourceSHA256": "21637a136493f0b0939555d6cb7737ab20cf24cfc525957a6f68632cb00e2c9d",
-      "transparent": "assets/collection-cutouts-hq/poppp-la.webp",
-      "transparentSHA256": "7a1f69281f6db8aa341f436ac542510f60bd14526e613b55976daa3e60cc8b68",
+      "transparent": "assets/collection-cutouts-hq/poppp-la-2k.webp",
+      "transparentSHA256": "ace5addebdd23166c0cae30734e5fe4b1343b86e5acfbd77f5d347ebb6e9e243",
       "dimensions": [
-        768,
-        1024
+        1536,
+        2048
       ],
-      "qualityReview": "provisional-low-resolution"
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "faithful 2x source upscale",
+      "sourceTask": "08d7685a-193a-447a-b02b-988759a4bc3e",
+      "alphaTask": "4eaac169-157b-421b-ad8d-bac6642d877d"
     },
     {
       "slug": "seibu-kpp-train-2016",
@@ -389,13 +401,16 @@
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/seibu-kpp-train-2016/wear.webp",
       "alphaSourceSHA256": "13594a6c2161ff03c95eee48ebd34726d729358de47dfdd1b2edfbb39bc25e5e",
-      "transparent": "assets/collection-cutouts-hq/seibu-kpp-train-2016.webp",
-      "transparentSHA256": "f4162486c6901ec21fd00fa8ab0bdf6efc7bfae7adc54ecd549e79e2f47ebde2",
+      "transparent": "assets/collection-cutouts-hq/seibu-kpp-train-2016-2k.webp",
+      "transparentSHA256": "582cb469f049539c811370d19d95734e02d5402dda98f4b06fa7c8e54dccbc05",
       "dimensions": [
-        702,
-        1050
+        1712,
+        2560
       ],
-      "qualityReview": "provisional-low-resolution"
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master; alternate alpha (clear arm gap)",
+      "sourceTask": "13d98b49-96be-4b63-b261-ca2f1f45e7bb",
+      "alphaTask": "11e7ecc7-71c5-4552-b169-00baec6f61f6"
     },
     {
       "slug": "shibuya-furisode",
