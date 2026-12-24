@@ -91,7 +91,20 @@
       "sourceSHA256": "0da0723276dda7cf6c9d7fafe36df0fb700a2510a535aa95d94dcafa8a496e58",
       "mask": "assets/collection-cutouts/budokan-patchwork.svg",
       "maskSHA256": "33eca0121119ab62645d7c0ccccf2e1bc1f8260aa93e3c7c5c0f1e2a574f2d55",
-      "status": "pending"
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/budokan-patchwork/wear.webp",
+      "alphaSourceSHA256": "cbe71d7621b25969df2f5214e1ae2c3db9a800c14bca5cc2ee6025985860e62c",
+      "transparent": "assets/collection-cutouts-hq/budokan-patchwork-2k.webp",
+      "transparentSHA256": "9e96cc61530729bda1a8173d751f9eb75ba3e9c599344e45ce7bea26cebbdff6",
+      "dimensions": [
+        1536,
+        2048
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "faithful 2x source upscale; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "8b420aaa-03fe-4d5b-bf40-c468a1a21b96",
+      "alphaTask": "77664455-5b1b-4685-ac4d-b08fd304ba27",
+      "solidRGBMeanDifference": 0.0696
     },
     {
       "slug": "budokan-pierrot",
@@ -164,13 +177,17 @@
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/cherry-gown/wear.webp",
       "alphaSourceSHA256": "fc8828e68450c7d2604fa2bcb758716e2aa9ff91d2f5fc0468625caca54b8b85",
-      "transparent": "assets/collection-cutouts-hq/cherry-gown.webp",
-      "transparentSHA256": "c50422ac772a655faea4c52c089aca6627ef511aa85ffd4f85aedc459bf0c579",
+      "transparent": "assets/collection-cutouts-hq/cherry-gown-2k.webp",
+      "transparentSHA256": "53efd8059e8198cd99666c6d99192c2730eabaf87ee1c4f72ec66cdfb9b2b60a",
       "dimensions": [
-        744,
-        1024
+        1488,
+        2048
       ],
-      "qualityReview": "provisional-low-resolution"
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "faithful 2x source upscale; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "e2234bdc-0f8d-4a24-b027-14da079094f8",
+      "alphaTask": "69390a40-57d9-41f8-816b-67ea1bb225e2",
+      "solidRGBMeanDifference": 0.0622
     },
     {
       "slug": "coachella-stars",
@@ -219,7 +236,20 @@
       "sourceSHA256": "5b641d6cfe1b99f96fd4a94117f59178aa5ae1500e45f1ff7725ef6a97580023",
       "mask": "assets/collection-cutouts/coca-cola-halloween-reporter-2015.svg",
       "maskSHA256": "2452997449e487cf9eaa009b4b0c724996052f0a4411365b215eeaf274862273",
-      "status": "pending"
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/coca-cola-halloween-reporter-2015/wear.webp",
+      "alphaSourceSHA256": "6bea15eba45e23e4600bc8485a986f43aed394843cd478d6629ce66d85da84ab",
+      "transparent": "assets/collection-cutouts-hq/coca-cola-halloween-reporter-2015-2k.webp",
+      "transparentSHA256": "19695633b7088910cbacf4a77b593e157ea9a4ad03239e1faa7f00581c724ed0",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "f777ad60-4125-404f-b136-3170bfe5012d",
+      "alphaTask": "ef3a6f52-b4a8-46c4-b3d4-d32fc51bd6f6",
+      "solidRGBMeanDifference": 0.0449
     },
     {
       "slug": "crazy-party-night-birdcage-2015",
@@ -227,7 +257,20 @@
       "sourceSHA256": "3f4cb20af0b4cc9e44eb3e08281fee8bbdc5e7418e0ec238f2d3df31a1829b0e",
       "mask": "assets/collection-cutouts/crazy-party-night-birdcage-2015.svg",
       "maskSHA256": "db60a748329e5910cb0adc9660a075413adc7eeb821f2f76fafdf093576cbc1c",
-      "status": "pending"
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/crazy-party-night-birdcage-2015/wear.webp",
+      "alphaSourceSHA256": "88bc0e33ed6ba284e46d88a798a72dcb30e940642686e361bbe1b77b5b4d3f66",
+      "transparent": "assets/collection-cutouts-hq/crazy-party-night-birdcage-2015-2k.webp",
+      "transparentSHA256": "7211884117d087ba158e503e098f61af8ba2421baf31316f5cdf12926fff4862",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "ac22f1d4-f87c-4e90-aec1-eceee3270b1f",
+      "alphaTask": "ad408a39-207f-4728-8ea1-2eb9e8bee97f",
+      "solidRGBMeanDifference": 0.078
     },
     {
       "slug": "cubic-2012-laforet",
@@ -423,7 +466,20 @@
       "sourceSHA256": "46c17ca29a9f1436f3d1962377454557c9d3c009db340c1098ed4a21ec7f43b9",
       "mask": "assets/collection-cutouts/izumo-otohime-2019.svg",
       "maskSHA256": "bf5eccb734cd78c7646edea038e814a2af84ac971ee4e0fb6f8496b1a4daafd4",
-      "status": "pending"
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/izumo-otohime-2019/wear.webp",
+      "alphaSourceSHA256": "3acfc03e2df485a670f2db27c74a589ba38e9838e6b7c5135fc1c41175c5ef0e",
+      "transparent": "assets/collection-cutouts-hq/izumo-otohime-2019-2k.webp",
+      "transparentSHA256": "a639fd549b5da1cc2dd646b16fbf8a666f614cf3afc27b0ee9896af4bdc19962",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "c8d2134f-090b-4a7f-95a7-fb1bbcafc568",
+      "alphaTask": "5948cb3b-83f9-46a5-940c-71841b2997e2",
+      "solidRGBMeanDifference": 0.0366
     },
     {
       "slug": "kabuki-bukkaeri-2019",
@@ -536,7 +592,20 @@
       "sourceSHA256": "b64f600c8abeb60cef0ac30573c0618217fddf3f7ab9ae846392dbaaf0ea6380",
       "mask": "assets/collection-cutouts/london-nanda.svg",
       "maskSHA256": "a87d19d3d058a06bbadbb1e730db16326eff2066e36548193a22fc79f6e7f4b8",
-      "status": "pending"
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/london-nanda/wear.webp",
+      "alphaSourceSHA256": "383ee508448ab54691e16de9942ff9e6703c7313a2d71b39a29b914ce550802b",
+      "transparent": "assets/collection-cutouts-hq/london-nanda-2k.webp",
+      "transparentSHA256": "60ddeeaa648ad835de04665dd14ad9f2d70eeeb5c7cd5012fd81e71f40ba619c",
+      "dimensions": [
+        1536,
+        2048
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "faithful 2x source upscale; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "91cf1c7f-2b6c-43b4-a4a2-0d69d7b9d1e4",
+      "alphaTask": "954f1373-75f7-49bb-9559-9da642218fa1",
+      "solidRGBMeanDifference": 0.0963
     },
     {
       "slug": "midnight-sun-2023",
@@ -544,7 +613,20 @@
       "sourceSHA256": "b8400e1d52af1ba8570468d19c97e5c20e811ce64aa44f9bcc2cb028328c1ca0",
       "mask": "assets/collection-cutouts/midnight-sun-2023.svg",
       "maskSHA256": "7172292e2a0dea8a930f5c44fdd7aa4fff895764512c3d825bdd074f44a8eb33",
-      "status": "pending"
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/midnight-sun-2023/wear.webp",
+      "alphaSourceSHA256": "8228ed2ca63901dd182a3faaa9c729b63f04cb1bc0d92cceabf7ed99bb128207",
+      "transparent": "assets/collection-cutouts-hq/midnight-sun-2023-2k.webp",
+      "transparentSHA256": "7e97b4d2de84d993ce962c3001f5b033d34acc8292c86801477f8748a0448994",
+      "dimensions": [
+        886,
+        2100
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "faithful 2x source upscale; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "9eb825ad-29fa-4ff7-94d2-125213561bb2",
+      "alphaTask": "d5c13a30-82ec-4809-b450-934f51536ef4",
+      "solidRGBMeanDifference": 0.0596
     },
     {
       "slug": "mottai-curls",
@@ -555,13 +637,17 @@
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/mottai-curls/wear.webp",
       "alphaSourceSHA256": "9b0a07a768d711f42ffb49415043c89dd9bf3991ad8874608c05ac24ede5f66f",
-      "transparent": "assets/collection-cutouts-hq/mottai-curls.webp",
-      "transparentSHA256": "83b878f8acc1adc2db7dafce4b17baeb9df0962a42ea20d599ebd998cb9811e1",
+      "transparent": "assets/collection-cutouts-hq/mottai-curls-2k.webp",
+      "transparentSHA256": "c3ab05035ebdc1dabe7cbf877179cbf481e27629c7f3cad2480451dd4c52d17b",
       "dimensions": [
-        768,
-        1024
+        1536,
+        2048
       ],
-      "qualityReview": "provisional-low-resolution"
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "faithful 2x source upscale; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "d26c59c2-111a-4ed6-a5b5-e9dad6bad5c8",
+      "alphaTask": "2526823f-9f68-4762-8182-d4e00afde7ab",
+      "solidRGBMeanDifference": 0.0607
     },
     {
       "slug": "mottai-pajamas",
@@ -785,7 +871,20 @@
       "sourceSHA256": "811cef49929721a1967a721e01fc80fadadb4c17ca35126f2399940a496613fb",
       "mask": "assets/collection-cutouts/space-shower-awards-2016.svg",
       "maskSHA256": "034666100e8d226c2e13f7dd2f6aef3219e3660cdc4a14141d9c0f2eeafb6e78",
-      "status": "pending"
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/space-shower-awards-2016/wear.webp",
+      "alphaSourceSHA256": "c1d963061afe1820f72204e5b3d891c2ea8d45c7a064441dac1d5a906f67d62c",
+      "transparent": "assets/collection-cutouts-hq/space-shower-awards-2016-2k.webp",
+      "transparentSHA256": "bdba8f464b6b0e7e4b560dcb3ec71fa66331afb78dc036e8da37f0ca738668d5",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "d1ef1e08-8ffa-4cc5-8e2f-7e2fab3c0c46",
+      "alphaTask": "c55a83e2-05e4-4861-b726-1e55ee85eaeb",
+      "solidRGBMeanDifference": 0.1214
     },
     {
       "slug": "tokyo-highway",
@@ -814,7 +913,20 @@
       "sourceSHA256": "87e0011c8a79c80c35e61a291cd9093a40685556c43d8c5ce03843225b993736",
       "mask": "assets/collection-cutouts/usj-hakama.svg",
       "maskSHA256": "d9f6294ad863b6329e870764d6c8c6313640d94ffb9f7da8891399e986a6738c",
-      "status": "pending"
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/usj-hakama/wear.webp",
+      "alphaSourceSHA256": "5bd9832608236373da90af4b607c750198202fb0dacc9520cac767ec9b34ebb6",
+      "transparent": "assets/collection-cutouts-hq/usj-hakama-2k.webp",
+      "transparentSHA256": "1e6c4c4db5967dea549e1a5b1b33e6ba3087af502a54f5668fb7c45b901b6dec",
+      "dimensions": [
+        1536,
+        2048
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "faithful 2x source upscale; fine-alpha matting verified on white/dark/actual stage",
+      "sourceTask": "4e1609b6-328b-496b-89f3-567f9f9aeccb",
+      "alphaTask": "45870e6a-f269-4f20-89d6-801aa8eb7ec4",
+      "solidRGBMeanDifference": 0.0292
     }
   ]
 }
