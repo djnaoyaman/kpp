@@ -2968,6 +2968,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/japan-expo-2012-paris-2k.webp",
       "alphaSHA256": "91cf8a4898e830082eaad9cd17164e74a51069c5b680b4314d86db054c63ce11",
       "alphaTask": "47b6803d-0469-4b21-a5b2-4465be701cf4"
+    },
+    {
+      "slug": "record-awards-2012-green-tuxedo",
+      "path": "record-awards-2012-green-tuxedo.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        416,
+        10,
+        1231,
+        2523
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17508953442101075,
+      "subject": [
+        142,
+        440
+      ],
+      "placement": [
+        169,
+        20
+      ],
+      "wear": "assets/exhibition/record-awards-2012-green-tuxedo/wear.webp",
+      "wearSHA256": "55f71c72ae949a2889beb28b7e8b215a96c8afc85e62c23f76f83fc03e696aaa",
+      "thumbnailSHA256": "8accddf8a7b6d7ca4be7af343c5391d2b7559d6d26a00518f7b1b2887a5ddd31",
+      "sourceAlpha": "assets/collection-cutouts-hq/record-awards-2012-green-tuxedo-2k.webp",
+      "alphaSHA256": "41556a5288a59ea73a51013f4b37d8471a873d18d5e35f13bd9e6a0b0c2666c8",
+      "alphaTask": "1ba81dbd-8d1e-44e3-8d5f-c17fa6d4ba93"
     }
   ]
 }

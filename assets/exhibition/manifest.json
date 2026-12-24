@@ -778,5 +778,15 @@
     "lookEn": "The blue geometric dress in Paris",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "record-awards-2012-green-tuxedo",
+    "source": "/kpp/record-awards-2012-green-tuxedo.webp",
+    "title": "第54回日本レコード大賞",
+    "titleEn": "54th Japan Record Awards",
+    "look": "エメラルドグリーンのタキシード",
+    "lookEn": "Emerald-green tuxedo",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

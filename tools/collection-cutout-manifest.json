@@ -946,6 +946,25 @@
       "sourceTask": "fa3d53dc-1c70-41f3-baff-02b5b6e5ca3e",
       "alphaTask": "47b6803d-0469-4b21-a5b2-4465be701cf4",
       "solidRGBMeanDifference": 0.01709
+    },
+    {
+      "slug": "record-awards-2012-green-tuxedo",
+      "source": "record-awards-2012-green-tuxedo.webp",
+      "sourceSHA256": "8accddf8a7b6d7ca4be7af343c5391d2b7559d6d26a00518f7b1b2887a5ddd31",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/record-awards-2012-green-tuxedo/wear.webp",
+      "alphaSourceSHA256": "55f71c72ae949a2889beb28b7e8b215a96c8afc85e62c23f76f83fc03e696aaa",
+      "transparent": "assets/collection-cutouts-hq/record-awards-2012-green-tuxedo-2k.webp",
+      "transparentSHA256": "41556a5288a59ea73a51013f4b37d8471a873d18d5e35f13bd9e6a0b0c2666c8",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "9ca8dd80-338e-47f7-8d14-851d0af85581",
+      "alphaTask": "1ba81dbd-8d1e-44e3-8d5f-c17fa6d4ba93",
+      "solidRGBMeanDifference": 0.00775
     }
   ]
 }
