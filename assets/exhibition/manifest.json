@@ -818,5 +818,15 @@
     "lookEn": "Strawberry headpiece and lace dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "pamyu-revo-pompon-2012",
+    "source": "/kpp/pamyu-revo-pompon-2012.webp",
+    "title": "ぱみゅぱみゅレボリューションツアー",
+    "titleEn": "Pamyu Pamyu Revolution Tour",
+    "look": "スポンジのポンポンドレス",
+    "lookEn": "Sponge pom-pom dress",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

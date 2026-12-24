@@ -1022,6 +1022,25 @@
       "sourceTask": "7858f466-e580-4788-a184-b6a59d6a6d74",
       "alphaTask": "c38f8489-64d5-4a43-9b2a-d02a41eb65f3",
       "solidRGBMeanDifference": 0.046785964
+    },
+    {
+      "slug": "pamyu-revo-pompon-2012",
+      "source": "pamyu-revo-pompon-2012.webp",
+      "sourceSHA256": "46c14728c986f41fc47b24169bd84a4fcddd588df080a6e3b9835ea2edc5c15b",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/pamyu-revo-pompon-2012/wear.webp",
+      "alphaSourceSHA256": "aa45dc9bec155c60c84b689b424367675c3c13f8b55028bd3371e56f52d7d790",
+      "transparent": "assets/collection-cutouts-hq/pamyu-revo-pompon-2012-2k.webp",
+      "transparentSHA256": "712a3d8dda5f20dc6f42c20abea1792eed605f2382c61cb2a6e34bddf5f2ba8d",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "0c049a70-8c06-4a84-a818-015a197be014",
+      "alphaTask": "e47382a8-3a2c-4853-9194-465458df3c2b",
+      "solidRGBMeanDifference": 0.14084
     }
   ]
 }
