@@ -1303,6 +1303,44 @@
         "turnSHA256": "14849c2822e1fce0a309b683649c97339fe4ee095ec59e1c5827408045e74aab",
         "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; garment shoulders are actual sheer balloon sleeves, not body width. Underlying full/lite body head neck arms hands legs exact vertex coordinates. Not claiming mathematical 2D equality."
       }
+    },
+    {
+      "slug": "countdown-japan-2526-pink",
+      "source": "countdown-japan-2526-pink.webp",
+      "sourceSHA256": "2b28daf3447892b1e45f3bcf24232424d9bb4c6e1abaf2fe3c1b58707f7c4a64",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/countdown-japan-2526-pink/wear.webp",
+      "alphaSourceSHA256": "afe3153443f7b0f5475783a6b86acef2bc35cea95fb870fbada66c07416e240a",
+      "transparent": "assets/collection-cutouts-hq/countdown-japan-2526-pink-2k.webp",
+      "transparentSHA256": "8ae2e504345ac307c11449e2dfc490f0d48e50bc5e1d58067dcc56ca6a380224",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "Original 2K wearable reference; fixed PONPONPON body, empty flat garment transfer; three-background matte inspection",
+      "sourceTask": "2a344872-7620-4401-a1b5-3b09df4b5124",
+      "alphaTask": "8fc8cf9d-c137-4bc0-a2a8-dadc9ccb5aa7",
+      "solidRGBMeanDifference": 2.1300486498342965,
+      "wornBodyProvenance": {
+        "status": "visual-alignment-verified",
+        "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+        "bodyMasterSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+        "garmentOnlyReference": "assets/exhibition/countdown-japan-2526-pink/flat.webp",
+        "garmentOnlySHA256": "efa141f30d61171be57f3691a1244dd75d05ee7634c455a1293589433e4e4f04",
+        "initialTransferTask": "2a344872-7620-4401-a1b5-3b09df4b5124",
+        "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
+        "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
+        "turnTask": "b98a79a3-da08-44d1-97f0-7bf8acbecaaf",
+        "turnPanelOrder": [
+          "sideA-profile-inward",
+          "back",
+          "sideB-profile-inward"
+        ],
+        "turnReview": "実画像で左側面は右向き、中央背面、右側面は左向き、桃色の花びら・金色の短いスカート・水色帽子・白厚底靴と濃い桃色パンツの整合を確認。",
+        "turnSHA256": "5606492e04f305c2719e329c6ff104b1aaca5b346a8fcf42fd7b16bae61fc18f",
+        "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; garment shoulders are actual rosette and balloon sleeves, not body width. Underlying full/lite body head neck arms hands legs exact vertex coordinates. Not claiming mathematical 2D equality."
+      }
     }
   ]
 }

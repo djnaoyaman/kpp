@@ -909,5 +909,15 @@
     "lookEn": "Orange wide-brimmed hat and floral ruffles",
     "ready": true,
     "turnRatio": 0.6670560747663551
+  },
+  {
+    "slug": "countdown-japan-2526-pink",
+    "source": "/kpp/countdown-japan-2526-pink.webp",
+    "title": "COUNTDOWN JAPAN 25/26",
+    "titleEn": "COUNTDOWN JAPAN 25/26",
+    "look": "桃色の花びらとベルベットのパンツ",
+    "lookEn": "Pink organza petals and velvet trousers",
+    "ready": true,
+    "turnRatio": 0.6670560747663551
   }
 ]

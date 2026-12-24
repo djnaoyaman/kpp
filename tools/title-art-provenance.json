@@ -1581,6 +1581,35 @@
         "desktopMobile": true
       },
       "visualReview": "原図と2K透過題字の同寸比較、実画面PC1440日本語・SP390英語・SP320日本語、OGPと透過周辺、衣装4方向・3D・保存、横溢れなしを目視確認。"
+    },
+    {
+      "slug": "countdown-japan-2526-pink",
+      "asset": "assets/letters26/countdown-japan-2526-official.webp",
+      "artSHA256": "c49d6f47ae56f0ed59d35ec60bbfda7c878d019933002bf4fa64619845902f66",
+      "status": "approved-exact",
+      "sourcePage": "https://rockinon.com/news/detail/213947",
+      "sourceImage": "https://rockinon.com/images/entry/width:1200/213947/1",
+      "sourceOwner": "ロッキング・オン・ジャパン（主催者）",
+      "edition": "COUNTDOWN JAPAN 25/26、2025年12月27–31日 当年公式告知",
+      "position": "公式告知中央の白い二行の題字とrockin’on presents、二重の横長カプセルと2526。地球・朝日・協賛名は除外。",
+      "observed": "COUNTDOWN / JAPANの白い斜め太字、rockin’on presents、白い二重カプセルの中に抜きの2526。",
+      "referenceSHA256": "3ff5cc8f75a0b52532d39c3cf8dafca4478a2019c7c72496040f1608b69129a8",
+      "reason": "主催者による当年公式告知の実在題字を直接参照した2K非公式再現。",
+      "generationTask": "d745f875-2c6d-446d-afa2-a25ed24d0d68",
+      "reviewedAt": "2026-12-25T07:06:59+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "当年の主催者公式告知題字を参考にした非公式の再現。",
+      "comparison": "原図と2K透過生成を比較。COUNTDOWN / JAPAN、rockin’on presents、2526の字形と白いカプセル枠、透明な内抜き、白色のみを確認。細い輪郭と比率に微差あり。背景と協賛表示は除外。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      },
+      "visualReview": "原図と2K透過題字を同寸で照合し、白文字の可読性のため表示UIの背景を紺色に統一。PC1440/SP390/320日英実画面・OGP、全4着用方向・PNG保存を目視。"
     }
   ]
 }

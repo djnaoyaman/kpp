@@ -3462,6 +3462,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/luckyfes-orange-2026-2k.webp",
       "alphaSHA256": "080511474b0e8aaec5dafcb5426b15677b90ba357a9948789716d07ecea676d6",
       "alphaTask": "95228459-27c3-441f-bffd-995cc2170c00"
+    },
+    {
+      "slug": "countdown-japan-2526-pink",
+      "path": "countdown-japan-2526-pink.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        326,
+        9,
+        1295,
+        2502
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17649418371440032,
+      "subject": [
+        171,
+        440
+      ],
+      "placement": [
+        155,
+        20
+      ],
+      "wear": "assets/exhibition/countdown-japan-2526-pink/wear.webp",
+      "wearSHA256": "afe3153443f7b0f5475783a6b86acef2bc35cea95fb870fbada66c07416e240a",
+      "thumbnailSHA256": "2b28daf3447892b1e45f3bcf24232424d9bb4c6e1abaf2fe3c1b58707f7c4a64",
+      "sourceAlpha": "assets/collection-cutouts-hq/countdown-japan-2526-pink-2k.webp",
+      "alphaSHA256": "8ae2e504345ac307c11449e2dfc490f0d48e50bc5e1d58067dcc56ca6a380224",
+      "alphaTask": "8fc8cf9d-c137-4bc0-a2a8-dadc9ccb5aa7"
     }
   ]
 }
