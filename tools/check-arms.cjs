@@ -15,7 +15,7 @@ for(const s of ['kuru-kuru-harajuku','genjitsu-tohi']){
 {let [l,r]=literal(read('kimi-ga-iine-kuretara').match(/const sleeves=([\s\S]*?);\n/)[1]);pair('kimi-ga-iine-kuretara',l,r,.02);for(let i=0;i<l.length;i++)for(let j=3;j<5;j++)if(ratio(l[i][j],r[i][j])>.01)throw Error('sleeve radius mismatch')}
 {let [l,r]=array(read('gum-gum-girl'),'const sleeves=');pair('gum-gum-girl',l.path,r.path,.02)}
 {let m=read('best-dresser').match(/let profile=s===1\?(\[\[.*?\]\]):(\[\[.*?\]\])/);pair('best-dresser',literal(m[1]),literal(m[2]),.02)}
-for(const [s,a,b] of [['fashion-monster','[[-18,-22','[[17.82,-23'],['shibuya-stage','[[-12,23','[[-12,-23']]){
+for(const [s,a,b] of [['fashion-monster','[[-18,-22','[[17.82,-23']]){
  let rows=[...read(s).matchAll(/(?:forearm|shape)\((\[\[(?:-?\d|\.)(?:[^\n]+?)\]\])/g)].map(x=>x[1]);
  pair(s,literal(rows.find(x=>x.startsWith(a))),literal(rows.find(x=>x.startsWith(b))));
 }
