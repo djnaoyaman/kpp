@@ -8,7 +8,7 @@ for(const slug of ['toybox-honeycomb-2014','aquos-ushiwakamaru-2016','toybox-str
   const a=mesh(slug,lite), b=mesh('ponponpon',lite);
   for(const part of ['head','neck','arm','hand','leg']){
    const aa=positions(a,part,false),bb=positions(b,part,true);assert.equal(aa.length,bb.length);let delta=0;
-   for(let i=0;i<aa.length;i++){let v=aa[i],w=bb[i];if((slug.startsWith('toybox')||slug==='pamyu-revo-pompon-2012'||slug==='heavens-door-angel-2014')&&(part==='arm'||part==='hand')){let s=w[0]<0?-1:1,th=(slug==='toybox-strawberry-2014'?24:slug==='heavens-door-angel-2014'?34:28)*Math.PI/180,x=v[0]-s*17.153,y=v[1]+24.827;v=[s*17.153+x*Math.cos(th)-s*y*Math.sin(th),-24.827+y*Math.cos(th)+s*x*Math.sin(th),v[2]]}
+   for(let i=0;i<aa.length;i++){let v=aa[i],w=bb[i];if((slug.startsWith('toybox')||slug==='pamyu-revo-pompon-2012'||slug==='heavens-door-angel-2014')&&(part==='arm'||part==='hand')){let s=w[0]<0?-1:1,th=(slug==='toybox-strawberry-2014'?15:slug==='heavens-door-angel-2014'?15:slug==='pamyu-revo-pompon-2012'?20:28)*Math.PI/180,x=v[0]-s*17.153,y=v[1]+24.827;v=[s*17.153+x*Math.cos(th)-s*y*Math.sin(th),-24.827+y*Math.cos(th)+s*x*Math.sin(th),v[2]]}
     delta=Math.max(delta,...v.map((x,k)=>Math.abs(x-w[k])))}assert(delta<1e-5,slug+' '+part+' '+delta);
    console.log(slug,lite?'lite':'full',part,aa.length,delta)
   }
