@@ -642,5 +642,15 @@
     "lookEn": "Floral dress with roses and blue lace",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "cubic-2012-laforet",
+    "source": "/kpp/cubic-2012-laforet.webp",
+    "title": "ぱみゅぱみゅ革命 in ラフォーレ原宿",
+    "titleEn": "Pamyupamyu Revolution at Laforet Harajuku",
+    "look": "キューブのキルティングドレス",
+    "lookEn": "Quilted cube dress",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

@@ -2516,6 +2516,39 @@
         94,
         18
       ]
+    },
+    {
+      "slug": "cubic-2012-laforet",
+      "path": "cubic-2012-laforet.webp",
+      "wear": "assets/exhibition/cubic-2012-laforet/wear.webp",
+      "wearSHA256": "73410bbcd28a8a4ced1f7f471437ff2a1aa6632792d0b4604a35b3e5484fff3b",
+      "thumbnailSHA256": "ca56d83a75084c97bd175cb1c2295eab87427ecc9dc2cd823fd558ffd420415d",
+      "source": [
+        702,
+        1050
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        168,
+        1,
+        515,
+        1043
+      ],
+      "flag": "detected",
+      "scale": 0.42226,
+      "subject": [
+        147,
+        440
+      ],
+      "placement": [
+        96,
+        20
+      ]
     }
   ]
 }
