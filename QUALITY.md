@@ -68,6 +68,8 @@
 ## Exact PONPONPON body geometry (2026-12-24)
 The reference is the existing PONPONPON fitted raw cross-sections and transforms, not independently approximate profiles. Retain exact head, neck, shoulder-to-wrist and thigh-to-ankle lengths/radii; use canonical palm/fingers (only documented hand poses may differ). For modern lite models only anatomy uses the original grid minimum 16 and factors .39/.42; garment grids can remain optimized. Outer sleeves, stockings, gloves, shoes and props are independent garment meshes. A fully covered, absent leg mesh is explicitly N/A, never described as numerically verified. Use node tools/check-style-mannequin.cjs to compare actual full and lite vertices, and compare 0/32/90/180/270-degree renders with the original/reference for garment clipping, body shape and framing.
 
+2026-12-25: 数値一致に加え、PONPONPONと同じ投影・全身高で正面と側面を並べ、肩幅・首と頭の比率・胴の見え方・腕の張り出し・手の高さを実際に目視する。素体を太く・大きくせず、資料上必要なパフ袖やスカートのボリュームは服として維持する。衣装干渉を避けるための両腕の外転は最小限（通常0〜15度を試作し比較、超える場合は五方向で必要性・自然さ・干渉を記録）。手足の頂点寸法が一致しても、いかついシルエット・不自然なT/Aポーズ・手が衣装に埋まるものは不合格。着用・平置きの画像は無関係な3D修正で変更しない。
+
 
 ### 題字（タイトルアート）の史料再現ゲート（2026-12-25・宮崎直哉さんの指示）
 - **題字は創作ではなく視覚資料の再現。** 当時の実在する広告、CD／DVDジャケット、公演ポスター、公式配信告知等に実際に印刷・表示された文字を用いる。実物の題字画像それ自体を参照にして高精細に生成し、原図と全字・字形・構成・色を比較して合格させる。衣装や舞台セットの色・模様だけを借りて架空のロゴを作る旧方式は廃止。詳細は [TITLE-ART.md](TITLE-ART.md)。
