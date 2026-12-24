@@ -193,5 +193,34 @@
     ],
     "minCanvasMarginPx": 8,
     "exception": "Enlarge framing bounds only to fit costume or accessory extents; no arbitrary extra margin. Externally loaded garment-only meshes require actual browser confirmation."
+  },
+  "wornDisplay": {
+    "reference": "ponponpon",
+    "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+    "sha256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+    "sourcePixels": [
+      700,
+      1050
+    ],
+    "mode": "garment-only-transfer-on-fixed-PONPONPON-body",
+    "referenceOrder": [
+      "PONPONPON body master (first/edit source)",
+      "target costume (second/garment only)"
+    ],
+    "locked": [
+      "faceless ivory head and neck",
+      "body proportions and shoulder joints",
+      "upper and lower limbs, hands and feet",
+      "skin tone and texture",
+      "natural baseline pose"
+    ],
+    "allowedChanges": [
+      "costume",
+      "hairstyle",
+      "accessories",
+      "shoes",
+      "minimum pose adjustment required by the actual garment"
+    ],
+    "review": "Compare at matched scale front, both sides, rear; compare underlying 3D reference. Reject visually inconsistent body. Do not claim exact 2D geometry if unverified."
   }
 }

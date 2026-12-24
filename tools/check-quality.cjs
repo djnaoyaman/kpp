@@ -1,6 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=process.argv[2]||path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const wornMaster=JSON.parse(read('tools/mannequin-standard.json')).wornDisplay;assert.equal(wornMaster.bodyMaster,'assets/exhibition/ponponpon/wear.webp','PONPONPON must remain the wearable body master');assert.equal(require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(root,wornMaster.bodyMaster))).digest('hex'),wornMaster.sha256,'PONPONPON wearable master changed');
 const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(d=>d.isDirectory()?walk(path.join(p,d.name)):[path.join(p,d.name)]);
 const htmls=walk(root).filter(x=>x.endsWith('.html'));let looks=0,videos=0,images=0,art=0;
 const sitemap=read('sitemap.xml'),dict=JSON.parse(read('assets/readings.js').replace(/^window.KPP_READINGS=/,'').replace(/;\s*$/,''));
