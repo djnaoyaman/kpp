@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "method": "Accepted high-precision alpha or original intact display (pending); do not display rejected draft masks",
+  "version": 3,
+  "method": "High-resolution reviewed alpha, provisional earlier alpha, or intact original pending; never use rejected simple masks.",
   "items": [
     {
       "slug": "aquos-kimono-ballroom-2015",
@@ -35,12 +35,16 @@
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/budokan-fairy/wear.webp",
       "alphaSourceSHA256": "8822eb4b4598475c493c41a91069b3e62bfff6c853e85ac8decd674b5acc6701",
-      "transparent": "assets/collection-cutouts-hq/budokan-fairy.webp",
-      "transparentSHA256": "6053471f8c1aa26dd7ee131f21f593dda9427fef1ae90d80638f860d4ed6b4d0",
+      "transparent": "assets/collection-cutouts-hq/budokan-fairy-2k.webp",
+      "transparentSHA256": "e68615ac8c7ba5503de5f9ed5cd7fb9245661a35ccb879196096b4178d1ccf48",
       "dimensions": [
-        768,
-        1024
-      ]
+        1536,
+        2048
+      ],
+      "resolutionTreatment": "Runway faithful 2x source upscale; high-resolution alpha, fine laces and negative space retained",
+      "qualityReview": "2k-reviewed",
+      "upscaleTask": "92f5a97f-942a-4f12-bc15-62839da1d48f",
+      "alphaTask": "3370e7f5-ab8c-4f2c-a6e0-8dfca590f00b"
     },
     {
       "slug": "budokan-patchwork",
@@ -72,7 +76,8 @@
       "dimensions": [
         768,
         1024
-      ]
+      ],
+      "qualityReview": "provisional-low-resolution"
     },
     {
       "slug": "candy-wave-rose-2022",
@@ -96,7 +101,8 @@
       "dimensions": [
         744,
         1024
-      ]
+      ],
+      "qualityReview": "provisional-low-resolution"
     },
     {
       "slug": "coachella-stars",
@@ -120,7 +126,8 @@
       "dimensions": [
         702,
         1050
-      ]
+      ],
+      "qualityReview": "provisional-low-resolution"
     },
     {
       "slug": "coca-cola-halloween-reporter-2015",
@@ -216,7 +223,8 @@
       "dimensions": [
         702,
         1050
-      ]
+      ],
+      "qualityReview": "provisional-low-resolution"
     },
     {
       "slug": "izumo-otohime-2019",
@@ -296,7 +304,8 @@
       "dimensions": [
         768,
         1024
-      ]
+      ],
+      "qualityReview": "provisional-low-resolution"
     },
     {
       "slug": "mottai-pajamas",
@@ -368,7 +377,8 @@
       "dimensions": [
         768,
         1024
-      ]
+      ],
+      "qualityReview": "provisional-low-resolution"
     },
     {
       "slug": "seibu-kpp-train-2016",
@@ -384,7 +394,8 @@
       "dimensions": [
         702,
         1050
-      ]
+      ],
+      "qualityReview": "provisional-low-resolution"
     },
     {
       "slug": "shibuya-furisode",
