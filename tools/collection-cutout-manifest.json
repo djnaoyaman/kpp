@@ -984,6 +984,25 @@
       "sourceTask": "0f6bf533-6ff1-421e-9275-37fb06da4633",
       "alphaTask": "ec5c0553-32ae-425d-8891-78d8a2bb9a71",
       "solidRGBMeanDifference": 0.058922
+    },
+    {
+      "slug": "aquos-ushiwakamaru-2016",
+      "source": "aquos-ushiwakamaru-2016.webp",
+      "sourceSHA256": "fe022c62eb66148f84e1e3a57787f2c4515205366cac1b1816b6ca7762b627b0",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/aquos-ushiwakamaru-2016/wear.webp",
+      "alphaSourceSHA256": "4a14354db7cfa4b16d8d107c6ff349f4d4c503ce2e6d9003cf59c26a73d1634f",
+      "transparent": "assets/collection-cutouts-hq/aquos-ushiwakamaru-2016-2k.webp",
+      "transparentSHA256": "08b254f15ef52c2b7db0217d1133e8ec6bba8625353d0b70ef7befd31248dbae",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "25c60a50-0e99-446c-85f0-17fec157920e",
+      "alphaTask": "65218bb1-69d2-4eb8-ab10-72cd669476ef",
+      "solidRGBMeanDifference": 0.05177
     }
   ]
 }

@@ -798,5 +798,15 @@
     "lookEn": "The honeycomb toy-box dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "aquos-ushiwakamaru-2016",
+    "source": "/kpp/aquos-ushiwakamaru-2016.webp",
+    "title": "AQUOS 4K",
+    "titleEn": "AQUOS 4K",
+    "look": "牛若丸の花文様と赤い袴",
+    "lookEn": "Ushiwakamaru floral robes and red hakama",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

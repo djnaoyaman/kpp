@@ -3044,6 +3044,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/toybox-honeycomb-2014-2k.webp",
       "alphaSHA256": "812024b53edff1d0504fedf11681018cf16145bb0147454fd0f6c429893eb95c",
       "alphaTask": "ec5c0553-32ae-425d-8891-78d8a2bb9a71"
+    },
+    {
+      "slug": "aquos-ushiwakamaru-2016",
+      "path": "aquos-ushiwakamaru-2016.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        242,
+        35,
+        1391,
+        2518
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17720499395892067,
+      "subject": [
+        203,
+        440
+      ],
+      "placement": [
+        139,
+        20
+      ],
+      "wear": "assets/exhibition/aquos-ushiwakamaru-2016/wear.webp",
+      "wearSHA256": "4a14354db7cfa4b16d8d107c6ff349f4d4c503ce2e6d9003cf59c26a73d1634f",
+      "thumbnailSHA256": "fe022c62eb66148f84e1e3a57787f2c4515205366cac1b1816b6ca7762b627b0",
+      "sourceAlpha": "assets/collection-cutouts-hq/aquos-ushiwakamaru-2016-2k.webp",
+      "alphaSHA256": "08b254f15ef52c2b7db0217d1133e8ec6bba8625353d0b70ef7befd31248dbae",
+      "alphaTask": "65218bb1-69d2-4eb8-ab10-72cd669476ef"
     }
   ]
 }
