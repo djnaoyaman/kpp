@@ -879,5 +879,15 @@
     "lookEn": "Candy-colored runway outfit",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "gu-fashion-invader-2013",
+    "source": "/kpp/gu-fashion-invader-2013.webp",
+    "title": "GU おしゃれインベーダー",
+    "titleEn": "GU Fashion Invader",
+    "look": "銀髪の宇宙人と縦縞パンツ",
+    "lookEn": "Silver-haired alien and striped trousers",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]

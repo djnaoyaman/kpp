@@ -1189,6 +1189,44 @@
         "turnReview": "Visually compared all three actual panel images to PON master: true profiles inward, central back, no front view. Asymmetric costume details maintained.",
         "turnSHA256": "08bd748049b68020eb1a79ba3ac7095bbe685bb3315acae990b895a4e00be55d"
       }
+    },
+    {
+      "slug": "gu-fashion-invader-2013",
+      "source": "gu-fashion-invader-2013.webp",
+      "sourceSHA256": "da9cd7395ea4ef4d2c3faa4f1423e9288b52ca58f5ac273c2eea38957c335092",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/gu-fashion-invader-2013/wear.webp",
+      "alphaSourceSHA256": "9428691841f6fb29f88a84c4385ffaaf586c1f9630da408211b11c53a28b084b",
+      "transparent": "assets/collection-cutouts-hq/gu-fashion-invader-2013-2k.webp",
+      "transparentSHA256": "996fc1da36be86bccbdf3efcd73a82bcdf5e4188050e6a2e9dc12bd1c06cc235",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "Original 2K wearable reference; fixed PONPONPON body, empty flat garment transfer; three-background matte inspection",
+      "sourceTask": "d4e4f18a-388a-4d3b-b773-0d75b0ca43e2",
+      "alphaTask": "3bb7c144-a202-438d-afd8-66f6e0692fab",
+      "solidRGBMeanDifference": 1.5569351653221288,
+      "wornBodyProvenance": {
+        "status": "visual-alignment-verified",
+        "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+        "bodyMasterSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+        "garmentOnlyReference": "assets/exhibition/gu-fashion-invader-2013/flat.webp",
+        "garmentOnlySHA256": "9725c53dc09d0e70014191ef026e394c6bf7f01d647ade95284d8bd805bca79a",
+        "initialTransferTask": "d4e4f18a-388a-4d3b-b773-0d75b0ca43e2",
+        "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
+        "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
+        "turnTask": "bb4cf443-506b-42ec-bab0-3355757497cf",
+        "turnPanelOrder": [
+          "sideA-profile-inward",
+          "back",
+          "sideB-profile-inward"
+        ],
+        "turnReview": "実画像で左側面は右向き、中央背面、右側面は左向き、背面シャツ無地・縦縞・金色厚底靴と髪の整合を確認。",
+        "turnSHA256": "51495ba99fbeba8266f7942240140ec5d3c4a1ba54bd873a533c74afa1365907",
+        "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; headpiece is prosthetic accessory. Underlying full/lite body head neck arms hands legs exact vertex coordinates; glove colors only change. Not claiming mathematical 2D equality. 5方向full/lite・PC1440/SP390/320、背景三色の輪郭と布飾り、レースのない衣装の輪郭を原寸で確認。素材に映った桃色の反射は微量残るが、外周の影や背景矩形・大きな欠落なし。PNGは2560×2560のブラウザ生成検証。"
+      }
     }
   ]
 }

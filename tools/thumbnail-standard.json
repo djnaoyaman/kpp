@@ -3348,6 +3348,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/rune-boutique-runway-2011-2k.webp",
       "alphaSHA256": "26a7defd3093c6e97af617eea3c4103ac592c6534d4455bb899d83496f26c2b4",
       "alphaTask": "a1738f5a-8cae-404e-80f1-4fd2172aeb6f"
+    },
+    {
+      "slug": "gu-fashion-invader-2013",
+      "path": "gu-fashion-invader-2013.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        440,
+        14,
+        1243,
+        2501
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.1769199839163651,
+      "subject": [
+        142,
+        440
+      ],
+      "placement": [
+        169,
+        20
+      ],
+      "wear": "assets/exhibition/gu-fashion-invader-2013/wear.webp",
+      "wearSHA256": "9428691841f6fb29f88a84c4385ffaaf586c1f9630da408211b11c53a28b084b",
+      "thumbnailSHA256": "da9cd7395ea4ef4d2c3faa4f1423e9288b52ca58f5ac273c2eea38957c335092",
+      "sourceAlpha": "assets/collection-cutouts-hq/gu-fashion-invader-2013-2k.webp",
+      "alphaSHA256": "996fc1da36be86bccbdf3efcd73a82bcdf5e4188050e6a2e9dc12bd1c06cc235",
+      "alphaTask": "3bb7c144-a202-438d-afd8-66f6e0692fab"
     }
   ]
 }

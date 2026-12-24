@@ -1384,6 +1384,34 @@
         "desktopMobile": true
       },
       "visualReview": "原図と比較、実ブラウザ PC1440日本語、SP390英語、SP320日本語。題字全行の表示、透過、出典、3D・着用・平置きを確認。"
+    },
+    {
+      "slug": "gu-fashion-invader-2013",
+      "asset": "assets/letters26/gu-fashion-invader-official-2013.svg",
+      "artSHA256": "f4859462163eb74e40e8139a5bd92335166c58707d66792b6a4f2158317d9be7",
+      "status": "approved-exact",
+      "sourcePage": "https://www.fastretailing.com/jp/ir/library/pdf/presen130305_gu.pdf#page=16",
+      "sourceImage": "https://news.mynavi.jp/article/20130306-GU/images/003l.jpg",
+      "sourceOwner": "株式会社ジーユー／ファーストリテイリング（公式2013年春夏事業説明、発表会で提示した新ロゴのマイナビ写真）",
+      "edition": "2013年3月5日GU春夏新キャンペーン発表資料16頁",
+      "position": "公式発表資料の見出し「おしゃれインベーダー」と右下の新GUロゴ。題字とロゴのみ別背景に組み直した。",
+      "observed": "濃紺正方形と黄のGU文字／濃紺の太い日本語角ゴシック見出し。",
+      "referenceSHA256": "2e8080858799543d0cdb1099b704406732a09ce2571131c1a2adbe2c0bd50c5f",
+      "reason": "当該発表会の公式発表資料にある題字とロゴから独立して描き起こした。",
+      "reviewedAt": "2026-12-25T05:25:10+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "当時の公式発表資料の題字と新ロゴを参考にした非公式の描き起こし。",
+      "comparison": "公式の新ロゴとプレス発表資料の見出しを実見して、実在する文字・配色をベクターで再現。公式資料の文字と色の微差、別レイアウトであることを明記。新規に独自キャンペーンロゴを創作していない。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      },
+      "visualReview": "公式資料と新ロゴの当時写真を照合、SVG文字・配色・輪郭を実画面で確認。PC1440、日本語SP320と英語SP390の題字・3D・画像表示・水平スクロール、透明背景、OGPの確認済み。"
     }
   ]
 }
