@@ -242,3 +242,27 @@
 .accessPrefs button,#ppp-study .accessPrefs button{min-height:44px!important}
 .kx-archive-note{font-size:12px;font-weight:700;line-height:1.6;padding:9px var(--side,5vw) 0;color:#63435b;text-align:center}
 .kx-archive-note a{text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+
+/* Device-independent line icons; no emoji glyphs or font fallback for navigation. */
+.kx-line-icon{display:inline-block;width:1em;height:1em;vertical-align:-.13em;flex:none;color:inherit;overflow:visible}
+#wardrobe i .kx-line-icon{width:16px;height:16px}
+.kx-recent-arrow .kx-line-icon{width:24px;height:24px;vertical-align:middle}
+#ppp-study .kx-pager-arrow .kx-line-icon{width:26px;height:26px;display:block}
+.kx-spin .kx-spin-mark{width:29px;height:29px;flex:none}
+.kx-collection-back .kx-line-icon{margin-inline-start:4px;width:15px;height:15px}
+.kx-banner nav .kx-line-icon,.kx-read .kx-line-icon{margin-inline-start:5px}
+
+/* Clothing is the principal exhibit, not the side previews. */
+.kx-reel{grid-template-columns:minmax(0,.62fr) minmax(0,1.76fr) minmax(0,.62fr)}
+@media(max-width:760px){
+ .kx-discovery{margin-inline:3vw;padding:12px}
+ .kx-reel{position:relative;grid-template-columns:minmax(0,15px) minmax(0,1fr) minmax(0,15px);gap:5px;padding:8px;overflow:hidden;align-items:center}
+ .kx-reel-side{width:62px;max-width:none;opacity:.78;transform:none}
+ .kx-reel-side:first-child{justify-self:end}.kx-reel-side:last-child{justify-self:start}
+ .kx-reel-center{width:100%;border-width:3px}
+ .kx-spin .kx-spin-mark{width:24px;height:24px}
+}
+@media(max-width:360px){.kx-reel{grid-template-columns:minmax(0,8px) minmax(0,1fr) minmax(0,8px);gap:4px;padding:6px}.kx-reel-side{width:51px}}
+/* Draw the selection marker as geometry rather than a font symbol. */
+.kx-reel-center:after{content:'';width:26px;height:20px;padding:0}
+.kx-reel-center:before{content:'';position:absolute;width:12px;height:9px;top:5px;left:50%;transform:translateX(-50%);background:#38102e;clip-path:polygon(0 0,100% 0,50% 100%);z-index:2;pointer-events:none}

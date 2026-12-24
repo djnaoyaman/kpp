@@ -2,6 +2,10 @@
 const root='/kpp/assets/exhibition/', lang=new URLSearchParams(location.search).get('lang')==='en'||document.documentElement.lang==='en';
 const t=(ja,en)=>lang?en:ja;
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e};
+function lineIcon(direction,cls=''){
+ const paths={left:'M15 5L8 12L15 19',right:'M9 5L16 12L9 19',up:'M12 20V4M5 11L12 4L19 11',spin:'M20 7a9 9 0 1 0 1 9M20 3v5h-5'};
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','kx-line-icon '+cls);svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','2.2');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',paths[direction]);svg.append(path);return svg;
+}
 const pick=(key)=>{try{return sessionStorage.getItem(key)||'wear'}catch{return 'wear'}};
 const save=(key,val)=>{try{sessionStorage.setItem(key,val)}catch{}};
 function controls(options,fn){const group=el('div','kx-ex-controls plain');group.setAttribute('role','group');const buttons=options.map(([value,label])=>{const b=el('button','',label);b.type='button';b.onclick=()=>fn(value);group.append(b);return [value,b]});return {group,set:v=>buttons.forEach(([value,b])=>b.setAttribute('aria-pressed',String(v===value)))}}
@@ -34,7 +38,7 @@ function installPager(rows,slug){
    const a=el('a','kx-pager-card '+(back?'kx-pager-prev':'kx-pager-next'));
    a.href=link(r,exhibit);a.rel=back?'prev':'next';
    a.setAttribute('aria-label',labelText+' · '+label(r)+' · '+look(r));
-   const arrow=el('span','kx-pager-arrow',back?'‹':'›');arrow.setAttribute('aria-hidden','true');
+   const arrow=el('span','kx-pager-arrow');arrow.setAttribute('aria-hidden','true');arrow.append(lineIcon(back?'left':'right'));
    const words=el('span','kx-pager-words');
    words.append(el('span','kx-pager-direction',labelText),el('b','kx-pager-name',label(r)));
    if(expanded&&!exhibit)words.append(el('span','kx-pager-look',look(r)));
@@ -90,7 +94,7 @@ function installRoulette(rows,onMode){
  function refill(){deck=pool.map((_,i)=>i).filter(i=>i!==at);for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}}refill();
  const buttons=controls(modeOptions,m=>{if(!spinning)onMode(m)});buttons.group.classList.add('kx-discovery-modes');buttons.group.setAttribute('aria-label',t('ルーレットの展示方法','Roulette display mode'));intro.append(buttons.group);
  const spin=el('button','kx-spin');
- spin.type='button';spin.append(el('span','kx-spin-mark','↻'),el('span','kx-spin-label',t('ルーレットを回す','Spin the roulette')));intro.append(spin);
+ spin.type='button';spin.append(lineIcon('spin','kx-spin-mark'),el('span','kx-spin-label',t('ルーレットを回す','Spin the roulette')));intro.append(spin);
  const hint=el('p','kx-discovery-hint',t('止まった衣装をタップすると展示へ。','Tap the selected costume to open its exhibition.'));intro.append(hint);
  const view=el('div','kx-discovery-view');
  const reel=el('div','kx-reel');reel.setAttribute('aria-hidden','true');
@@ -132,8 +136,8 @@ function installRecent(){
  const box=document.querySelector('.kx-updates'),rail=box?.querySelector('.kx-recent'),head=box?.querySelector(':scope > div');
  if(!rail||!head||rail.children.length<2||box.querySelector('.kx-recent-actions'))return;
  const total=rail.children.length;head.classList.add('kx-recent-head');
- const actions=el('div','kx-recent-actions'),prev=el('button','kx-recent-arrow','‹'),next=el('button','kx-recent-arrow','›'),expand=el('button','kx-recent-expand',t('全'+total+'着','All '+total));
- prev.type=next.type=expand.type='button';prev.setAttribute('aria-label',t('前の新着衣装','Previous new costumes'));next.setAttribute('aria-label',t('次の新着衣装','Next new costumes'));expand.setAttribute('aria-expanded','false');
+ const actions=el('div','kx-recent-actions'),prev=el('button','kx-recent-arrow'),next=el('button','kx-recent-arrow'),expand=el('button','kx-recent-expand',t('全'+total+'着','All '+total));
+ prev.append(lineIcon('left'));next.append(lineIcon('right'));prev.type=next.type=expand.type='button';prev.setAttribute('aria-label',t('前の新着衣装','Previous new costumes'));next.setAttribute('aria-label',t('次の新着衣装','Next new costumes'));expand.setAttribute('aria-expanded','false');
  rail.id='recent-shelf';[prev,next,expand].forEach(b=>b.setAttribute('aria-controls',rail.id));
  rail.tabIndex=0;actions.append(prev,next,expand);head.append(actions);
  function sync(){let expanded=box.classList.contains('kx-recent-expanded');prev.disabled=expanded||rail.scrollLeft<=1;next.disabled=expanded||rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-1}
@@ -151,14 +155,14 @@ function improveCollection(){
  for(const section of sections){
   const n=section.querySelectorAll('article[id^="look"]').length,tab=tabs.querySelector('a[href="#'+section.id+'"]');
   if(tab?.querySelector('i'))tab.querySelector('i').textContent=String(n).padStart(2,'0');
-  const back=el('a','kx-collection-back',t('目次へ戻る','Contents')+' ↑');back.href='#chapters';section.querySelector('.band')?.append(back);
+  const back=el('a','kx-collection-back',t('目次へ戻る','Contents'));back.append(lineIcon('up'));back.href='#chapters';section.querySelector('.band')?.append(back);
  }
  const compact=el('button','kx-collection-toggle',t('コンパクト表示','Compact view'));compact.type='button';compact.setAttribute('aria-pressed','false');
  const bar=el('div','kx-collection-mode');bar.append(compact,el('span','',t('衣装だけを一覧する／読み物を開く','Browse the costumes or read the studies')));
  tabs.after(bar);compact.onclick=()=>{const active=document.body.classList.toggle('kx-collection-compact');compact.setAttribute('aria-pressed',String(active));compact.textContent=active?t('読み物表示','Detailed view'):t('コンパクト表示','Compact view')};
 }
 
-async function run(){const res=await fetch(root+'manifest.json',{cache:'no-cache'});if(!res.ok)return;const rows=await res.json();const map=new Map(rows.map(r=>[r.slug,r]));for(const a of document.querySelectorAll('.kx-menu a,.kx-header nav a,.kx-tools a')){const copy=a.cloneNode(true);copy.querySelectorAll('rt,rp').forEach(x=>x.remove());const val=copy.textContent.trim();if(/^全\d+着を探す$/.test(val))a.textContent='全'+rows.length+'着を探す';else if(/^All \d+ looks$/.test(val))a.textContent='All '+rows.length+' looks';}const css=document.createElement('link');css.rel='stylesheet';css.href='/kpp/assets/exhibition.css?v=5';document.head.append(css);improveCollection();
+async function run(){const res=await fetch(root+'manifest.json',{cache:'no-cache'});if(!res.ok)return;const rows=await res.json();const map=new Map(rows.map(r=>[r.slug,r]));for(const a of document.querySelectorAll('.kx-menu a,.kx-header nav a,.kx-tools a')){const copy=a.cloneNode(true);copy.querySelectorAll('rt,rp').forEach(x=>x.remove());const val=copy.textContent.trim();if(/^全\d+着を探す$/.test(val))a.textContent='全'+rows.length+'着を探す';else if(/^All \d+ looks$/.test(val))a.textContent='All '+rows.length+' looks';}const css=document.createElement('link');css.rel='stylesheet';css.href='/kpp/assets/exhibition.css?v=6';document.head.append(css);improveCollection();
 const list=document.querySelector('#wardrobe');if(list){const cards=[...list.querySelectorAll('li>a')].map(a=>{const img=a.querySelector('img'),slug=new URL(a.href).pathname.split('/').filter(Boolean).pop();if(!img)return null;return {a,img,r:map.get(slug),src:img.getAttribute('src'),alt:img.alt}}).filter(Boolean);
 let syncRoulette=null;const toolbar=el('div','kx-ex-toolbar'),status=el('span','kx-ex-status');const ctrl=controls(modeOptions,set);toolbar.append(ctrl.group,status);list.before(toolbar);
 function set(mode){ctrl.set(mode);save(modeKey,mode);for(const {a,img,r,src,alt} of cards){const ready=r?.ready;const unavailable=mode==='flat'&&!ready;a.classList.toggle('kx-ex-pending',unavailable);a.classList.toggle('kx-ex-ready',!!ready);img.style.visibility=unavailable?'hidden':'';img.src=ready?(mode==='wear'?r.source:root+r.slug+'/flat.webp'):src;img.alt=ready?(lang&&r.titleEn?r.titleEn:r.title)+' '+(lang&&r.lookEn?r.lookEn:r.look)+' '+(mode==='flat'?t('平置き展示','flat lay'):t('着用展示','worn display')):alt;let label=a.querySelector('.kx-ex-label');if(unavailable&&!label){label=el('small','kx-ex-label',t('平置き展示 準備中','Flat lay in preparation'));a.querySelector('div')?.append(label)}if(label)label.hidden=!unavailable;}

@@ -14,6 +14,7 @@ const categories=[...collection.matchAll(/<div class="kick">[^<]*?([0-9]+)場面
 for(const file of fs.readdirSync(path.join(root,'features'),{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>'features/'+x.name+'/index.html').concat(['features/index.html'])){
  const s=read(file);const counts=[...s.matchAll(/全(\d+)着を探す|All (\d+) looks/g)].map(m=>+(m[1]||m[2]));assert(counts.length>0&&counts.every(n=>n===rows.length),file+' stale count');
 }
+for(const file of ['index.html','en/index.html',...rows.map(r=>r.slug+'/index.html'),...fs.readdirSync(path.join(root,'features'),{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>'features/'+x.name+'/index.html')]){assert(!/[↗→↖↘↙➡⬅⬆⬇][\uFE0F]?/.test(read(file)),file+' decorative arrow glyph');}
 for(const file of ['assets/catalogue.js','assets/exhibition.js','assets/enhance.js'])new vm.Script(read(file),{filename:file});
 assert(read('assets/exhibition.js').includes('function installRoulette'));
 console.log('UX static checks:',rows.length,'costumes; ',extras,'extras; JA/EN nav + 7 feature menus + script syntax.');
