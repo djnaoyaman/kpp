@@ -3249,29 +3249,29 @@
         0
       ],
       "box": [
-        426,
-        13,
-        1255,
-        2511
+        385,
+        10,
+        1266,
+        2522
       ],
       "flag": "reviewed-alpha",
       "method": "reviewed-alpha",
       "qualityReview": "thumbnail-reviewed",
-      "scale": 0.17614091273018415,
+      "scale": 0.1751592356687898,
       "subject": [
-        146,
+        154,
         440
       ],
       "placement": [
-        167,
+        163,
         20
       ],
       "wear": "assets/exhibition/space-theater-white-2013/wear.webp",
-      "wearSHA256": "f06d676e6d7b0231a7064dca1910a17bee0f592b35a23f9587580293e4593cc7",
-      "thumbnailSHA256": "e66985fe2794689159d2ef5a2e7e9705053366cf04c818bc8021e5507679d90d",
+      "wearSHA256": "ac72b1b36c80a7fe6f741c766ad79df275fa201bb8900c5d4339c6006cb6c6c3",
+      "thumbnailSHA256": "db1c474097a9a92194aeedd652d94f54e47f1a6f39cf18eca2d695fc685a3286",
       "sourceAlpha": "assets/collection-cutouts-hq/space-theater-white-2013-2k.webp",
-      "alphaSHA256": "db183a417ec91cabacc5fd78ea33c016ecce7b58a8300aacc26956bb1cd6fe9d",
-      "alphaTask": "bd3d5760-ba86-41d5-9c0b-3dc552d0d4c4"
+      "alphaSHA256": "251366ce6b89df8212c83ade6613623fc7ab799acf1dde9adde567daea8c6789",
+      "alphaTask": "4dd8a3fb-fda1-4a5f-9eb1-8fb719c28d2f"
     },
     {
       "slug": "magical-castle-light-pink-2014",

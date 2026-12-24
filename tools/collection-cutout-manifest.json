@@ -1083,21 +1083,34 @@
     {
       "slug": "space-theater-white-2013",
       "source": "space-theater-white-2013.webp",
-      "sourceSHA256": "e66985fe2794689159d2ef5a2e7e9705053366cf04c818bc8021e5507679d90d",
+      "sourceSHA256": "db1c474097a9a92194aeedd652d94f54e47f1a6f39cf18eca2d695fc685a3286",
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/space-theater-white-2013/wear.webp",
-      "alphaSourceSHA256": "f06d676e6d7b0231a7064dca1910a17bee0f592b35a23f9587580293e4593cc7",
+      "alphaSourceSHA256": "ac72b1b36c80a7fe6f741c766ad79df275fa201bb8900c5d4339c6006cb6c6c3",
       "transparent": "assets/collection-cutouts-hq/space-theater-white-2013-2k.webp",
-      "transparentSHA256": "db183a417ec91cabacc5fd78ea33c016ecce7b58a8300aacc26956bb1cd6fe9d",
+      "transparentSHA256": "251366ce6b89df8212c83ade6613623fc7ab799acf1dde9adde567daea8c6789",
       "dimensions": [
         1712,
         2560
       ],
       "qualityReview": "2k-reviewed",
-      "resolutionTreatment": "verified original 2K master",
-      "sourceTask": "b6b993c8-6354-49e2-a6bf-4c89cd6d35b6",
-      "alphaTask": "bd3d5760-ba86-41d5-9c0b-3dc552d0d4c4",
-      "solidRGBMeanDifference": 0.06781452256
+      "resolutionTreatment": "2K fixed PONPONPON first-reference body and flat garment transfer; localized hair/hem correction; matte reviewed",
+      "sourceTask": "0d42d0d4-ff3f-4b37-a647-3642307eb9a2",
+      "alphaTask": "4dd8a3fb-fda1-4a5f-9eb1-8fb719c28d2f",
+      "solidRGBMeanDifference": 0.07917262295681064,
+      "wornBodyProvenance": {
+        "status": "visual-alignment-verified",
+        "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+        "bodyMasterSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+        "garmentOnlyReference": "assets/exhibition/space-theater-white-2013/flat.webp",
+        "garmentOnlySHA256": "c66eea5e79e65edcebb4fc1b268e4e21b47caad2599650243d07a1247ff44d24",
+        "initialTransferTask": "35987c63-78a5-48c7-b712-fd139ca582ee",
+        "localizedHairHemCorrectionTask": "0d42d0d4-ff3f-4b37-a647-3642307eb9a2",
+        "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
+        "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
+        "turnTask": "dd881449-ef5c-42f7-849d-3ff9a0b3c2b0",
+        "review": "PON initial body primary + flat garment no body secondary. Same-scale visual comparison: pose, blank face, neck, shoulders, arms/hands and knees/calves/ankles consistent. Hair and hem localized correction only. Side/rear/side from PON turn master. No claim of mathematically identical 2D surfaces; 3D canonical retained. Sheer white sleeve shows pink studio-lit tint, matte background holes preserved."
+      }
     },
     {
       "slug": "magical-castle-light-pink-2014",
