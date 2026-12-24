@@ -558,7 +558,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand';n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
+  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand'||(part==='leg'&&n===42&&m===42);n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -896,6 +896,8 @@ function makeCostume(lite){
 }
 
 {
+ // The opaque satin trousers completely cover the reference legs. Keep the exact anatomical mesh in an inactive render layer instead of allowing skin to protrude through fabric.
+ layer=9;for(const side of [-1,1]){part='leg';mirror=side;shape([[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]],porcelain,.1,42,3,(x,y,z)=>[side*x,y,z]);}mirror=1;layer=0;
  part='pants';
  const cloth=0xefc8d5,liner=0xdcb1c2,basting=0xd6a5b7;
  const seat=[
