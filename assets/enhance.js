@@ -279,4 +279,4 @@
 })()
 
 
-;(()=>{const s=document.createElement('script');s.src='/kpp/assets/exhibition.js?v=5';document.head.append(s)})();
+;(()=>{const s=document.createElement('script');s.src='/kpp/assets/exhibition.js?v=6';document.head.append(s)})();

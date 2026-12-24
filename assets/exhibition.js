@@ -57,7 +57,11 @@ function installPager(rows,slug){
  const title=el('strong','',t('次の衣装へ','Continue exploring'));
  const index=el('a','kx-pager-index',t('全衣装一覧','All costumes'));
  index.href=(lang?'/kpp/en/':'/kpp/')+'#indexPane';
- head.append(title,position(),index);
+ try{const saved=JSON.parse(sessionStorage.getItem('kpp.catalogue.return')||'null');if(saved&&saved.lang===(lang?'en':'ja')&&saved.slug===location.pathname&&typeof saved.url==='string'){
+  const u=new URL(saved.url,location.origin);
+  if(u.origin===location.origin&&u.pathname===(lang?'/kpp/en/':'/kpp/')&&u.hash==='#indexPane'){u.searchParams.set('return','1');index.href=u.pathname+u.search+u.hash;index.textContent=t('一覧に戻る','Back to results');}
+ }}catch{}
+ const shortcuts=el('div','kx-pager-shortcuts');const random=el('a','kx-pager-index kx-pager-random',t('ルーレット','Roulette'));random.href=(lang?'/kpp/en/':'/kpp/')+'#roulette';shortcuts.append(index,random);head.append(title,position(),shortcuts);
  const grid=el('div','kx-pager-bottom-grid');
  grid.append(direction(prev,true,true),direction(next,false,true));
  bottom.append(head,grid);main.after(bottom);
@@ -69,12 +73,97 @@ function installPager(rows,slug){
  };
 }
 
-async function run(){const res=await fetch(root+'manifest.json',{cache:'no-cache'});if(!res.ok)return;const rows=await res.json();const map=new Map(rows.map(r=>[r.slug,r]));for(const a of document.querySelectorAll('.kx-menu a')){const copy=a.cloneNode(true);copy.querySelectorAll('rt,rp').forEach(x=>x.remove());const val=copy.textContent.trim();if(/^全\d+着を探す$/.test(val))a.textContent='全'+rows.length+'着を探す';else if(/^All \d+ looks$/.test(val))a.textContent='All '+rows.length+' looks';}const css=document.createElement('link');css.rel='stylesheet';css.href='/kpp/assets/exhibition.css?v=4';document.head.append(css);
+// One playful discovery station for the complete collection, independent of the 32-look runway.
+// It uses only the approved exhibition images and never opens a page automatically.
+function installRoulette(rows,onMode){
+ const board=document.querySelector('#news.kx-board'),list=document.querySelector('#wardrobe'),mount=document.getElementById('roulette');
+ if(!board||!list||mount?.classList.contains('kx-discovery'))return null;
+ const pool=rows.filter(r=>r.ready&&r.source&&/^[a-z0-9][a-z0-9-]*$/.test(r.slug));
+ if(pool.length<2)return null;
+ const section=el('section','kx-discovery');section.id='roulette';section.setAttribute('aria-label',t('衣装ルーレット','Costume roulette'));
+ const intro=el('div','kx-discovery-intro');
+ const badge=el('span','kx-discovery-kicker','COSTUME ROULETTE');
+ const title=el('h2','',t('次は、どの衣装？','What will you discover?'));
+ const note=el('p','kx-discovery-note',t('全'+pool.length+'着から、まだ知らない一着へ。着用と平置きを切り替えて、回してみよう。','Discover a look from all '+pool.length+' costumes. Switch the display and give it a spin.'));
+ intro.append(badge,title,note);
+ let mode=pick(modeKey),at=Math.floor(Math.random()*pool.length),spinning=false,deck=[];
+ function refill(){deck=pool.map((_,i)=>i).filter(i=>i!==at);for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}}refill();
+ const buttons=controls(modeOptions,m=>{if(!spinning)onMode(m)});buttons.group.classList.add('kx-discovery-modes');buttons.group.setAttribute('aria-label',t('ルーレットの展示方法','Roulette display mode'));intro.append(buttons.group);
+ const spin=el('button','kx-spin');
+ spin.type='button';spin.append(el('span','kx-spin-mark','↻'),el('span','kx-spin-label',t('ルーレットを回す','Spin the roulette')));intro.append(spin);
+ const hint=el('p','kx-discovery-hint',t('止まった衣装をタップすると展示へ。','Tap the selected costume to open its exhibition.'));intro.append(hint);
+ const view=el('div','kx-discovery-view');
+ const reel=el('div','kx-reel');reel.setAttribute('aria-hidden','true');
+ const makeTile=(cls)=>{const tile=el('div','kx-reel-tile '+cls),img=el('img','');img.width=480;img.height=480;img.alt='';img.decoding='async';tile.append(img);reel.append(tile);return {tile,img}};
+ const previous=makeTile('kx-reel-side'),center=makeTile('kx-reel-center'),next=makeTile('kx-reel-side');view.append(reel);
+ const result=el('div','kx-discovery-result');result.setAttribute('aria-live','polite');result.setAttribute('aria-atomic','true');
+ const resultText=el('div','kx-discovery-description'),current=el('strong','kx-discovery-title'),look=el('span','kx-discovery-look');resultText.append(current,look);
+ const open=el('a','kx-discovery-open',t('この衣装を見る','View this costume'));result.append(resultText,open);view.append(result);
+ section.append(intro,view);if(mount)mount.replaceWith(section);else board.before(section);
+ const src=(r,m)=>m==='flat'?root+r.slug+'/flat.webp':r.source;
+ const label=r=>lang?(r.titleEn||r.title):r.title,details=r=>lang?(r.lookEn||r.look):r.look;
+ function href(r){return '/kpp/'+r.slug+'/'+(lang?'?lang=en':'')+'#kx-exhibit'}
+ function setResult(i){at=i;const r=pool[i],before=pool[(i+pool.length-1)%pool.length],after=pool[(i+1)%pool.length];previous.img.src=src(before,mode);center.img.src=src(r,mode);next.img.src=src(after,mode);current.textContent=label(r);look.textContent=details(r);open.href=href(r);open.setAttribute('aria-label',t('衣装を見る','View costume')+' · '+label(r)+' · '+details(r));buttons.set(mode);reel.classList.toggle('kx-reel-flat',mode==='flat')}
+ function setMode(m){mode=m==='flat'?'flat':'wear';setResult(at)}
+ function wait(ms){return new Promise(r=>setTimeout(r,ms))}
+ async function roll(){
+  if(spinning)return;spinning=true;spin.disabled=true;section.setAttribute('aria-busy','true');open.setAttribute('aria-disabled','true');buttons.group.querySelectorAll('button').forEach(b=>b.disabled=true);section.classList.add('kx-spinning');
+  const choose=()=>{let n=Math.floor(Math.random()*(pool.length-1));return n>=at?n+1:n;};
+  if(!deck.length)refill();const chosen=deck.pop();
+  const animation=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(animation){
+   const sequence=[choose(),choose(),choose(),chosen];
+   const images=sequence.map(i=>{const im=new Image();im.src=src(pool[i],mode);return im.decode().catch(()=>{})});
+   await Promise.race([Promise.all(images),wait(650)]);
+   for(let i=0;i<sequence.length;i++){center.img.src=src(pool[sequence[i]],mode);await wait([85,130,200,290][i])}
+  }
+  setResult(chosen);spinning=false;spin.disabled=false;section.removeAttribute('aria-busy');open.removeAttribute('aria-disabled');buttons.group.querySelectorAll('button').forEach(b=>b.disabled=false);section.classList.remove('kx-spinning');
+ }
+ spin.addEventListener('click',roll);open.addEventListener('click',e=>{if(spinning)e.preventDefault()});
+ // Only the selected centre tile is clickable; it's a pointer shortcut to the same accessible link.
+ center.tile.addEventListener('click',()=>{if(!spinning)open.click()});center.tile.classList.add('kx-reel-clickable');
+ setResult(at);
+ if(location.hash==='#roulette')requestAnimationFrame(()=>section.scrollIntoView({block:'start'}));
+ return setMode;
+}
+
+// A compact scrollable new-arrivals shelf: retain every article, with an explicit expand option.
+function installRecent(){
+ const box=document.querySelector('.kx-updates'),rail=box?.querySelector('.kx-recent'),head=box?.querySelector(':scope > div');
+ if(!rail||!head||rail.children.length<2||box.querySelector('.kx-recent-actions'))return;
+ const total=rail.children.length;head.classList.add('kx-recent-head');
+ const actions=el('div','kx-recent-actions'),prev=el('button','kx-recent-arrow','‹'),next=el('button','kx-recent-arrow','›'),expand=el('button','kx-recent-expand',t('全'+total+'着','All '+total));
+ prev.type=next.type=expand.type='button';prev.setAttribute('aria-label',t('前の新着衣装','Previous new costumes'));next.setAttribute('aria-label',t('次の新着衣装','Next new costumes'));expand.setAttribute('aria-expanded','false');
+ rail.id='recent-shelf';[prev,next,expand].forEach(b=>b.setAttribute('aria-controls',rail.id));
+ rail.tabIndex=0;actions.append(prev,next,expand);head.append(actions);
+ function sync(){let expanded=box.classList.contains('kx-recent-expanded');prev.disabled=expanded||rail.scrollLeft<=1;next.disabled=expanded||rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-1}
+ function move(d){rail.scrollBy({left:d*Math.max(140,rail.clientWidth*.82),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
+ prev.onclick=()=>move(-1);next.onclick=()=>move(1);expand.onclick=()=>{const v=box.classList.toggle('kx-recent-expanded');expand.setAttribute('aria-expanded',String(v));expand.textContent=v?t('閉じる','Collapse'):t('全'+total+'着','All '+total);sync()};
+ rail.addEventListener('scroll',sync,{passive:true});new ResizeObserver(sync).observe(rail);sync();
+}
+
+
+function improveCollection(){
+ const tabs=document.querySelector('nav#chapters'),edition=document.querySelector('.edition');if(!tabs||!edition)return;
+ const sections=[...document.querySelectorAll('main section[id^="scene"]')];
+ const sum=sections.reduce((n,s)=>n+s.querySelectorAll('article[id^="look"]').length,0);
+ edition.querySelectorAll('strong').forEach(el=>el.textContent=String(sum));
+ for(const section of sections){
+  const n=section.querySelectorAll('article[id^="look"]').length,tab=tabs.querySelector('a[href="#'+section.id+'"]');
+  if(tab?.querySelector('i'))tab.querySelector('i').textContent=String(n).padStart(2,'0');
+  const back=el('a','kx-collection-back',t('目次へ戻る','Contents')+' ↑');back.href='#chapters';section.querySelector('.band')?.append(back);
+ }
+ const compact=el('button','kx-collection-toggle',t('コンパクト表示','Compact view'));compact.type='button';compact.setAttribute('aria-pressed','false');
+ const bar=el('div','kx-collection-mode');bar.append(compact,el('span','',t('衣装だけを一覧する／読み物を開く','Browse the costumes or read the studies')));
+ tabs.after(bar);compact.onclick=()=>{const active=document.body.classList.toggle('kx-collection-compact');compact.setAttribute('aria-pressed',String(active));compact.textContent=active?t('読み物表示','Detailed view'):t('コンパクト表示','Compact view')};
+}
+
+async function run(){const res=await fetch(root+'manifest.json',{cache:'no-cache'});if(!res.ok)return;const rows=await res.json();const map=new Map(rows.map(r=>[r.slug,r]));for(const a of document.querySelectorAll('.kx-menu a,.kx-header nav a,.kx-tools a')){const copy=a.cloneNode(true);copy.querySelectorAll('rt,rp').forEach(x=>x.remove());const val=copy.textContent.trim();if(/^全\d+着を探す$/.test(val))a.textContent='全'+rows.length+'着を探す';else if(/^All \d+ looks$/.test(val))a.textContent='All '+rows.length+' looks';}const css=document.createElement('link');css.rel='stylesheet';css.href='/kpp/assets/exhibition.css?v=5';document.head.append(css);improveCollection();
 const list=document.querySelector('#wardrobe');if(list){const cards=[...list.querySelectorAll('li>a')].map(a=>{const img=a.querySelector('img'),slug=new URL(a.href).pathname.split('/').filter(Boolean).pop();if(!img)return null;return {a,img,r:map.get(slug),src:img.getAttribute('src'),alt:img.alt}}).filter(Boolean);
-const toolbar=el('div','kx-ex-toolbar'),status=el('span','kx-ex-status');const ctrl=controls(modeOptions,set);toolbar.append(ctrl.group,status);list.before(toolbar);
+let syncRoulette=null;const toolbar=el('div','kx-ex-toolbar'),status=el('span','kx-ex-status');const ctrl=controls(modeOptions,set);toolbar.append(ctrl.group,status);list.before(toolbar);
 function set(mode){ctrl.set(mode);save(modeKey,mode);for(const {a,img,r,src,alt} of cards){const ready=r?.ready;const unavailable=mode==='flat'&&!ready;a.classList.toggle('kx-ex-pending',unavailable);a.classList.toggle('kx-ex-ready',!!ready);img.style.visibility=unavailable?'hidden':'';img.src=ready?(mode==='wear'?r.source:root+r.slug+'/flat.webp'):src;img.alt=ready?(lang&&r.titleEn?r.titleEn:r.title)+' '+(lang&&r.lookEn?r.lookEn:r.look)+' '+(mode==='flat'?t('平置き展示','flat lay'):t('着用展示','worn display')):alt;let label=a.querySelector('.kx-ex-label');if(unavailable&&!label){label=el('small','kx-ex-label',t('平置き展示 準備中','Flat lay in preparation'));a.querySelector('div')?.append(label)}if(label)label.hidden=!unavailable;}
-status.textContent=t('新しい展示 '+rows.filter(r=>r.ready).length+' / '+rows.length+'着','New displays '+rows.filter(r=>r.ready).length+' / '+rows.length);}
-set(pick(modeKey));return}
+status.textContent=t('全'+rows.filter(r=>r.ready).length+'着を切替表示','Switch all '+rows.filter(r=>r.ready).length+' displays');if(syncRoulette)syncRoulette(mode);}
+syncRoulette=installRoulette(rows,set);installRecent();set(pick(modeKey));if(location.hash==='#roulette'&&!css.sheet)css.addEventListener('load',()=>requestAnimationFrame(()=>document.getElementById('roulette')?.scrollIntoView({block:'start'})),{once:true});return}
 const slug=location.pathname.replace(/\/index\.html$/,'/').split('/').filter(Boolean).pop(),row=map.get(slug),canvas=document.getElementById('dress');const exhibitPager=installPager(rows,slug);if(!row?.ready||!canvas)return;
 const room=canvas.closest('.room')||canvas.closest('section');if(!room)return;
 const panel=el('section','kx-ex-panel plain');panel.id='kx-exhibit';panel.setAttribute('aria-label',t('衣装の再現展示','Costume reconstruction display'));const heading=el('h2','kx-ex-title',t('衣装展示','Costume display'));heading.append(el('span','kx-ex-current',lang?(row.titleEn||row.title):row.title));
@@ -92,6 +181,12 @@ orbit.setAttribute('aria-hidden','true');
 jump.append(orbit,el('span','',t('3Dで自由に回す','Rotate in 3D')));
 jump.setAttribute('aria-label',t('3Dモデルを360度自由に回す','Rotate the 3D model 360 degrees'));
 if(!room.id)room.id='kx-ex-3d';jump.href='#'+room.id;room.classList.add('kx-ex-target');
+const upper=document.querySelector('.kx-pager-top');
+if(upper){const toc=el('nav','kx-detail-toc');toc.setAttribute('aria-label',t('この衣装の展示メニュー','Explore this costume'));
+ for(const [id,ja,en] of [['kx-exhibit','衣装展示','Display'],[room.id,'360° 3D','360° 3D'],['field','衣装メモ','Costume notes'],['sources','資料','Sources']]){
+  if(id!=='kx-exhibit'&&!document.getElementById(id))continue;const a=el('a','',t(ja,en));a.href='#'+id;toc.append(a);
+ }upper.after(toc);}
+
 function render(){ctrl.set(mode);angleCtrl.set(angle);angleCtrl.group.hidden=mode==='flat';const turning=mode==='wear'&&angle>0;figure.classList.toggle('kx-ex-turn',turning);figure.style.setProperty('--kx-angle',angle-1);figure.style.setProperty('--kx-ratio',row.turnRatio||2/3);img.src=root+slug+'/'+(turning?'turn':mode)+'.webp';img.alt=(lang&&row.titleEn?row.titleEn:row.title)+' '+(lang&&row.lookEn?row.lookEn:row.look)+' '+(mode==='flat'?t('平置き展示','Flat lay'):t('着用展示','Worn display'));img.style.transform='scale('+scale+')';zout.disabled=scale<=1;zin.disabled=scale>=3;}
 zin.onclick=()=>{scale=Math.min(3,scale+.5);render()};zout.onclick=()=>{scale=Math.max(1,scale-.5);render()};figure.addEventListener('pointermove',e=>{if(scale<=1)return;const b=figure.getBoundingClientRect();img.style.transformOrigin=((e.clientX-b.left)/b.width*100)+'% '+((e.clientY-b.top)/b.height*100)+'%'});
 let touch=null;figure.addEventListener('pointerdown',e=>{touch=e.clientX});figure.addEventListener('pointerup',e=>{if(mode==='wear'&&scale===1&&touch!==null&&Math.abs(e.clientX-touch)>35){angle=(angle+(e.clientX>touch?3:1))%4;render()}touch=null});
