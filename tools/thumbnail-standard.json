@@ -2793,27 +2793,27 @@
         0
       ],
       "box": [
-        451,
-        24,
-        1202,
-        2528
+        448,
+        28,
+        1227,
+        2485
       ],
       "flag": "reviewed-alpha",
-      "scale": 0.1757188498402556,
+      "scale": 0.1790801790801791,
       "subject": [
-        131,
+        140,
         440
       ],
       "placement": [
-        175,
+        170,
         20
       ],
       "wear": "assets/exhibition/coca-cola-halloween-reporter-2015/wear.webp",
-      "wearSHA256": "6bea15eba45e23e4600bc8485a986f43aed394843cd478d6629ce66d85da84ab",
-      "thumbnailSHA256": "9d18cf9f69ad837c1ee7185288a54ead6e65cafc19344a15231e8c895c6e33d6",
+      "wearSHA256": "0fedc0090490af30c38b91b76e90358184b146306c0f74cd76442a0e15a5840a",
+      "thumbnailSHA256": "e6f90ad780304421b17205183a7f598de360dc499c64cf4baff7372a74b70a7d",
       "sourceAlpha": "assets/collection-cutouts-hq/coca-cola-halloween-reporter-2015-2k.webp",
-      "alphaSHA256": "19695633b7088910cbacf4a77b593e157ea9a4ad03239e1faa7f00581c724ed0",
-      "alphaTask": "ef3a6f52-b4a8-46c4-b3d4-d32fc51bd6f6",
+      "alphaSHA256": "6be78da29b6d09774225d74e98def81f8b4776ef0a3d8fd4eabd1adc75fb3639",
+      "alphaTask": "2127f812-0ccf-4958-a674-8e31e166dd63",
       "method": "reviewed-alpha",
       "qualityReview": "thumbnail-reviewed"
     },

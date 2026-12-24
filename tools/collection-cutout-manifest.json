@@ -233,23 +233,36 @@
     {
       "slug": "coca-cola-halloween-reporter-2015",
       "source": "coca-cola-halloween-reporter-2015.webp",
-      "sourceSHA256": "9d18cf9f69ad837c1ee7185288a54ead6e65cafc19344a15231e8c895c6e33d6",
+      "sourceSHA256": "e6f90ad780304421b17205183a7f598de360dc499c64cf4baff7372a74b70a7d",
       "mask": "assets/collection-cutouts/coca-cola-halloween-reporter-2015.svg",
       "maskSHA256": "2452997449e487cf9eaa009b4b0c724996052f0a4411365b215eeaf274862273",
       "status": "high-precision-alpha",
       "alphaSource": "assets/exhibition/coca-cola-halloween-reporter-2015/wear.webp",
-      "alphaSourceSHA256": "6bea15eba45e23e4600bc8485a986f43aed394843cd478d6629ce66d85da84ab",
+      "alphaSourceSHA256": "0fedc0090490af30c38b91b76e90358184b146306c0f74cd76442a0e15a5840a",
       "transparent": "assets/collection-cutouts-hq/coca-cola-halloween-reporter-2015-2k.webp",
-      "transparentSHA256": "19695633b7088910cbacf4a77b593e157ea9a4ad03239e1faa7f00581c724ed0",
+      "transparentSHA256": "6be78da29b6d09774225d74e98def81f8b4776ef0a3d8fd4eabd1adc75fb3639",
       "dimensions": [
         1712,
         2560
       ],
       "qualityReview": "2k-reviewed",
-      "resolutionTreatment": "verified original 2K master; fine-alpha matting verified on white/dark/actual stage",
-      "sourceTask": "f777ad60-4125-404f-b136-3170bfe5012d",
-      "alphaTask": "ef3a6f52-b4a8-46c4-b3d4-d32fc51bd6f6",
-      "solidRGBMeanDifference": 0.0449
+      "resolutionTreatment": "Verified original 2K fixed PONPONPON body + garment-only transfer, localized hem and fabric restoration, precision matte",
+      "sourceTask": "259db1ea-8f57-4496-ab6a-6b7ff3a4c1eb",
+      "alphaTask": "2127f812-0ccf-4958-a674-8e31e166dd63",
+      "solidRGBMeanDifference": 0.05041654011368074,
+      "wornBodyProvenance": {
+        "status": "visual-alignment-verified",
+        "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+        "bodyMasterSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+        "garmentOnlyReference": "assets/exhibition/coca-cola-halloween-reporter-2015/flat.webp",
+        "garmentOnlySHA256": "121cdc5b1e23363549e6e3164db740b93eae5a36db3f187dbe07bbab3fc9bee5",
+        "initialTransferTask": "69b6d0af-9d54-4bcb-ba6a-31bcbed98aa4",
+        "localizedGarmentCorrectionTask": "259db1ea-8f57-4496-ab6a-6b7ff3a4c1eb",
+        "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
+        "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
+        "turnTask": "acdc5482-6489-4b1c-978a-0c8b31889e11",
+        "review": "Original PON body primary, empty flat garment second. Compared full-height reference and before/after: narrowed tailored body, proportional shoulders, wrist, hands, and bare calves; restored below-knee skirt and asymmetrical pink jacket. Turn master PON first; reviewed strict profile facing inward, back, opposite profile inward. 3D existing arms/legs exact-both unchanged; 2D visual alignment, no mathematical raster identity claimed."
+      }
     },
     {
       "slug": "crazy-party-night-birdcage-2015",
