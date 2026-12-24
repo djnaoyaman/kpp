@@ -562,7 +562,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand';n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
+  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand'||(part==='leg'&&n===42&&m===42);n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -896,18 +896,22 @@ function makeCostume(lite){
 
 {
  part='leg';
- const legs=[
-  [[54.0,-8.13,-.46,6.13,5.38],[59.0,-8.56,-.31,5.53,4.9],[66.1,-8.99,.17,4.92,4.37],
-  [73.2,-9.35,.72,4.58,4.24],[80.71,-9.57,.43,4.09,3.96],[88.12,-9.62,.17,3.60,3.38],[94.05,-9.81,-.09,3.39,3.28]],
-  [[54.0,8.10,.33,6.06,5.25],[59.0,8.55,.43,5.57,4.9],[66.1,9.05,.66,4.91,4.44],
-  [73.2,9.48,1.22,4.59,4.28],[80.71,9.65,1.45,4.11,3.94],[88.12,9.75,1.10,3.62,3.38],[94.05,9.85,.82,3.41,3.28]]
- ];
- // Override the source template's calf shaping by keeping these custom coordinates.
- part='calf';
- for(const path of legs)shape(path,0xf1e8e1,.15,50,8);
+ const legRows=[[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]];
+ for(const side of [-1,1]){
+  part='leg';mirror=side;shape(legRows,0xf1e8e1,.1,42,3,(x,y,z)=>[side*x,y,z]);
+  // Continue the ankle smoothly into the original shoe opening without changing its shape.
+  shape([[89,12.78,0,3.46,3.81,.77],[92,12.80,.05,3.5,3.80,.86],[94.3,12.82,.4,3.58,4.02,.89]],0xf1e8e1,.1,42,3,(x,y,z)=>[side*x,y,z]);mirror=1;
+ }
  layer=2;part='shoes';
- for(const [j,path] of legs.entries()){
-  const [_,x,z]=path.at(-1),side=j?1:-1,yaw=side*.12;
+ for(const side of [-1,1]){
+  const x=8.811*side,z=0,yaw=side*.12;
+  const j=side<0?0:1;
+  const canonicalLeg=(x,y,z)=>{x*=side;const S=x<0?-1:1,h=sat((y-25)/55),m=10+2.82*h;
+   const slim=.804+.023*bell(y-53,7)-.03*bell(y-77,6),w=(.893-.068*bell(y-49,12)-.047*bell(y-64,10))*slim;
+   const axis=8.56+.28*h-.54*bell(y-48,15),cz=.98*bell(y-55,7)-.96*bell(y-70,8);
+   return [S*axis+(x-S*m)*w,y-2.4*bell(y-45,14),cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7))]};
+
+  function legSurface(y,a,extra=0){let lo=0,hi=1;for(let i=0;i<23;i++){const t=(lo+hi)/2;if(interp(legRows,t)[0]<y)lo=t;else hi=t;}const [,x0,z0,rx,rz]=interp(legRows,(lo+hi)/2);return canonicalLeg(x0+(rx+extra)*sin(a),y,z0+(rz+extra)*cos(a));}
   const shoe=(u,v,w)=>[x+u*cos(yaw)+w*sin(yaw),v,z-u*sin(yaw)+w*cos(yaw)];
   function outline(a){
    const f=cos(a),ux=sin(a);
@@ -942,14 +946,14 @@ function makeCostume(lite){
    const r=3.66+.11*(87.5-y);
    const u=a/PI-1,w=.73+.15*cos(PI*t);
    const bend=(inner?0:.11)+.18*sin(PI*(u+1)*.50);
-   return [x+(r+bend)*sin(phi+.14*u),y+w*u,z+(r*.946+bend)*cos(phi+.14*u),a/TAU,t,.94+.079*cos(14*t+2*u)];
+   const q=legSurface(y+w*u,phi+.14*u,.24+bend);return [...q,a/TAU,t,.94+.079*cos(14*t+2*u)];
   }
   for(const [dir,start,end] of [[1,91.3,72.9],[-1,91.1,75.1],[-1,87.43,73.4]]){
    grid(19,49,(a,t)=>strip(a,t,dir,start,end),0x29232f,0,.49);
    grid(13,39,(a,t)=>strip(TAU-a,t,dir,start,end,true),0x1d1924,0,.36);
   }
   for(const [k,height] of [74.15,78.06,81.55,85.02,89.72].entries()){
-   satinBow([x+side*(.21+1.72*(k%2)),height,z+4.21-.26*(k%2)],[[.98,.09*side,0],[-.09*side,.98,0],[0,0,1]],2.58+(.23*k),1.27,1.04,4.27+k*.44,1.41+j+2*k);
+   satinBow(legSurface(height,side*(.065+.43*(k%2)),.5),[[.98,.09*side,0],[-.09*side,.98,0],[0,0,1]],2.58+(.23*k),1.27,1.04,4.27+k*.44,1.41+j+2*k);
   }
  }
  layer=1;part='microphone';
@@ -984,7 +988,7 @@ function focusPart(focus,part,layer){
   case 1: return ['bodice','chestbow','sleeve','arm','neck','head','wig','hairlength','microphone'].includes(part);
   case 2: return part==='skirt';
   case 3: return ['head','wig','hairlength'].includes(part);
-  case 4: return layer===2||part==='calf';
+  case 4: return layer===2||part==='leg'||part==='calf';
   default: return true;
  }
 }

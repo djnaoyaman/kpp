@@ -566,7 +566,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand';n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
+  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand'||(part==='leg'&&n===42&&m===42);n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -986,38 +986,25 @@ function makeCostume(lite){
 }
 
 {
- const legs=[
-  [[52.8,-7.9,-.6,5.92,5.37],[61,-8.55,-.30,5.1,4.61],[69,-9.2,.41,4.62,4.25],[77.6,-9.65,.35,4.09,3.85],[85.8,-9.86,.15,3.56,3.49],[92.4,-9.94,-.01,3.30,3.37]],
-  [[52.8,7.9,.29,5.92,5.30],[61,8.55,.51,5.11,4.58],[69,9.23,.71,4.60,4.26],[77.6,9.78,1.15,4.08,3.85],[85.8,10.18,1.27,3.57,3.46],[92.4,10.20,1.18,3.30,3.39]]
- ];
- part='calf';
- for(const path of legs)shape(path,0xf3ebe5,.17,54,10);
- for(const path of legs){
+ const legRows=[[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]];
+ for(const side of [-1,1]){
+  part='leg';mirror=side;shape(legRows,0xf3ebe5,.1,42,3,(x,y,z)=>[side*x,y,z]);
+  // Continue the ankle smoothly into the original shoe opening without changing its shape.
+  shape([[89,12.78,0,3.46,3.81,.77],[92,12.80,.05,3.5,3.80,.86],[94.3,12.82,.4,3.58,4.02,.89]],0xf3ebe5,.1,42,3,(x,y,z)=>[side*x,y,z]);mirror=1;
+const canonicalLeg=(x,y,z)=>{x*=side;const S=x<0?-1:1,h=sat((y-25)/55),m=10+2.82*h;
+   const slim=.804+.023*bell(y-53,7)-.03*bell(y-77,6),w=(.893-.068*bell(y-49,12)-.047*bell(y-64,10))*slim;
+   const axis=8.56+.28*h-.54*bell(y-48,15),cz=.98*bell(y-55,7)-.96*bell(y-70,8);
+   return [S*axis+(x-S*m)*w,y-2.4*bell(y-45,14),cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7))]};
+
   part='sock';
-  function calfAt(y){
-   let lo=0,hi=1;
-   for(let n=0;n<17;n++){
-    const t=(lo+hi)/2;
-    if(interp(path,t)[0]<y)lo=t;else hi=t;
-   }
-   return interp(path,(lo+hi)/2);
-  }
-  const sockY=Array.from({length:65},(_,i)=>{
-   const y=80.24+13.02*i/64;
-   const [,x,z,rx,rz]=calfAt(y);
-   return [y,x,z,rx,rz];
-  });
-  function cuff(a,t,lift=0){
-   const [y,x,z,rx,rz]=interp(sockY,t),k=.055*cos(43*a)+.072*sin(3*a+y*.9)*bell(y-86,2.9);
-   const hem=.34+.10*cos(PI*t);
-   return [x+(rx+k+lift+hem)*sin(a),y+.14*cos(5*a-3*t)*(1-t),z+(rz+k+lift+hem)*cos(a),a/TAU,t,.981+.030*cos(43*a)];
-  }
-  grid(101,44,cuff,0x34a9ce,0,.25);
-  grid(96,9,(a,t)=>cuff(a,t*.13,.074+.065*sin(PI*t)),0x65c4dd,0,.29);
+  function calfAt(y){let lo=0,hi=1;for(let n=0;n<22;n++){const t=(lo+hi)/2;if(interp(legRows,t)[0]<y)lo=t;else hi=t;}return interp(legRows,(lo+hi)/2);}
+  const sockY=Array.from({length:65},(_,i)=>{const y=80.24+13.02*i/64;let [,x,z,rx,rz]=calfAt(min(y,89));return [y,x,z,rx,rz]});
+  function cuff(a,t,lift=0){const [y,x,z,rx,rz]=interp(sockY,t),k=.055*cos(43*a)+.072*sin(3*a+y*.9)*bell(y-86,2.9),hem=.59+.10*cos(PI*t);const q=canonicalLeg(x+(rx+k+lift+hem)*sin(a),y+.14*cos(5*a-3*t)*(1-t),z+(rz+k+lift+hem)*cos(a));return [...q,a/TAU,t,.981+.030*cos(43*a)]}
+  grid(101,44,cuff,0x34a9ce,0,.25);grid(96,9,(a,t)=>cuff(a,t*.13,.074+.065*sin(PI*t)),0x65c4dd,0,.29);
  }
  layer=2;part='shoes';
- for(const [j,leg] of legs.entries()){
-  const [,x,z]=leg.at(-1),side=j?1:-1,yaw=side*.119;
+ for(const side of [-1,1]){
+  const x=8.811*side,z=0,yaw=side*.119;
   const shoe=(u,v,w)=>[x+u*cos(yaw)+w*sin(yaw),v,z-u*sin(yaw)+w*cos(yaw)];
   function outline(a){
    const f=cos(a),ux=sin(a),rx=5.1+.53*bell(f-.49,.36)-.55*bell(f+.93,.43);
@@ -1085,7 +1072,7 @@ function focusPart(focus,part,layer){
   case 1: return ['bodice','sleeve','arm','neck','head','wig','wingClip','braids','microphone'].includes(part);
   case 2: return part==='skirt';
   case 3: return ['head','wig','wingClip','braids'].includes(part);
-  case 4: return layer===2||part==='calf'||part==='sock';
+  case 4: return layer===2||part==='leg'||part==='calf'||part==='sock';
   default: return true;
  }
 }
