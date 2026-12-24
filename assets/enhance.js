@@ -233,6 +233,8 @@
    if(w==='月'&&/\d$/.test(left))r='がつ';
    if(w==='日'&&/\d$/.test(left))r='にち';
    // Resolve readings that depend on the following kana or numeric counter.
+   // Brand name: only the last kanji in アイスの実 takes み, not じつ.
+   if(w==='実'&&left.endsWith('アイスの'))r='み';
    if(w==='額')r=/^に入った認証証/.test(v.slice(index+w.length))?'がく':'ひたい';
    if(w==='卓')r='たく';
    if(w==='外'&&/^[しすせ]/.test(right))r='はず';
