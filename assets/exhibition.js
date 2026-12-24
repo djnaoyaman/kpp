@@ -174,11 +174,12 @@ const panel=el('section','kx-ex-panel plain');panel.id='kx-exhibit';panel.setAtt
 const visual=el('div','kx-ex-visual'),figure=el('div','kx-ex-figure'),img=el('img','kx-ex-img');img.decoding='async';figure.append(img);visual.append(figure);const zoom=el('div','kx-ex-zoom');const zin=el('button','','＋'),zout=el('button','','−');zin.type=zout.type='button';zin.setAttribute('aria-label',t('拡大','Zoom in'));zout.setAttribute('aria-label',t('縮小','Zoom out'));zoom.append(zout,zin);visual.append(zoom);
 let mode=pick(modeKey),angle=0,scale=1;
 const ctrl=controls(modeOptions,m=>{mode=m;save(modeKey,m);angle=0;scale=1;render()});
-const angleCtrl=controls([[0,t('正面','Front')],[1,t('横 A','Side A')],[2,t('背面','Back')],[3,t('横 B','Side B')]],a=>{angle=a;scale=1;render()});
+const angleCtrl=controls([[0,t('正面','Front')],[1,t('横 A','Side A')],[2,t('背面','Back')],[3,row.mirroredSide?t('横 B（推定）','Side B (estimated)'):t('横 B','Side B')]],a=>{angle=a;scale=1;render()});
 ctrl.group.setAttribute('aria-label',t('展示方法','Display mode'));
 angleCtrl.group.setAttribute('aria-label',t('見る方向','Viewing angle'));
 angleCtrl.group.classList.add('kx-ex-angles');
 const note=el('p','kx-ex-note',t('非公式の再現展示です。資料で確認できない背面や素材、寸法などは推定を含みます。','Unofficial reconstruction based on reference material. Unconfirmed textures, backs and dimensions include estimates.'));
+if(row.mirroredSide)note.textContent+=' '+t('横 B は左右対称の意匠から横 A を反転した推定表示です。','Side B is an estimated mirror of Side A based on the symmetric design.');
 const jump=el('a','kx-ex-jump');
 const orbit=el('span','kx-ex-orbit','360°');
 orbit.setAttribute('aria-hidden','true');

@@ -1041,6 +1041,25 @@
       "sourceTask": "0c049a70-8c06-4a84-a818-015a197be014",
       "alphaTask": "e47382a8-3a2c-4853-9194-465458df3c2b",
       "solidRGBMeanDifference": 0.14084
+    },
+    {
+      "slug": "heavens-door-angel-2014",
+      "source": "heavens-door-angel-2014.webp",
+      "sourceSHA256": "4b73177539486f3d40322b95acf05382f8ebd0d9343de7fec52bea91d42ae101",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/heavens-door-angel-2014/wear.webp",
+      "alphaSourceSHA256": "a9988f31c36e176f2c713219cfd2430445cf52debfc57efb827ed1823bd7081d",
+      "transparent": "assets/collection-cutouts-hq/heavens-door-angel-2014-2k.webp",
+      "transparentSHA256": "d943960401141e0899cde280ea636728ba73f536084db272d8a9472f22d84b65",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "5e764dcc-fc3c-4437-abae-5edf41b33870",
+      "alphaTask": "1823ce7b-ca73-4fc4-9c99-d27d733446ef",
+      "solidRGBMeanDifference": 0.04013585
     }
   ]
 }

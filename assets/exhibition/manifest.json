@@ -828,5 +828,16 @@
     "lookEn": "Sponge pom-pom dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "heavens-door-angel-2014",
+    "source": "/kpp/heavens-door-angel-2014.webp",
+    "title": "雲の上のHEAVEN’S DOOR",
+    "titleEn": "Above the Clouds: HEAVEN’S DOOR",
+    "look": "雲をまとった白い天使",
+    "lookEn": "A white angel among the clouds",
+    "ready": true,
+    "turnRatio": 0.6666666666666666,
+    "mirroredSide": true
   }
 ]

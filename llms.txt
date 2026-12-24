@@ -1,6 +1,6 @@
 # きゃりーぱみゅぱみゅ衣装研究
 
-> きゃりーぱみゅぱみゅの衣装83着を360°で。シングル編32着と衣装別冊51着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
+> きゃりーぱみゅぱみゅの衣装84着を360°で。シングル編32着と衣装別冊52着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
 
 - [English guide and index](https://djnaoyaman.github.io/kpp/en/)
 - [全衣装を探す](https://djnaoyaman.github.io/kpp/#indexPane)
@@ -79,6 +79,7 @@
 - [アイスの実｜「み」篇の妖精のドレス](https://djnaoyaman.github.io/kpp/icenomi-mi/)　2013年 広告
 - [PAMYU FES 2026｜赤い女王のドレス](https://djnaoyaman.github.io/kpp/pamyu-fes-red-queen/)　2026年 公演
 - [KURU KURU HARAJUKU｜白いトゲのパファーコート](https://djnaoyaman.github.io/kpp/kuru-kuru-harajuku-mv-2026/)　2026年 MV
+- [雲の上のHEAVEN’S DOOR｜雲をまとった白い天使](https://djnaoyaman.github.io/kpp/heavens-door-angel-2014/)　2014年 公演
 - [ぱみゅぱみゅレボリューションツアー｜スポンジのポンポンドレス](https://djnaoyaman.github.io/kpp/pamyu-revo-pompon-2012/)　2012年 公演
 - [からふるぱにっくTOY BOX｜いちごの頭飾りとレースのドレス](https://djnaoyaman.github.io/kpp/toybox-strawberry-2014/)　2014年 公演
 - [AQUOS 4K｜牛若丸の花文様と赤い袴](https://djnaoyaman.github.io/kpp/aquos-ushiwakamaru-2016/)　2016年 広告

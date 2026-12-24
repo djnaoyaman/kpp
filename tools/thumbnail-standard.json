@@ -3158,6 +3158,44 @@
       "sourceAlpha": "assets/collection-cutouts-hq/pamyu-revo-pompon-2012-2k.webp",
       "alphaSHA256": "712a3d8dda5f20dc6f42c20abea1792eed605f2382c61cb2a6e34bddf5f2ba8d",
       "alphaTask": "e47382a8-3a2c-4853-9194-465458df3c2b"
+    },
+    {
+      "slug": "heavens-door-angel-2014",
+      "path": "heavens-door-angel-2014.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        191,
+        12,
+        1470,
+        2525
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17508953442101075,
+      "subject": [
+        223,
+        440
+      ],
+      "placement": [
+        129,
+        20
+      ],
+      "wear": "assets/exhibition/heavens-door-angel-2014/wear.webp",
+      "wearSHA256": "a9988f31c36e176f2c713219cfd2430445cf52debfc57efb827ed1823bd7081d",
+      "thumbnailSHA256": "4b73177539486f3d40322b95acf05382f8ebd0d9343de7fec52bea91d42ae101",
+      "sourceAlpha": "assets/collection-cutouts-hq/heavens-door-angel-2014-2k.webp",
+      "alphaSHA256": "d943960401141e0899cde280ea636728ba73f536084db272d8a9472f22d84b65",
+      "alphaTask": "1823ce7b-ca73-4fc4-9c99-d27d733446ef"
     }
   ]
 }
