@@ -261,7 +261,14 @@
         "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
         "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
         "turnTask": "acdc5482-6489-4b1c-978a-0c8b31889e11",
-        "review": "Original PON body primary, empty flat garment second. Compared full-height reference and before/after: narrowed tailored body, proportional shoulders, wrist, hands, and bare calves; restored below-knee skirt and asymmetrical pink jacket. Turn master PON first; reviewed strict profile facing inward, back, opposite profile inward. 3D existing arms/legs exact-both unchanged; 2D visual alignment, no mathematical raster identity claimed."
+        "review": "Original PON body primary, empty flat garment second. Compared full-height reference and before/after: narrowed tailored body, proportional shoulders, wrist, hands, and bare calves; restored below-knee skirt and asymmetrical pink jacket. Turn master PON first; reviewed strict profile facing inward, back, opposite profile inward. 3D existing arms/legs exact-both unchanged; 2D visual alignment, no mathematical raster identity claimed.",
+        "turnPanelOrder": [
+          "sideA-profile-inward",
+          "back",
+          "sideB-profile-inward"
+        ],
+        "turnReview": "Visually compared all three actual panel images to PON master: true profiles inward, central back, no front view. Asymmetric costume details maintained.",
+        "turnSHA256": "5367461c4980de753f7a29d40c1c36d9eb0c71ea0e04ea27cae83e8f76ab574b"
       }
     },
     {
@@ -1172,8 +1179,15 @@
         "localizedHairCorrectionTask": "33696ad3-5eaa-4c6a-b41f-4e087a978020",
         "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
         "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
-        "turnTask": "7b6b6681-9cb7-43bf-acb6-1422b1475763",
-        "review": "PONPONPON initial body primary plus empty garment-only flat. Front body compared at scale excluding taller hair; shoulders, arms, waist, head, knee and ankles visually aligned. Hair redirection only. PON initial turn base first. Underlying full and lite 3D vertex positions exact for head/neck/arms/hands/legs. No assertion of mathematical 2D equality."
+        "turnTask": "aece01ea-750e-4d8a-a8a9-257776266b07",
+        "review": "PONPONPON initial body primary plus empty garment-only flat. Front body compared at scale excluding taller hair; shoulders, arms, waist, head, knee and ankles visually aligned. Hair redirection only. PON initial turn base first. Underlying full and lite 3D vertex positions exact for head/neck/arms/hands/legs. No assertion of mathematical 2D equality.",
+        "turnPanelOrder": [
+          "sideA-profile-inward",
+          "back",
+          "sideB-profile-inward"
+        ],
+        "turnReview": "Visually compared all three actual panel images to PON master: true profiles inward, central back, no front view. Asymmetric costume details maintained.",
+        "turnSHA256": "08bd748049b68020eb1a79ba3ac7095bbe685bb3315acae990b895a4e00be55d"
       }
     }
   ]
