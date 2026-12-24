@@ -1,0 +1,619 @@
+{
+  "policyVersion": 2,
+  "items": [
+    {
+      "slug": "ponponpon",
+      "asset": "assets/titles23/ponponpon.webp",
+      "artSHA256": "c96a8723ac9d4bf40852cd53977ebcae06da90fce8e256e110c38e1a56d3caa9",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "tsukematsukeru",
+      "asset": "assets/titles23/tsukematsukeru.webp",
+      "artSHA256": "c963a592af8da0e646b5e9e46b1b2140a77ffc064d2be2eb040da60e7e6582a7",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "candy-candy",
+      "asset": "assets/titles23/candy-candy.webp",
+      "artSHA256": "9480ec60b88750f31c7d77e6f400afb46f349ce325dd1769c51e1b9088b38537",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "fashion-monster",
+      "asset": "assets/titles23/fashion-monster.webp",
+      "artSHA256": "a389916f2ea939dd08b041556317bd36920f4519934e908faa5633e1cde2102a",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "kimi-100",
+      "asset": "assets/titles23/kimi-100.webp",
+      "artSHA256": "e31d551f9f65613f13ef0758fc65d83395ebb6da40c32bb94871674a77000045",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "furisodation",
+      "asset": "assets/titles23/furisodation.webp",
+      "artSHA256": "c21c5e8f189b997f3b42a888001586ca7f34d1e560c4bfed2eef33be04f4de19",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "ninjari-ban-ban",
+      "asset": "assets/titles23/ninjari-ban-ban.webp",
+      "artSHA256": "742d27baaab504e6a8d3588ddc8adb13a7d70de86fc6e0b7d81ee4c57f0a782b",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "invader-invader",
+      "asset": "assets/titles23/invader-invader.webp",
+      "artSHA256": "de0df309adc35dd980ecf6493d056edfb92bf593a2cca41bacd8bb12286c0157",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "mottai-nightland",
+      "asset": "assets/titles23/mottai-nightland.webp",
+      "artSHA256": "8b7ce8036544f184a33fe7d8347a3cf1a4d1b2fbbe0ff2a3015ce008e0377fd7",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "yume-no-hajima-ring-ring",
+      "asset": "assets/titles23/yume-no-hajima-ring-ring.webp",
+      "artSHA256": "79163ca1d6aa3b48e15674ed41a48cef3c0486465c12621887c24c4e673e1bf1",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "family-party",
+      "asset": "assets/titles23/family-party.webp",
+      "artSHA256": "375f51859210af6e63bf946426d46fe93a5f34febc13568225e36b8466af54cd",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "kira-kira-killer",
+      "asset": "assets/titles23/kira-kira-killer.webp",
+      "artSHA256": "b45d6adaa65b2c8b4bb37f12db1d3061c4056aca18011c0703268acee93bba53",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "mondai-girl",
+      "asset": "assets/titles23/mondai-girl.webp",
+      "artSHA256": "b91f3ae755b07ec4d4ea05fedbc0257593b886dee806651aef2d34177f5292e7",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "crazy-party-night",
+      "asset": "assets/titles23/crazy-party-night.webp",
+      "artSHA256": "cf7466ac49d8b0553cbde21edbe8ca08583f7449d29f78ee6d4ac7c89ea537f4",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "sai-and-kou",
+      "asset": "assets/titles23/sai-and-kou.webp",
+      "artSHA256": "c2919e909222098870fec5a01afd50e12c910537276c970979f23db5ab0184c4",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "harajuku-iyahoi",
+      "asset": "assets/titles23/harajuku-iyahoi.webp",
+      "artSHA256": "a68f624d75d26c307a24754fd5653e80d1d7fe2dffa64b2c5e24aa7bf5090fb0",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "easta",
+      "asset": "assets/titles23/easta.webp",
+      "artSHA256": "abac185ee5af9aa42333c500c388d6e40e89e6116b139bf581f2b3747bd95ecc",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "kimi-no-mikata",
+      "asset": "assets/titles23/kimi-no-mikata.webp",
+      "artSHA256": "423838652d7863a738827a3299998b644f06dc72ba74686171e68c6ce40a2d06",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "kimi-ga-iine-kuretara",
+      "asset": "assets/titles23/kimi-ga-iine-kuretara.webp",
+      "artSHA256": "ce2f9aadde08914c13aba2b22edccf51d66a2dabd2a1576ee0d56670e4479489",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "kamaitachi",
+      "asset": "assets/titles23/kamaitachi.webp",
+      "artSHA256": "2949d45ff1ef934facc8cd3d476b500321df3446d6e168c0bff59bd66882da82",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "ninjari-steve-aoki-remix",
+      "asset": "assets/titles23/ninjari-steve-aoki-remix.webp",
+      "artSHA256": "2df9fa95c058982c7df5c63d60a29ec7b5004a7a5eb31313997df177420fee1b",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "gum-gum-girl",
+      "asset": "assets/titles23/gum-gum-girl.webp",
+      "artSHA256": "c194b29b7123d409b757cfec95e0e37d4316a0b90ec204c0c46a9a38cc19c87f",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "genten-kaihi",
+      "asset": "assets/titles23/genten-kaihi.webp",
+      "artSHA256": "824c5215d427a2f2a4aae74eacb4fc127a7f21649bfdaca4e927b772f94c4e84",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "maybe-baby",
+      "asset": "assets/titles23/maybe-baby.webp",
+      "artSHA256": "94ffdd0cc859fb1c113f5a54f67271b46d4dc34ea7dc95ee703b9244223ed5c3",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "isshindoutai",
+      "asset": "assets/titles23/isshindoutai.webp",
+      "artSHA256": "12a487c2ffd5d67f12941788ffa7941d281a3171c1f337889561a6a9cd9767b3",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "oedoedo",
+      "asset": "assets/titles23/oedoedo.webp",
+      "artSHA256": "b011eff80ae0fad8265064cf681c57d319dd38220a5f43b7e1f1b092cfa0de2c",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "kuru-kuru-harajuku",
+      "asset": "assets/titles23/kuru-kuru-harajuku.webp",
+      "artSHA256": "9fc21542ffdf2b8a275b5186e6d73dd73ce13277352f1213cf942187a96f556e",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "dreamin-dreamin",
+      "asset": "assets/titles23/dreamin-dreamin.webp",
+      "artSHA256": "22594d3bbc27add8abce2009887d4c14f1bccc8a47eb0711d4da12edad1a20d2",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "genjitsu-tohi",
+      "asset": "assets/titles23/genjitsu-tohi.webp",
+      "artSHA256": "b554cdd5239355d27e7395fb7e0935c5a748989f36c1af2cc94e1c1c11ca70ea",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "focus-focus",
+      "asset": "assets/titles23/focus-focus.webp",
+      "artSHA256": "b9c8f125ea107e12bc508e93cec1be4c0e8f5a0c68e0cb48249952ce1f04a134",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "tsukihime",
+      "asset": "assets/titles23/tsukihime.webp",
+      "artSHA256": "3b0d9caa6c06378e05a371a63bde0f3215b2105bdda1c53d8c28ca660389a738",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "pang-pang-pang",
+      "asset": "assets/titles23/pang-pang-pang.webp",
+      "artSHA256": "adf6e88dedf78f3aea311e15b789b92cdbf4cec796a50c117b43ec16c4ccb69f",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "ninjari-princess",
+      "asset": "assets/titles23/ninjari-ban-ban.webp",
+      "artSHA256": "742d27baaab504e6a8d3588ddc8adb13a7d70de86fc6e0b7d81ee4c57f0a782b",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "mottai-pajamas",
+      "asset": "assets/titles23/mottai-nightland.webp",
+      "artSHA256": "8b7ce8036544f184a33fe7d8347a3cf1a4d1b2fbbe0ff2a3015ce008e0377fd7",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "mottai-curls",
+      "asset": "assets/titles23/mottai-nightland.webp",
+      "artSHA256": "8b7ce8036544f184a33fe7d8347a3cf1a4d1b2fbbe0ff2a3015ce008e0377fd7",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "family-sports",
+      "asset": "assets/titles23/family-party.webp",
+      "artSHA256": "375f51859210af6e63bf946426d46fe93a5f34febc13568225e36b8466af54cd",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "family-silver",
+      "asset": "assets/titles23/family-party.webp",
+      "artSHA256": "375f51859210af6e63bf946426d46fe93a5f34febc13568225e36b8466af54cd",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "oto-princess",
+      "asset": "assets/letters26/oto.webp",
+      "artSHA256": "37d8dbfa59b7e9e4d6aa639da077078dfa7b9861674b82cd8557392efc4eb528",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "oto-daimyo",
+      "asset": "assets/letters26/oto.webp",
+      "artSHA256": "37d8dbfa59b7e9e4d6aa639da077078dfa7b9861674b82cd8557392efc4eb528",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "oto-ikki",
+      "asset": "assets/letters26/oto.webp",
+      "artSHA256": "37d8dbfa59b7e9e4d6aa639da077078dfa7b9861674b82cd8557392efc4eb528",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "budokan-patchwork",
+      "asset": "assets/letters26/budo.webp",
+      "artSHA256": "4fd5fabecfaaaaf434a460de49683a69b4c361dbaf4571737381817ba68ecbe6",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "budokan-fairy",
+      "asset": "assets/letters26/budo.webp",
+      "artSHA256": "4fd5fabecfaaaaf434a460de49683a69b4c361dbaf4571737381817ba68ecbe6",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "budokan-pierrot",
+      "asset": "assets/letters26/budo.webp",
+      "artSHA256": "4fd5fabecfaaaaf434a460de49683a69b4c361dbaf4571737381817ba68ecbe6",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "cherry-gown",
+      "asset": "assets/letters26/cherry.webp",
+      "artSHA256": "e4cbe23919faa044426498c7e1144d957e50afa8614e591e915ad97fcba293b3",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "tokyo-highway",
+      "asset": "assets/letters26/road.webp",
+      "artSHA256": "9b1bc453c556e189e76a6d1468f7e4e59104db1676ceb4b482c312a0946bcb9b",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "kyoto-trains",
+      "asset": "assets/letters26/racer.webp",
+      "artSHA256": "8e0de92d33253b2267fab3062e9d8d28fd3768a510a19198af63e45dc4bbe19f",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "coachella-stars",
+      "asset": "assets/letters26/coachella.webp",
+      "artSHA256": "249cdf00be1e0fad27d3afff37357e8d670376e7196b7cdfaeb0957997da85fb",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "poppp-la",
+      "asset": "assets/letters26/poppp.webp",
+      "artSHA256": "e130aac7750a7f4d77cc5a48ec5b1f1b2e7cfdb97293f49df315b728abb43a42",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "harajuku-ambassador",
+      "asset": "assets/letters26/amb.webp",
+      "artSHA256": "550878a3661f4eb7063f62df20c1a3dfa23ff9bac3baff9baa71cdd686fc84dd",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "usj-hakama",
+      "asset": "assets/letters26/usj.webp",
+      "artSHA256": "b7cbd85f9054c015e85f865b8ce21bca81a3dd421e0e09baf97e99721165dbca",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "best-dresser",
+      "asset": "assets/letters26/best.webp",
+      "artSHA256": "4b1ca05a15923c8e620af1306317f287213b5a6c12380555d60de73e5d2cca33",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "shibuya-furisode",
+      "asset": "assets/letters26/hatachi.webp",
+      "artSHA256": "9b65f4b75769a3874588c4a8a04496ddb8c7d99ca9c85630554d6dc1092eb2a8",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "shibuya-stage",
+      "asset": "assets/letters26/hatachi.webp",
+      "artSHA256": "9b65f4b75769a3874588c4a8a04496ddb8c7d99ca9c85630554d6dc1092eb2a8",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "budokan-uma",
+      "asset": "assets/letters26/uma.svg",
+      "artSHA256": "c1a7fbe9c48e6ba4666af1de1e945df7d5796aaba6b5dc8d2b2d71a5f7b4df8c",
+      "status": "revision-required",
+      "sourcePage": "https://lemonlife.jp/kyary-pamyu-pamyu-uma-105/",
+      "sourceImage": "https://lemonlife.jp/c/wp-content/uploads/2022/09/KPP_UMA105_visual_0906-713x1024.jpg",
+      "sourceOwner": "れもんらいふ（制作元）",
+      "edition": "2022年 武道館公演キービジュアル",
+      "position": "ポスター中央下部",
+      "observed": "白い角字・青い台形側面、Aが三角形で眼と光線、下段の黒・白の欧文",
+      "reason": "現在は結晶面の創作、眼の記号なし、青い台形面なし。",
+      "referenceSHA256": "62ee1a16b88c4ad973d0bb79bb2d65a902eb40ab0b16656c954edaf4f14f8f0a",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "london-nanda",
+      "asset": "assets/letters26/london.svg",
+      "artSHA256": "3a8d8fce772cd06dbaf5eded7ac0f603b552553c70446e917de2bef72c8ff962",
+      "status": "revision-required",
+      "sourcePage": "https://wmg.jp/kyary/discography/10090",
+      "sourceImage": "https://prod-v2-assets.wmg.jp/uploads/wpzl000030633_LLL_5f5fb7903c.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン",
+      "edition": "2013年 初回盤（関連アルバム）",
+      "position": "ジャケット上部",
+      "observed": "白一色、ごく細い黒縁、一筆書きに近い丸い輪郭と独特な連結",
+      "reason": "現在は多色の文字、切符風の帯。ロンドン公演の現物告知題字は未特定。関連アルバム名を使う場合のみB。",
+      "referenceSHA256": "e77bfd557dadbaae9a2083dd6d54d4cea02b6fc6e2c7779baf58393ec2368c55",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "kohaku-hime",
+      "asset": "assets/letters26/kohaku.svg",
+      "artSHA256": "f787ec37e816d4e1f911232e781a04f22b307b67b527e8ef37bb2c220f8c085e",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "icenomi-mi",
+      "asset": "assets/letters26/icenomi.svg",
+      "artSHA256": "58255f43e1d00b8d4df7e1d8cd3cde49b5025047743518b8edc96812706b7909",
+      "status": "revision-required",
+      "sourcePage": "https://kyodonewsprwire.jp/release/201307012985",
+      "sourceImage": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101037/201307012985/_prw_PI6im_qPicKlpD.jpg",
+      "sourceOwner": "江崎グリコ（公式アプリ告知）",
+      "edition": "2013年7月 み篇連動公式アプリ",
+      "position": "画面下部",
+      "observed": "濃赤のカタカナと実、白縁、小さい緑の葉、太い斜めの文字",
+      "reason": "現在は5色の別々の文字と球状装飾。",
+      "referenceSHA256": "6c5eb8300899801024cf2363a71290aa113fcb5ec3bb1fe7375ef9e846cc9da8",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "pamyu-fes-red-queen",
+      "asset": "assets/letters26/pamyu-fes-red-queen.svg",
+      "artSHA256": "4928baa23ccbab8fa428e6a7c099bddc386bf3e17916e00acb5b14d49a482894",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "kuru-kuru-harajuku-mv-2026",
+      "asset": "assets/titles23/kuru-kuru-harajuku.webp",
+      "artSHA256": "9fc21542ffdf2b8a275b5186e6d73dd73ce13277352f1213cf942187a96f556e",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "izumo-otohime-2019",
+      "asset": "assets/letters26/izumo-otohime-2019.svg",
+      "artSHA256": "d8f783d4145a138ce9703ec9557af07188eb662135e576995cd15127f4cc5ce4",
+      "status": "revision-required",
+      "sourcePage": "https://asobisystem.com/news/11884/",
+      "sourceImage": "https://asobisystem.com/wp-content/uploads/2019/03/KPP_PU_GF_web_M_RGB_re.jpg",
+      "sourceOwner": "ASOBISYSTEM（公演資料）",
+      "edition": "2019年 出雲大社の公演キービジュアル",
+      "position": "中央の黒褐色の額内",
+      "observed": "細い桃～深赤の装飾的な明朝・二段組み、星状濁点、長いト、青緑の帯",
+      "reason": "現在は太い植物柄入りの一段組み、元の細い字形と色・行組が違う。",
+      "referenceSHA256": "1bfc0c559601f5cf8e4c9ee9e6b2c9cb75d98db638ea9cc3b5ece499eba1af98",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "midnight-sun-2023",
+      "asset": "assets/letters26/midnight-sun-2023.svg",
+      "artSHA256": "f7aa118cf191a30ea1a1a2e5d76d64f7a63c2173917e85f57daf66865491f476",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "dreamin-dreamin-apron-2025",
+      "asset": "assets/titles23/dreamin-dreamin.webp",
+      "artSHA256": "22594d3bbc27add8abce2009887d4c14f1bccc8a47eb0711d4da12edad1a20d2",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "izumo-oshaka-kawaii-2019",
+      "asset": "assets/letters26/izumo-otohime-2019.svg",
+      "artSHA256": "d8f783d4145a138ce9703ec9557af07188eb662135e576995cd15127f4cc5ce4",
+      "status": "revision-required",
+      "sourcePage": "https://asobisystem.com/news/11884/",
+      "sourceImage": "https://asobisystem.com/wp-content/uploads/2019/03/KPP_PU_GF_web_M_RGB_re.jpg",
+      "sourceOwner": "ASOBISYSTEM（公演資料）",
+      "edition": "2019年 出雲大社の公演キービジュアル",
+      "position": "中央の黒褐色の額内",
+      "observed": "細い桃～深赤の装飾的な明朝・二段組み、星状濁点、長いト、青緑の帯",
+      "reason": "現在は太い植物柄入りの一段組み、元の細い字形と色・行組が違う。",
+      "referenceSHA256": "1bfc0c559601f5cf8e4c9ee9e6b2c9cb75d98db638ea9cc3b5ece499eba1af98",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "kabuki-bukkaeri-2019",
+      "asset": "assets/letters26/kabuki-bukkaeri-2019.svg",
+      "artSHA256": "91fa0306ee3f14b37dedf8243197c81e05b08800f6766fa552cac4096bef1c73",
+      "status": "revision-required",
+      "sourcePage": "https://asobisystem.com/news/13829/",
+      "sourceImage": "https://asobisystem.com/wp-content/uploads/2019/06/kyarykabuki.jpg",
+      "sourceOwner": "ASOBISYSTEM（同公演追加告知）",
+      "edition": "2019年7月追加公演ポスター、2020年DVDで南座版の共通印も確認",
+      "position": "中央円形、下部の実際の公演名",
+      "observed": "黒と黄色の円形・右に大きな「や」の曲線、白い筆画の縁。下段に墨書きのきゃりーかぶきかぶき",
+      "reason": "現在は定式幕を想像した赤黒一行題字、実在する円形印がない。",
+      "referenceSHA256": "bfb8666e0737bc8a9ae02476a9a299befe08fdd51f7a09ec3b2fd2eeab2f54e5",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "kabuki-izumo-okuni-2019",
+      "asset": "assets/letters26/kabuki-bukkaeri-2019.svg",
+      "artSHA256": "91fa0306ee3f14b37dedf8243197c81e05b08800f6766fa552cac4096bef1c73",
+      "status": "revision-required",
+      "sourcePage": "https://asobisystem.com/news/13829/",
+      "sourceImage": "https://asobisystem.com/wp-content/uploads/2019/06/kyarykabuki.jpg",
+      "sourceOwner": "ASOBISYSTEM（同公演追加告知）",
+      "edition": "2019年7月追加公演ポスター、2020年DVDで南座版の共通印も確認",
+      "position": "中央円形、下部の実際の公演名",
+      "observed": "黒と黄色の円形・右に大きな「や」の曲線、白い筆画の縁。下段に墨書きのきゃりーかぶきかぶき",
+      "reason": "現在は定式幕を想像した赤黒一行題字、実在する円形印がない。",
+      "referenceSHA256": "bfb8666e0737bc8a9ae02476a9a299befe08fdd51f7a09ec3b2fd2eeab2f54e5",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "icenomi-junihitoe-2015",
+      "asset": "assets/letters26/icenomi-junihitoe-2015.svg",
+      "artSHA256": "aef0a6410f3cce64e4305172d719c28120b2f728d73181b29bf699b670e4eb58",
+      "status": "revision-required",
+      "sourcePage": "https://www.glico.com/jp/newscenter/pressrelease/7617/",
+      "sourceImage": "https://www.glico.com/assets/images/original/14145",
+      "sourceOwner": "江崎グリコ（公式）",
+      "edition": "2015年11月 同商品の別味パッケージ",
+      "position": "右端の大人のカフェモカ包装、球の中央",
+      "observed": "白い斜体寄りの商品名と濃色の影。2015年6月こい〜のう篇の実際のエンドカードは未確認",
+      "reason": "現在の紫の着物柄・金縁は出典なし。同年の商品基礎字形は確認、CM固有の題字は未確定。",
+      "referenceSHA256": "36ad5da00b9427d696daf1b694377d1fb429c2341c936543ebdd5f6ac2b792d6",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "full-control-tokyo-2013",
+      "asset": "assets/letters26/full-control-tokyo-2013.svg",
+      "artSHA256": "97c805c3409289b2b8340764eaf96fc368a3adbd5bc1cc4bc574491e66e76667",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "seibu-kpp-train-2016",
+      "asset": "assets/letters26/seibu-kpp-train-2016.svg",
+      "artSHA256": "20ccbfac3c91b3948439dc3f015707fca86ab35ea80b75738343881950e06edb",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "space-shower-awards-2016",
+      "asset": "assets/letters26/space-shower-awards-2016.svg",
+      "artSHA256": "2b72330d03bbc3dcf9b591475f7087136b34d3c6f3d549345f77f8521e67607f",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "crazy-party-night-birdcage-2015",
+      "asset": "assets/letters26/crazy-party-night-birdcage-2015.svg",
+      "artSHA256": "9d6c4c17a1ecb7a2f9ba231a7992b6d29b76bfd0fc333d69895df41465a18389",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "aquos-kimono-ballroom-2015",
+      "asset": "assets/letters26/aquos-kimono-ballroom-2015.svg",
+      "artSHA256": "8373db2caf42b7b5c78cd8f82d796058d3deedea3456ada9fc0faed409c456f9",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "coca-cola-halloween-pumpkin-2015",
+      "asset": "assets/letters26/coca-cola-halloween-pumpkin-2015.svg",
+      "artSHA256": "4dd3a13dcdd23db836d69e5cae72ab6f4d3cad93e7014124492955f2f9fc6a59",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "au-christmas-red-dress-2013",
+      "asset": "assets/letters26/au-christmas-red-dress-2013.svg",
+      "artSHA256": "19220c44f6237706dfcc2a3bb0649773c7de8d6d24e442d9f74e4b10dfaf81be",
+      "status": "revision-required",
+      "sourcePage": "https://prtimes.jp/main/html/rd/p/000000081.000001475.html",
+      "sourceImage": "https://prtimes.jp/i/1475/81/resize/d1475-81-316919-3.jpg",
+      "sourceOwner": "KDDI／沖縄セルラー（当時広告素材）",
+      "edition": "2013年 クリスマス篇のエンドカード",
+      "position": "画面左の三行コピー",
+      "observed": "金色の手書き風「フトコロも／あたたまる／クリスマスを」、湾曲下線、小さな鹿",
+      "reason": "現在は赤い仮想クリスマス単語ロゴ。実際コピーと色・行組が違う。",
+      "referenceSHA256": "42ade174065ee20addc5a91d7dced029aa37a92306e88f5e47633cbf864d3c04",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "coca-cola-halloween-reporter-2015",
+      "asset": "assets/letters26/coca-cola-halloween-pumpkin-2015.svg",
+      "artSHA256": "4dd3a13dcdd23db836d69e5cae72ab6f4d3cad93e7014124492955f2f9fc6a59",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "nisshinbo-dog-theater-2016",
+      "asset": "assets/letters26/nisshinbo-dog-theater-2016.svg",
+      "artSHA256": "e763946347e71e895603ef57be52a748cba103954727798023e1ff1f510395bc",
+      "status": "revision-required",
+      "sourcePage": "https://prtimes.jp/main/html/rd/p/000000002.000018779.html",
+      "sourceImage": "https://prtimes.jp/i/18779/2/resize/d18779-2-616611-11.jpg",
+      "sourceOwner": "日清紡（広告素材）",
+      "edition": "2016年 ドッグシアター広告の関連カット",
+      "position": "白背景上部企業ワードマーク",
+      "observed": "濃い赤紫色のNISSHINBO、Iの細い縦縞と点、他の文字はシンプルな太い欧文",
+      "reason": "青い立体文字・惑星リングは衣装からの創作。CM名独自のロゴは確認されず、企業ワードマークと資料ラベルを区別。",
+      "referenceSHA256": "5e4aa1c1bb326f87543ae94582bf6da46786df2a41a5cf3e4201136a97689554",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "candy-wave-rose-2022",
+      "asset": "assets/letters26/candy-wave-rose-2022.svg",
+      "artSHA256": "0b1028be335f4daccdcdc6e42dfcb4d7ed8ed876a247297fa927e3f52f9fcfbe",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "cubic-2012-laforet",
+      "asset": "assets/letters26/cubic-2012-laforet.svg",
+      "artSHA256": "c62639ede3c0675b322c45a6fbf9007b84fcde7a98d1383d2fcdca8bf939ba31",
+      "status": "revision-required",
+      "sourcePage": "https://wmg.jp/kyary/news/40469",
+      "sourceImage": "https://prod-v2-assets.wmg.jp/uploads/wpzl000030376_LLL_3fcde6bd8e.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン",
+      "edition": "2012年5月 発売記念、公式初回盤",
+      "position": "ジャケット上部",
+      "observed": "桃～黄の細長い矩形片を組み合わせた独特な角字、黒の立体側面。実際の字はぱみゅぱみゅレボリューション",
+      "reason": "現在はカラフルなキューブ柄の架空イベントロゴ。実物のイベント固有ロゴは未特定、当時公式盤の題字とイベント名を区別。",
+      "referenceSHA256": "d94d1cb9fee47b282787951f8d118ad87c2d1225349e7af72729b057f91c1d04",
+      "reviewedAt": "2026-12-25T01:17:00+09:00",
+      "reviewer": "KPP編集・視覚資料照合"
+    },
+    {
+      "slug": "japan-expo-2012-paris",
+      "asset": "assets/letters26/japan-expo-2012-paris.svg",
+      "artSHA256": "395293c67feed3934412ee7096f8082b148855928f402e81734dc75807731690",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "record-awards-2012-green-tuxedo",
+      "asset": "assets/letters26/record-awards-2012-green-tuxedo.svg",
+      "artSHA256": "da2f1adafeee374726c1599b66ae67fbd2c7873cbc4a42425659bd134b106de7",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "toybox-honeycomb-2014",
+      "asset": "assets/letters26/toybox-honeycomb-2014.svg",
+      "artSHA256": "de83f4eb70ef1cf66bfc4c173a40bce6f2e30a69c162b0278d9cae9d01cf79c0",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "aquos-ushiwakamaru-2016",
+      "asset": "assets/letters26/aquos-ushiwakamaru-2016.svg",
+      "artSHA256": "163021c84525c905a9a9d62261b56fb2ed332b709f19f2ea51201b543f721324",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "toybox-strawberry-2014",
+      "asset": "assets/letters26/toybox-strawberry-2014.svg",
+      "artSHA256": "d7bf7171e90b816051468bd6f79140d3c6e625034521781958e76fe63d84806f",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "pamyu-revo-pompon-2012",
+      "asset": "assets/letters26/pamyu-revo-pompon-2012.svg",
+      "artSHA256": "e206c0d232778645ec2e09bb93ac08403671241ddf4b7798467050a91a47a21b",
+      "status": "reference-unverified"
+    },
+    {
+      "slug": "heavens-door-angel-2014",
+      "asset": "assets/letters26/heavens-door-angel-2014.svg",
+      "artSHA256": "baaffc23b95b4221f4ef0615e459438c18b27789519afd1f42d23eadf0aaabef",
+      "status": "reference-unverified"
+    }
+  ]
+}

@@ -69,12 +69,12 @@
 The reference is the existing PONPONPON fitted raw cross-sections and transforms, not independently approximate profiles. Retain exact head, neck, shoulder-to-wrist and thigh-to-ankle lengths/radii; use canonical palm/fingers (only documented hand poses may differ). For modern lite models only anatomy uses the original grid minimum 16 and factors .39/.42; garment grids can remain optimized. Outer sleeves, stockings, gloves, shoes and props are independent garment meshes. A fully covered, absent leg mesh is explicitly N/A, never described as numerically verified. Use node tools/check-style-mannequin.cjs to compare actual full and lite vertices, and compare 0/32/90/180/270-degree renders with the original/reference for garment clipping, body shape and framing.
 
 
-### 題字（タイトルアート）の独立した品質ゲート（2026-12-24）
-- 題字は衣装の補助ラベルではなく、各作品の独立したアート作品とする。初期の PONPONPON、CANDY CANDY、ファッションモンスター、KURU KURU HARAJUKU と同じ制作水準を維持する。すべての作品を同じ書体・光沢・縁取り・配色変更で量産しない。
-- まず公式のジャケット・公演告知・当時の誌面・公開された静止画から題名、時期、文字の骨格・重心・字間・色・モチーフを調べ、出典と参考にした具体的要素を記録。題字のない資料から制作する場合は展示独自の非公式アートと明記。公式画像の切り抜きは使わない。曲名が同一で新しい公式題字が確認できない場合、合格済みの同曲題字を再使用し、衣装固有の装飾は別に制作する。
-- 文字自体を一字ずつデザインする。汎用フォントのテキスト配置・色替えのみ、均一なグラデーションや縁取りを使い回した仮題字は不合格。独自の文字形、シルエット、余白、構成、色、モチーフを作品ごとに設計する。SVG／ラスターの別やファイル容量では合否を決めない。仮設計は公開せず、生成上限・残高不足を理由に簡略化しない。
-- 新規・修正題字について、資料、制作意図、初期の合格済み3作品以上と新作を同じピンク背景・同じ表示寸法で並べた比較、PC（1440px）・スマホ（390px）のページ実表示、文字表記・alt・透過境界・余白・比率・視認性を確認した記録を残す。作品固有性、字形の精巧さ、既存シリーズと同等の魅力の3項目が目視合格した後に衣装・題字を公開。機械検査のみで合格にしない。
-- 2026-12-24の77着の棚卸しでは、汎用テキストのみのSVG18着、文字パスのSVG3着、混合SVG3着、WebP53着。指定5着は優先再制作対象。その他のSVG題字も別枠で実画面を検品する。合格済み着用・平置き・360°・サムネイルは題字修正で変更しない。
+### 題字（タイトルアート）の史料再現ゲート（2026-12-25・宮崎直哉さんの指示）
+- **題字は創作ではなく視覚資料の再現。** 当時の実在する広告、CD／DVDジャケット、公演ポスター、公式配信告知等に実際に印刷・表示された文字を用いる。衣装や舞台セットの色・模様だけを借りて架空のロゴを作る旧方式は廃止。詳細は [TITLE-ART.md](TITLE-ART.md)。
+- 一次資料の現物文字を見て、表記、行組、字形、文字のつながり、相対寸法・字間、前景色、縁・影・実在する印のみを再現する。元資料のタイトル部分と新題字を同寸で並べ、別担当者でも違いが判定できる記録を残す。
+- 実物題字が見つからない、判読不能、別時期・別作品の資料しかない場合、生成・空想で補わない。公開可能な実在の関連資料が明確なら、その資料名を表示した準拠題字。それもなければ、装飾なしの資料名（暫定・公式題字ではない）とし、台帳を未解決のままにする。
+- 元資料の画像・切り抜きそのものを無許諾で公開しない。資料に基づく手作業のSVG等で再現し、非公式再現と出典を明示。生成AIに文字やロゴを創作させない。図案だけの修正で衣装・平置き・3D・サムネイルは変更しない。
+- 公開前に `node tools/check-title-art-provenance.cjs --slug <slug>`（対象の制作ゲート）と PC 1440px・SP 390/320px 実表示、対照画像、出典・表記・余白・透過・日英/alt をチェック。全件監査の保留は「合格」と数えない。
 
 ## 衣装別冊の背景・影（2026-12-24）
 別冊のアーチの展示画像は、着用展示から作成済みの承認された480×480画像を変更せず、表示用の独立SVGマスクで衣装と装身具のみを重ねる。舞台演出の枠・配色は保持し、撮影背景のピンク色の四角と背後の大きな影は除く。ピンクの衣装・薄い素材・羽根・手足・靴・別体の装身具を欠かせない。マスク候補は実画像を参照して調整し、PCとスマートフォンの実寸で原画像と比較して確認する。全件の素材SHAとマスクを `tools/collection-cutout-manifest.json` で管理。別冊の新規衣装追加時に、記事および必要な表紙カードの `kx-collection-cutout` と `--kx-cutout` を用意し、`node tools/check-collection-cutouts.cjs` を実行する。元の着用・平置き画像、3D、全衣装一覧の統一サムネイルには変更を加えない。マスク未合格の画像は公開しない。
