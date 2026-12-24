@@ -5,7 +5,9 @@
     "title": "PONPONPON",
     "look": "目玉のかぼちゃパンツ",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "PONPONPON",
+    "lookEn": "Eyeball bloomers"
   },
   {
     "slug": "tsukematsukeru",
@@ -13,7 +15,9 @@
     "title": "つけまつける",
     "look": "まつげとお菓子の包み紙",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Tsukematsukeru",
+    "lookEn": "Eyelashes and candy wrappers"
   },
   {
     "slug": "candy-candy",
@@ -21,7 +25,9 @@
     "title": "CANDY CANDY",
     "look": "セーラーとピンクのブーツ",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "CANDY CANDY",
+    "lookEn": "Sailor collar and pink boots"
   },
   {
     "slug": "fashion-monster",
@@ -29,7 +35,9 @@
     "title": "ファッションモンスター",
     "look": "コウモリと電話のギター",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Fashion Monster",
+    "lookEn": "Bat wings and a telephone guitar"
   },
   {
     "slug": "kimi-100",
@@ -37,7 +45,9 @@
     "title": "キミに100パーセント",
     "look": "赤い花のドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Kimi ni 100 Percent",
+    "lookEn": "The red flower dress"
   },
   {
     "slug": "furisodation",
@@ -45,7 +55,9 @@
     "title": "ふりそでーしょん",
     "look": "二十歳のドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Furisodation",
+    "lookEn": "The twentieth birthday dress"
   },
   {
     "slug": "ninjari-ban-ban",
@@ -53,7 +65,9 @@
     "title": "にんじゃりばんばん",
     "look": "黒い忍者装束",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Ninjari Ban Ban",
+    "lookEn": "The lightning-striped ninja"
   },
   {
     "slug": "invader-invader",
@@ -61,7 +75,9 @@
     "title": "インベーダーインベーダー",
     "look": "パッチワークのドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Invader Invader",
+    "lookEn": "A patchwork dress for first contact"
   },
   {
     "slug": "mottai-nightland",
@@ -69,7 +85,9 @@
     "title": "もったいないとらんど",
     "look": "月と踊るドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Mottai Night Land",
+    "lookEn": "A pink dress for dancing with the moon"
   },
   {
     "slug": "yume-no-hajima-ring-ring",
@@ -77,7 +95,9 @@
     "title": "ゆめのはじまりんりん",
     "look": "卒業式の袴",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Yume no Hajima Ring Ring",
+    "lookEn": "Graduation hakama"
   },
   {
     "slug": "family-party",
@@ -85,7 +105,9 @@
     "title": "ファミリーパーティー",
     "look": "四本腕のロボット",
     "ready": true,
-    "turnRatio": 1
+    "turnRatio": 1,
+    "titleEn": "Family Party",
+    "lookEn": "The four-armed robot"
   },
   {
     "slug": "kira-kira-killer",
@@ -93,7 +115,9 @@
     "title": "きらきらキラー",
     "look": "銀の鎧と雲のスカート",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Kira Kira Killer",
+    "lookEn": "Silver armor and rain clouds"
   },
   {
     "slug": "mondai-girl",
@@ -101,7 +125,9 @@
     "title": "もんだいガール",
     "look": "三角形のスカート",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Mondai Girl",
+    "lookEn": "A skirt of impossible triangles"
   },
   {
     "slug": "crazy-party-night",
@@ -109,15 +135,19 @@
     "title": "Crazy Party Night 〜ぱんぷきんの逆襲〜",
     "look": "ハロウィンの縞模様",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Crazy Party Night – Pumpkin no Gyakushu",
+    "lookEn": "The striped Halloween dress"
   },
   {
     "slug": "sai-and-kou",
     "source": "/kpp/sai-and-kou.webp",
-    "title": "最&amp;高",
+    "title": "最&高",
     "look": "打楽器を鳴らすロボット",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Sai & Kou",
+    "lookEn": "The percussion machine"
   },
   {
     "slug": "harajuku-iyahoi",
@@ -125,7 +155,9 @@
     "title": "原宿いやほい",
     "look": "水色のドレスと銀の格子",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Harajuku Iyahoi",
+    "lookEn": "Silver lattice on ice blue"
   },
   {
     "slug": "easta",
@@ -133,7 +165,9 @@
     "title": "良すた",
     "look": "花をまとった姫",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Easta",
+    "lookEn": "The princess’s flower sash"
   },
   {
     "slug": "kimi-no-mikata",
@@ -141,7 +175,9 @@
     "title": "きみのみかた",
     "look": "一度きりの長回し",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Kimi no Mikata",
+    "lookEn": "Silk in the bathroom"
   },
   {
     "slug": "kimi-ga-iine-kuretara",
@@ -149,7 +185,9 @@
     "title": "きみがいいねくれたら",
     "look": "桜色の袖",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Kimi ga Iine Kuretara",
+    "lookEn": "Cherry-blossom pink and bell cuffs"
   },
   {
     "slug": "kamaitachi",
@@ -157,7 +195,9 @@
     "title": "かまいたち",
     "look": "旗を振るいたずらっ子",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Kamaitachi",
+    "lookEn": "The mischievous spirit"
   },
   {
     "slug": "ninjari-steve-aoki-remix",
@@ -165,7 +205,9 @@
     "title": "にんじゃりばんばん Steve Aoki Remix",
     "look": "ギンガムチェックとフリル",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Ninjari Ban Ban – Steve Aoki Remix",
+    "lookEn": "Festival gingham and red ruffles"
   },
   {
     "slug": "gum-gum-girl",
@@ -173,7 +215,9 @@
     "title": "ガムガムガール",
     "look": "オレンジのフレアパンツ",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Gum Gum Girl",
+    "lookEn": "Orange flares on the rooftop"
   },
   {
     "slug": "genten-kaihi",
@@ -181,7 +225,9 @@
     "title": "原点回避",
     "look": "逃げる足とリボン",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Genten Kaihi",
+    "lookEn": "Running from the bow"
   },
   {
     "slug": "maybe-baby",
@@ -189,7 +235,9 @@
     "title": "メイビーベイビー",
     "look": "猫耳と透ける青い袖",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Maybe Baby",
+    "lookEn": "Cat ears and translucent blue sleeves"
   },
   {
     "slug": "isshindoutai",
@@ -197,7 +245,9 @@
     "title": "一心同体",
     "look": "青緑の制服とモップ",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Isshin Doutai",
+    "lookEn": "The teal uniform and pink mop"
   },
   {
     "slug": "oedoedo",
@@ -205,7 +255,9 @@
     "title": "OEDOEDO",
     "look": "白いお茶会のドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "OEDOEDO",
+    "lookEn": "The white tea party dress"
   },
   {
     "slug": "kuru-kuru-harajuku",
@@ -213,7 +265,9 @@
     "title": "KURU KURU HARAJUKU",
     "look": "桃色の段違いの裾",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "KURU KURU HARAJUKU",
+    "lookEn": "A pink hem of many lengths"
   },
   {
     "slug": "dreamin-dreamin",
@@ -221,7 +275,9 @@
     "title": "dreamin dreamin",
     "look": "劇場の寝間着",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "dreamin dreamin",
+    "lookEn": "Bedtime at the theater"
   },
   {
     "slug": "genjitsu-tohi",
@@ -229,7 +285,9 @@
     "title": "現実逃避",
     "look": "シックリボンモンスター",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Genjitsu Tohi",
+    "lookEn": "Chic Ribbon Monster"
   },
   {
     "slug": "focus-focus",
@@ -237,7 +295,9 @@
     "title": "Focus Focus",
     "look": "カーゴポケットとツインテール",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Focus Focus",
+    "lookEn": "Cargo pockets and twin tails"
   },
   {
     "slug": "tsukihime",
@@ -245,7 +305,9 @@
     "title": "月姫",
     "look": "テーブルの下の星",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Tsukihime",
+    "lookEn": "Stars under the meeting table"
   },
   {
     "slug": "pang-pang-pang",
@@ -253,7 +315,9 @@
     "title": "Pang Pang Pang",
     "look": "宮古島の水色の波",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Pang Pang Pang",
+    "lookEn": "Pale blue waves in Miyakojima"
   },
   {
     "slug": "ninjari-princess",
@@ -261,7 +325,9 @@
     "title": "にんじゃりばんばん",
     "look": "姫の着物",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Ninjari Ban Ban",
+    "lookEn": "The princess in pink"
   },
   {
     "slug": "mottai-pajamas",
@@ -269,7 +335,9 @@
     "title": "もったいないとらんど",
     "look": "赤いパジャマ",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Mottai Night Land",
+    "lookEn": "The toy-trimmed pajamas"
   },
   {
     "slug": "mottai-curls",
@@ -277,7 +345,9 @@
     "title": "もったいないとらんど",
     "look": "動物の巻き毛",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Mottai Night Land",
+    "lookEn": "Curls under the chin"
   },
   {
     "slug": "family-sports",
@@ -285,7 +355,9 @@
     "title": "ファミリーパーティー",
     "look": "白い競技服",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Family Party",
+    "lookEn": "The white sports uniform"
   },
   {
     "slug": "family-silver",
@@ -293,7 +365,9 @@
     "title": "ファミリーパーティー",
     "look": "銀のドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Family Party",
+    "lookEn": "The silver singing dress"
   },
   {
     "slug": "oto-princess",
@@ -301,7 +375,9 @@
     "title": "音ノ国",
     "look": "お姫様",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Oto no Kuni",
+    "lookEn": "The princess with a bow of hair"
   },
   {
     "slug": "oto-daimyo",
@@ -309,7 +385,9 @@
     "title": "音ノ国",
     "look": "参勤交代",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Oto no Kuni",
+    "lookEn": "A lord on procession"
   },
   {
     "slug": "oto-ikki",
@@ -317,7 +395,9 @@
     "title": "音ノ国",
     "look": "一揆の踊り",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Oto no Kuni",
+    "lookEn": "The uprising dance"
   },
   {
     "slug": "budokan-patchwork",
@@ -325,7 +405,9 @@
     "title": "キラキラ武道館",
     "look": "動物柄のパッチワーク",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Kira Kira Budokan",
+    "lookEn": "Animal-print patchwork"
   },
   {
     "slug": "budokan-fairy",
@@ -333,7 +415,9 @@
     "title": "キラキラ武道館",
     "look": "ラベンダー色の妖精",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Kira Kira Budokan",
+    "lookEn": "The lavender fairy"
   },
   {
     "slug": "budokan-pierrot",
@@ -341,7 +425,9 @@
     "title": "キラキラ武道館",
     "look": "蛍光色のピエロ",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Kira Kira Budokan",
+    "lookEn": "The fluorescent Pierrot"
   },
   {
     "slug": "cherry-gown",
@@ -349,7 +435,9 @@
     "title": "チェリーボンボン",
     "look": "羽織ったガウン",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Cherry Bonbon",
+    "lookEn": "The pink robe"
   },
   {
     "slug": "tokyo-highway",
@@ -357,7 +445,9 @@
     "title": "トーキョーハイウェイ",
     "look": "頭にサクランボ",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Tokyo Highway",
+    "lookEn": "Cherries in her hair"
   },
   {
     "slug": "kyoto-trains",
@@ -365,7 +455,9 @@
     "title": "キャンディーレーサー",
     "look": "京都鉄道博物館",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Candy Racer",
+    "lookEn": "Camouflage at the railway museum"
   },
   {
     "slug": "coachella-stars",
@@ -373,7 +465,9 @@
     "title": "Coachella",
     "look": "背中のふたつの星",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Coachella",
+    "lookEn": "Two stars on her back"
   },
   {
     "slug": "poppp-la",
@@ -381,7 +475,9 @@
     "title": "POPPP",
     "look": "ロサンゼルスの王冠",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "POPPP",
+    "lookEn": "The Los Angeles crown"
   },
   {
     "slug": "harajuku-ambassador",
@@ -389,7 +485,9 @@
     "title": "原宿カワイイ大使",
     "look": "おもちゃの勲章",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Harajuku Kawaii Ambassador",
+    "lookEn": "A medal full of toys"
   },
   {
     "slug": "usj-hakama",
@@ -397,7 +495,9 @@
     "title": "ユニバーサル・クールジャパン",
     "look": "特命大使の袴",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Universal Cool Japan",
+    "lookEn": "The ambassador’s patterned hakama"
   },
   {
     "slug": "best-dresser",
@@ -405,7 +505,9 @@
     "title": "ベストドレッサー賞",
     "look": "黒いドレスと付けひげ",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Best Dresser Awards",
+    "lookEn": "Black dress and a curled mustache"
   },
   {
     "slug": "shibuya-furisode",
@@ -413,7 +515,9 @@
     "title": "渋谷区新成人を祝う会",
     "look": "ユニコーンの振り袖",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Shibuya Coming of Age Celebration",
+    "lookEn": "The unicorn furisode"
   },
   {
     "slug": "shibuya-stage",
@@ -421,7 +525,9 @@
     "title": "渋谷区新成人を祝う会",
     "look": "同じ柄のステージドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Shibuya Coming of Age Celebration",
+    "lookEn": "The matching stage dress"
   },
   {
     "slug": "budokan-uma",
@@ -429,7 +535,9 @@
     "title": "UMA 105 日本武道館",
     "look": "開幕のピンクのドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "UMA 105 at Nippon Budokan",
+    "lookEn": "The hot-pink opening dress"
   },
   {
     "slug": "london-nanda",
@@ -437,7 +545,9 @@
     "title": "なんだこれくしょん ロンドン公演",
     "look": "おなかのモンスター",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Nanda Collection in London",
+    "lookEn": "The monster at her waist"
   },
   {
     "slug": "kohaku-hime",
@@ -445,7 +555,9 @@
     "title": "第64回NHK紅白歌合戦",
     "look": "悪いお姫様の赤い着物",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "The 64th NHK Kōhaku Uta Gassen",
+    "lookEn": "The giant kimono of the “wicked princess”"
   },
   {
     "slug": "icenomi-mi",
@@ -453,16 +565,19 @@
     "title": "アイスの実",
     "look": "「み」篇の妖精のドレス",
     "ready": true,
-    "turnRatio": 0.6666666666666666
+    "turnRatio": 0.6666666666666666,
+    "titleEn": "Ice no Mi",
+    "lookEn": "The fairy dress from the “Mi” commercial"
   },
   {
     "slug": "pamyu-fes-red-queen",
     "source": "/kpp/pamyu-fes-red-queen.webp",
     "title": "PAMYU FES 2026",
     "look": "赤い女王のドレス",
-    "lookEn": "Red Queen gown",
+    "lookEn": "Red queen gown",
     "ready": true,
-    "turnRatio": 0.7782101167315175
+    "turnRatio": 0.7782101167315175,
+    "titleEn": "PAMYU FES 2026"
   },
   {
     "slug": "kuru-kuru-harajuku-mv-2026",
@@ -471,7 +586,8 @@
     "look": "白いトゲのパファーコート",
     "lookEn": "White spiked puffer coat",
     "ready": true,
-    "turnRatio": 0.7782101167315175
+    "turnRatio": 0.7782101167315175,
+    "titleEn": "KURU KURU HARAJUKU"
   },
   {
     "slug": "izumo-otohime-2019",
