@@ -1530,6 +1530,35 @@
         "desktopMobile": true
       },
       "visualReview": "原図と2K透過題字を同寸比較し、PC1440/SP390/320日英表示、OGPを目視、横溢れなし。"
+    },
+    {
+      "slug": "luckyfes-orange-2026",
+      "asset": "assets/letters26/luckyfes-official-2026.webp",
+      "artSHA256": "7558668e973b1388bbb69a7d81349360c619ad3f37fca595fb25f55e9950ef2b",
+      "status": "approved-exact",
+      "sourcePage": "https://barks.jp/special_page/1081762/",
+      "sourceImage": "https://new-img.barks.jp/wp-content/uploads/2026/08/06154137/1-6-728x1024.jpg",
+      "sourceOwner": "株式会社LuckyFM茨城放送／BARKS（共同主催者）",
+      "edition": "LuckyFes’26 2026年8月8–11日、5周年記念公式告知ポスター",
+      "position": "ポスター上部～中央の白い二行題字、5th Anniversaryの弧、色の移る5状の印。背景、日程、会場、キャラクターを除外。",
+      "observed": "5th Anniversaryの白い弧、Lucky / fes’26の白い太い字形、赤から橙、黄、緑、深い青緑の大きな曲線、fの葉状印。",
+      "referenceSHA256": "505a9b60bf2e82a5066b8f38b135825a2adce8c0ad5c4fe382cdd77218fed3ec",
+      "reason": "当年の共同主催者の実在題字・記念マークを直接参照した2K非公式再現。",
+      "generationTask": "5b5e6242-6f35-498e-b53e-37f121a5c3dd",
+      "reviewedAt": "2026-12-25T06:33:10+09:00",
+      "reviewer": "KPP編集・視覚資料照合",
+      "nonOfficialNotice": "当年の5周年記念公式告知題字を参考にした非公式の再現。",
+      "comparison": "原図と2K透過生成を比較。Lucky/fes’26、5th Anniversaryの弧、各文字と葉の形、彩色の変化、曲線の尾、透明周辺を確認。曲線・粒感・細い輪郭の微差あり。背景と日付・マスコットは除外。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "nonOfficial": true,
+        "desktopMobile": true
+      },
+      "visualReview": "原図と2K透過題字の同寸比較、実画面PC1440日本語・SP390英語・SP320日本語、OGPと透過周辺、衣装4方向・3D・保存、横溢れなしを目視確認。"
     }
   ]
 }

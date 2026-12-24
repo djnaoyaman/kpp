@@ -1265,6 +1265,44 @@
         "turnSHA256": "1760a007469cae3afc2d21469a838e5456e02f3d8f3334e4d64cde21228232f5",
         "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; garment shoulders are actual folded sleeves, not body width. Underlying full/lite body head neck arms hands legs exact vertex coordinates. Not claiming mathematical 2D equality."
       }
+    },
+    {
+      "slug": "luckyfes-orange-2026",
+      "source": "luckyfes-orange-2026.webp",
+      "sourceSHA256": "da3ee3fee85689058ebc8e81505edbc68945f2f08c242c9122a0d487c4828186",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/luckyfes-orange-2026/wear.webp",
+      "alphaSourceSHA256": "a5b4614e6eae6f58bdc9b2d01d86ca598460063164e4ff02598c2797fb5359d6",
+      "transparent": "assets/collection-cutouts-hq/luckyfes-orange-2026-2k.webp",
+      "transparentSHA256": "080511474b0e8aaec5dafcb5426b15677b90ba357a9948789716d07ecea676d6",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "Original 2K wearable reference; fixed PONPONPON body, empty flat garment transfer; three-background matte inspection",
+      "sourceTask": "7990e9f3-eb43-40d5-aed0-9a06fc56a94c",
+      "alphaTask": "95228459-27c3-441f-bffd-995cc2170c00",
+      "solidRGBMeanDifference": 1.6294695376807813,
+      "wornBodyProvenance": {
+        "status": "visual-alignment-verified",
+        "bodyMaster": "assets/exhibition/ponponpon/wear.webp",
+        "bodyMasterSHA256": "d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d",
+        "garmentOnlyReference": "assets/exhibition/luckyfes-orange-2026/flat.webp",
+        "garmentOnlySHA256": "4feb33014596dafb85f942c16ada6e7d66ca485a411310d023dc0e0b71dcd9fb",
+        "initialTransferTask": "7990e9f3-eb43-40d5-aed0-9a06fc56a94c",
+        "turnBodyMaster": "assets/exhibition/ponponpon/turn.webp",
+        "turnBodyMasterSHA256": "1efd2ea5f24a0f70f117cb8ef66a540306ccb559d8ed249f50619e27de91c4b1",
+        "turnTask": "06ebcdb1-6aa6-4b83-b945-d2241fa5c2bf",
+        "turnPanelOrder": [
+          "sideA-profile-inward",
+          "back",
+          "sideB-profile-inward"
+        ],
+        "turnReview": "実画像で左側面は右向き、中央背面、右側面は左向き、非対称のオレンジ段フリル・白い腰布・つば広帽子・靴下・黒厚底靴の整合を確認。",
+        "turnSHA256": "14849c2822e1fce0a309b683649c97339fe4ee095ec59e1c5827408045e74aab",
+        "review": "PON wear master first + empty garment-only flat second. Front exact pose visually aligned at same scale, preserved body and fingers; garment shoulders are actual sheer balloon sleeves, not body width. Underlying full/lite body head neck arms hands legs exact vertex coordinates. Not claiming mathematical 2D equality."
+      }
     }
   ]
 }

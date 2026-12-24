@@ -1,6 +1,6 @@
 # きゃりーぱみゅぱみゅ衣装研究
 
-> きゃりーぱみゅぱみゅの衣装90着を360°で。シングル編32着と衣装別冊58着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
+> きゃりーぱみゅぱみゅの衣装91着を360°で。シングル編32着と衣装別冊59着を曲名や公演名で探せます。着用時の資料と企画展示を添えた、ファンによる非公式の衣装研究。
 
 - [English guide and index](https://djnaoyaman.github.io/kpp/en/)
 - [全衣装を探す](https://djnaoyaman.github.io/kpp/#indexPane)
@@ -79,6 +79,7 @@
 - [アイスの実｜「み」篇の妖精のドレス](https://djnaoyaman.github.io/kpp/icenomi-mi/)　2013年 広告
 - [PAMYU FES 2026｜赤い女王のドレス](https://djnaoyaman.github.io/kpp/pamyu-fes-red-queen/)　2026年 公演
 - [KURU KURU HARAJUKU｜白いトゲのパファーコート](https://djnaoyaman.github.io/kpp/kuru-kuru-harajuku-mv-2026/)　2026年 MV
+- [LuckyFes’26｜オレンジの大きな帽子と花のフリル](https://djnaoyaman.github.io/kpp/luckyfes-orange-2026/)　2026年 公演
 - [LIVE EMPOWER CHILDREN 2024｜太陽フレアの蛍光イエロードレス](https://djnaoyaman.github.io/kpp/lec-solar-flare-2024/)　2024年 公演
 - [GU おしゃれインベーダー｜銀髪の宇宙人と縦縞パンツ](https://djnaoyaman.github.io/kpp/gu-fashion-invader-2013/)　2013年 広告
 - [ルネブティック ワールドデビューパーティー｜キャンディ柄のランウェイ衣装](https://djnaoyaman.github.io/kpp/rune-boutique-runway-2011/)　2011年 公演

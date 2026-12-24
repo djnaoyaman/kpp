@@ -899,5 +899,15 @@
     "lookEn": "Neon-yellow solar flare dress",
     "ready": true,
     "turnRatio": 0.6670560747663551
+  },
+  {
+    "slug": "luckyfes-orange-2026",
+    "source": "/kpp/luckyfes-orange-2026.webp",
+    "title": "LuckyFes’26",
+    "titleEn": "LuckyFes ’26",
+    "look": "オレンジの大きな帽子と花のフリル",
+    "lookEn": "Orange wide-brimmed hat and floral ruffles",
+    "ready": true,
+    "turnRatio": 0.6670560747663551
   }
 ]
