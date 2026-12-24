@@ -2930,6 +2930,44 @@
       "alphaTask": "69071dab-7ccb-4680-a6d7-29b4fb2bb5bc",
       "method": "reviewed-alpha",
       "qualityReview": "thumbnail-reviewed"
+    },
+    {
+      "slug": "japan-expo-2012-paris",
+      "path": "japan-expo-2012-paris.webp",
+      "source": [
+        1712,
+        2560
+      ],
+      "trim": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "box": [
+        416,
+        16,
+        1255,
+        2507
+      ],
+      "flag": "reviewed-alpha",
+      "method": "reviewed-alpha",
+      "qualityReview": "thumbnail-reviewed",
+      "scale": 0.17663588920112405,
+      "subject": [
+        148,
+        440
+      ],
+      "placement": [
+        166,
+        20
+      ],
+      "wear": "assets/exhibition/japan-expo-2012-paris/wear.webp",
+      "wearSHA256": "fd97f2999e644f19161dc074edaac3bff1817dec097fab3cc4e2d09760650470",
+      "thumbnailSHA256": "c932207c47018774dff52ad81eeb48507a48a4f002db2d41b1a64ba046d89422",
+      "sourceAlpha": "assets/collection-cutouts-hq/japan-expo-2012-paris-2k.webp",
+      "alphaSHA256": "91cf8a4898e830082eaad9cd17164e74a51069c5b680b4314d86db054c63ce11",
+      "alphaTask": "47b6803d-0469-4b21-a5b2-4465be701cf4"
     }
   ]
 }

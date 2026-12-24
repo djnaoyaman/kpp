@@ -21,4 +21,4 @@ for(const row of manifest){
 for(const f of ['index.html','en/index.html','collection/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');for(const row of manifest){if(f==='collection/index.html'&&!s.includes('href="../'+row.slug+'/'))continue;
  const g=gallery.items.find(x=>x.slug===row.slug);const source=f==='collection/index.html'&&g?.status==='high-precision-alpha'?g.transparent:row.source;const esc=source.replace(/^\/kpp\//,'').replace(/[.*+?^$\x7b\x7d()|[\]\\]/g,'\\$&');assert(new RegExp('src="(?:/kpp/|\\.\\./)?'+esc+'"').test(s),f+' listing source missing '+row.slug);}}
 assert(fs.readFileSync(path.join(root,'assets/exhibition.js'),'utf8').includes("mode==='wear'?r.source:root+r.slug+'/flat.webp'"),'dynamic worn listing must use standardized thumbnail');
-console.log('PASS',records.size,'square thumbnails: 76 reviewed alpha, 1 intact pending prop review');
+console.log('PASS',records.size,'square thumbnails:',[...records.values()].filter(r=>r.method==='reviewed-alpha').length,'reviewed alpha,',[...records.values()].filter(r=>r.qualityReview==='pending-prop').length,'intact pending prop review');

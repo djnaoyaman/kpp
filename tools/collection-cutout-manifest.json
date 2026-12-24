@@ -927,6 +927,25 @@
       "sourceTask": "4e1609b6-328b-496b-89f3-567f9f9aeccb",
       "alphaTask": "45870e6a-f269-4f20-89d6-801aa8eb7ec4",
       "solidRGBMeanDifference": 0.0292
+    },
+    {
+      "slug": "japan-expo-2012-paris",
+      "source": "japan-expo-2012-paris.webp",
+      "sourceSHA256": "c932207c47018774dff52ad81eeb48507a48a4f002db2d41b1a64ba046d89422",
+      "status": "high-precision-alpha",
+      "alphaSource": "assets/exhibition/japan-expo-2012-paris/wear.webp",
+      "alphaSourceSHA256": "fd97f2999e644f19161dc074edaac3bff1817dec097fab3cc4e2d09760650470",
+      "transparent": "assets/collection-cutouts-hq/japan-expo-2012-paris-2k.webp",
+      "transparentSHA256": "91cf8a4898e830082eaad9cd17164e74a51069c5b680b4314d86db054c63ce11",
+      "dimensions": [
+        1712,
+        2560
+      ],
+      "qualityReview": "2k-reviewed",
+      "resolutionTreatment": "verified original 2K master",
+      "sourceTask": "fa3d53dc-1c70-41f3-baff-02b5b6e5ca3e",
+      "alphaTask": "47b6803d-0469-4b21-a5b2-4465be701cf4",
+      "solidRGBMeanDifference": 0.01709
     }
   ]
 }

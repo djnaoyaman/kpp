@@ -768,5 +768,15 @@
     "lookEn": "Quilted cube dress",
     "ready": true,
     "turnRatio": 0.6666666666666666
+  },
+  {
+    "slug": "japan-expo-2012-paris",
+    "source": "/kpp/japan-expo-2012-paris.webp",
+    "title": "JAPAN EXPO 2012",
+    "titleEn": "JAPAN EXPO 2012",
+    "look": "パリの青い幾何学模様のドレス",
+    "lookEn": "The blue geometric dress in Paris",
+    "ready": true,
+    "turnRatio": 0.6666666666666666
   }
 ]
