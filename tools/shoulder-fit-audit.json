@@ -945,8 +945,8 @@
       "rootParts": [
         "ruff"
       ],
-      "cuffY": -14.55,
-      "rendererSHA256": "ba3f144cdf1b0d8f97985baf81f83068f4d07da30f78f146b8df9f3c45db6331",
+      "cuffY": -17.5,
+      "rendererSHA256": "e6181959544d1e30aa78fca8b60628d570253ce2fd70675d98bfd1bf1fdd0971",
       "source": "https://media.eiga.com/images/buzz/32541/1_large.jpg",
       "angles": [
         0,
@@ -956,27 +956,29 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Original colorful quilted sleeve panels; correct lower opening to maintain cuff continuity.",
+      "visualEvidence": "12/25 14:00 JST; whole-body fit compared to PON at same and native scale, official 2012 photograph and approved wear. Raised neckline, shoulder crest and cuff; adjusted natural waist and hem above knee; seat large red/yellow bow on crown; minimal 3 degree rigid arm clearance and tiny local relief in soft quilted side. Full/lite five-angle, three independent reviewers, PC/mobile browser rotation.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
-          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1400-cubic-code.md",
+          "reviewSHA256": "05724d92095a5d4fae9fb876589a1e1e8d499334ba5c19d7c460cf7d09748ef2",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
-          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1400-cubic-visual.md",
+          "reviewSHA256": "18cec31ea49e6558f01cfa7270e81c92b498715aa35abee00d89896a10f2960b",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
-          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1400-cubic-style.md",
+          "reviewSHA256": "74418138f84ceb06a4647c000b5af037160b65c724e7fb29b1b8c2b78a661876",
           "status": "pass"
         }
-      ]
+      ],
+      "poseDegrees": 3,
+      "poseReason": "Three degree rigid rotation about canonical shoulder only, needed to clear the authentic rounded cuboid skirt; no change to limb lengths/thickness, shoulder pivots, head, neck, legs."
     }
   ],
   "legacyUnreviewedSlugs": [

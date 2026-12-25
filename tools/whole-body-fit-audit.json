@@ -76,7 +76,6 @@
     "au-christmas-red-dress-2013": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
     "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
     "nisshinbo-dog-theater-2016": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
-    "cubic-2012-laforet": "ba3f144cdf1b0d8f97985baf81f83068f4d07da30f78f146b8df9f3c45db6331",
     "japan-expo-2012-paris": "734f828e158d6c6c5d8c3a7f34ec87c1219636f581cc9a5af075166a85ed25a0",
     "record-awards-2012-green-tuxedo": "cc9dbf53131211f0fed58f705ad161caee240103d27fb0ddcb01871fc955ecb1",
     "toybox-honeycomb-2014": "516172eb71f866565984d88e637f47966b0ed695b0a37924fb4de2ab728eecea",
@@ -310,6 +309,111 @@
           "bilateral": true,
           "min": 0,
           "max": 2
+        }
+      ]
+    },
+    {
+      "slug": "cubic-2012-laforet",
+      "rendererSHA256": "e6181959544d1e30aa78fca8b60628d570253ce2fd70675d98bfd1bf1fdd0971",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/cubic-2012-laforet/wear.webp",
+      "realSource": "https://media.eiga.com/images/buzz/32541/1_large.jpg",
+      "fitReason": "Actual May 2012 source photograph and approved wear establish the unusually tall red/yellow organza bow mounted to crown, long twin tails, colored quilted puff sleeves and square skirt. Preserve all patches and cube width; raise neckline, shoulder crest, cuffs, waist and hem for the canonical PON anatomical landmarks. A six-unit differential hem rise improves visible legs above the knee as in wear. Three degree rigid pose and slight local cloth relief ensure hands and arms clear the skirt without changing body morphology. Native scale/offset cannot exactly match PON because original bow is much taller; matched scale confirms crest and anatomy even when the oversize bow is deliberately outside the reference comparison frame.",
+      "shoulderHeightEvidence": "Both shoulder crests −36.35 vs PON −36.25, earlier −34.30; collar −38.30 vs −38.586, earlier −34.70. Fitted sleeve cuff −16.5 vs −17.79 (quilted puff). Native PON crest 94.83 px vs revised 122.9 px on 380×426 (old135.5), residual ~6.6pp due to source-documented oversized crown bow, native H/204 dy−6.8 chosen by analytical all-angle margins; compare PON H/188 dy−15.9 with accurate same-scale shoulder. The head/neck/limbs dimensions remain canonical; 3° rigid pose about canonical pivot only. Native and equal-scale full/lite verified at 5 angles.",
+      "landmarks": [
+        "head/neck/bilateral visible shoulder and cuff height relative to PON",
+        "waist and hem above knee, rounded cube structure and patch pattern preserved",
+        "rigid 3 degree pose, no arm/hand skirt collision; quilted sleeve cuff connects",
+        "tall authentic bow seated in crown, native minimum non-clipping framing, compared at same reference magnification"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.18,
+          "max": 1.23
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 18.5,
+          "max": 21
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 0.7,
+          "max": 1.4
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "bilateral": true,
+          "min": -0.3,
+          "max": 0.3
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "bilateral": true,
+          "min": 1,
+          "max": 1.7
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 0,
+          "max": 0.8
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "bilateral": true,
+          "min": 6,
+          "max": 7
         }
       ]
     }

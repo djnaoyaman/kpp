@@ -492,6 +492,23 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
+   }else if(part==='arm'||part==='hand'){
+    // Cubic dress requires the minimum rigid outward clearance, about the fixed mannequin shoulder.
+    const a=3*PI/180,dx=x-s*17.153,dy=y+24.827;
+    p[0]=s*17.153+dx*cos(a)+s*dy*sin(a);p[1]=-24.827+dy*cos(a)-s*dx*sin(a);
+   }else if(part==='ruff'){
+    // Track the tiny outward arm rotation at the cuff without displacing the shoulder crest.
+    p[0]=x+s*.46*sat((y+30)/13);
+   }else if(part==='bodice'){
+    // Restore the neckline and natural waist relative to the fixed PON body.
+    const q=sat((y+34.7)/35.2);p[1]=y-3.6*(1-q)**2-3.5*q*q;
+   }else if(part==='skirt'){
+    // Keep the square width and patch pattern; lift the lower hem modestly above the knee,
+    // as in the approved standing display rather than covering the knee.
+    p[1]=y-3.5-6*sat((y-.35)/57.5);
+   }else if(part==='hat'){
+    // The source bow touches the crown; preserve the actual large organza shape.
+    p[1]=y+5.5;
    }else if(part==='shoe'){
     p[0]=s*8.811+(x-s*11.7)*.85;p[2]=z*.90;
    }
@@ -709,17 +726,19 @@ function makeCostume(lite){
   part='ruff';
   for(let stripe=0;stripe<4;stripe++){
    grid(38,62,(a,t)=>{
-    const q=a/TAU,ang=(stripe+q)*TAU/4,rad=3.5+5.0*sin(PI*t)**.72+.75*t*t*t,fold=.62*sin(PI*t)*cos(9*ang+.4*t)+quilt(q,t,5,9)*sin(PI*t),x=16.0+3.37*t;
-    return[s*x+(rad+fold)*sin(ang),-34+19.25*t+.3*sin(6*ang),.45-.37*t+(rad*.97+fold)*cos(ang),q,t,1];
+    const q=a/TAU,ang=(stripe+q)*TAU/4,rad=3.5+5.0*sin(PI*t)**.72+.75*t*t*t,fold=.62*sin(PI*t)*cos(9*ang+.4*t)+quilt(q,t,5,9)*sin(PI*t),x=16.0+2.50*t;
+    return[s*x+(rad+fold)*sin(ang),-36.05+19.25*t+.3*sin(6*ang),.45-.37*t+(rad*.97+fold)*cos(ang),q,t,1];
    },colors[stripe],15,.27);
   }
-  grid(96,10,(a,t)=>{const r=4.30+.17*cos(12*a)+.12*sin(PI*t);return[s*(19.1+.27*t)+r*sin(a),-16.1+1.55*t,.08+r*.97*cos(a),a/TAU,t,1]},s<0?cyan:blue,15,.20);
+  grid(96,10,(a,t)=>{const r=4.30+.17*cos(12*a)+.12*sin(PI*t);return[s*(18.45+.27*t)+r*sin(a),-18.15+1.55*t,.08+r*.97*cos(a),a/TAU,t,1]},s<0?cyan:blue,15,.20);
  }
  // Angular soft-sided skirt, modeled as a rounded cube rather than a bell-shape.
  const skirtRows=[[.35,14.1,10.3],[5.0,18.1,12.4],[12.3,25.9,17.8],[22.5,31.1,22.7],[34.6,31.5,23.2],[45.8,30.4,22.4],[53.0,27.4,20.8],[56.5,23.8,18.8]];
  function sk(a,t,lift=0){let [y,rx,rz]=interp(skirtRows,t);let f=.10*sin(13*a+4*t)+lift;let x=(rx+f)*square(a,.41),z=(rz+f)*squareZ(a,.43);
   // Neutral hands should stay just outside the cube without deforming the mannequin.
   let ax=Math.abs(x),cut=Math.max(0,ax-27.4)*sat((38-y)/16)*.52;
+  // The soft quilted side yields slightly to the forearm; keep the overall squared silhouette.
+  cut+=.70*bell(y-14,7)*bell(z-2.5,6)*sat((ax-20)/5);
   return [Math.sign(x)*(ax-cut),y+.16*sin(a*4)*t,z,a/TAU,t,1];}
  const patchFaces=[
  [[orange,red,yellow],[cyan,purple,cyan],[cubicWhite,yellow,red],[yellow,navy,cubicPink]],
@@ -775,7 +794,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, -1];return {dy:76,scale:Math.min(H/49,W/70),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-3.7,209,110],[8,95,115],[-38,115,115],[46,120,95],[-79,65,75]][focus];
+ const [dy,h,w]=[[-6.8,204,110],[8,95,115],[-38,115,115],[46,120,95],[-79,65,75]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){
