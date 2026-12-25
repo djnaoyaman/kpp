@@ -140,15 +140,7 @@
     },
     {
       "slug": "rock-in-japan-2025-cream",
-      "sleeveParts": [
-        "sleeve"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": 9.3,
-      "rendererSHA256": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5",
-      "source": "https://rockinon.com/quick/rijf2025/detail/213218",
+      "rendererSHA256": "affcea49850ab21f75e750979a00daa454f4dda20358aee7fbe93303812410d2",
       "angles": [
         0,
         32,
@@ -157,21 +149,39 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 肩に沿う縦長のパフ袖と既存の下袖を接続。",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-rock-in-japan-2025-cream-code.md",
+          "reviewSHA256": "76ecd042ad4702020b6d25d914815eb5e95f0f11e27f3564cd23d206f651b83c",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-rock-in-japan-2025-cream-visual.md",
+          "reviewSHA256": "95df6afb23e89c47c184dea1bd250fe91e2ffa7ef93842cd47f646973266da4d",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-rock-in-japan-2025-cream-style.md",
+          "reviewSHA256": "03be276c43f9dc43eab38b0d9eb11a3efbee0710da04f214a9ce49b941cc5922",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "sleeve",
+        "ruff"
+      ],
+      "rootParts": [
+        "sleeve",
+        "ruff"
+      ],
+      "cuffY": 7,
+      "poseDegrees": 6,
+      "poseReason": "PON rigid arm/hand only. At pose0 actual hand vs skirt237 and arm vs skirt254 crossings; pose4 first clear with still903 hand/skirt broad candidates; 6° broadphase0 on earlier pattern, final all triangle crosses0. Actual full-length thin inner sleeve follows the same rigid pose, wide puff and high-low asymmetric genuine volume preserved.",
+      "source": "https://rockinon.com/quick/rijf2025/detail/213218",
+      "visualEvidence": "Four Rockinon 2025 contemporary stage photos 1,2,4,6 and approved flat/turn. Actual cream puff sleeve external crest PON−.16…−.247 units, native −.087…−.132pp, authentic fabric shape. Canonical PON6° rigid; lower sleeve opening at y7 center errors≤.031x/.015z, margins≥1.4493 (standard close sleeve, not wide hanging opening), roots1000/1004 full194/195 lite."
     },
     {
       "slug": "countdown-japan-2122-red",

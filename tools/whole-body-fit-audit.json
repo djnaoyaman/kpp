@@ -70,8 +70,7 @@
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
     "space-theater-earth-2013": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
     "magical-castle-light-pink-2014": "b64c8549fa4ab8c3a6383c8bf0ac63a75b6a3c510c2efbdb7d84be738a6c305e",
-    "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
-    "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5"
+    "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5"
   },
   "items": [
     {
@@ -2716,6 +2715,111 @@
           "measure": "nativeCrestDelta",
           "min": -3.48,
           "max": -3.42,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "rock-in-japan-2025-cream",
+      "rendererSHA256": "affcea49850ab21f75e750979a00daa454f4dda20358aee7fbe93303812410d2",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/rock-in-japan-2025-cream/wear.webp",
+      "realSource": "https://rockinon.com/quick/rijf2025/detail/213218",
+      "fitReason": "Source ivory cream puff bodice with slim sheer lower sleeve, white lace shorts visible at high hem, long asymmetric diagonal gathered tier skirt and front tie, cream platform shoes and socks, long brown waves and small golden floral crown. Authentic skirt high-low length and fabric retained, repaired upper skirt clearance over shorts. Body unscaled, 6° rigid PON pose, back reconstruction supported turn.",
+      "shoulderHeightEvidence": "Four Rockinon 2025 contemporary stage photos 1,2,4,6 and approved flat/turn. Actual cream puff sleeve external crest PON−.16…−.247 units, native −.087…−.132pp, authentic fabric shape. Canonical PON6° rigid; lower sleeve opening at y7 center errors≤.031x/.015z, margins≥1.4493 (standard close sleeve, not wide hanging opening), roots1000/1004 full194/195 lite.",
+      "landmarks": [
+        "Canonical PON6° rigid, genuine cream shoulder puff and fitted lower sleeve",
+        "Front waist bow and five diagonally layered high-low cream ruffles, upper skirt clearance",
+        "Actual white lace shorts, cream ankle socks and mirrored platform shoes",
+        "Brown long curls and thin gold flower crown"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.3,
+          "max": 1.32
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 41.07,
+          "max": 41.13
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 6.3,
+          "max": 6.32
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.25,
+          "max": -0.15,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 7.96,
+          "max": 8.16,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.95,
+          "max": 1.99
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": -0.14,
+          "max": -0.08,
           "bilateral": true
         }
       ]
