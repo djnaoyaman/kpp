@@ -5,15 +5,7 @@
   "items": [
     {
       "slug": "lec-solar-flare-2024",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": -14.5,
-      "rendererSHA256": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
-      "source": "https://www.nikkansports.com/entertainment/photonews/photonews_nsInc_202402150001431-0.html",
+      "rendererSHA256": "1cdc504e63adf12a50037d83075cad86f59b87b166af7c6d54e987f3fb19d50c",
       "angles": [
         0,
         32,
@@ -22,21 +14,39 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 角のある蛍光黄色の構築袖を保持し、袖根元・袖口を原型腕に合わせた。",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-lec-solar-flare-2024-code.md",
+          "reviewSHA256": "fc09ea19731043ed297caa9d1bfcd9a5b3958faba80324bc41b55ef79b9e3ca4",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-lec-solar-flare-2024-visual.md",
+          "reviewSHA256": "1b710195270df54a3c14bafad84471139914355ad2c422697a5d29dfde855bb3",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-lec-solar-flare-2024-style.md",
+          "reviewSHA256": "ff0e6df9f1aef683f86ca6ab5be91c001020736b42e0301d8fffd45f37abdfae",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -14.7,
+      "openingType": "loose-drape",
+      "openingReason": "Source origami shoulder sleeve wraps upper arm with open block-shaped cuff; actual all-side margin≥1.9419, centered. Retain authentic square garment shape, not body size.",
+      "poseDegrees": 6,
+      "poseReason": "PON rigid rotation. At 0° garment white-overlay hands and sleeve-arm intersections; at 3° sleeve-arm intersections; 5° first zero with old sleeve center; choose 6° guarded margin, cuff center refined, all-body clearance retested.",
+      "source": "https://www.nikkansports.com/entertainment/news/img/202402150001431-w1300_0.jpg",
+      "visualEvidence": "Two Nikkan actual 2024 stage stills and approved flat/turn. Canonical PON body rigid6°, width unchanged. External x16–20 shoulder crest −36.25, native matched to PON H188/dy−15.9. Y−14.7 cuff center difference ≤0.303x/0.077z, minimum margin1.9419; roots549/551 full,111/111 lite. Real broad rectangular yellow sleeves are authentic garment volume, white panel and skirt preserved."
     },
     {
       "slug": "luckyfes-orange-2026",

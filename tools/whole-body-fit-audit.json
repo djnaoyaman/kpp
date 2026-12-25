@@ -71,7 +71,6 @@
     "space-theater-earth-2013": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
     "magical-castle-light-pink-2014": "b64c8549fa4ab8c3a6383c8bf0ac63a75b6a3c510c2efbdb7d84be738a6c305e",
     "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
-    "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
     "countdown-japan-2526-pink": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
     "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5"
   },
@@ -2502,6 +2501,117 @@
           "measure": "nativeCrestDelta",
           "min": 8,
           "max": 8.06,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "lec-solar-flare-2024",
+      "rendererSHA256": "1cdc504e63adf12a50037d83075cad86f59b87b166af7c6d54e987f3fb19d50c",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/lec-solar-flare-2024/wear.webp",
+      "realSource": "https://www.nikkansports.com/entertainment/news/img/202402150001431-w1300_0.jpg",
+      "fitReason": "Actual fluorescent yellow short jacket with angular shoulder volume and embedded silver stones, white V piping and buttons, separate asymmetrically folded white satin panel over yellow skirt, pink motif calf socks, silver-white platform boots, pale lace bonnet and green twin ribbons. Two real garments, PON body unwavering, back based on approved turn.",
+      "shoulderHeightEvidence": "Two Nikkan actual 2024 stage stills and approved flat/turn. Canonical PON body rigid6°, width unchanged. External x16–20 shoulder crest −36.25, native matched to PON H188/dy−15.9. Y−14.7 cuff center difference ≤0.303x/0.077z, minimum margin1.9419; roots549/551 full,111/111 lite. Real broad rectangular yellow sleeves are authentic garment volume, white panel and skirt preserved.",
+      "landmarks": [
+        "PON canonical body rigid6°, true shoulder crest and square open cuff",
+        "Short yellow jacket, white V lapels and embedded crystal beads",
+        "White satin asymmetric wrap panel with no yellow penetration, real skirt volume",
+        "White lace bonnet and brown curls, green bow, exact mirrored pink-motif socks and silver boots"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt",
+            "white-overlay",
+            "waist"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.545,
+          "max": 1.57
+        },
+        {
+          "parts": [
+            "skirt",
+            "white-overlay",
+            "waist"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 22.62,
+          "max": 22.64
+        },
+        {
+          "parts": [
+            "skirt",
+            "white-overlay",
+            "waist"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 3.42,
+          "max": 3.44
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.09,
+          "max": 0.01,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 4.28,
+          "max": 4.32,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.95,
+          "max": 1.99
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": -0.05,
+          "max": 0.01,
           "bilateral": true
         }
       ]
