@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "purpose": "Feature-only display derivatives of approved transparent 2K masters. The masters, original thumbnails and worn/flat/3D assets are not replaced.",
+  "method": "Resize long side to 720 px using Lanczos, preserve alpha, encode lossless WebP. No crop, color adjustment, inpainting or generation. Verified decoded alpha and matte composite RGB match the resized source.",
+  "sourceBytes": 13562848,
+  "derivativeBytes": 2127688,
+  "items": [
+    {
+      "slug": "family-sports",
+      "source": "assets/collection-cutouts-hq/family-sports-2k.webp",
+      "sourceSHA256": "a8ab1a28480f80e108ae6b95f76c05de4e28a7871d9c5059ad91ec69580e2a2d",
+      "sourceSize": 938628,
+      "sourceDimensions": [
+        1428,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        457,
+        24,
+        1056,
+        2016
+      ],
+      "derivative": "assets/features-display/family-sports-720.webp",
+      "derivativeSHA256": "aaf8a0dd81d307ea193325ab7617a508e7c256e71c2ebf1de24fd48f68f84c62",
+      "derivativeGitSHA": "d4692a7446db593d04d77d1e8213baa2eae6edb1",
+      "derivativeBytes": 146668,
+      "derivativeDimensions": [
+        502,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        159,
+        6,
+        373,
+        711
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "family-silver",
+      "source": "assets/collection-cutouts-hq/family-silver-2k.webp",
+      "sourceSHA256": "9f0c86b9aa99a7c2d717c8aad3384d31985ad782ae2d08df3a506cf307558672",
+      "sourceSize": 780612,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        450,
+        27,
+        1089,
+        1998
+      ],
+      "derivative": "assets/features-display/family-silver-720.webp",
+      "derivativeSHA256": "d2be33c4b1a702876f73520f5451c9377075129b1329e9ac3dec6c0ddee756be",
+      "derivativeGitSHA": "34b3b8364d75b34d813e94a4c33e34a0a29e04cb",
+      "derivativeBytes": 123548,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        156,
+        7,
+        385,
+        705
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "shibuya-furisode",
+      "source": "assets/collection-cutouts-hq/shibuya-furisode-2k.webp",
+      "sourceSHA256": "0af682d7fa7f894c63d84771074c05ebe72454e5403d3fb1a3cba967f687f422",
+      "sourceSize": 1532138,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        405,
+        19,
+        1097,
+        2016
+      ],
+      "derivative": "assets/features-display/shibuya-furisode-720.webp",
+      "derivativeSHA256": "9df9626756128a4fbdb9ba9fa5f76876661c249ac1a23745488ba488156d2328",
+      "derivativeGitSHA": "ea0d3f055d232dd359c2342c2a89157277d4b2d0",
+      "derivativeBytes": 231934,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        140,
+        4,
+        388,
+        711
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "shibuya-stage",
+      "source": "assets/collection-cutouts-hq/shibuya-stage-2k.webp",
+      "sourceSHA256": "1e9ebb3b91b6ac30cd21691aa3105400117401fe9d09f83b276638554b44f76c",
+      "sourceSize": 1052770,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        422,
+        18,
+        1101,
+        1996
+      ],
+      "derivative": "assets/features-display/shibuya-stage-720.webp",
+      "derivativeSHA256": "b7fb8d651d26ddb6b59c016ca40bd1bb08ba6688e00c8575273d222497d229e8",
+      "derivativeGitSHA": "8d5172d7b7d12b3ce4375ed3417c5caae8c561a7",
+      "derivativeBytes": 172480,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        147,
+        4,
+        389,
+        704
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "budokan-patchwork",
+      "source": "assets/collection-cutouts-hq/budokan-patchwork-2k.webp",
+      "sourceSHA256": "9e96cc61530729bda1a8173d751f9eb75ba3e9c599344e45ce7bea26cebbdff6",
+      "sourceSize": 1238390,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        399,
+        0,
+        1536,
+        2048
+      ],
+      "derivative": "assets/features-display/budokan-patchwork-720.webp",
+      "derivativeSHA256": "c8320157d47e02adcaa59bd4f8e4d45e4ff61f163c754b7f76be66e613cf415e",
+      "derivativeGitSHA": "b3c2fd175af8284fbc092ec012588007a5497045",
+      "derivativeBytes": 189756,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        138,
+        3,
+        397,
+        710
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "budokan-fairy",
+      "source": "assets/collection-cutouts-hq/budokan-fairy-2k.webp",
+      "sourceSHA256": "e68615ac8c7ba5503de5f9ed5cd7fb9245661a35ccb879196096b4178d1ccf48",
+      "sourceSize": 1334744,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        206,
+        35,
+        1306,
+        2007
+      ],
+      "derivative": "assets/features-display/budokan-fairy-720.webp",
+      "derivativeSHA256": "9f72242efe228b38e53c5ac68bbb76235affdb7676b7e135e0a52e994615db85",
+      "derivativeGitSHA": "19e9a735496295533a7cecc3af4cefc1f56d6eb2",
+      "derivativeBytes": 212606,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        70,
+        10,
+        461,
+        708
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "budokan-pierrot",
+      "source": "assets/collection-cutouts-hq/budokan-pierrot-2k.webp",
+      "sourceSHA256": "5068de5a49579c8c6322e6321f584f66867d3cc0069eca782ee53fd4539070ba",
+      "sourceSize": 1083974,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        475,
+        14,
+        1067,
+        2012
+      ],
+      "derivative": "assets/features-display/budokan-pierrot-720.webp",
+      "derivativeSHA256": "f372c2e81d861901de26475d4005f1de217bd9b3f9be7654cc9a2d8b1e9af1af",
+      "derivativeGitSHA": "79b6b0f58706fc640f33291bb31a866e9ef605c7",
+      "derivativeBytes": 179506,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        165,
+        3,
+        377,
+        709
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "ninjari-princess",
+      "source": "assets/collection-cutouts-hq/ninjari-princess-2k.webp",
+      "sourceSHA256": "99baacbb1b90a0c0a5d747422baf56a30e1d3028e3e87153f5ed6308ae1d39dd",
+      "sourceSize": 1917320,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        397,
+        20,
+        1120,
+        2000
+      ],
+      "derivative": "assets/features-display/ninjari-princess-720.webp",
+      "derivativeSHA256": "4d9eaf278dc17e661e0298dffa2c44bf42ef0342fc64be94091690f5cb7c50f7",
+      "derivativeGitSHA": "10f15373d8bda1808259ab91eb5c6747ac7b1c9f",
+      "derivativeBytes": 270158,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        137,
+        5,
+        396,
+        705
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "oto-daimyo",
+      "source": "assets/collection-cutouts-hq/oto-daimyo-2k.webp",
+      "sourceSHA256": "85dcdfc483cda592e67700dc7f491d37e9d7ca717ca140c98f4c256a00deb386",
+      "sourceSize": 1098558,
+      "sourceDimensions": [
+        1296,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        292,
+        11,
+        1047,
+        2011
+      ],
+      "derivative": "assets/features-display/oto-daimyo-720.webp",
+      "derivativeSHA256": "81d885d2b11fe8e82735f921edd51503315b56ebcca3c97e3009b4f9931a6d2a",
+      "derivativeGitSHA": "52301b1ce0c492376e142420e50a06d00938119d",
+      "derivativeBytes": 186902,
+      "derivativeDimensions": [
+        456,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        100,
+        2,
+        371,
+        709
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "harajuku-ambassador",
+      "source": "assets/collection-cutouts-hq/harajuku-ambassador-2k.webp",
+      "sourceSHA256": "3909bc7c4757a47028002118a2e0c9f938bf479289cfe00f2976beaf0408bc6e",
+      "sourceSize": 1064514,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        363,
+        19,
+        1100,
+        1995
+      ],
+      "derivative": "assets/features-display/harajuku-ambassador-720.webp",
+      "derivativeSHA256": "8b5175beae74b0b417cbd673dec9c1f7d4b2313677a312927c941bd3cec8d28b",
+      "derivativeGitSHA": "ea413eec1a7fea075fd8ff9e6979be792177f231",
+      "derivativeBytes": 177860,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        126,
+        5,
+        389,
+        703
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    },
+    {
+      "slug": "coachella-stars",
+      "source": "assets/collection-cutouts-hq/coachella-stars-2k.webp",
+      "sourceSHA256": "d05c88b7310f26009b63dbeace75a1f21a91dd89416a1ef33a8696ccff4c2242",
+      "sourceSize": 1521200,
+      "sourceDimensions": [
+        1536,
+        2048
+      ],
+      "sourceAlphaBBox": [
+        238,
+        24,
+        1292,
+        1987
+      ],
+      "derivative": "assets/features-display/coachella-stars-720.webp",
+      "derivativeSHA256": "5da77573acf25afd4426a26e3fee0f8d53d86566128fe0f60f9685bfcf90b774",
+      "derivativeGitSHA": "f4a1f600c82018a23f8f464ba9201d5ca9d6664e",
+      "derivativeBytes": 236270,
+      "derivativeDimensions": [
+        540,
+        720
+      ],
+      "derivativeAlphaBBox": [
+        81,
+        6,
+        456,
+        701
+      ],
+      "encoding": "lossless webp exact; 720 long-side LANCZOS; decoded alpha exact, composite RGB proof 3 backgrounds"
+    }
+  ]
+}

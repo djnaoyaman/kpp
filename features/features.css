@@ -123,3 +123,52 @@
   .kpp-features .kf-refs a{break-inside:avoid}
   .kpp-features .kf-look{box-shadow:none}
 }
+
+/* 2026-12: exhibit the existing reviewed alpha assets as garments, not pink image tiles. */
+.kpp-features .kf-art{
+ display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-items:stretch;
+ gap:clamp(6px,1.2vw,16px);padding:clamp(8px,1.5vw,22px);
+ background-image:radial-gradient(circle,#ffffff60 1px,transparent 1.4px),linear-gradient(128deg,var(--kf-a),var(--kf-b));
+}
+.kpp-features .kf-art img,.kpp-features .kf-art img:first-child:nth-last-child(2),.kpp-features .kf-art img:nth-child(2):last-child{
+ display:block;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;margin:0;object-fit:contain;object-position:center bottom;filter:none
+}
+.kpp-features .kf-looks a{
+ padding:7px 7px 12px;box-shadow:2px 3px var(--kf-ink);overflow:hidden;
+ background:linear-gradient(175deg,#fffdf6 60%,#fffdf6 60%);
+}
+.kpp-features .kf-looks a>span{
+ width:100%;aspect-ratio:.76;margin:0 auto 9px;border-radius:140px 140px 11px 11px;
+ display:grid;place-items:center;overflow:hidden;
+ background:linear-gradient(155deg,var(--kf-a),var(--kf-b));
+}
+.kpp-features .kf-looks a img{
+ width:100%;height:100%;min-width:0;min-height:0;max-width:100%;border-radius:0;
+ object-fit:contain;object-position:center bottom;padding:5px 0 3px;margin:0;
+}
+.kpp-features .kf-looks a b{padding:2px 3px 0}
+.kpp-features .kf-looks a small{min-height:30px;justify-content:center;margin-top:9px}
+.kpp-features .kf-copy{padding-block:clamp(28px,4.5vw,62px)}
+.kpp-features .kf-section{padding-top:clamp(28px,4.8vw,62px)}
+.kpp-features .kf-text{gap:8px}
+@media(max-width:700px){
+ .kpp-features .kf-home{padding-top:clamp(14px,4vw,24px);padding-bottom:24px}
+ .kpp-features .kf-card{border-radius:20px;box-shadow:3px 4px var(--kf-ink)}
+ .kpp-features .kf-art{padding:8px;gap:5px;min-height:132px}
+ .kpp-features .kf-inner{gap:17px;padding-block:23px}
+ .kpp-features .kf-looks a{padding:4px 3px 9px;border-radius:90px 90px 14px 14px}
+ .kpp-features .kf-looks a>span{aspect-ratio:.72;border-radius:90px 90px 8px 8px;margin-bottom:5px}
+ .kpp-features .kf-looks a img{padding:4px 0 2px}
+ .kpp-features .kf-looks a small{font-size:11px;min-height:28px;padding:2px 7px;margin-top:6px}
+ .kpp-features .kf-looks a b{font-size:clamp(12px,3.3vw,15px);line-height:1.5;padding:2px 1px 0}
+}
+@media(max-width:360px){
+ .kpp-features .kf-inner{width:94%}
+ .kpp-features .kf-looks{gap:5px}
+ .kpp-features .kf-looks a{padding:3px 2px 8px}
+ .kpp-features .kf-looks a small{font-size:10px;padding-inline:5px}
+}
+
+/* Ruby must remain a word-level inline flow inside feature index action text. */
+.kpp-features .kf-card .kf-go{display:block;margin-top:auto;line-height:1.8}
+.kpp-features .kf-card .kf-go .kf-arrow{vertical-align:middle;margin-inline-start:12px}
