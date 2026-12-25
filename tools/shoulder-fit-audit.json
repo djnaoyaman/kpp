@@ -813,15 +813,7 @@
     },
     {
       "slug": "coca-cola-halloween-reporter-2015",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "bodice"
-      ],
-      "cuffY": 19.5,
-      "rendererSHA256": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
-      "source": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101482/201509233833/_prw_OI2fl_CYW0dHIC.jpg",
+      "rendererSHA256": "97c4060f210450441a1dcbc44d52c877d17511fa81bd598948ec9c538607b2ec",
       "angles": [
         0,
         32,
@@ -830,27 +822,36 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Tailored close-fitting long sleeves and white blouse cuff; upper sleeve and jacket share bodice group. Unchanged.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
-          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2200-reporter-code.md",
+          "reviewSHA256": "70cec8e04ebeca11296ec8942c3c6447f9ae22e8b388b5605332e023111db433",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
-          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2200-reporter-visual.md",
+          "reviewSHA256": "78cf6b09cd7d42a41934c2c89fcb25501573d7cbe8a72c086f423f442bd3cd0e",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
-          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2200-reporter-style.md",
+          "reviewSHA256": "3c9e5358643fee44b84f4a7cb071bd17068267ab84e6bb4ce467c171128a479c",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "sleeveCuff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": 14.5,
+      "poseDegrees": 0,
+      "source": "https://kyodonewsprwire.jp/release/201509233833",
+      "visualEvidence": "Official Coca-Cola 2015 release stills OI2fl, OI7fl and OI8fl with approved wear, same scale and native PON full/lite 5 directions. Tailored shoulder crest at actual x16–20, y−36.25, not inner neckline. Exact unchanged body, fitted cuff, correct jacket/skirt layering and seam, hairstyle, decorated round spectacles and pink jeweled peep-toe platform heels. Three independent exact final role reports. In solo mode, all 153 eyewear components form one physically connected cluster in both models, with actual frame mounts and no floating ornament."
     },
     {
       "slug": "nisshinbo-dog-theater-2016",
