@@ -483,6 +483,26 @@ function makeCostume(lite){
  const {sin,cos,PI,max,min,exp,pow,abs,hypot}=Math,TAU=2*PI;
  const sat=x=>max(0,min(x,1)),bell=(x,w)=>exp(-(x*x)/(w*w)), lerp=(a,b,t)=>a+(b-a)*t;
  const verts=[],faces=[], groups=[];
+ // The wig is an external garment. Sample the fixed PON head ellipse at the actual
+ // rendered y to remove concealed scalp break-through without changing the mannequin.
+ const headProfile=[[-68.9,0,-1.05,.06,.08],[-68.27,0,-.9,3.54,4.1],[-66.2,0,-.96,6.38,7.27],[-63,0,-1,8.09,9.13],[-59,0,-1,8.93,10.32],[-55.25,0,-.6,8.8,10.18],[-51.48,0,-.03,8.04,9.46],[-48,0,.88,6.98,8.27],[-45.44,0,2.61,5.58,6.12],[-43.48,0,4.2,3.3,4.2],[-42.79,0,5.6,.16,.35]];
+ // Dense analytic lookup of the canonical head profile avoids inverse iteration per wig vertex.
+ const headOuter=[];for(let i=0;i<=1024;i++){const v=interp(headProfile,i/1024);headOuter.push([v[0],v[2]*.935,v[3]*.94+.64,v[4]*.935+.64]);}
+ function wigFit(p){
+  const yr=-42.79+(p[1]+42.2)/.922;
+  if(yr>=headOuter[0][0]&&yr<=headOuter.at(-1)[0]){
+   let lo=0,hi=1024;while(hi-lo>1){let mid=(lo+hi)>>1;if(headOuter[mid][0]<yr)lo=mid;else hi=mid;}
+   const q=headOuter[lo],r=headOuter[hi],t=sat((yr-q[0])/(r[0]-q[0]||1)),zc=lerp(q[1],r[1],t),rx=lerp(q[2],r[2],t),rz=lerp(q[3],r[3],t),x=p[0],z=p[2]-zc,d=hypot(x/rx,z/rz);
+   if(d>1e-4&&d<1){p[0]=x/d;p[2]=zc+z/d;}
+  }
+  // Ear oval is canonical fixed. The visible earring mounts remain unlike the hair
+  // exterior, which clears both ears. Extra .4 clearance covers lite chord sag.
+  const side=p[0]<0?-1:1,ex=side*8.42*.94,ey=-42.2+(-54.22+42.79)*.922,ez=-.25*.935;
+  const dx=p[0]-ex,dy=p[1]-ey,dz=p[2]-ez,rx=.85*.94+.45,ry=2.23*.922+.45,rz=1.52*.935+.45,ed=hypot(dx/rx,dy/ry,dz/rz);
+  if(ed<1){p[0]=side*(abs(ex)+rx*Math.sqrt(max(0,1-(dy/ry)**2-(dz/rz)**2)));}
+  return p;
+ }
+
  let part='base',layer=0;
  function fit(p){
    const x=p[0],y=p[1],z=p[2],s=x<0?-1:1;
@@ -492,6 +512,7 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
+   }else if(part==='wig'){return wigFit(p);
    }else if(part==='shoe'){
     p[0]=s*8.811+(x-s*11.7)*.85;p[2]=z*.90;
    }
@@ -501,7 +522,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max(body?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
+  if(lite){const body=['head','neck','arm','hand','leg','tights'].includes(part);n=max(body?16:7,Math.round(n*(body?.39:part==='wig'?.59:.42)));m=max(3,Math.round(m*(body?.42:part==='wig'?.58:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -666,25 +687,41 @@ function makeCostume(lite){
   shape([[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]],porcelain,.1,42,3,canonicalLeg);
  mirror=1;
  // Saturated pink tights are an independent skin-tight garment over the unchanged leg core.
- part='tights';const rawRows=[[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]];grid(72,68,(a,t)=>{const [y,x,z,rx,rz]=interp(rawRows,t),q=canonicalLeg(x+(rx+.23)*sin(a),y,z+(rz+.23)*cos(a));return [...q,a/TAU,t,1]},magenta,15,.16);
+ part='tights';const rawRows=[[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]];grid(42,(rawRows.length-1)*3,(a,t)=>{a*=s;const [y,x,z,rx,rz]=interp(rawRows,t),q=canonicalLeg(x+rx*sin(a),y,z+rz*cos(a));q[0]+=s*.35*sin(a);q[2]+=.35*cos(a);return [...q,a/TAU,t,1]},magenta,15,.16);
  // Fluorescent yellow ankle lace-up boots. Thick black platform and black sole documented in VMAJ plus Paris photos.
  part='shoe';layer=0;const x=s*11.7;function outline(a,m=1){let f=cos(a),wide=5.10+.48*bell(f-.45,.44)-.35*bell(f+.87,.38);return[x+wide*m*sin(a),4.3+(f<0?8.1:10.3)*m*f]}
  function sole(a,t,lift=0){const[q,z]=outline(a,1.04+lift+.02*sin(PI*t));return[q,98.0+4.6*t-.15*max(0,cos(a)),z,a/TAU,t,1]}
  grid(112,39,sole,soleBlack,0,.18);grid(112,9,(a,t)=>sole(a,.03+.09*t,.015),0x15151a,0,.20);
- const shoeRows=[[83.5,3.55,3.8,-.2],[86,3.72,4.00,.12],[89.3,3.71,4.85,.85],[93.8,4.45,6.6,2.8],[97.9,5.13,8.25,3.8],[98.3,5.13,8.25,3.8]];
+ const shoeRows=[[78.7,4.45,4.65,-.38],[83.2,4.25,4.48,-.1],[89.3,3.91,4.85,.85],[93.8,4.45,6.6,2.8],[97.9,5.13,8.25,3.8],[98.3,5.13,8.25,3.8]];
  function upper(a,t,lift=0){const[y,rx,rz,z]=interp(shoeRows,t),r=.06*cos(a*11)+lift;return[x+(rx+r)*sin(a),y,z+(rz+r)*cos(a),a/TAU,t,1]}
- grid(104,65,upper,bootYellow,15,.30);grid(104,8,(a,t)=>upper(a,.004+.043*t,.12),0xf1f964,15,.28);
- for(let i=0;i<5;i++){const y=85.6+2.24*i,z=4.2+.83*i;cord([x-1.52,y,z],[x+1.52,y+1.32,z+.6],.14,0xf5f76a,.25);cord([x+1.52,y,z],[x-1.52,y+1.32,z+.6],.14,0xf5f76a,.25);}
+ grid(104,65,upper,bootYellow,15,.30);grid(104,8,(a,t)=>upper(a,.004+.043*t,.12),0xf1f964,15,.28);grid(104,6,(a,t)=>upper(a,.004,-.10+.24*t),0xf1f964,15,.28);
+ // Reconstruct lace rows on the actual boot upper rather than floating flat cords.
+ function bootFront(dx,y,lift=.14){let a=0,t=.5;for(let k=0;k<3;k++){let lo=0,hi=1;for(let j=0;j<15;j++){let m=(lo+hi)/2;if(upper(a,m)[1]<y)lo=m;else hi=m;}t=(lo+hi)/2;lo=-1.3;hi=1.3;for(let j=0;j<15;j++){let m=(lo+hi)/2;if(upper(m,t)[0]<x+dx)lo=m;else hi=m;}a=(lo+hi)/2;}const p=upper(a,t);return [p[0],p[1],p[2]+lift]}
+ for(let i=0;i<7;i++){const y=80.7+2.05*i;
+  for(const side of [-1,1]){let p=bootFront(side*1.48,y,.03);oval(...p,.28,.26,.20,0xa2a725,.3,16);}
+  if(i<6)for(const sign of [-1,1])for(let j=0;j<6;j++){const u=j/6,v=(j+1)/6,A=bootFront(sign*1.48*(1-2*u),y+2.05*u,.03+.12*sin(PI*u)),B=bootFront(sign*1.48*(1-2*v),y+2.05*v,.03+.12*sin(PI*v));cord(A,B,.18,0xf5f76a,.25);}
+ }
  }
  // Gleaming royal blue satin bodice, shaped waist panel and round front neckline.
- part='bodice';layer=0;const bodRows=[[-33.5,6.8,6.9],[-29.9,13.9,8.3],[-23.0,15.15,10.7],[-15.5,13.3,10.8],[-7.9,10.6,8.9],[-1.5,11.8,8.5],[2.0,13.2,9.7]];
- function bod(a,t,lift=0){const[y,rx,rz]=interp(bodRows,t),b=.16*cos(7*a+t*5)+.12*sin(13*a-8*t)+lift;let scoop=3.5*max(0,cos(a))*(1-t)**8;return[(rx+b)*sin(a),y+scoop,(rz+b)*cos(a)+.1,a/TAU,t,.96+.065*cos(7*a-3*t)]}
+ part='bodice';layer=0;const bodRows=[[-39,6.8,6.9],[-32.5,13.9,8.65],[-24.5,12.65,10.5],[-17.0,13.1,10.6],[-9.7,10.4,8.7],[-4.1,11.7,8.5],[-2.4,13.4,9.7]];
+ function bod(a,t,lift=0){const[y,rx,rz]=interp(bodRows,t),b=.16*cos(7*a+t*5)+.12*sin(13*a-8*t)+lift;let scoop=1.7*max(0,cos(a))*(1-t)**8;return[(rx+b)*sin(a),y+scoop,(rz+b)*cos(a)+.1,a/TAU,t,.96+.065*cos(7*a-3*t)]}
  grid(126,74,bod,royal,15,.54);grid(105,10,(a,t)=>bod(a,.83+.17*t,.21),navy,15,.44);grid(105,7,(a,t)=>bod(a,.92+.03*t,.28),blueLight,15,.50);
  // Actual graphic applique pieces are thick, flat-colored fabric/foam shapes, not painted pseudo lettering.
- function appliDisc(cx,cy,z,rx,ry,col){part='applique';grid(48,22,(a,t)=>[cx+rx*t*cos(a),cy+ry*t*sin(a),z+.25*(1-t*t),a/TAU,t,1],col,0,.18)}
+ function frontMap(fn,rows,x,y,cx=0,rxIndex=1){
+ let j=0;while(j<rows.length-2&&rows[j+1][0]<y)j++;
+ let t=sat((j+sat((y-rows[j][0])/(rows[j+1][0]-rows[j][0])))/(rows.length-1));
+ let d=interp(rows,t),a=Math.asin(max(-.96,min(.96,(x-(rxIndex===2?cx*d[1]:cx))/d[rxIndex])));
+ for(let i=0;i<4;i++){const p=fn(a,t),pa=fn(a+.001,t),pt=fn(a,min(1,t+.001)),det=(pa[0]-p[0])*(pt[1]-p[1])-(pa[1]-p[1])*(pt[0]-p[0]);if(abs(det)<1e-9)break;
+ let dx=x-p[0],dy=y-p[1],da=.001*(dx*(pt[1]-p[1])-dy*(pt[0]-p[0]))/det,dt=.001*((pa[0]-p[0])*dy-(pa[1]-p[1])*dx)/det;
+ a=max(-1.56,min(1.56,a+max(-.45,min(.45,da))));t=sat(t+max(-.2,min(.2,dt)));
+ }
+ return fn(a,t);
+ }
+ function chestSurface(x,y,lift=0){let q=frontMap(bod,bodRows,x,y);return [q[0],q[1],q[2]+lift];}
+ function appliDisc(cx,cy,z,rx,ry,col){part='applique';const lift=z-frontZ(cx,cy);grid(48,22,(a,t)=>[...chestSurface(cx+rx*t*cos(a),cy+ry*t*sin(a),lift*.22+.12+.10*(1-t*t)),a/TAU,t,1],col,0,.18);grid(48,7,(a,t)=>[...chestSurface(cx+rx*cos(a),cy+ry*sin(a),-.16+(lift*.22+.12+.16)*t),a/TAU,t,1],col,0,.18)}
  function quad(points,col){part='applique';grid(23,22,(a,t)=>{let u=a/TAU,A=add(points[0],sub(points[1],points[0]),u),B=add(points[3],sub(points[2],points[3]),u),P=add(A,sub(B,A),t);return [...P,a/TAU,t,1]},col,0,.19)}
  function frontZ(x,y){return 10.40-.025*x*x-.008*(y+21)**2;}
- function plate(points,col,lift=.45){quad(points.map(([x,y])=>[x,y,frontZ(x,y)+lift]),col)}
+ function plate(points,col,lift=.45){part='applique';let h=lift*.28+.10;grid(30,26,(a,t)=>{let u=a/TAU,A=add(points[0],sub(points[1],points[0]),u),B=add(points[3],sub(points[2],points[3]),u),p=add(A,sub(B,A),t);return [...chestSurface(...p,h),u,t,1]},col,0,.19);for(let k=0;k<4;k++)grid(28,5,(a,t)=>{let u=a/TAU,p=add(points[k],sub(points[(k+1)%4],points[k]),u);return [...chestSurface(...p,-.18+(h+.18)*t),u,t,1]},col,0,.16)}
  // Chest square: pale yellow outline, pink center, rotated slightly in both dated photo sets.
  const sQ=[[-10.7,-15.4],[-4.8,-18.9],[-1.5,-12.3],[-7.2,-8.8]];plate(sQ,neonYellow,.72);plate(sQ.map(([x,y])=>[-6+(x+6)*.82,-13.7+(y+13.7)*.82]),neonPink,.95);
  // Question-mark motif, pink body and small lime upper curve. Dots/curve as raised pieces.
@@ -693,7 +730,7 @@ function makeCostume(lite){
  appliDisc(2.2,-14.2,frontZ(2.2,-14.2)+.98,1.88,1.92,neonPink);
  plate([[-12.0,-29.2],[-7.0,-25.7],[-11.2,-24.0],[-12.0,-29.2]],neonPink,.85);
  // Pleated wide flared skirt. The neon triangular inserts extend upward inside alternating royal-blue folds.
- const skRows=[[.6,12.5,9.8],[5.9,16.9,13.3],[14.4,21.3,16.8],[24.5,26.0,20.9],[34.7,29.8,24.0],[43.2,32.1,25.6],[48.2,32.8,25.9]];
+ const skRows=[[-4.05,12.0,8.8],[.7,15.4,12.0],[7.65,19.1,15.0],[15.5,22.6,17.9],[24.0,25.9,20.7],[31.6,27.4,21.8],[36.2,27.9,22.1]];
  function sk(a,t,lift=0){const[y,rx,rz]=interp(skRows,t),w=(1.20*cos(11*a+.4*t)+.44*sin(22*a-.6*t))*sin(PI*t*.58)**.65+lift;
  return[(rx+w)*sin(a),y+1.1*sin(11*a)*t**2,(rz+w*.82)*cos(a),a/TAU,t,.96+.06*cos(11*a+t*3)];}
  part='skirt';grid(160,88,sk,royal,15,.55);
@@ -704,7 +741,7 @@ function makeCostume(lite){
   const mid=(k+.50)*TAU/11,rad=[sin(mid),0,cos(mid)],tan=[cos(mid),0,-sin(mid)];
   const apex=.36+.025*sin(k*2.17);
   function folded(a,t,inner=false){
-   const q=apex+(1-apex)*t,base=sk(mid,q,0),width=(.10+6.4*t**.95),depth=(.08+3.45*t**1.18);
+   const q=apex+(1-apex)*t,base=sk(mid,q,0),width=(.10+5.55*t**.95),depth=(.08+2.85*t**1.18);
    const w=(inner?width-.13*t:width)*sin(a),r=(inner?depth-.15*t:depth)*cos(a)+depth*.60+0.27;
    return[base[0]+tan[0]*w+rad[0]*r,base[1]+(.3+.72*cos(a))*t**3,base[2]+tan[2]*w+rad[2]*r,a/TAU,t,.96+.04*cos(a)];
   }
@@ -713,30 +750,28 @@ function makeCostume(lite){
   grid(65,43,(a,t)=>folded(TAU-a,.57+.43*t,true),darker,15,.17);
   grid(65,6,(a,t)=>{const o=folded(a,1),i=folded(a,1,true);return[o[0]+(i[0]-o[0])*t,o[1]+(i[1]-o[1])*t,o[2]+(i[2]-o[2])*t,a/TAU,t,1]},triCols[k],0,.20);
  }
- // Behind the waistband the oblique documentary photos show folded blue fabric projecting from the waist.
- // A restrained doubled drape, not an invented tied bow.
+ // Broad gathered royal blue satin waist sash, contemporary exhibit photo verifies continuous gathered band.
  part='bodice';
- for(const side of [-1,1])grid(42,38,(a,t)=>{
-  const u=a/TAU-.5, x=side*(.8+7.5*t)+u*(6.8*(.55+.45*t));
-  return[x,-1.3+3.3*sin(PI*t)+1.3*u,-9.0-3.9*sin(PI*t)-1.4*t-.45*cos(a*2)*sin(PI*t),a/TAU,t,1];
- },royal,15,.49);
+ grid(110,22,(a,t)=>{let q=bod(a,.73+.26*t,.35+.14*cos(7*a+5*t));return q},royal,15,.48);
+ grid(100,6,(a,t)=>bod(a,.73+.014*t,.34),navy,15,.42);
+ grid(100,6,(a,t)=>bod(a,.982+.014*t,.34),navy,15,.42);
  // Short glossy puff sleeves and geometric motifs at the shoulders.
- for(const s of [-1,1]){part='sleeve';layer=4;const slRows=[[-32.2,13.8,3.5,6.1],[-28.2,17.2,7.5,8.4],[-23.4,20.2,7.6,8.5],[-17.2,18.8,6.4,7.0],[-13.5,19.67,4.12,4.1]];
- function sl(a,t,lift=0){const[y,x,rx,rz]=interp(slRows,t),d=.72*cos(5*a+2*t)*sin(PI*t)**.8+lift;return[s*x+(rx+d)*sin(a),y+.30*cos(4*a)*sin(PI*t),.25+(rz+d)*cos(a),a/TAU,t,1]}
+ for(const s of [-1,1]){part='sleeve';layer=4;const slRows=[[-36.25,16.4,3.5,5.9],[-31.0,17.6,7.1,8.4],[-24.2,20.55,6.95,8.5],[-17.2,18.8,6.4,7.0],[-13.5,19.67,4.12,4.1]];
+ function sl(a,t,lift=0){const[y,x,rx,rz]=interp(slRows,t),d=.72*cos(5*a+2*t)*sin(PI*t)**.8+lift;return[s*x+(rx+d)*sin(a)-s*1.7*bell(y+24.1,4.0)*max(0,-s*sin(a))**3,y+.30*cos(4*a)*sin(PI*t),.25+(rz+d)*cos(a),a/TAU,t,1]}
  grid(106,64,sl,royal,15,.52);grid(96,9,(a,t)=>sl(a,.94+.06*t,.19),navy,15,.37);grid(96,9,(a,t)=>sl(TAU-a,.955+.045*t,-.18),neonPink,15,.21);
+ grid(96,6,(a,t)=>sl(a,1,-.19+.40*t),navy,15,.30);
+ grid(96,6,(a,t)=>sl(a,.94,.21-.37*t),navy,15,.30);
  // Pink triangle or cross on front/outer sleeve, outlined in neon yellow.
  // Preserve the documented circle and cross as fabric appliques that follow the curved sleeve surface.
  part='applique';const X=s*20.7,Y=-23.2;
- function onSleeve(x,y,lift,u,v){
-  let a=0,t=.5;
-  for(let k=0;k<3;k++){
-   let lo=0,hi=1;for(let j=0;j<13;j++){let mid=(lo+hi)/2;if(sl(a,mid)[1]<y)lo=mid;else hi=mid;}t=(lo+hi)/2;
-   lo=-PI*.49;hi=PI*.49;for(let j=0;j<13;j++){let mid=(lo+hi)/2;if(sl(mid,t)[0]<x)lo=mid;else hi=mid;}a=(lo+hi)/2;
-  }
-  let p=sl(a,t);p[2]+=lift;p[3]=u;p[4]=v;return p;
- }
- function discOn(cx,cy,rx,ry,col,lift){grid(48,22,(a,t)=>onSleeve(cx+rx*t*cos(a),cy+ry*t*sin(a),lift,a/TAU,t),col,0,.18)}
- function rectOn(x1,y1,x2,y2,col,lift){grid(25,22,(a,t)=>onSleeve(x1+(x2-x1)*a/TAU,y1+(y2-y1)*t,lift,a/TAU,t),col,0,.19)}
+ function onSleeve(x,y,lift,u,v){let q=frontMap(sl,slRows,x,y,s,2);q[2]+=lift;q[3]=u;q[4]=v;return q;}
+ function discOn(cx,cy,rx,ry,col,lift){grid(48,22,(a,t)=>onSleeve(cx+rx*t*cos(a),cy+ry*t*sin(a),lift,a/TAU,t),col,0,.18);grid(48,6,(a,t)=>onSleeve(cx+rx*cos(a),cy+ry*sin(a),-.19+(lift+.19)*t,a/TAU,t),col,0,.18)}
+ function rectOn(x1,y1,x2,y2,col,lift){grid(25,22,(a,t)=>onSleeve(x1+(x2-x1)*a/TAU,y1+(y2-y1)*t,lift,a/TAU,t),col,0,.19);for(let k=0;k<4;k++){const p=[[x1,y1],[x2,y1],[x2,y2],[x1,y2]],A=p[k],B=p[(k+1)%4];grid(22,6,(a,t)=>onSleeve(lerp(A[0],B[0],a/TAU),lerp(A[1],B[1],a/TAU),-.20+(lift+.20)*t,a/TAU,t),col,0,.18)}}
+ // Pale yellow angular patch sits on the shoulder cloth, visible in Paris and 2013 exhibit.
+ const tr=[[s*17.0,-34.8],[s*25.0,-30.8],[s*20.5,-26.0]];
+ grid(42,30,(a,t)=>{let u=a/TAU;return onSleeve(lerp(tr[0][0],lerp(tr[1][0],tr[2][0],u),t),lerp(tr[0][1],lerp(tr[1][1],tr[2][1],u),t),.34,u,t)},neonYellow,0,.21);
+ for(let k=0;k<3;k++){const A=tr[k],B=tr[(k+1)%3];grid(28,5,(a,t)=>onSleeve(lerp(A[0],B[0],a/TAU),lerp(A[1],B[1],a/TAU),-.2+.54*t,a/TAU,t),neonYellow,0,.18);}
+
  if(s>0){discOn(X+.6,Y+.8,3.8,3.6,neonYellow,.20);discOn(X-.2,Y-1.1,3.15,3.0,neonPink,.36);}
  else{rectOn(X-1,Y-4.8,X+1.8,Y+4.5,neonYellow,.20);rectOn(X-4.7,Y-1.4,X+4.5,Y+1.4,neonYellow,.20);rectOn(X-.7,Y-4.4,X+1.4,Y+4.1,neonPink,.36);rectOn(X-4.3,Y-1.1,X+4.1,Y+1.1,neonPink,.36);}
  }
@@ -745,20 +780,21 @@ function makeCostume(lite){
  grid(116,66,(a,t)=>{let f=max(0,cos(a)),q=.02+t*(2.23-1.02*f**2),r=sin(q)*(1+.019*cos(64*a+3*t));return[10.3*r*sin(a),-58.4-12.5*cos(q),-.55+10.0*r*cos(a),a/TAU,t,.95+.055*cos(64*a)]},brown,5,.28);
  grid(120,42,(a,t)=>{const u=a/TAU,x=-7.65+15.3*u,y=-66+7.45*t+.14*cos(11*a)*t,z=8.64-.046*x*x+.57*sin(PI*t)+.08*cos(70*a);return[x,y,z,a/TAU,t,.96+.04*cos(70*a)]},brown,5,.27);
  for(const s of [-1,1]){oval(s*8.9,-60.1,-1.8,3.55,3.8,3.6,brown,.24,36);
-  for(let k=0;k<6;k++){const off=k-2.5;grid(18,75,(a,t)=>{const r=(1.35+.19*sin(PI*t))*(1-.48*t**5),x=s*(9.2+7.0*t+2.9*sin(PI*t)+4.2*sin(PI*5*t)*sat((t-.55)*3.3))+off*.82,y=-60+72*t-.6*sin(4*PI*t),z=3.0+5.8*t+1.1*off+1.8*sin(PI*6*t)*sat((t-.64)*3.7);return[x+r*sin(a),y,z+r*.75*cos(a),a/TAU,t,1]},[brown,0xbe8657,0xa46b45][k%3],5,.25);}
+  for(let k=0;k<6;k++){const off=k-2.5;grid(18,75,(a,t)=>{const r=(1.35+.19*sin(PI*t))*(1-.48*t**5),x=s*(9.2+7.0*t+2.9*sin(PI*t)+4.2*sin(PI*5*t)*sat((t-.55)*3.3))+off*.82,y=-60+72*t-.6*sin(4*PI*t),z=3.0+5.8*t+1.1*off+1.8*sin(PI*6*t)*sat((t-.64)*3.7)+6.5*bell(t-.49,.24);return[x+r*sin(a),y,z+r*.75*cos(a),a/TAU,t,1]},[brown,0xbe8657,0xa46b45][k%3],5,.25);}
  }
  // Back hair gathering: keep the skull fully covered without adding unverified separate ornaments.
- grid(76,40,(a,t)=>{let q=PI*.5+a/TAU*PI,x=9.0*(1-.37*t)*sin(q),y=-57+11.4*t,z=-4.7+4.9*(1-.2*t)*cos(q);return[x,y,z,a/TAU,t,.97+.05*cos(48*a)]},brown,5,.23);
- oval(0,-55.0,-6.8,7.4,8.8,4.4,brown,.22,45);
+ grid(76,40,(a,t)=>{let q=PI*.5+a/TAU*PI,x=9.0*(1-.37*t)*sin(q),y=-57+11.4*t,z=-5.5+4.9*(1-.2*t)*cos(q);return[x,y,z,a/TAU,t,.97+.05*cos(48*a)]},brown,5,.23);
+ oval(0,-55.0,-8.3,7.4,8.8,4.4,brown,.22,45);groups[groups.length-1].mode=5;
  // Five-point hanging earrings as recorded in the close-up photos; different colours on each side.
  part='earring';layer=0;
  for(const s of [-1,1]){
   const col=s<0?neonPink:neonLime, cx=s*11.4,cy=-52.0,cz=4.2;
-  cord([cx,-56.5,cz],[cx,cy-2.7,cz],.13,0xe6d7a8,.25);
+  cord([s*8.76,-53.65,.05],[cx,cy-2.55,cz],.19,0xe6d7a8,.25);
   for(const side of [-1,1])grid(80,18,(a,t)=>{
    const n=10*a/TAU,k=Math.floor(n),u=n-k,ang0=k*TAU/10-PI/2,ang1=(k+1)*TAU/10-PI/2,r0=k%2?1.24:2.65,r1=k%2?2.65:1.24;
    return[cx+t*(r0*cos(ang0)*(1-u)+r1*cos(ang1)*u),cy+t*(r0*sin(ang0)*(1-u)+r1*sin(ang1)*u),cz+side*.20,a/TAU,t,1]
   },col,0,.22);
+ grid(80,8,(a,t)=>{const n=10*a/TAU,k=Math.floor(n),u=n-k,ang0=k*TAU/10-PI/2,ang1=(k+1)*TAU/10-PI/2,r0=k%2?1.24:2.65,r1=k%2?2.65:1.24;return[cx+r0*cos(ang0)*(1-u)+r1*cos(ang1)*u,cy+r0*sin(ang0)*(1-u)+r1*sin(ang1)*u,cz-.21+.42*t,a/TAU,t,1]},col,0,.20);
  }
  // Large stiff striped bow, green spherical knot and angular flared lobes. Tilted in VMAJ and Paris photos.
  part='hat';layer=1;const bCx=-5.4,bCy=-70.7,bCz=2.4;

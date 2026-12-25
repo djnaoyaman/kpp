@@ -468,15 +468,7 @@
     },
     {
       "slug": "japan-expo-2012-paris",
-      "sleeveParts": [
-        "sleeve"
-      ],
-      "rootParts": [
-        "sleeve"
-      ],
-      "cuffY": -13.55,
-      "rendererSHA256": "734f828e158d6c6c5d8c3a7f34ec87c1219636f581cc9a5af075166a85ed25a0",
-      "source": "https://news.mynavi.jp/article/20130301-a111/images/006l.jpg",
+      "rendererSHA256": "e4a0657264b0bb56d7973333d82fc1fbc4af35eccaba9808d55a49201f30c1b4",
       "angles": [
         0,
         32,
@@ -485,27 +477,36 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Rounded glossy blue puff now fitted to neutral arm; circle and cross conform to actual curved sleeve. Original decoration preserved.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
-          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2300-expo-code.md",
+          "reviewSHA256": "6d34e28b6e6ce9475cf831db4f9ce667c586e2c0dcb57de648def2fe8a1f9c00",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
-          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2300-expo-visual.md",
+          "reviewSHA256": "a0c470814e3e35041ca286ae970e28304a17d4e54516ec9484b09efa6af309d1",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
-          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2300-expo-style.md",
+          "reviewSHA256": "3aa7d4f55a22445e0a42bddcf485c852d699b2fa6d243ed2b2d068d6bd3fe41d",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -13.5,
+      "poseDegrees": 0,
+      "source": "https://news.mynavi.jp/article/20130301-a111/images/006l.jpg",
+      "visualEvidence": "Official event label https://wmg.jp/kyary/news/41591, actual contemporary live static evidence (Natalie 1399.JPG and Commons July 7 images 01/04/06/012) and 2013 exhibit 006l.jpg, approved wear. Restore actual outer shoulder cap at x16–20 to −36.25, keep canonical exact pose0, fitted cuff opening; inspect full/lite five views native and matched (tall bow may crop only in matched stress view, native minimum frame no clipping). Source original blue satin, folded triangle panels, fluorescent signs, hair/head bow and yellow boots. Physical garment, hair/accessory and separate shoe connections checked."
     },
     {
       "slug": "record-awards-2012-green-tuxedo",
