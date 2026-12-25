@@ -30,6 +30,8 @@ const sitemap=read('sitemap.xml'),dict=JSON.parse(read('assets/readings.js').rep
 assert(Object.keys(dict).length>1000,'ruby dictionary incomplete');assert(read('assets/enhance.js').includes("AudioContext"));assert(read('assets/film22.js').includes('onAutoplayBlocked'));assert(read('assets/film22.js').includes('player.unMute()'));
 for(const file of htmls){const s=fs.readFileSync(file,'utf8'),name=path.relative(root,file);
  const need=(x,label)=>assert(x,name+' '+label);
+ // Catalog links must not freeze an old collection count; both languages stay useful without JS.
+ need(!/<a\b[^>]*href="\/kpp\/#indexPane"[^>]*>全\d+着を探す<\/a>|<a\b[^>]*href="\/kpp\/en\/#indexPane"[^>]*>All \d+ looks<\/a>/.test(s),'stale catalog navigation label');
  need(/<title>[^<]+<\/title>/.test(s),'title');need(/name="description" content="[^"]+"/.test(s),'description');
  for(const k of ['og:title','og:description','og:image','og:image:alt','og:image:width','og:image:height','twitter:card','twitter:image','twitter:image:alt'])need(new RegExp('(?:property|name)="'+k+'" content="[^"]+"').test(s),k);
  need(/rel="canonical"/.test(s),'canonical');need(/rel="apple-touch-icon"/.test(s),'touch icon');need(/rel="icon"/.test(s),'favicon');need(/assets\/readings\.js\?v=3[12345]/.test(s),'readings');need(/assets\/enhance\.js\?v=3[2345]/.test(s),'enhance');
