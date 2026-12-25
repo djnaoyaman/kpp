@@ -186,15 +186,7 @@
     },
     {
       "slug": "countdown-japan-2223-gingham",
-      "sleeveParts": [
-        "sleeves"
-      ],
-      "rootParts": [
-        "sleeves"
-      ],
-      "cuffY": -12.6,
-      "rendererSHA256": "d5db96b6b5a11354ae66b92bb7c4dffca10b1a479ecefae8b59d154faa5178f7",
-      "source": "https://rockinon.com/quick/cdj2223/detail/205092",
+      "rendererSHA256": "1c5a329f041804c7ec3cd93581b8abad3c0c9670a2db625135d04754fc4c1544",
       "angles": [
         0,
         32,
@@ -203,21 +195,35 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 肩根元の高さと接続、袖口を調整。白レース襟の全面忠実化は別課題。",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2223-gingham-code.md",
+          "reviewSHA256": "e3b7976150453fa293fdba8942a67c7538c80476b9ad795ce206019ca3c0b6fd",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2223-gingham-visual.md",
+          "reviewSHA256": "b5e2e830ef36ae4c81bd67dbc84837f5a603ce42caf68d211f07cc967e2830f5",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2223-gingham-style.md",
+          "reviewSHA256": "7c10e501fe881d19ccee54c83c0c4fb42143a42246e236349d93e69f86197cf5",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "sleeves"
+      ],
+      "rootParts": [
+        "sleeves"
+      ],
+      "cuffY": -12.6,
+      "source": "https://rockinon.com/quick/cdj2223/detail/205092",
+      "visualEvidence": "Two contemporary stage photographs and approved wear/flat/turn; white lace triangular collar, tiered white hem, gingham checks, genuine red band and asymmetric left front pocket, head kerchief and short hair, flower-decorated shoes. Actual outer shoulder x16–20 raw crest -36.25 same/native94.613px vs PON94.981–95.253, H188 dy-15.9. Canonical body exact pose0."
     },
     {
       "slug": "heavens-door-angel-2014",

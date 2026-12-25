@@ -1,0 +1,4 @@
+AI multi-angle rotation and connection reviewer
+countdown-japan-2223-gingham 1c5a329f041804c7ec3cd93581b8abad3c0c9670a2db625135d04754fc4c1544 PASS
+
+独立視覚担当。候補HTML SHA256 4ad049d5c52d7f47d908367d01443d0659a893dc48d1320a3c229e74356b73f2。V4の実HD全身180/270/solo180に頭巾上部の不自然な灰色三角面を発見、不合格、根因の冠面重複を幾何担当へ返した。V5 exact WebGL全5方向HD1236×1258・SP614×700・頭巾solo各5方向を実見。上面の灰色パッチは消失。チェック柄、冠下部の正しい三角布下垂、結び紐・白襟レース・パフ袖・2段白裾・赤ベルトポケット・白ソックス/花飾り靴を維持し、手足への視認可能な目立つ破綻や浮きなし。角度内収まり良好・横overflowなし。PC/SP cold #kx-ex-3d manifest+1s滞留、共通4静止資材200、自然anchor top15.71875/16.046875、canvas全表示、pageerror0。実WebGL context1ずつ、drawElements PC27236/SP64687。全身/単体0,32,90,180,270各角別hash、0戻り完全一致。SP touch47→0、頭巾着脱、4focus・全身戻り、肩+8変化、6slider全0、panel閉で元hash完全一致。1600×1600実PNGのdecor SVG naturalWidth1024、1,853,025BのBlob/preview/download一致・署名/寸法と実画像を独立確認。iOS写真アプリは実機未確認。verify.py PASS。PC→SP→SP内PNGを1ブラウザ1起動で順次処理し、P0の共通UXと最新公開enhanceルビ/操作音版を使用。音楽/動画外部取得なし。V4不採用、V5のみPASS。

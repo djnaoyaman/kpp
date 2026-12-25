@@ -77,8 +77,7 @@
     "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
     "luckyfes-orange-2026": "e8685ce87ef2f1ca29d3f0497f292609152932c1b33a9bc467c3b5f7f9579ca9",
     "countdown-japan-2526-pink": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
-    "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5",
-    "countdown-japan-2223-gingham": "d5db96b6b5a11354ae66b92bb7c4dffca10b1a479ecefae8b59d154faa5178f7"
+    "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5"
   },
   "items": [
     {
@@ -1982,6 +1981,114 @@
           "measure": "nativeCrestDelta",
           "min": 1.43,
           "max": 1.49,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "countdown-japan-2223-gingham",
+      "rendererSHA256": "1c5a329f041804c7ec3cd93581b8abad3c0c9670a2db625135d04754fc4c1544",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/countdown-japan-2223-gingham/wear.webp",
+      "realSource": "https://rockinon.com/quick/cdj2223/detail/205092",
+      "fitReason": "Canonical body exact. Real voluminous gingham skirt and double white hem, red pocket/waist band, triangle lace collar, kerchief, short bob, flower shoe adornments; retain actual garment volumes and asymmetric pocket, back inferred.",
+      "shoulderHeightEvidence": "External sleeves x16–20 crest -36.25, same-scale and native94.613px vs PON94.981–95.253, H188 dy-15.9. Cuff Y-12.6 clearance≥1.24457, roots511/511 full628/628 lite. Body XYZ exact.",
+      "landmarks": [
+        "Canonical body, true external shoulder and cuff",
+        "Gingham checks and visible two-tier white hem, original skirt width",
+        "White triangular lace collar, red band and left pocket",
+        "Short bob and tied kerchief, bilateral flower shoes physically connected"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt",
+            "underskirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.53,
+          "max": 1.545
+        },
+        {
+          "parts": [
+            "skirt",
+            "underskirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 30.45,
+          "max": 30.48
+        },
+        {
+          "parts": [
+            "skirt",
+            "underskirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 6.21,
+          "max": 6.22
+        },
+        {
+          "parts": [
+            "sleeves"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.09,
+          "max": 0.01,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeves"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 6.29,
+          "max": 6.32,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.95,
+          "max": 1.99
+        },
+        {
+          "parts": [
+            "sleeves"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": -0.05,
+          "max": 0.01,
           "bilateral": true
         }
       ]
