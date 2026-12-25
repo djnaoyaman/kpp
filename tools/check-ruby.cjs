@@ -8,6 +8,7 @@ const logic=src.slice(src.indexOf('   let r=dict[w];'),src.indexOf('   // Leave 
 const code=src.slice(start,end)+'\nfunction read(v){let o=[];for(const {segment:w,index} of words(v)){if(!han.test(w))continue;'+logic.replace('frag.append(w);continue','continue')+'o.push([w,r])}return o}';
 const ctx={dict:d.window.KPP_READINGS,Intl};vm.createContext(ctx);vm.runInContext(code,ctx);
 const pairs=[
+ ['お気に入りを見る','お気に入り','おきにいり'],
  ['国立代々木競技場第一体育館','第一体育館','だいいちたいいくかん'],
  ['金髪の長い巻き髪','金髪','きんぱつ'],['金髪の長い巻き髪','巻き髪','まきがみ'],['青緑の縁取り','青緑','あおみどり'],['青緑の縁取り','縁取り','ふちどり'],['白い波状のフリル','波状','はじょう'],['緑の葉が付いた','葉','は'],
  ['紙飾りと鞠のおもちゃ箱','紙飾り','かみかざり'],['紙飾りと鞠のおもちゃ箱','鞠','まり'],['代々木での公演','代々木','よよぎ'],['紐靴の衣装','紐靴','ひもぐつ'],['牛若丸の花文様','牛若丸','うしわかまる'],['橋の欄干','欄干','らんかん'],['飾り紐','飾り紐','かざりひも'],['五条大橋','五条大橋','ごじょうおおはし'],
@@ -55,6 +56,9 @@ assert.equal(vm.runInContext('grade4Kanji.size',ctx),642,'MEXT grade 1–4 count
 assert.equal(vm.runInContext("[...'一田音回着最愛栃奈梨録'].every(c=>grade4Kanji.has(c))",ctx),true);
 assert.equal(vm.runInContext("[...'展示装髪飾繊維'].every(c=>!grade4Kanji.has(c))",ctx),true);
 const displayCases=[
+ ['お気に入','おきにい','お気に入り','',true],
+ ['お気に入り','おきにいり','お気に入り','',true],
+ ['お気に入','おきににゅう','お気に入り','',false],
  ['写真','しゃしん','写真','',true],
  ['全身','ぜんしん','全身','',true],
  ['回転','かいてん','回転','',true],
