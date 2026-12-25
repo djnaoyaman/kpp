@@ -480,15 +480,7 @@
     },
     {
       "slug": "gu-fashion-invader-2013",
-      "sleeveParts": [
-        "sleeve"
-      ],
-      "rootParts": [
-        "sleeve"
-      ],
-      "cuffY": -16.9,
-      "rendererSHA256": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
-      "source": "https://mud.jp/upload/works/2D48AY8-works_image1file.jpg",
+      "rendererSHA256": "e8d1804ac0d9c8c79d12e3e79404edbb647e48340e6d775a023f18ec8df156e9",
       "angles": [
         0,
         32,
@@ -497,27 +489,37 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
-          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-gu-fashion-invader-2013-code.md",
+          "reviewSHA256": "82b6f7f162c9b39ed2a03ffeeba7a771f01cd942ea6941a702beb28923f53d00",
+          "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
-          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-gu-fashion-invader-2013-visual.md",
+          "reviewSHA256": "cbe0626567b966b2a608ad5d2f99c8357791bc8622b7b4947c9e6307a238a9e0",
+          "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
-          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-gu-fashion-invader-2013-style.md",
+          "reviewSHA256": "e6688efab9f880d97f1cbcd41d06a99358940bc88fc4cebfbe1addfa1d4b0fef",
+          "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -17,
+      "poseDegrees": 0,
+      "poseReason": "Exact neutral PON; actual source standing or mic hand pose but approved wear hands neutral, no explicit new gestures.",
+      "source": "https://news.mynavi.jp/article/20130306-GU/images/011l.jpg",
+      "visualEvidence": "2013-03-05 GU launch event MyNavi full/front3-quarter/alternate static images plus approved wear/flat/turn. Actual ivory loose MAKE SENSE! gold-foil drop shoulder tee over grey undershirt, navy-white striped cropped trousers, silver gloves, large silver round orb collar, wide silver-blonde bob with two coils and central hair apex, separate pointed ears, gold stacked platform shoes with pale textile flower. Posterior inferred. Canonical PON body all 5×2 exact XYZ0 at neutral0°, hand is intentionally silver material (same original coordinates), no hidden resizing. T-shirt loose/dropped sleeve, real cuffY−17 dx≤.317 dz≤.066 minimum clearance .48719033, root≥52. Sleeve fabric begins lower than PON puff crest +6.698..6.779 because genuine T-shirt short dropped sleeve seam, not body shoulder change; neckline +4.253..4.287 due scoop. Native +6.941..6.985 percentage points due true dropped sleeve and tall hair apex framing H195 dy−11 width110; full PON frame gate exact 2.056, min5.866 px. No extra posture."
     },
     {
       "slug": "japan-expo-2012-paris",

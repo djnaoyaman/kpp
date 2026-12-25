@@ -60,8 +60,7 @@
     "izumo-oshaka-kawaii-2019": "e986fc7e3d431cd9b16c4440246f9d69305dfaed82b8f7f2b9b6c6a7bed6eecc",
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
-    "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5"
+    "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259"
   },
   "items": [
     {
@@ -3748,6 +3747,110 @@
           "measure": "nativeCrestDelta",
           "min": -2.818,
           "max": -2.774,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "gu-fashion-invader-2013",
+      "rendererSHA256": "e8d1804ac0d9c8c79d12e3e79404edbb647e48340e6d775a023f18ec8df156e9",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/gu-fashion-invader-2013/wear.webp",
+      "realSource": "https://news.mynavi.jp/article/20130306-GU/images/011l.jpg",
+      "fitReason": "2013-03-05 GU launch event MyNavi full/front3-quarter/alternate static images plus approved wear/flat/turn. Actual ivory loose MAKE SENSE! gold-foil drop shoulder tee over grey undershirt, navy-white striped cropped trousers, silver gloves, large silver round orb collar, wide silver-blonde bob with two coils and central hair apex, separate pointed ears, gold stacked platform shoes with pale textile flower. Posterior inferred. Canonical PON body all 5×2 exact XYZ0 at neutral0°, hand is intentionally silver material (same original coordinates), no hidden resizing. T-shirt loose/dropped sleeve, real cuffY−17 dx≤.317 dz≤.066 minimum clearance .48719033, root≥52. Sleeve fabric begins lower than PON puff crest +6.698..6.779 because genuine T-shirt short dropped sleeve seam, not body shoulder change; neckline +4.253..4.287 due scoop. Native +6.941..6.985 percentage points due true dropped sleeve and tall hair apex framing H195 dy−11 width110; full PON frame gate exact 2.056, min5.866 px. No extra posture.",
+      "shoulderHeightEvidence": "2013-03-05 GU launch event MyNavi full/front3-quarter/alternate static images plus approved wear/flat/turn. Actual ivory loose MAKE SENSE! gold-foil drop shoulder tee over grey undershirt, navy-white striped cropped trousers, silver gloves, large silver round orb collar, wide silver-blonde bob with two coils and central hair apex, separate pointed ears, gold stacked platform shoes with pale textile flower. Posterior inferred. Canonical PON body all 5×2 exact XYZ0 at neutral0°, hand is intentionally silver material (same original coordinates), no hidden resizing. T-shirt loose/dropped sleeve, real cuffY−17 dx≤.317 dz≤.066 minimum clearance .48719033, root≥52. Sleeve fabric begins lower than PON puff crest +6.698..6.779 because genuine T-shirt short dropped sleeve seam, not body shoulder change; neckline +4.253..4.287 due scoop. Native +6.941..6.985 percentage points due true dropped sleeve and tall hair apex framing H195 dy−11 width110; full PON frame gate exact 2.056, min5.866 px. No extra posture.",
+      "landmarks": [
+        "PON five canonical body types exact full/lite 0° including silver-mapped hands",
+        "Actual gold MAKE SENSE! letters on cream drop shoulder tee, grey layered hem, slim navy-white continuous striped cropped trousers with cuffs",
+        "Pointed ear prosthetic pair, silver-blonde bob, crown apex/coiled twins, orb silver collar, matching gold layered platform and pale flowers"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 0.709,
+          "max": 0.715
+        },
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 52.168,
+          "max": 52.173
+        },
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 13.211,
+          "max": 13.213
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": 6.697,
+          "max": 6.78,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 0.956,
+          "max": 0.978,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "tee"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 4.253,
+          "max": 4.287
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 6.94,
+          "max": 6.986,
           "bilateral": true
         }
       ]
