@@ -647,7 +647,7 @@ function makeCostume(lite){
  for(const s of [-1,1]){
  layer=4;part='arm';mirror=s;
   // PONPONPON canonical naked arm, preserving the surrounding garment geometry.
-  const pose=(p)=>{const a=28*PI/180,dx=p[0]-s*17.153,dy=p[1]+24.827;return [s*17.153+dx*cos(a)+s*dy*sin(a),-24.827+dy*cos(a)-s*dx*sin(a),p[2]]};
+  const pose=(p)=>{const a=24*PI/180,dx=p[0]-s*17.153,dy=p[1]+24.827;return [s*17.153+dx*cos(a)+s*dy*sin(a),-24.827+dy*cos(a)-s*dx*sin(a),p[2]]};
   const canonicalArm=(x,y,z)=>{x*=s;const S=x<0?-1:1,a=sat((y+21)/42);return pose([x*.827-S*(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a])};
   shape([[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]],porcelain,.079,34,3,canonicalArm);
   part='hand';
@@ -670,44 +670,80 @@ function makeCostume(lite){
  const sx=s*11.7;part='shoe';layer=0;
  const sole=0x211b29, upp=0x711b39;
  grid(80,12,(a,t)=>[sx+5.0*sin(a),98.6+4.4*t,4.2+(cos(a)<0?7.8:9.6)*cos(a),a/TAU,t,1],sole,15,.17);
- const sr=[[84,3.7,4.0,.1],[88.8,3.9,4.25,.2],[92,4.2,5.2,1.2],[97,5.0,8.7,3.9],[98.6,5.0,9.1,4.2]];
+ const sr=[[83.7,4.08,4.35,.1],[88.8,4.08,4.35,.2],[92,4.2,5.2,1.2],[97,5.0,8.7,3.9],[98.6,5.0,9.1,4.2]];
  grid(92,50,(a,t)=>{let[y,rx,rz,z]=interp(sr,t);return[sx+rx*sin(a),y,z+rz*cos(a),a/TAU,t,1]},upp,15,.35);
- grid(64,9,(a,t)=>[sx+4*sin(a),84+1.9*t,4.3*cos(a),a/TAU,t,1],upp,15,.38);
- grid(64,8,(a,t)=>[sx+4.1*sin(a),85.1+.8*t,4.4*cos(a),a/TAU,t,1],0x83233c,15,.26);
+ grid(64,9,(a,t)=>[sx+4.08*sin(a),83.7+1.9*t,.1+4.35*cos(a),a/TAU,t,1],upp,15,.38);
+ grid(64,8,(a,t)=>[sx+4.04*sin(a),84.7+.8*t,.1+4.30*cos(a),a/TAU,t,1],0x83233c,15,.26);
  // Red socks follow canonical calf contours; dark red laces with tiny eyelets.
  part="sock";const sockRows=[[77.55,12.78,-1.12,4.76,4.87],[82.15,12.78,-.6,3.76,4.11],[89,12.78,0,3.46,3.81]];
- grid(72,30,(a,t)=>{const [y,x,z,rx,rz]=interp(sockRows,t),thick=.55+.055*cos(18*a);let q=canonicalLeg(x+(rx+thick)*sin(a),y,z+(rz+thick)*cos(a));return [...q,a/TAU,t,1]},0xb71939,15,.18);
- part="shoe";for(let k=0;k<5;k++){let y=87+k*1.9,z=4.5+k*1.18;for(let side of [-1,1])oval(sx+side*1.7,y,z,.24,.24,.12,0x9b5465,.32,10);tube([sx-1.7,y,z],[sx+1.7,y+1.2,z+.8],.18,0x9f3c51,.18);tube([sx+1.7,y,z],[sx-1.7,y+1.2,z+.8],.18,0x9f3c51,.18);}
+ grid(72,30,(a,t)=>{const [y,x,z,rx,rz]=interp(sockRows,t),thick=.55+.055*cos(18*a)+1.05*pow(t,12);let q=canonicalLeg(x+(rx+thick)*sin(a),y,z+(rz+thick)*cos(a));return [...q,a/TAU,t,1]},0xb71939,15,.18);
+ part="shoe";
+ function bootSurface(y,x){
+   let lo=0,hi=1; for(let j=0;j<30;j++){const mid=(lo+hi)/2;if(interp(sr,mid)[0]<y)lo=mid;else hi=mid}
+   let [,rx,rz,z]=interp(sr,(lo+hi)/2);return z+rz*Math.sqrt(max(0,1-(x/rx)**2));
+ }
+ for(let k=0;k<5;k++){
+   let y=86.2+k*2.15;
+   for(let side of [-1,1]){
+      let x=side*1.55,z=bootSurface(y,x);
+      oval(sx+x,y,z,.28,.28,.22,0x9b5465,.32,14);
+      const A=[sx+x,y,z+.04],B=[sx-x,y+1.22,bootSurface(y+1.22,-x)+.04],M=[sx,y+.61,bootSurface(y+.61,0)+.14];
+      tube(A,M,.18,0x9f3c51,.18);tube(M,B,.18,0x9f3c51,.18);
+   }
+ }
+
  }
 
  const colors=[0xf761b0,0xffed47,0x58d4c2,0x49a9ec,0xf78887,0xd1b3ef,0xefd3d8,0xfe5082];
- const rowsB=[[-35,6.3,5.9],[-29,12,8],[-23,15.1,10.4],[-15,13.8,9.8],[-7,11.8,8.6],[1,14.1,10.4]];
+ const rowsB=[[-35,7.2,7.2],[-29,11.8,8.7],[-23,13.4,10.4],[-15,13.8,9.8],[-7,11.8,8.6],[1,14.1,10.4]];
  part='bodice';layer=0;
  for(let k=0;k<20;k++){grid(16,49,(a,t)=>{let[y,rx,rz]=interp(rowsB,t),an=(k+a/TAU)*TAU/20;return[rx*sin(an),y,rz*cos(an),a/TAU,t,1]},[0xf5b6dd,0xb9e9db][k%2],15,.25);}
  grid(90,12,(a,t)=>[14.2*sin(a),-1.2+3.7*t,10.8*cos(a),a/TAU,t,1],0xf6b7dc,15,.25);
  // Two peppermint spiral appliqués visible in the actual frontal photo.
  for(const [cx,cy,R,one,two] of [[-6.7,-13.0,7.3,0xe85a9e,0xffe8ee],[6.9,-11.4,7.0,0xffe57b,0x9de5d0]]){
-  for(let k=0;k<10;k++)grid(24,24,(a,t)=>{const q=k*TAU/10+a/TAU*TAU/10+1.42*t, x=cx+R*t*Math.sin(q),y=cy+R*t*Math.cos(q);return[x,y,10.72-.021*x*x+.15*t,a/TAU,t,1]},k%2?one:two,15,.2);
+  for(let k=0;k<10;k++)grid(24,24,(a,t)=>{const q=k*TAU/10+a/TAU*TAU/10+1.42*t, x=cx+R*t*Math.sin(q),y=cy+R*t*Math.cos(q);return[x,y,11.1-.019*x*x+.15*t,a/TAU,t,1]},k%2?one:two,15,.2);
  }
  part='skirt';grid(128,55,(a,t)=>{let r=13.2+28.7*sin(t*PI/2),z=10.5+23.5*sin(t*PI/2);return[r*sin(a),1+38*t+1.8*cos(14*a)*t,z*cos(a),a/TAU,t,1]},0xf889c4,15,.23);
  // Deep aubergine underside with small pale dots, confirmed by the full-body stage photo.
- grid(126,24,(a,t)=>{const rr=13.2+28.7*t,zz=10.5+23.5*t;return[rr*sin(a),39.3-1.1*cos(a)*t,zz*cos(a),a/TAU,t,1]},0x682147,15,.19);
- for(let k=0;k<64;k++){let a=k*2.39996,t=.54+.42*((k*17)%64)/64;oval((13.2+28.7*t)*sin(a),39.7-1.1*cos(a)*t,(10.5+23.5*t)*cos(a),.35,.14,.35,0xf9d6e5,.12,12);}
+ grid(126,24,(a,t)=>{const rr=20+21.9*t,zz=17+17*t;return[rr*sin(a),39.0+1.8*cos(14*a)*t,zz*cos(a),a/TAU,t,1]},0x682147,20,.19);
+
  // Honeycomb paper-like ornament volumes: rows of intersecting folded ribs, inferred reverse positions.
- function honey(cx,cy,cz,R,col,angle=0){grid(72,48,(a,t)=>{let b=PI*(.001+.998*t),f=1+.063*cos(18*a+angle)*cos(18*b)+.049*cos(18*a-angle+12*b)*sin(b),rr=R*sin(b)*f;
- return[cx+rr*sin(a),cy-R*cos(b),cz+rr*cos(a),a/TAU,t,.88+.12*cos(18*a+angle)*cos(18*b)]},col,15,.26)}
+ // The photographed decorations are expanded tissue-paper honeycomb, not knitted fruit.
+ // Two diagonal paper fold families frame the recessed diamond cells; the folds converge at both poles.
+ function paperFold(a,b,angle=0){
+   const d1=.5+.5*cos(9*a+10*b+angle),d2=.5+.5*cos(9*a-10*b+angle);
+   const ridge=max(pow(d1,4),pow(d2,4)),depth=pow(sin(b),.38);
+   return [1.046-.142*(1-ridge)*depth,.80+.20*ridge];
+ }
+ function honey(cx,cy,cz,R,col,angle=0){grid(100,72,(a,t)=>{let b=PI*(.001+.998*t),[f,shade]=paperFold(a,b,angle),rr=R*sin(b)*f;
+ return[cx+rr*sin(a),cy-R*cos(b),cz+rr*cos(a),a/TAU,t,shade]},col,0,.08)}
+
  part='hem-ball';for(let i=0;i<17;i++){let a=TAU*i/17,R=[8.4,13,7.5,11.7,9.3,12.4,8.0,11.9][i%8];honey((35+3*sin(i))*sin(a),25.5+3*sin(i*2)-R*.15,(30+2*cos(i))*cos(a),R,colors[i%colors.length],i*.8)}
  // The stage photo has layered large spheres across the upper front as well as the hem.
  part='hem-ball';for(const [x,y,z,r,i] of [[-20,16,22,11,4],[-7,14,23,12,1],[10,16,24,13,6],[24,19,18,10,5],[2,24,33,8,3],[-13,26,30,8,0],[18,28,28,9,2]])honey(x,y,z,r,colors[i],i*.58);
  part='gift';for(let i=0;i<5;i++){let a=.45+i*.97;pad(23*sin(a),12+2*cos(i),19*cos(a),5.4,5.8,5.1,colors[(i+2)%8]);}
- part='shoulder-ball';layer=4;for(const s of [-1,1]){honey(s*18.4,-28,2,9.0,colors[s>0?0:1]);honey(s*20.2,-25,-2,5.7,colors[s>0?0:2]);}
+ // Open paper half-balls on the shoulder platform, not a sleeve or enlarged arm.
+ part='shoulder-ball';layer=4;
+ function paperShell(cx,cy,cz,R,col,bmax){
+   grid(100,52,(a,t)=>{let b=.002+(bmax-.002)*t,[f,shade]=paperFold(a,b),rr=R*sin(b)*f;return[cx+rr*sin(a),cy-R*cos(b),cz+rr*cos(a),a/TAU,t,shade]},col,0,.08);
+   // Paper backing disc closes the half-ball at the shoulder; no skin intersection.
+   grid(100,6,(a,t)=>{let b=bmax,[f]=paperFold(a,b),rr=t*R*sin(b)*f;return[cx+rr*sin(a),cy-R*cos(b),cz+rr*cos(a),a/TAU,t,1]},col,0,.10);
+ }
+ for(const s of [-1,1]){
+   paperShell(s*17.7,-29.8,2,9,colors[s>0?0:1],1.67);
+   paperShell(s*19.1,-30.7,-5,6.4,colors[s>0?0:2],1.67);
+   // Open pink paper cup with folded edge. A shallow support surrounds, but never intersects, the arm.
+   grid(86,24,(a,t)=>{const cx=lerp(17.2,19.0,t),rx=lerp(7.2,5.1,t),rz=lerp(7.3,5.8,t);return[s*(cx+rx*sin(a)),-29.5+(4.9+.25*cos(a))*t,rz*cos(a),a/TAU,t,1]},0xef77ad,0,.14);
+   grid(86,6,(a,t)=>[s*(19+(5.1-.28*t)*sin(a)),-24.6+.25*cos(a)-.22*t,(5.8-.28*t)*cos(a),a/TAU,t,1],0xad386b,0,.14);
+   tube([s*10.7,-29.3,.1],[s*17.7,-29.95,1.8],1.1,0xf5b6dd,.15,15);
+ }
  part='chest-ball';layer=0;for(let i=0;i<4;i++)honey(-7+5.2*i,-21+1.9*sin(i),10.2,2.5,[0xf64c68,0xffdce5,0x1c91d9,0xe95ca0][i]);
 
  part='wig';layer=0;
- grid(128,70,(a,t)=>{let f=max(0,cos(a)),q=.02+t*(2.25-1.05*f*f),r=sin(q)*(1+.022*cos(85*a+3*t));return[10.4*r*sin(a),-58.8-12.7*cos(q),-.65+10.4*r*cos(a),a/TAU,t,1]},0xed3290,5,.23);
- grid(110,44,(a,t)=>{let x=-8.25+16.5*a/TAU,y=-66.3+7.8*t+.42*cos(11*a)*t;return[x,y,9.15-.055*x*x+.66*sin(PI*t),a/TAU,t,1]},0xed3290,5,.21);
- for(const s of [-1,1])grid(68,45,(a,t)=>{let r=3.2+.25*cos(18*a);return[s*(8.4+.7*t)+r*sin(a),-63+19.8*t+.8*cos(a),-.4+4*t+r*.95*cos(a),a/TAU,t,1]},0xed3290,5,.22);
- oval(0,-52.3,-7.4,8.2,10.5,4.1,0xed3290,.21,42);
+ // Closed contour pink bob: front fringe, rounded sides, tapered back. One continuous shell.
+ const bobRows=[[-71.1,.35,.35,-.8],[-68.8,5.6,6.9,-.9],[-65.8,8.1,10.0,-.9],[-62.7,9.8,11.35,-.8],[-58.6,10.2,12.0,-.9],[-54.4,10.65,11.75,-.55],[-50,10.0,10.8,-.7],[-46.3,9.1,9.2,-.9],[-43.4,7.35,7.4,-.75]];
+ function bobAt(y){let i=bobRows.findIndex(r=>r[0]>=y);i=max(1,i<0?bobRows.length-1:i);let [a,b]=[bobRows[i-1],bobRows[i]],f=sat((y-a[0])/(b[0]-a[0]));return a.map((x,k)=>lerp(x,b[k],f));}
+ grid(160,100,(a,t)=>{let front=max(0,cos(a)),end=-43.4-15.7*pow(front,.75),y=lerp(-71.1,end,t)+.2*sin(6*a)*pow(t,4),[,rx,rz,z]=bobAt(y);let detail=1+.008*cos(75*a+3*t);return[rx*sin(a)*detail,y,z+rz*cos(a)*detail,a/TAU,t,1]},0xed3290,5,.22);
 
  part='hat';layer=1;for(let i=0;i<9;i++){let a=TAU*i/8;honey(8.6*sin(a),-72-5*sin(i*2),7.4*cos(a),4.4+1.5*sin(i+1)**2,colors[(i+1)%8],i*.4);}
  honey(3.4,-84.0,-1.2,4.8,colors[0],2);
@@ -841,6 +877,7 @@ function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
        let u=d[a+3]*A+d[b+3]*B+d[c+3]*C,t=d[a+4]*A+d[b+4]*B+d[c+4]*C;
        let col=material,L=d[a+5]*A+d[b+5]*B+d[c+5]*C,gloss=d[a+6]*A+d[b+6]*B+d[c+6]*C;
 
+       if(mode===20){const px=u*30+.5*(floor(t*5)%2),py=t*5;const dx=px-floor(px)-.5,dy=py-floor(py)-.5;if(dx*dx+dy*dy<.012)col=0xf9d6e5;}
        if(mode===15)L*=.992+.053*sin(887*u+134*t)*cos(904*u-178*t)+.033*cos(967*u+59*sin(26*t));
        let alpha=255;
        if(mode>=30&&mode<30+fabricMaps.length){col=fabricColor(mode,u,t);L=(.48+.52*L)*(.98+.027*cos(739*u)*sin(614*t));gloss*=.54;}
@@ -1058,6 +1095,7 @@ uint packetInk(uint col,float u,float t,int pattern){
     float u=uv.x,t=uv.y;
     if(style>=30&&style<35){col=texture(fabric,vec2(u,t)).rgb;L=(.48+.52*L)*(.98+.027*cos(739.*u)*sin(614.*t));gloss*=.54;}
 
+    if(style==20){vec2 p=fract(vec2(u*30.+.5*mod(floor(t*5.),2.),t*5.))-.5;if(dot(p,p)<.012)col=vec3(249.,214.,229.)/255.;}
     if(style==15)L*=.992+.053*sin(887.*u+134.*t)*cos(904.*u-178.*t)+.033*cos(967.*u+59.*sin(26.*t));
     float a=1.;
     if(style==16){

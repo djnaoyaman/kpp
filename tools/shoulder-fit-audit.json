@@ -552,15 +552,7 @@
     },
     {
       "slug": "toybox-honeycomb-2014",
-      "sleeveParts": [
-        "shoulder-ball"
-      ],
-      "rootParts": [
-        "shoulder-ball"
-      ],
-      "cuffY": -24,
-      "rendererSHA256": "516172eb71f866565984d88e637f47966b0ed695b0a37924fb4de2ab728eecea",
-      "source": "https://ogre.natalie.mu/media/news/music/2014/1110/kyary2.jpg",
+      "rendererSHA256": "7be4b5c8a968570cf3d9753a6fb8d57a83bb5ba3e870f8b21ee19f9fb9e5824d",
       "angles": [
         0,
         32,
@@ -569,31 +561,39 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Genuine paper honeycomb balls, not fabric cuffs; documented shoulder overlap test. Corrected only unnecessarily reduced framing.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
-          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0100-honey-code.md",
+          "reviewSHA256": "fa555e186e8f68d978d6b05cb9e4c4f25400a763d3caa20f61a948a1728552fb",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
-          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0100-honey-visual.md",
+          "reviewSHA256": "a2052aacd0d4a605e41c58cebd3ccdb9b1c65643463b523199887c5db24fb89f",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
-          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0100-honey-style.md",
+          "reviewSHA256": "1e8e091126100c3a4ea1eb972d8dbad104af3db64c677a693214c2ac2a2cfbc0",
           "status": "pass"
         }
       ],
-      "poseDegrees": 28,
-      "poseReason": "Retain original rigid shoulder pose for clearance from the wide skirt, not a change of body dimensions.",
+      "sleeveParts": [
+        "shoulder-ball"
+      ],
+      "rootParts": [
+        "shoulder-ball"
+      ],
+      "cuffY": -25,
+      "poseDegrees": 24,
+      "poseReason": "The genuine layered paper skirt causes hand/hem-ball interference at 21 degrees (58 full/22 lite). At 22 and 23 degrees none; 24 gives a minimal two-degree clearance margin with zero broadphase hand candidates, reducing original 28-degree rigid rotation while preserving exact PON limb dimensions.",
       "openingType": "decorative-attachment",
-      "openingReason": "Real shoulder balls are sculptural ornaments, not closed sleeves; check centered upper-arm contact at y=-24."
+      "openingReason": "Real large paper honeycomb shoulder half-spheres over fitted fabric backing are sculptural clothes, not anatomical shoulder or standard closed sleeves. Preserve source cap radius; check physical attachment, indexed plane at Y−25 and positive clearances.",
+      "source": "https://ogre.natalie.mu/media/news/music/2014/1110/kyary2.jpg",
+      "visualEvidence": "Two contemporary exact outfit photos kyary2.jpg and _C1A8641.jpg from https://natalie.mu/music/news/130840 and approved wear, no other looks conflated. Source genuine large folded paper cap, headpiece, rigid skirt with gifts, candy stripe bodice, pink wig, red socks and burgundy boots. Whole/solo full/lite native and matched, actual x16–20 cap crest and canonical pivot, HD and actual WebGL with coarser paper cells and short seated shoulder backing; no body intersection or floating spheres."
     },
     {
       "slug": "aquos-ushiwakamaru-2016",
