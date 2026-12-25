@@ -1,0 +1,160 @@
+{
+  "referenceSlug": "ponponpon",
+  "referenceRendererSHA256": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
+  "legacyUnreviewedRendererSHA256": {
+    "ponponpon": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
+    "tsukematsukeru": "78014f2326c486d5bb42dba27f3df698b7302a706ef0fa713ad590d1c3d82389",
+    "candy-candy": "508e1fb2b2c0def898ef4ba0dcf6a3650cae3216b31f82c538f561d807d52d42",
+    "fashion-monster": "998320e454565867976cc2e3e74a9bde4e3e60ce131dab4f6e7cc258dfcd5722",
+    "kimi-100": "ac07ed329c141671f15d89d39f00a3778b8af54c50ebcdcd34db4a5c107ab57c",
+    "furisodation": "5211334aee3852b9a6fa16d697c16677690a0dc09436c9d1aa731cdf6630b967",
+    "ninjari-ban-ban": "b4f9790d99b7630a645445bbcc315d201119884c20af0eb7803c9ada2fa18f8a",
+    "invader-invader": "9dea24402746af190a5c72334ed23d3a37a9086ef1446a072f485127e0b073e9",
+    "mottai-nightland": "3393406b32065d02e7a72c8a6fe7a9095b3411afba07bfc36c0ad5a0e87e2cb5",
+    "yume-no-hajima-ring-ring": "ff395950376a939c1f08724ec29db9eb3816220ae8282c6cec43625772b48f26",
+    "family-party": "aea9f779ab299fe08a2c8b7705e5fc2fe1d0270675d47bd1ceece3effd667a05",
+    "kira-kira-killer": "470871b28cfe31764e8775e3f11990d7ffd5e43a521b77e7a0b7a9507c15b3cf",
+    "mondai-girl": "0bce101980c9c15b419695688102fbe6421e2246af0d5eb84e7b97b13bd5928b",
+    "crazy-party-night": "12bd7402c4088deb9fefe91e5d9211c3cb9cfacfe70fc4c290f0609a0e15130f",
+    "sai-and-kou": "2817abb7113c964803b564a925298d2b59df45e1ec1ac777481dff81ae2ad49d",
+    "harajuku-iyahoi": "f905ad5f594ffed53d2d16cea7b1fafcf2453fc8b74eb7c49341829340fb61c6",
+    "easta": "c91da9fff5168647b4b3f2ce65979c401658576e77d96f4c897a27da7bd382c0",
+    "kimi-no-mikata": "33fe947a2d5aed05f924898f0d805939568cc6d56333f0288baeb8325c5cbc62",
+    "kimi-ga-iine-kuretara": "42cdc30289e5a57e264ba29353b5573d1a990efb814cd78da8c4287d9c3a5429",
+    "kamaitachi": "197b60817d2b25a34f3184ed2c0ef98ca5b484f92e42c775eaa8d2e5f221a926",
+    "ninjari-steve-aoki-remix": "ed6698349a69f54a3bd5b3da514f457f9b04d143bf17ab6334b08e2b92ca5e1b",
+    "gum-gum-girl": "80294a761a6ce5ad28a319a718c6e52671c24cde0804bce5d71c4f491ba751b1",
+    "genten-kaihi": "284bbd2aeb7033537422b414a5df11d8bcefbc21ec3499937975c53613571497",
+    "maybe-baby": "6c92454dfdcc699853651b95030b3e4657e99210310936323f17e6059d35717a",
+    "isshindoutai": "356ae4d4d80cb88edb18cbcaa0b005529f874f357788cc5b623dc9bd7399e2d9",
+    "oedoedo": "71cfcd3b47e2eea82ba75dac5a649ffc3aac1b075adbaccc24804d359ed4d23d",
+    "kuru-kuru-harajuku": "c2a2c6afc4901a3ea987aa446677933d4d48b4259ad287794a6ae9bb25e6cfe2",
+    "dreamin-dreamin": "424a3ae6daf0887dea6aaac8537102449b89d6fa9f3b2dc63fbb65d7fd2a82b8",
+    "genjitsu-tohi": "7d6fed6be2369c0effd616802c0e07c3d7d25ed89834761207e8c32f6c6aff19",
+    "focus-focus": "e691039eda6f7d6e4a8094e6caded4fbbc3dfeec8a4aef28c20fc1623397d9c4",
+    "tsukihime": "73ea60fdd1adc3e212e29712f9e50875fb3c4999def423017134d0c17083311f",
+    "pang-pang-pang": "fa1378021a3637c1a3cf4afb52e65ad356f289ef295d2bed4a33dfde83ecaa2e",
+    "ninjari-princess": "22e2fd26e119ed9f1a4152fed47ebd91709222260d62b37831902e5e617fc98d",
+    "mottai-pajamas": "ef11bab2f53e3b35f50d7dc67e8f27590441f02e26fdf0fb56fe6801ffd2414f",
+    "mottai-curls": "cb1fb09984eca413c8a195dbe9cbc28cf270be138837f6d03a3f29867951c38f",
+    "family-sports": "a326d176bd2a57d19e3ae24598af973dcacf667ee43d591297bffe856147a7ea",
+    "family-silver": "d143445d56d49e9e94c62e54cb4ec2e97c8245958e2525385ec4f80b8ed70c86",
+    "oto-princess": "b5ee0051f2d39f7804fbe1583bb0df0531528c9b4a0bdb9aa612db0fdc9f0ed4",
+    "oto-daimyo": "c0c6fc3f2d028c0db7d89e8bdad097182446cece39a85e5a4a9fc632f61ad5d5",
+    "oto-ikki": "c1099fd9ad799b364b5d61cbf13431bd685f561ee375d1d34b91d6c047bec315",
+    "budokan-patchwork": "2373d2f70a94f01cb81e7328000229fa2d74a577ef2fd5c981b21bfe97a4ad8d",
+    "budokan-fairy": "f52dc15ca1f581cb1e2ef71936eb9c4ada0a7b250ecbcb865a2d8c524b6952e5",
+    "budokan-pierrot": "b904952e52a8313f0a320e7dbcb7910f762d384c51a54034363ba8ebaaeb6c25",
+    "cherry-gown": "bf427bd9f654a6341e71aac5725602787552c5a8079b962be1ff0641959992a4",
+    "tokyo-highway": "df743ec2e8b851a2455dfe69d0f5638e4486fb71029753cc9c8b9e41e1f9434a",
+    "kyoto-trains": "200933fe1d94630a5d7c42c66b848874ac5240a37504f5a91d5c1c837cb24cd5",
+    "coachella-stars": "170265fd636660ffa579eec8f19ad6b8a430d718f26e1b07d54bc4c4ed0b7e88",
+    "poppp-la": "12ab900f517f3321d2b708708d4c7567252da47afc7a448eb4ccca37512c7307",
+    "harajuku-ambassador": "5449033ebcf5ed5a0e10bf5b0d2efc862fcae34f04342493ddf74c8b73cc5451",
+    "usj-hakama": "8755bf90fc4ba7e7acad2dd7d0c6c817120d18de86e62b2dd6a93fd5c72e88d7",
+    "best-dresser": "656b4326da885b14122d375116a0041a76ad28ca5dcef6ee12b705b65349df94",
+    "shibuya-furisode": "0d5747e1fd68ef0faf1ed482378309f693e900bd5b7b56535d4ee09166213c42",
+    "shibuya-stage": "97325ae46d1ad0b48df0072e59b2615c8b73bc3d1014d75d27714db3047e9b71",
+    "budokan-uma": "aaa3cb87543b4c7680a54e7fd15e5bccf18343e628b6162913fbb001590ca95b",
+    "london-nanda": "dbbb2e8c21692978dbbc2e99af80ddd9ce3e2cf2b4c4f89c45e699b3c2314873",
+    "kohaku-hime": "e3c5f53b3fdf68a240164ad4991751425752af78fc628e97083941aec599b823",
+    "icenomi-mi": "5376c736b07721c01ab8d088fc938299462865f8566dbb496970610b8754b435",
+    "pamyu-fes-red-queen": "a10e86313d958ffc41e01f30b19d77b814c80849b4c3afc52671f662872f7ffd",
+    "kuru-kuru-harajuku-mv-2026": "9c5115501529e9cbdb0eb9db00941e32cb5c2d8fae9dc29be00e33344228a13a",
+    "izumo-otohime-2019": "c8425cef9a99808d3d65aaa8141b8caba3f476f549d28f53172bdd8c2307f9ce",
+    "midnight-sun-2023": "8f13ca86e6a9b562405ef1256adedae480c97bd885b9ca621952b73998ecaf9f",
+    "dreamin-dreamin-apron-2025": "164c7fd3c0d77f16ad2bcbecc5b410e3869fd6b9f0640015b3bb24b066b2c1c8",
+    "izumo-oshaka-kawaii-2019": "e986fc7e3d431cd9b16c4440246f9d69305dfaed82b8f7f2b9b6c6a7bed6eecc",
+    "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
+    "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
+    "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
+    "full-control-tokyo-2013": "d8e299cd2b63662cd2b9febe2e0b8365c97f85598d4ea5cf43a30aaefb7394ea",
+    "seibu-kpp-train-2016": "da507a7b275effc2342b08d500deda41fb510f508fb65be09fdd131119c5d01f",
+    "space-shower-awards-2016": "466af89a24c3499098c6794166ec2f2f4fc58fb5225ab0e595be3046db2a2ef6",
+    "crazy-party-night-birdcage-2015": "ec31de3b5ac7235c3e5083009a1948b8b1e5c463974e933877deaf3dad202b03",
+    "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac",
+    "au-christmas-red-dress-2013": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
+    "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
+    "nisshinbo-dog-theater-2016": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
+    "candy-wave-rose-2022": "ada528ac601f95e8dba8504fab139f83c6a0d79b859c243abd491933c4e40b3e",
+    "cubic-2012-laforet": "ba3f144cdf1b0d8f97985baf81f83068f4d07da30f78f146b8df9f3c45db6331",
+    "japan-expo-2012-paris": "734f828e158d6c6c5d8c3a7f34ec87c1219636f581cc9a5af075166a85ed25a0",
+    "record-awards-2012-green-tuxedo": "cc9dbf53131211f0fed58f705ad161caee240103d27fb0ddcb01871fc955ecb1",
+    "toybox-honeycomb-2014": "516172eb71f866565984d88e637f47966b0ed695b0a37924fb4de2ab728eecea",
+    "aquos-ushiwakamaru-2016": "57ae4ba624c1cfd8f7ce5ba0e8f63f60807af64b141e141a93c5dd9f9d897591",
+    "toybox-strawberry-2014": "a9f8dc9595331a429fbe26c87616ca3f2c8f3ee4527084e7e652ead8414cdaaa",
+    "pamyu-revo-pompon-2012": "31bc11e7a8bceec621950f25759d47a274504fd3bae32003cebb0dbb9aacd436",
+    "heavens-door-angel-2014": "73fd350aafe94556319c1677fd69920c67d5f2068ec5583bbcf056bda24ba73d",
+    "space-theater-earth-2013": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
+    "space-theater-white-2013": "fbed0f51692fbeb18e61f96ceeda83f0ae964a41f8bea45491e2ce2f4cf21471",
+    "magical-castle-light-pink-2014": "b64c8549fa4ab8c3a6383c8bf0ac63a75b6a3c510c2efbdb7d84be738a6c305e",
+    "rune-boutique-runway-2011": "fd31b0a89425fcf541d11d154128709bc152322b849c52d16697714c2927b485",
+    "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
+    "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
+    "luckyfes-orange-2026": "e8685ce87ef2f1ca29d3f0497f292609152932c1b33a9bc467c3b5f7f9579ca9",
+    "countdown-japan-2526-pink": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
+    "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5",
+    "countdown-japan-2122-red": "75cfc823d1c18722be7a4bd4ca59cb5b9d78ec18c4e0890ecca0ab222192d276",
+    "countdown-japan-2223-gingham": "d5db96b6b5a11354ae66b92bb7c4dffca10b1a479ecefae8b59d154faa5178f7"
+  },
+  "items": [
+    {
+      "slug": "coca-cola-halloween-pumpkin-2015",
+      "rendererSHA256": "485b3a8072eb8f0f10d5a50d6acb7bbddc616c29dc605222e8f3020160096d1b",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/coca-cola-halloween-pumpkin-2015/wear.webp",
+      "realSource": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101482/201509233833/_prw_OI3fl_X861haIk.jpg",
+      "fitReason": "Actual wear compared to PON: skirt width 1.21 times PON pants; hem around 4 percentage points lower, waist near same height. Earlier model presented 1.55 times width and hem >14 units lower. Apply garment-only waist and skirt transformation and 3-degree rigid arm pose; preserve real garment puff, stripes, face applique and socks/shoes.",
+      "landmarks": [
+        "head/neck/shoulder anatomical base and rendered silhouette",
+        "waist belt aligned to fitted PON waist and cuff",
+        "skirt width and hem corresponding to approved wear",
+        "leg exposure and shoe attachment",
+        "hand placement and minimal pose/collision"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.18,
+          "max": 1.25
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 5.5,
+          "max": 8.5
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": -1.5,
+          "max": 1.5
+        }
+      ]
+    }
+  ]
+}

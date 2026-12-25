@@ -730,8 +730,8 @@
       "rootParts": [
         "ruff"
       ],
-      "cuffY": -12,
-      "rendererSHA256": "6ee3a5c9a9a4a599d63af7af5789aed56c85e69866d4d32ce1d63349c5ac047e",
+      "cuffY": -11.5,
+      "rendererSHA256": "485b3a8072eb8f0f10d5a50d6acb7bbddc616c29dc605222e8f3020160096d1b",
       "source": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101482/201509233833/_prw_OI3fl_X861haIk.jpg",
       "angles": [
         0,
@@ -741,29 +741,29 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Puff and cuff remain striped and gathered; 12° rigid PON pose preserves arm/hand dimensions and clears the balloon skirt; cuffs and wrist trims follow the same pose.",
+      "visualEvidence": "12/25 12:02 JST independent whole-body re-review after owner rejection: native and common-scale five views, full/lite, original wear/photo and PON. Waist raised, skirt width 81.31→63.50 and hem 42.9→35.826, body dimensions fixed, reduced arm angle 12→3, sleeves and wrist trim continuous; all 3 roles PASS.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
-          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1200-pumpkin-code.md",
+          "reviewSHA256": "42a0473d959f3ceee5eca9267402e72d725e352e94dd6193cf3fe04f963b8221",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
-          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1200-pumpkin-visual.md",
+          "reviewSHA256": "2cfd358f3bc75ad643171f78cf541711430a5a0cabf2de0f618ba74380f5565e",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
-          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1200-pumpkin-style.md",
+          "reviewSHA256": "d4c1e98c4b7975d9f7d4d5fce38e6183c1a1e6d916bbe9ba0e32d9ce59d37f03",
           "status": "pass"
         }
       ],
-      "poseDegrees": 12,
-      "poseReason": "The unrotated canonical hands and forearms intersected the balloon skirt. Rigid 11 degrees first eliminated the sampled collision; 12 degrees preserves an additional safety margin. The sleeve and wrist trims follow the same shoulder pivot; body dimensions remain unchanged.",
+      "poseDegrees": 3,
+      "poseReason": "Earlier oversized skirt required 12 degrees; owner rejected the visible body silhouette. Source-normalized skirt width and hem now match the fitted PON mannequin, requiring only 3 degrees of rigid rotation to clear garment and wrist decorations. 0 degrees still produces sampled intersections; 3 degrees produces zero.",
       "legOverlay": "Thin fishnet and black lace shell over identical porcelain leg."
     },
     {
