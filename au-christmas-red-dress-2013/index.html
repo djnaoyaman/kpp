@@ -484,6 +484,7 @@ function makeCostume(lite){
  const sat=x=>max(0,min(x,1)),bell=(x,w)=>exp(-(x*x)/(w*w)), lerp=(a,b,t)=>a+(b-a)*t;
  const verts=[],faces=[], groups=[];
  let part='base',layer=0,canonicalBodyGrid=false;
+ const poseDeg=0.0,poseA=poseDeg*PI/180,poseCS=cos(poseA),poseSN=sin(poseA);
  function fit(p){
    const x=p[0],y=p[1],z=p[2],s=x<0?-1:1;
    if(part==='head'){
@@ -492,6 +493,14 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
+   }else if(part==='arm'||part==='hand'){
+    const dx=x-s*17.153,dy=y+24.827;
+    if(poseDeg){p[0]=s*17.153+dx*poseCS+s*dy*poseSN;p[1]=-24.827+dy*poseCS-s*dx*poseSN;}
+   }else if(part==='ruff'){
+    p[0]=s*(abs(x)+max(0,8.55-abs(x))*.96);
+   }else if(part==='hat'){p[1]=y+.65;
+   }else if(part==='skirt'){
+    p[1]=y-4.75*sat((38-y)/36)-5.2*sat((y-23)/25);p[0]=x*(1-.16*sat((y-1)/20));p[2]=z*(1-.10*sat((y-1)/20));
    }else if(part==='shoe'){
     p[0]=s*8.811+(x-s*11.7)*.85;p[2]=z*.90;
    }
@@ -701,14 +710,14 @@ function makeCostume(lite){
    let cu=cos(phi),si=sin(phi),z=cz+4.4-ring*1.25+2.4*sin(PI*t)+1.25*q*q*sin(PI*t);
    return[cx+L*cu-wing*si,cy+L*si+wing*cu,z,a/TAU,t,1]},[scarlet,red,wine][ring],15,.27)
  }
- // Small observed cream shape, no unverified lettering claim.
- cord([cx-1.9,cy-3.5,cz+8.6],[cx+1.6,cy-3.5,cz+8.6],.58,creamLace,.12);
- cord([cx-.7,cy-3.5,cz+8.7],[cx-.35,cy+1.9,cz+8.7],.72,creamLace,.12);
- cord([cx-1.9,cy-.4,cz+8.7],[cx+1.4,cy-.3,cz+8.7],.56,creamLace,.12);
- cord([cx-.35,cy+1.9,cz+8.7],[cx+1.4,cy+3.2,cz+8.7],.58,creamLace,.12);
+ // Gold kana も reconstructed from the clearly visible original KDDI press still.
+ const glyph=0xf4d280,point=(x,y,z=13.35)=>[cx+x,cy+y,z],stroke=(ps,r=.53)=>{for(let i=0;i<ps.length-1;i++)cord(point(...ps[i]),point(...ps[i+1]),r,glyph,.25);for(const p of ps)oval(cx+p[0],cy+p[1],13.35,.54,.54,.48,glyph,.25,16)};
+ stroke([[-.52,-3.9],[-.82,-2.25],[-1.08,-.2],[-1.17,1.30],[-.74,2.62],[.28,3.18],[1.60,2.91],[2.05,2.31]],.61);
+ stroke([[-1.94,-3.12],[-.55,-3.20],[1.46,-3.08]],.52);
+ stroke([[-2.05,-.55],[-.65,-.69],[1.24,-.60]],.52);
  layer=0;
  // Fitted deep crimson front bodice, cream scalloped neckline and center gathers.
- const br=[[-34,6.5,6.65],[-29,12.7,8.8],[-24,15.2,10.35],[-16,14.4,10],[-7.0,11.5,9.0],[.8,14.3,11.0]];
+ const br=[[-38.2,6.5,6.65],[-32.0,11.8,8.8],[-26.0,12.8,10.35],[-18.5,12.8,10],[-10.0,11.2,9.0],[-3.95,14.3,11.0]];
  const bod=(a,t,l=0)=>{let [y,rx,rz]=interp(br,t),f=.20*cos(15*a+5*t)+.12*sin(28*a-4*t)+l;
   // broad shallow square neckline on front.
   let topDrop=3.8*max(0,cos(a))*(1-t)**7;return[(rx+f)*sin(a),y+topDrop,(rz+.80*f)*cos(a),a/TAU,t,1]};
@@ -723,8 +732,8 @@ function makeCostume(lite){
  // Layered short cape sleeves, divided and folded red fabric panels.
  for(const s of [-1,1])for(let tier=0;tier<3;tier++){
   part='ruff';
-  grid(126,58,(a,t)=>{let r=(2.6+(7.1+1.1*tier)*sin(PI*.60*t)),f=1+.13*cos(9*a+1.9*t)+.045*sin(19*a);
-   return [s*(16.4+3.2*t)+r*f*sin(a),-34+3.1*tier+(10.0+2.2*tier)*t+.63*sin(a*9+t)*t**7,1.1+r*.87*f*cos(a),a/TAU,t,1]},[red,wine,scarlet][tier],15,.24);
+  grid(126,58,(a,t)=>{let r=(2.6+(7.1+1.1*tier)*sin(PI*.60*t)),f=1+.13*cos(9*s*a+1.9*t)+.045*sin(19*s*a);
+   let q=s*a,si=sin(q),stretch=si>0?.66:1;return [s*(16.4+2.75*t+r*f*stretch*si),-36.25+3.1*tier+(10.0+2.2*tier)*t+.63*sin(q*9+t)*t**7,1.1+r*.83*f*cos(q),a/TAU,t,1]},[red,wine,scarlet][tier],15,.24);
  }
  // Broad flower-petal folds, cascading soft red sculptural tiered skirt. Continuous underskirt.
  const skirtRows=[[0,14.5,10.9],[8.5,20.0,14.8],[20,26.0,19.2],[31,30.0,22.2],[42,33.0,24.2],[48,34.0,24.8]];
@@ -758,7 +767,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[-11.2, 0, -5.0];return {dy:65,scale:Math.min(H/35,W/36),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-13,188,110],[8,95,115],[-38,115,115],[53,58,85],[-79,65,75]][focus];
+ const [dy,h,w]=[[-15.9,188,110],[8,95,115],[-38,115,115],[53,58,85],[-79,65,75]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){

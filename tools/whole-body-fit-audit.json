@@ -68,7 +68,6 @@
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "au-christmas-red-dress-2013": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
     "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
     "japan-expo-2012-paris": "734f828e158d6c6c5d8c3a7f34ec87c1219636f581cc9a5af075166a85ed25a0",
     "record-awards-2012-green-tuxedo": "cc9dbf53131211f0fed58f705ad161caee240103d27fb0ddcb01871fc955ecb1",
@@ -1040,6 +1039,111 @@
           "measure": "nativeCrestDelta",
           "min": 4.58,
           "max": 4.65,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "au-christmas-red-dress-2013",
+      "rendererSHA256": "f6cb8701e6d8a09fd253f467b33b9acfa920f8628a6349521a6fd8ac26221e7a",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/au-christmas-red-dress-2013/wear.webp",
+      "realSource": "https://prtimes.jp/main/html/rd/p/000000081.000001475.html",
+      "fitReason": "Preserve the official deep red petal cape sleeves, lace neckline, fitted bodice, layered rose-petal skirt, gold kana も fascinator, long reddish brown hair, cream socks and cutout red heels. Restore PON shoulder height and narrower cape, match approved wear waist and hem, correct mirrored winding and collar seam. Preserve exact PON body and native framing H/188 dy−15.9. No need for arm pose rotation. Three static KDDI photographs, no music or video retrieved.",
+      "shoulderHeightEvidence": "Full and lite bilateral cape crests −34 to −36.25, reference PON −36.250, same native and matched framing H/188 dy−15.9; native shoulder delta −0.043 to +0.00003 pp. CuffY −16.5, loose opening minimum margin 4.385, roots 3469 full/666 lite. Bodice neckline −38.2 with lace compared to PON ≈−38.59; source-authentic ruffle and layered cape retained.",
+      "landmarks": [
+        "Exact canonical PON body head/neck/arms/hands/legs, no rigid pose rotation",
+        "Short layered red cape sleeves around canonical arm openings; correct mirrored normals",
+        "Fitted waist and overlapping petal skirt, ivory lace and socks, red cutout heels",
+        "Red fascinator with gold も and long straight hair, source color and form, same native frame"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.28,
+          "max": 1.31
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 15.15,
+          "max": 15.19
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": -1.38,
+          "max": -1.33
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.1,
+          "max": 0.02,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 2.74,
+          "max": 2.82,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 0.33,
+          "max": 0.41
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": -0.06,
+          "max": 0.02,
           "bilateral": true
         }
       ]

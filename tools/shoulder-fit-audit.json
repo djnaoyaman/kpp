@@ -768,15 +768,7 @@
     },
     {
       "slug": "au-christmas-red-dress-2013",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": -14,
-      "rendererSHA256": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
-      "source": "https://prtimes.jp/i/1475/81/resize/d1475-81-858525-2.jpg",
+      "rendererSHA256": "f6cb8701e6d8a09fd253f467b33b9acfa920f8628a6349521a6fd8ac26221e7a",
       "angles": [
         0,
         32,
@@ -785,30 +777,39 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Authentic layered flower-petal cape sleeves, unchanged.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
-          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2100-au-code.md",
+          "reviewSHA256": "4811e3e77ad8e5e645de620227a02dc7c3013b9b49b4e6307e81b782c82b1d2e",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
-          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2100-au-visual.md",
+          "reviewSHA256": "435a33398881d2b6a62f673c185f89a5cc4429d091166e685c8922011c2d8fcd",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
-          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2100-au-style.md",
+          "reviewSHA256": "b1fa4d753fb80bce9faf7481bb779d99c65ec14f6e494d90780e8b132ac8f7af",
           "status": "pass"
         }
       ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -16.5,
+      "poseDegrees": 0,
       "openingType": "loose-drape",
-      "openingReason": "Three layers of open folded cape sleeves with substantial clearance; preserve authentic broad opening.",
-      "legOverlay": "Cream socks and lace overlay on canonical leg."
+      "openingReason": "Authentic multilayer petal cape sleeves have broad openings, confirmed on three 2013 KDDI campaign stills. Preserve their visible shape while the loose openings surround the exact PON arms.",
+      "legOverlay": "Ivory lace socks and ruffles are separate garment overlays (0xf5e5cf and 0xf8e5c9); canonical leg XYZ is unchanged.",
+      "source": "https://prtimes.jp/main/html/rd/p/000000081.000001475.html",
+      "visualEvidence": "KDDI official 2013 stills d1475-81-858525-2.jpg, d1475-81-780174-1.jpg, d1475-81-855661-0.jpg compared with approved wear and PON. Measured crest, cuff, neckline and visible shoulder height with same native and matched scale. Exact canonical mannequin head, neck, arms, hands and legs, with loose drape cuffs as source. Full/lite five views. Canonical arm/hand/neck/head/leg collision gate and verified three independent role reports."
     },
     {
       "slug": "coca-cola-halloween-reporter-2015",
