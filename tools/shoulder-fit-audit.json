@@ -903,8 +903,8 @@
       "rootParts": [
         "ruff"
       ],
-      "cuffY": -14.25,
-      "rendererSHA256": "ada528ac601f95e8dba8504fab139f83c6a0d79b859c243abd491933c4e40b3e",
+      "cuffY": -18,
+      "rendererSHA256": "68eca48268b0f2d90615c4b421023c8575f1184f897a59a3129a796d17d8a4eb",
       "source": "https://asobisystem.com/wp-content/uploads/2022/05/sub5-1.jpg",
       "angles": [
         0,
@@ -914,24 +914,24 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Rose/paisley short puff retained; aligned and opened cuff with no change to body. ",
+      "visualEvidence": "12/25 13:00 JST whole-body inspection using last owner shoulder-height complaint: source and wear match, 3 independent reviewers; cap, neckline, cuff and waist raised to reference; skirt remains calf-length, bow placed on crown, native full body H/188, dy -12.6 for tall headpiece. Native and same-scale five directions, full/lite, PC/mobile actual-rotation checks.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
-          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1300-candy-wave-code.md",
+          "reviewSHA256": "df99ca3a992dcb30f53725bc083b4fe26b654966efd433acfe4789fd70ca16d0",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
-          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1300-candy-wave-visual.md",
+          "reviewSHA256": "71d5921ebaf21e9c9b8ddda5c4f3dbafaa9150e4b04a9633b8712ad4e6347a6d",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
-          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1300-candy-wave-style.md",
+          "reviewSHA256": "a4b344b40c8a64fef08f98018cf6d95f01d83a736c055836ec7915175d951386",
           "status": "pass"
         }
       ],

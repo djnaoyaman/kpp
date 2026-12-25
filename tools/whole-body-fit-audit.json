@@ -76,7 +76,6 @@
     "au-christmas-red-dress-2013": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
     "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
     "nisshinbo-dog-theater-2016": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
-    "candy-wave-rose-2022": "ada528ac601f95e8dba8504fab139f83c6a0d79b859c243abd491933c4e40b3e",
     "cubic-2012-laforet": "ba3f144cdf1b0d8f97985baf81f83068f4d07da30f78f146b8df9f3c45db6331",
     "japan-expo-2012-paris": "734f828e158d6c6c5d8c3a7f34ec87c1219636f581cc9a5af075166a85ed25a0",
     "record-awards-2012-green-tuxedo": "cc9dbf53131211f0fed58f705ad161caee240103d27fb0ddcb01871fc955ecb1",
@@ -207,6 +206,112 @@
         }
       ],
       "shoulderHeightEvidence": "Both sides: crest near PON (-36.65 vs -36.25); neckline -38.43 vs -38.59; sleeve hem remains about 2.16 world units longer because actual striped puff is larger. Native canvas and matched-scale views independently checked; prior default shoulder was ~19 pixels too low on 380x426. Fixed shoulder position, not a body substitution."
+    },
+    {
+      "slug": "candy-wave-rose-2022",
+      "rendererSHA256": "68eca48268b0f2d90615c4b421023c8575f1184f897a59a3129a796d17d8a4eb",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/candy-wave-rose-2022/wear.webp",
+      "realSource": "https://asobisystem.com/wp-content/uploads/2022/05/sub5-1.jpg",
+      "fitReason": "Approved wear and official static source document the crown-mounted blue ribbon/rose arrangement, gathered floral puffs and longer three-tier skirt. Fix low cuffs, neckline and waist, align crest to actual PON mannequin, seat previously floating blue skirt roses in the cloth; retain patterned skirt width, calf-length lower hem, decoration, boots and unchanged exact bare body. Headpiece moved toward crown in same shape to preserve the whole silhouette; minimal native offset to avoid clipping tall accessory. Numerical model targets not real garment measurements.",
+      "shoulderHeightEvidence": "PON crest -36.25, previous -33.7, revised -36.3; upper neckline -38.1 vs reference -38.586, old -34.7. Source-specific puff cuff Y−16.8, about 1 unit below PON. Native height difference ~1.73 percentage points only because larger documented headpiece must remain fully in frame, verified at H/188 with dy−12.6. Full/lite sleeves surround canonical upper arm. All five native and matched orientations independently checked.",
+      "landmarks": [
+        "head/neck/shoulder body crest, cutoff, neckline and native display compared to PON",
+        "waist placement beneath actual jewel belt",
+        "calf-length three-tier skirt width and hem relative to PON and source",
+        "hands/arms separated from skirt, shoes and feet aligned",
+        "crown close-fitting headpiece and frame clearance, verified both viewport sizes"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.42,
+          "max": 1.52
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 32,
+          "max": 36
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "bilateral": true,
+          "min": -0.5,
+          "max": 0.5
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "bilateral": true,
+          "min": 0.5,
+          "max": 1.6
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 0,
+          "max": 0.8
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "bilateral": true,
+          "min": 0,
+          "max": 2
+        }
+      ]
     }
   ]
 }
