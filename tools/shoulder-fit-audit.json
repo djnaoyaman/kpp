@@ -1157,6 +1157,49 @@
       "poseReason": "Minimum rigid rotation retaining the genuine wide birdcage feather skirt: 13 degrees produced 130 full and 58 lite intersecting hand triangles; 14 degrees zero. No stretching.",
       "source": "https://barks.jp/news/757317/",
       "visualEvidence": "Official supplied finale live report and actual stills 4/6/7 show pink feathers, striped shoulder bows, little birds, illuminated metallic gold cage, rounded feather headpiece, blond bob and black ankle shoes. PON exact head, neck, legs; rigid arms/hands only. Source-specific neckline and bow attachment, no gray shoulder block or open seam. Full/lite cage and hand/arm intersections zero; attached ribbon drape contact confined to shoulder root. Final semantic part split leaves full/lite geometry and render unchanged. Three separate reviewers and native/scale matched 5 angle, high-res and actual controls."
+    },
+    {
+      "slug": "aquos-kimono-ballroom-2015",
+      "rendererSHA256": "5d9c85b0a9c684bfd569f1addcc872fa2ab3a7c45b09c05d52be05ab906efe54",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2000-aquos-code.md",
+          "reviewSHA256": "47164e60da73c858810bc8b6523fd9f068924a60f0f1635b6dfac4d9144d68a6",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2000-aquos-visual.md",
+          "reviewSHA256": "1f91508fd7f451e20962e5186422f50953f2d185b731deb5259cacf0b9b56889",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-2000-aquos-style.md",
+          "reviewSHA256": "35ec34b7ce5d9d682b9751b2dca7432cee270c6a7eed63f73751920042045b6e",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -16.75,
+      "poseDegrees": 5,
+      "poseReason": "Minimum rigid rotation of the canonical shoulder pivot to keep the actual wide kimono overskirt and black opera glove separate. At 4 degrees 76 full and 42 lite hand-skirt triangle pairs intersected; at 5 degrees all zero.",
+      "source": "https://corporate.jp.sharp/news/150609-a.html",
+      "visualEvidence": "Official June and November Sharp visuals and actual ASCII press still, approved wear compare: rounded teal/pink silk puff, red floral high open collar with gold-edged diagonal overlap, black floral obi, six colored stripes and front tulle, gold long rear hem and red lining, black opera gloves and gold patterned tights, lace-up shoes, stacked asymmetric temari. Exact PON head/neck/leg XYZ and rigid arms/hands, full/lite cuff rooted and no glove pinholes. Corrected real obi-tail and black lining interpenetrations; all garment and arm/hand intersections zero. Five directions native/matched and full/lite, high-resolution shoulders, actual PC/SP controls, three independent exact SHA reviews."
     }
   ],
   "legacyUnreviewedSlugs": [
@@ -1225,8 +1268,7 @@
     "izumo-oshaka-kawaii-2019",
     "kabuki-bukkaeri-2019",
     "kabuki-izumo-okuni-2019",
-    "icenomi-junihitoe-2015",
-    "aquos-kimono-ballroom-2015"
+    "icenomi-junihitoe-2015"
   ],
   "legacyRendererSHA256": {
     "ponponpon": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
@@ -1294,8 +1336,7 @@
     "izumo-oshaka-kawaii-2019": "e986fc7e3d431cd9b16c4440246f9d69305dfaed82b8f7f2b9b6c6a7bed6eecc",
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
-    "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac"
+    "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259"
   },
   "proofExemptRendererSHA256": {
     "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
