@@ -497,7 +497,7 @@ function makeCostume(lite){
    }else if(part==='bodice'){
     // Same PON natural waist; dress tailoring is fitted over the unchanged mannequin.
     const q=sat((y+30)/30),w=1-.12*q*q*q;
-    p[0]=x*w;p[1]=y-4.5*q;p[2]=z*(1-.08*q*q*q);
+    p[0]=x*w;p[1]=y-4.5*q-5.4*(1-q)**2;p[2]=z*(1-.08*q*q*q);
    }else if(part==='skirt'){
     // The documented balloon skirt is narrower than the shoulder puffs (front wear view).
     // Retain the actual panel, face applique, gathering, depth and flared shape.
@@ -687,7 +687,7 @@ function makeCostume(lite){
   y=-70.6+(13.3+13.1*d)*(1-cos(PI*.5*t)),r=sin(min(PI*.5,PI*.83*t))*(1-.07*d*t**7),strand=1+.014*cos(77*a)+.012*sin(101*a+2*t);
   return [(10.95*r*strand+.5*d*t**7)*sin(a),y+.18*sin(59*a)*t**13,-.62+(11.05*r*strand+.4*d*t**7)*cos(a),a/TAU,.985*t,1]},0xef9db0,32,.28);
  // Close-up documented big red/black satin striped bow. Independent accessory layer.
- part='hat';layer=1;const bowX=-.15,bowY=-72.5,bowZ=1.1;
+ part='hat';layer=1;const bowX=-.15,bowY=-68.4,bowZ=1.1;
  for(const s of [-1,1]){
   const knotLoop=(a,t)=>{let l=12.5*t,f=.14+.86*sin(PI*.80*t),r=f*(1+.10*cos(5*a+3*t));return [bowX+s*(1.2+l),bowY-2.7*t+6.0*r*sin(a),bowZ+3.5*r*(1-.90*t**17)*cos(a),t*1.2,a/TAU,1]};
   grid(115,62,knotLoop,scarlet,31,.48);
@@ -711,9 +711,9 @@ function makeCostume(lite){
  // Puffed striped sleeves, proper fabric strips meet at seams.
  for(const s of [-1,1]){
   part='ruff';
-  const puff=(a,t,l=0)=>{let b=PI*t,r=sin(b)**.62,f=1+.07*cos(10*a+3*t)*sin(b),base=2.5*(1-t)+4.5*t;return shoulderPose([s*(16.9+3.3*t)+((base+(9.9-base)*r)*f+l)*sin(a),-34+22.3*t+2.1*r*cos(a),.15+((base+(9.7-base)*r)*f+l)*cos(a),a/TAU,t,1],s)};
+  const puff=(a,t,l=0)=>{let b=PI*t,r=sin(b)**.62,f=1+.07*cos(10*a+3*t)*sin(b),base=2.5*(1-t)+4.5*t;return shoulderPose([s*(16.9+1.8*t)+((base+(9.9-base)*r)*f+l)*sin(a),-36.55+19.1*t+1.8*r*cos(a),.15+((base+(9.7-base)*r)*f+l)*cos(a),a/TAU,t,1],s)};
   const n=16;for(let j=0;j<n;j++)grid(15,74,(a,t)=>puff((j+a/TAU)*TAU/n,t,.03),j%2?black:scarlet,15,.39);
-  grid(106,19,(a,t)=>shoulderPose([s*(20.0+.5*t)+(4.55+.32*cos(15*a))*sin(a),-12.7+2.3*t+.37*cos(13*a),.10+4.6*cos(a),a/TAU,t,1],s),black,34,.11);
+  grid(106,19,(a,t)=>shoulderPose([s*(18.55+.35*t)+(4.55+.32*cos(15*a))*sin(a),-18.4+2.3*t+.37*cos(13*a),.10+4.6*cos(a),a/TAU,t,1],s),black,34,.11);
  }
  // Balloon pumpkin skirt: continuous vertical red-black satin panels, gathered lower hem.
  const rows=[[.6,14.2,11.2],[5,20.2,17.0],[14,30.0,23.2],[25,37.9,31.0],[33,38.3,31.0],[39,35.0,28.3],[42,27.5,23.0]];
@@ -754,7 +754,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:72.5,scale:Math.min(H/31,W/33),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-10.7,192,110],[8,95,115],[-38,115,115],[64,66,85],[-79,65,75]][focus];
+ const [dy,h,w]=[[-14.8,188,96],[8,95,115],[-38,115,115],[64,66,85],[-79,65,75]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){

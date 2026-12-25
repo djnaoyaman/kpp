@@ -100,7 +100,7 @@
   "items": [
     {
       "slug": "coca-cola-halloween-pumpkin-2015",
-      "rendererSHA256": "485b3a8072eb8f0f10d5a50d6acb7bbddc616c29dc605222e8f3020160096d1b",
+      "rendererSHA256": "4ddaed49838b216775d74e2bb1dab2aa11b49e666dd7529a37640f2f6da186c0",
       "angles": [
         0,
         32,
@@ -112,13 +112,14 @@
       "sameScaleComparison": true,
       "wearReference": "assets/exhibition/coca-cola-halloween-pumpkin-2015/wear.webp",
       "realSource": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101482/201509233833/_prw_OI3fl_X861haIk.jpg",
-      "fitReason": "Actual wear compared to PON: skirt width 1.21 times PON pants; hem around 4 percentage points lower, waist near same height. Earlier model presented 1.55 times width and hem >14 units lower. Apply garment-only waist and skirt transformation and 3-degree rigid arm pose; preserve real garment puff, stripes, face applique and socks/shoes.",
+      "fitReason": "Actual wear compared to PON: skirt width 1.21 times PON pants; hem around 4 percentage points lower, waist near same height. Earlier model presented 1.55 times width and hem >14 units lower. Apply garment-only waist and skirt transformation and 3-degree rigid arm pose; preserve real garment puff, stripes, face applique and socks/shoes. Owner subsequently rejected shoulder height. Previous sleeve crest -34.107 vs PON -36.25, collar -33.03 vs PON -38.59, plus downward default camera offset. Raise bodice neckline and shoulder crest, fit the cuff at Y=-17, preserve source stripe volume and previously corrected skirt. Same body-scale H/188; dy=-14.8 to preserve bow clearance.",
       "landmarks": [
         "head/neck/shoulder anatomical base and rendered silhouette",
         "waist belt aligned to fitted PON waist and cuff",
         "skirt width and hem corresponding to approved wear",
         "leg exposure and shoe attachment",
-        "hand placement and minimal pose/collision"
+        "hand placement and minimal pose/collision",
+        "left/right shoulder crest and cuff height, neckline, default projected shoulder height and accessory-clear framing"
       ],
       "measures": [
         {
@@ -153,8 +154,59 @@
           "measure": "waistDelta",
           "min": -1.5,
           "max": 1.5
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "maxY": -5,
+          "bilateral": true,
+          "min": -0.8,
+          "max": 0.5
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "maxY": -5,
+          "bilateral": true,
+          "min": 1,
+          "max": 3.5
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": -1,
+          "max": 1
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "maxY": -5,
+          "bilateral": true,
+          "min": -0.6,
+          "max": 0.8
         }
-      ]
+      ],
+      "shoulderHeightEvidence": "Both sides: crest near PON (-36.65 vs -36.25); neckline -38.43 vs -38.59; sleeve hem remains about 2.16 world units longer because actual striped puff is larger. Native canvas and matched-scale views independently checked; prior default shoulder was ~19 pixels too low on 380x426. Fixed shoulder position, not a body substitution."
     }
   ]
 }

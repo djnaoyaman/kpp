@@ -730,8 +730,8 @@
       "rootParts": [
         "ruff"
       ],
-      "cuffY": -11.5,
-      "rendererSHA256": "485b3a8072eb8f0f10d5a50d6acb7bbddc616c29dc605222e8f3020160096d1b",
+      "cuffY": -17,
+      "rendererSHA256": "4ddaed49838b216775d74e2bb1dab2aa11b49e666dd7529a37640f2f6da186c0",
       "source": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101482/201509233833/_prw_OI3fl_X861haIk.jpg",
       "angles": [
         0,
@@ -741,24 +741,24 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "12/25 12:02 JST independent whole-body re-review after owner rejection: native and common-scale five views, full/lite, original wear/photo and PON. Waist raised, skirt width 81.31→63.50 and hem 42.9→35.826, body dimensions fixed, reduced arm angle 12→3, sleeves and wrist trim continuous; all 3 roles PASS.",
+      "visualEvidence": "12/25 13:00 JST owner rejected visible shoulder height. Crest, cuff and neckline height independently measured against PON. Raised upper bodice and puff, shortened sleeve to source-compatible fit, aligned PON framing with +1.1-unit safety offset, preserved garment volume and previously corrected waist/skirt. Five angles native and equal scale, full/lite, real browser PC/mobile; three separate review proofs.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1200-pumpkin-code.md",
-          "reviewSHA256": "42a0473d959f3ceee5eca9267402e72d725e352e94dd6193cf3fe04f963b8221",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1300-pumpkin-code.md",
+          "reviewSHA256": "6c0c352650762877a88bdf46bdc1056b875de1adafb01b236d7038b407085ec7",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1200-pumpkin-visual.md",
-          "reviewSHA256": "2cfd358f3bc75ad643171f78cf541711430a5a0cabf2de0f618ba74380f5565e",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1300-pumpkin-visual.md",
+          "reviewSHA256": "ffe81d520858ac95a2422cf420db01d17efbd9d9c58a626133e68ea0b79c2b61",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1200-pumpkin-style.md",
-          "reviewSHA256": "d4c1e98c4b7975d9f7d4d5fce38e6183c1a1e6d916bbe9ba0e32d9ce59d37f03",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1300-pumpkin-style.md",
+          "reviewSHA256": "df6ab79f082c010bd4accd1f1b6fa2680e10bcf502df94de4f3e353878c1d6f0",
           "status": "pass"
         }
       ],
