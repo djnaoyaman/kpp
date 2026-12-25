@@ -1111,6 +1111,52 @@
       "poseReason": "Smallest tested rigid rotation around the original PON shoulder that clears the broad source-specific blue feather skirt. At 8 degrees full had 65 intersecting triangle pairs (38 hand tris); 9 degrees full/lite zero. No body stretching.",
       "source": "https://prtimes.jp/main/html/rd/p/000000656.000002929.html",
       "visualEvidence": "Official exhibition photo and 2016 award stills show metallic turquoise/blue dress, white collar, cosmetic ornaments, blue feather tiers, large rear bow, curled bob, pink cross strap shoes. Canonical shoulder crest, cuff and root restored; exact head/neck/leg and rigid arm/hand pose. True feather mesh width remains broad, locally parted to reveal hands without penetrations. Cosmetics and shoe straps attached, reduced lite third tier aligns silhouette. Cross-angle native and same-scale full/lite, high-resolution shoulder seam and PC/mobile controls. Rear and fabric details not visible are reconstructed. Solo compact framing corrected and 360-degree bounds verified; whole geometry and default framing identical to previous verified candidate."
+    },
+    {
+      "slug": "crazy-party-night-birdcage-2015",
+      "rendererSHA256": "6c5be1f9580786dd94da0747d9235942f678656be7b716e42cf627bb8d0af790",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1900-birdcage-code.md",
+          "reviewSHA256": "b35be376e680da067fac6c751b092713fe2e95167bbc37eee4be2a3372490e31",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1900-birdcage-visual.md",
+          "reviewSHA256": "4c90eccae0813d7a020b7f56f7874bb1dca10958c958b9dcbb7e54b2e035060c",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1900-birdcage-style.md",
+          "reviewSHA256": "dab60c397f6831450a030e9c4f2d911e5e43c31d7001e1b1d45c825569cf6c31",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "shoulderDrape"
+      ],
+      "rootParts": [
+        "ruff",
+        "shoulderDrape"
+      ],
+      "cuffY": -24.1,
+      "openingType": "decorative-attachment",
+      "openingReason": "The photographed garment is sleeveless with short attached shoulder fabric and striped satin bows. The actual shoulder drape attachment is measured separately from asymmetric trailing ribbons rather than misrepresenting them as a fitted cuff.",
+      "poseDegrees": 14,
+      "poseReason": "Minimum rigid rotation retaining the genuine wide birdcage feather skirt: 13 degrees produced 130 full and 58 lite intersecting hand triangles; 14 degrees zero. No stretching.",
+      "source": "https://barks.jp/news/757317/",
+      "visualEvidence": "Official supplied finale live report and actual stills 4/6/7 show pink feathers, striped shoulder bows, little birds, illuminated metallic gold cage, rounded feather headpiece, blond bob and black ankle shoes. PON exact head, neck, legs; rigid arms/hands only. Source-specific neckline and bow attachment, no gray shoulder block or open seam. Full/lite cage and hand/arm intersections zero; attached ribbon drape contact confined to shoulder root. Final semantic part split leaves full/lite geometry and render unchanged. Three separate reviewers and native/scale matched 5 angle, high-res and actual controls."
     }
   ],
   "legacyUnreviewedSlugs": [
@@ -1180,7 +1226,6 @@
     "kabuki-bukkaeri-2019",
     "kabuki-izumo-okuni-2019",
     "icenomi-junihitoe-2015",
-    "crazy-party-night-birdcage-2015",
     "aquos-kimono-ballroom-2015"
   ],
   "legacyRendererSHA256": {
@@ -1250,7 +1295,6 @@
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "crazy-party-night-birdcage-2015": "ec31de3b5ac7235c3e5083009a1948b8b1e5c463974e933877deaf3dad202b03",
     "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac"
   },
   "proofExemptRendererSHA256": {

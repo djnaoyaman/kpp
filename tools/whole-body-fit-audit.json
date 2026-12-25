@@ -68,7 +68,6 @@
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "crazy-party-night-birdcage-2015": "ec31de3b5ac7235c3e5083009a1948b8b1e5c463974e933877deaf3dad202b03",
     "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac",
     "au-christmas-red-dress-2013": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
     "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
@@ -830,6 +829,114 @@
           "bilateral": true,
           "min": -0.06,
           "max": 0.02
+        }
+      ]
+    },
+    {
+      "slug": "crazy-party-night-birdcage-2015",
+      "rendererSHA256": "6c5be1f9580786dd94da0747d9235942f678656be7b716e42cf627bb8d0af790",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/crazy-party-night-birdcage-2015/wear.webp",
+      "realSource": "https://barks.jp/news/757317/",
+      "fitReason": "BARKS official supplied report (2015-12-07) and live stills https://new-img.barks.jp/image/review/1000122157/4.jpg, https://new-img.barks.jp/image/review/1000122157/6.jpg, https://new-img.barks.jp/image/review/1000122157/7.jpg show the second costume, pink feather dress with gold cage, tiny birds and lights, black-striped pink bows, wide rounded feather cap, chin-length bob and black cross strap shoes. Retain garment width, raise and reshape waist/hem to match photographed knee-above hem, maintain exposed shoulders and source-specific low sweetheart neckline rather than PON high necktie. Keep feather skirts and actual cage rail outside arms/hands with minimal 14-degree rigid pose. Separate actual drape attachment part from asymmetrically trailing ribbons without changing mesh. Crown prevents exact native vertical centering; body scale remains H/188, dy changed −7.6 to −11.6 vs PON −15.9. Same-scale shoulder nearly exactly PON. Wear/flat/title unchanged.",
+      "shoulderHeightEvidence": "Full crest −36.987→−36.247 (PON−36.250), lite −36.245. Normal 380×426 camera shoulder117.552→104.581px (PON94.830); same scale94.837px (PON94.830). Source-specific crown necessitates dy−11.6, not an anatomy change. Ribbon tails −15.863, true decorative attachment band −24.1. Low sweetheart neckline part y−29.057(full) vs PON high necktie −38.586, waist seam−3.95, feather hem44.406/44.195 vs knee52.398.",
+      "landmarks": [
+        "Exact PON head neck and legs, rigid 14-degree arms/hands; both hands visibly outside feather and cage",
+        "Physically attached short shoulder drape and black-striped bow ribbons, shoulder crest height at identical scale",
+        "Rounded feather cap and jaw-length blond bob, source-specific low neckline, waist seam and two gold cage hoops, bird ornaments and electrics",
+        "Both black cross straps project over ankles, connected shoe uppers; normal and solo all-yaw non-clipping"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.88,
+          "max": 1.9
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 15.35,
+          "max": 15.6
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": -2.04,
+          "max": -2.02
+        },
+        {
+          "parts": [
+            "ruff",
+            "shoulderDrape"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.09,
+          "max": 0.02,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff",
+            "shoulderDrape"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 1.92,
+          "max": 1.96,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 9.5,
+          "max": 9.78
+        },
+        {
+          "parts": [
+            "ruff",
+            "shoulderDrape"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 2.23,
+          "max": 2.3,
+          "bilateral": true
         }
       ]
     }
