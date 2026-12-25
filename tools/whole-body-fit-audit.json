@@ -70,7 +70,6 @@
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
     "space-theater-earth-2013": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
     "magical-castle-light-pink-2014": "b64c8549fa4ab8c3a6383c8bf0ac63a75b6a3c510c2efbdb7d84be738a6c305e",
-    "rune-boutique-runway-2011": "fd31b0a89425fcf541d11d154128709bc152322b849c52d16697714c2927b485",
     "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
     "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
     "countdown-japan-2526-pink": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
@@ -2395,6 +2394,114 @@
           "measure": "nativeCrestDelta",
           "min": 3.98,
           "max": 4.04,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "rune-boutique-runway-2011",
+      "rendererSHA256": "00b8d5285638f75443c31edda32a9ec9bace7a8f0520f5e8bc88cc59960ba3e8",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/rune-boutique-runway-2011/wear.webp",
+      "realSource": "https://tokyofashion.com/wp-content/uploads/2011/12/Rune-Boutique-6DOKIDOKI-Fashion-Show-036.jpg",
+      "fitReason": "Real busy pink/yellow/multi character printed tee, pink waist bow, three tiers pale pink/yellow/lavender, printed shorts, turquoise tights with asymmetrical vertical striping, pink combat boots, beaded necklace and cyan/pink round mirror pendant, distinct bracelets, two raised twisted hair columns with three rounded coils and independent bows; body retained unchanged. Back color continuation approximated using approved turn.",
+      "shoulderHeightEvidence": "TokyoFashion actual 2011 stage stills 036,037,039 and approved flat/turn. Canonical PON body pose0; real external x16–20 shoulder y−36.25, same-scale crest PON. Native shoulder +8.009–8.052pp because authentic tall twisted hair needs H208 dy−4.7, verified nonclip. Y−11.5 cuff center≤.259x/.017z, all sides ≥2.2273; roots903/901 full and180/180 lite.",
+      "landmarks": [
+        "Canonical PON exact body; external shoulders and actual loose sleeve cuffs",
+        "Printed character tee, pink belt, pink/yellow/lavender tier skirt and printed shorts",
+        "Two raised braided towers, large pink bow and small teal/red bows",
+        "Striped and solid tights, exact mirrored combat boots, distinct wrist ornaments"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "ruffled-tiered-mini",
+            "shorts"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 0.895,
+          "max": 0.9
+        },
+        {
+          "parts": [
+            "ruffled-tiered-mini",
+            "shorts"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 4.96,
+          "max": 4.98
+        },
+        {
+          "parts": [
+            "ruffled-tiered-mini",
+            "shorts"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 8.2,
+          "max": 8.22
+        },
+        {
+          "parts": [
+            "sleeves"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.09,
+          "max": 0.01,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeves"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 6.28,
+          "max": 6.32,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "printed-top"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.95,
+          "max": 1.99
+        },
+        {
+          "parts": [
+            "sleeves"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 8,
+          "max": 8.06,
           "bilateral": true
         }
       ]
