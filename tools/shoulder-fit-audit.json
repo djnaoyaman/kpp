@@ -1305,6 +1305,49 @@
       "poseReason": "Actual short lightly-full silk blouse around rigid canonical 0° arms. All intersections zero after garment fit correction; no pose change needed. Standard near arm opening, not loose drape.",
       "source": "https://www.billboard-japan.com/scale/news/00000062/62143/800x_sub_image145096.jpg",
       "visualEvidence": "Billboard JAPAN MV stills 145096 group and 145094 arms raised; existing same-bathroom full-body still on Ameba (source chain not verified), approved wear/flat/turn secondary. Source pale rose silk blouse with short lightly full sleeve and cream lace cuff/front, matching shorts, bob, jewelry and white translucent lace-up platform boots; back not established by stills. Old sleeve width61.72/lowest Y−8.01 created visually shortened arm despite exact PON0° arm+hand. Final width50.10, bottom−14.79, same canonical hand-tipY32.75; visible arm length grows ≥16% without any body change. PON native H188 dy−15.9 now exactly same frame, external shoulder differs only +0.364–0.407% of viewport; actual cuff Y−17, root 816 each full/160 each lite, center dx≤.318,dz≤.270, four clearances≥1.496. Source shoulder actual modest volume; prior wide puff not faithful."
+    },
+    {
+      "slug": "genten-kaihi",
+      "rendererSHA256": "cc4045f6a7858f4fe09d310581b7aff16b3c278b7e2524120a79456372040ee6",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-genten-kaihi-code.md",
+          "reviewSHA256": "fed8db2795a463a1aa8d31dbc9543ad4e7bdb206101466ed8af6ce407d5a96cb",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-genten-kaihi-visual.md",
+          "reviewSHA256": "a8ca8a5a7ad626ef9e9f8b02a5c0c42fdb4a357be9a168f5de0de33b543cb5c0",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-genten-kaihi-style.md",
+          "reviewSHA256": "a71db1daf9515bcca8ab424da79a62f8749c7574ba3d8856ef88d4b74750c564",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -20.5,
+      "poseDegrees": 0,
+      "poseReason": "Real gathered rounded short puff with fitted opening. Rigid PON0° arm/hand canonical in both LOD, no anatomy or pose edits; garment fit clears the true shoulder/arm. Positive cuff margin, normal fitted opening not loose drape.",
+      "source": "https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg",
+      "visualEvidence": "ASOBISYSTEM original running still, official MV public still thumbnails hq1/hq2 show red bow scene but same top/sleeve/hand. The 3D page explicitly reconstructs the running scene with no head ribbon, while approved wear/flat/turn show the separate bow scene; giant prop/head ribbon is not added or redesigned. Source red gathered rounded puff sleeves, white bib/lacing, white wide belt and pale aqua satin skirt, red socks, white sneakers black heel/red sole. Old full/lite arm/hand already canonical 0°; no new hand pose or dimension. Old sleeve crest −40.697/width57.79 appeared too broad, new −35.414/width48.29 (−16.4%); native same PON frame H188 dy−15.9, external crest difference +.403–.445pp. Fitted cuff Y−20.5 center dx≤.115,z≤.046, positive four margins≥1.459, true roots1218/1218 full and241/241 lite. Old body crosses arm bodice76/ruff628, head wig420/tails2301, neck bodice167, leg shoe259/sock3383, now zero."
     }
   ],
   "legacyUnreviewedSlugs": [

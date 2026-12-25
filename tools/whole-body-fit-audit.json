@@ -23,7 +23,6 @@
     "kamaitachi": "197b60817d2b25a34f3184ed2c0ef98ca5b484f92e42c775eaa8d2e5f221a926",
     "ninjari-steve-aoki-remix": "ed6698349a69f54a3bd5b3da514f457f9b04d143bf17ab6334b08e2b92ca5e1b",
     "gum-gum-girl": "80294a761a6ce5ad28a319a718c6e52671c24cde0804bce5d71c4f491ba751b1",
-    "genten-kaihi": "284bbd2aeb7033537422b414a5df11d8bcefbc21ec3499937975c53613571497",
     "maybe-baby": "6c92454dfdcc699853651b95030b3e4657e99210310936323f17e6059d35717a",
     "isshindoutai": "356ae4d4d80cb88edb18cbcaa0b005529f874f357788cc5b623dc9bd7399e2d9",
     "oedoedo": "71cfcd3b47e2eea82ba75dac5a649ffc3aac1b075adbaccc24804d359ed4d23d",
@@ -3027,6 +3026,110 @@
           "measure": "nativeCrestDelta",
           "min": 0.35,
           "max": 0.42,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "genten-kaihi",
+      "rendererSHA256": "cc4045f6a7858f4fe09d310581b7aff16b3c278b7e2524120a79456372040ee6",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/genten-kaihi/wear.webp",
+      "realSource": "https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg",
+      "fitReason": "Running-scene red gathered puff top with white bib and small white tie, wide white buckle belt, aqua satin knee-length skirt, brown curled shoulder-length hair, red ankle socks, white sneakers black heel and red sole. ASOBISYSTEM running photo verifies no head bow in this scene; approved static wear bow variant retained unchanged as existing other scene depiction. Not adding giant prop or inferred bow. Rear details inferred.",
+      "shoulderHeightEvidence": "ASOBISYSTEM original running still, official MV public still thumbnails hq1/hq2 show red bow scene but same top/sleeve/hand. The 3D page explicitly reconstructs the running scene with no head ribbon, while approved wear/flat/turn show the separate bow scene; giant prop/head ribbon is not added or redesigned. Source red gathered rounded puff sleeves, white bib/lacing, white wide belt and pale aqua satin skirt, red socks, white sneakers black heel/red sole. Old full/lite arm/hand already canonical 0°; no new hand pose or dimension. Old sleeve crest −40.697/width57.79 appeared too broad, new −35.414/width48.29 (−16.4%); native same PON frame H188 dy−15.9, external crest difference +.403–.445pp. Fitted cuff Y−20.5 center dx≤.115,z≤.046, positive four margins≥1.459, true roots1218/1218 full and241/241 lite. Old body crosses arm bodice76/ruff628, head wig420/tails2301, neck bodice167, leg shoe259/sock3383, now zero.",
+      "landmarks": [
+        "PON0° head neck arm hand leg, exact all LOD; no wrist/finger changes",
+        "Modest red source shoulder puff, small white neckline/bib bow, white waist belt and aqua skirt",
+        "Curled brown hair, red socks, white sneakers with black heel/red outsole; no head bow in running 3D scene"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.18,
+          "max": 1.2
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 28.46,
+          "max": 28.49
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 0.2,
+          "max": 0.23
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": 0.74,
+          "max": 0.85,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": -0.51,
+          "max": -0.44,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": -2.27,
+          "max": -2.22
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 0.39,
+          "max": 0.46,
           "bilateral": true
         }
       ]

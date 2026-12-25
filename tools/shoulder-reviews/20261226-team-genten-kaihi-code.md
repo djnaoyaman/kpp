@@ -1,0 +1,3 @@
+AI 3D mesh and canonical anatomy reviewer
+genten-kaihi cc4045f6a7858f4fe09d310581b7aff16b3c278b7e2524120a79456372040ee6 PASS
+独立再計測：root-review/canonical.log full/lite head neck arm hand leg PON0°全XYZ residual0、有限/index正常。手首・指を伸縮せず、衣装の現実的な袖を優先。元幅57.79 crest−40.697(角状)から幅48.29 crest−35.414(丸い赤いパフ)へ。実物走行静止写真はリボンなし（別場面では大きな赤リボンあり）、承認済み着用は不変。元の前後同倍率・実PC五方向を確認、衣装の白胸、帯、水色裙、巻髪、赤襪、白靴/黒踵赤靴底を保全した上で腕の自然な露出・肩接続改善。背面推定。root-review/coll.log 80人体衣装交差全0、normal 26群bad0。袖断面Y−20.5左右/LOD center dx≤.115 dz≤.045、4方余裕≥1.45956、肩根full1218/lite241各側。足衣装の座標/法線両側鏡像すべてexact。通常/帯solo/靴solo各full/lite×10画角=60、最小余白13.198px。A-v3現行UI保持、wear/flat/title不変、追加生成無し。
