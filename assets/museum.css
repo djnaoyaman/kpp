@@ -229,3 +229,24 @@ body:has(#english:target) .kx-header .kx-en,body:has(#english:target) .kx-footer
 
 @media(max-width:760px){.kx-home-en .kx-intro{font-size:15px;line-height:1.65;margin:18px var(--side,5vw)}}
 @media(min-width:1000px){.kx-board .kx-banner>a{padding-block:clamp(16px,2vw,30px)}.kx-board .kx-fig img{max-height:235px;object-fit:contain;background:#eda9b9}}
+
+/* Compact two-axis wardrobe filters and search results. */
+#indexPane.kx-catalogue-enhanced .tools>div[hidden]{display:none!important}
+#indexPane.kx-catalogue-enhanced .kx-index-refined{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:end;gap:8px;margin:8px 0 2px}
+#indexPane.kx-catalogue-enhanced :is(.kx-axis-label,.kx-sort-label){display:grid;grid-template-columns:1fr;gap:3px;font-size:12px;font-weight:800;min-width:0}
+#indexPane.kx-catalogue-enhanced :is(.kx-axis-label,.kx-sort-label) select{box-sizing:border-box;width:100%;min-width:0;min-height:44px;border:1.5px solid #38102e;background:#fff9ea;border-radius:12px;padding:4px 8px;font:inherit;font-size:13px;color:#38102e}
+#indexPane.kx-catalogue-enhanced .kx-axis-label select:focus-visible{outline:3px solid #7841ba;outline-offset:2px}
+#indexPane.kx-catalogue-enhanced .kx-filter-reset{min-height:44px;max-width:100%}
+@media(max-width:760px){
+ #indexPane.kx-catalogue-enhanced .indexHead{gap:6px}
+ #indexPane.kx-catalogue-enhanced .kx-index-refined{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ #indexPane.kx-catalogue-enhanced .kx-filter-reset{grid-column:1/-1;justify-self:end}
+ #indexPane.kx-catalogue-enhanced .kx-hints{flex-wrap:nowrap;overflow-x:auto;max-width:100%;gap:7px;margin:3px 0 0;scrollbar-width:thin}
+ #indexPane.kx-catalogue-enhanced .kx-hints a{flex:none;white-space:nowrap;padding:2px 6px;min-height:44px}
+ #indexPane.kx-catalogue-enhanced #wardrobe li a>div{padding-inline-start:10px}
+ #indexPane.kx-catalogue-enhanced #wardrobe b{font-size:15px;line-height:1.32}
+ #indexPane.kx-catalogue-enhanced #wardrobe .kx-look{font-size:12px;line-height:1.42}
+}
+
+#indexPane.kx-catalogue-enhanced .kx-filter-reset[hidden]{display:none!important}
+#indexPane.kx-catalogue-enhanced .kx-index-refined>label>span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

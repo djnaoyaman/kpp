@@ -69,7 +69,7 @@ function installPager(rows,slug){
   if(saved&&Array.isArray(saved.slugs)){
    const u=new URL(saved.url,location.origin);
    if(u.origin===location.origin&&['/kpp/','/kpp/en/'].includes(u.pathname)&&u.hash==='#indexPane'){
-    trail=saved;trailFiltered=['q','group','sort'].some(k=>u.searchParams.has(k));const bySlug=new Map(all.map(r=>[r.slug,r]));
+    trail=saved;trailFiltered=['q','group','source','sort'].some(k=>u.searchParams.has(k));const bySlug=new Map(all.map(r=>[r.slug,r]));
     results=[...new Set(saved.slugs)].map(s=>bySlug.get(s)).filter(Boolean);
     trail.slug=location.pathname.replace(/\/index\.html$/,'/');
     if(results.some(r=>r.slug===slug))trail.matchedSlug=trail.slug;
@@ -175,7 +175,7 @@ function installRoulette(rows,onMode){
  const hint=el('p','kx-discovery-hint',t('止まった衣装をタップすると展示へ。','Tap the selected costume to open its exhibition.'));intro.append(hint);
  const view=el('div','kx-discovery-view');
  const reel=el('div','kx-reel');reel.setAttribute('aria-hidden','true');
- const makeTile=(cls)=>{const tile=el('div','kx-reel-tile '+cls),img=el('img','');img.width=480;img.height=480;img.alt='';img.decoding='async';tile.append(img);reel.append(tile);return {tile,img}};
+ const makeTile=(cls)=>{const tile=el('div','kx-reel-tile '+cls),img=el('img','');img.width=480;img.height=480;img.alt='';img.decoding='async';if(cls==='kx-reel-side')img.loading='lazy';tile.append(img);reel.append(tile);return {tile,img}};
  const previous=makeTile('kx-reel-side'),center=makeTile('kx-reel-center'),next=makeTile('kx-reel-side');view.append(reel);
  const result=el('div','kx-discovery-result');result.setAttribute('aria-live','polite');result.setAttribute('aria-atomic','true');
  const resultText=el('div','kx-discovery-description'),current=el('strong','kx-discovery-title'),look=el('span','kx-discovery-look');resultText.append(current,look);

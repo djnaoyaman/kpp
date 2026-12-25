@@ -5,38 +5,51 @@
   const tally=document.getElementById('tally'),en=document.documentElement.lang==='en',empty=document.getElementById('nothing');
   const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s・〜～ー.,'"“”’！!？?「」()\-_/、。]+/g,'').replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
   const labels=list.map(el=>norm(el.dataset.name+' '+el.innerText)),index=new Map(list.map((el,i)=>[el,i]));
-  let kind='all',order='default';
-  const controls=document.createElement('div');controls.className='kx-index-options';
-  const label=document.createElement('label');label.className='kx-sort-label';label.textContent=en?'Sort by':'並べ替え';
+  let volume='all',source='all',order='default';
+  const controls=document.createElement('div');controls.className='kx-index-options kx-index-refined';
+  // The two axes are independent: edition × source type. Legacy group=mv/live/etc remains valid.
+  const makeFilter=(id,title,options)=>{
+    const wrap=document.createElement('label');wrap.className='kx-axis-label';
+    const caption=document.createElement('span');caption.textContent=title;
+    const select=document.createElement('select');select.id=id;select.setAttribute('aria-label',title);
+    options.forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)});
+    wrap.append(caption,select);controls.append(wrap);return select;
+  };
+  const volumeSelect=makeFilter('kx-volume',en?'Collection':'編・別冊',[['all',en?'All collections':'すべて'],['single',en?'Singles':'シングル'],['extra',en?'Special':'別冊']]);
+  const sourceSelect=makeFilter('kx-source',en?'Type':'種類',[['all',en?'All types':'すべて'],['mv','MV'],['live',en?'Live':'ライブ'],['event',en?'Events':'式典等'],['media',en?'TV & ads':'TV・広告']]);
+  const oldButtonGroup=buttons[0]?.parentElement;if(oldButtonGroup)oldButtonGroup.hidden=true;
+  document.getElementById('indexPane').classList.add('kx-catalogue-enhanced');
+  const label=document.createElement('label');label.className='kx-sort-label';const sortCaption=document.createElement('span');sortCaption.textContent=en?'Sort':'順序';label.append(sortCaption);
   const sort=document.createElement('select');sort.id='kx-sort';sort.setAttribute('aria-label',en?'Sort costumes':'衣装の並べ替え');
-  const modes=[['default',en?'Collection order':'展示順'],['recent',en?'Recently added':'登録の新しい順'],['year-asc',en?'Oldest year first':'年代の古い順'],['year-desc',en?'Newest year first':'年代の新しい順']];
+  const modes=[['default',en?'Collection':'展示順'],['recent',en?'Added':'登録順'],['year-asc',en?'Oldest':'古い年代'],['year-desc',en?'Newest':'新しい年代']];
   modes.forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;sort.append(o)});label.append(sort);
   const reset=document.createElement('button');reset.type='button';reset.className='kx-filter-reset';reset.textContent=en?'Clear filters':'絞り込みを解除';controls.append(label,reset);
   document.querySelector('#indexPane .indexHead')?.after(controls);
   function apply(){
     const query=form.value.trim(),words=query.normalize('NFKC').split(/\s+/).map(norm).filter(Boolean),joined=words.join('');
     let n=0;
-    list.forEach((item,i)=>{const hit=kind==='all'||kind===item.dataset.source||kind===item.dataset.group;item.hidden=!(hit&&(labels[i].includes(joined)||words.every(w=>labels[i].includes(w))));if(!item.hidden)n++});
+    list.forEach((item,i)=>{const hit=(volume==='all'||volume===item.dataset.group)&&(source==='all'||source===item.dataset.source);item.hidden=!(hit&&(labels[i].includes(joined)||words.every(w=>labels[i].includes(w))));if(!item.hidden)n++});
     const compare=(a,b)=>order==='recent'?index.get(b)-index.get(a):order==='year-asc'?(+a.dataset.year)-(+b.dataset.year)||index.get(a)-index.get(b):order==='year-desc'?(+b.dataset.year)-(+a.dataset.year)||index.get(a)-index.get(b):index.get(a)-index.get(b);
     const sorted=list.slice().sort(compare);
     if(sorted.some((el,i)=>wardrobe.children[i]!==el))wardrobe.append(...sorted);
     tally.textContent=en?n+' / '+list.length+' looks':n+' / '+list.length+'着';
-    empty.hidden=n>0;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kind===kind)));sort.value=order;reset.disabled=!form.value&&kind==='all'&&order==='default';
+    empty.hidden=n>0;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kind===volume||b.dataset.kind===source)));volumeSelect.value=volume;sourceSelect.value=source;sort.value=order;reset.disabled=!form.value&&volume==='all'&&source==='all'&&order==='default';reset.hidden=reset.disabled;
   }
   function read(){
-    const a=new URLSearchParams(location.search);kind=buttons.some(b=>b.dataset.kind===a.get('group'))?a.get('group'):'all';
+    const a=new URLSearchParams(location.search),g=a.get('group'),src=a.get('source');volume=['single','extra'].includes(g)?g:'all';source=['mv','live','event','media'].includes(src)?src:!src&&['mv','live','event','media'].includes(g)?g:'all';
     form.value=a.get('q')||'';order=modes.some(([v])=>v===a.get('sort'))?a.get('sort'):'default';apply();
   }
   function filter(){
     apply();const u=new URL(location.href);
     if(form.value)u.searchParams.set('q',form.value);else u.searchParams.delete('q');
-    if(kind==='all')u.searchParams.delete('group');else u.searchParams.set('group',kind);
+    u.searchParams.delete('group');u.searchParams.delete('source');if(volume!=='all')u.searchParams.set('group',volume);if(source!=='all'){if(volume==='all')u.searchParams.set('group',source);else u.searchParams.set('source',source);}
     if(order==='default')u.searchParams.delete('sort');else u.searchParams.set('sort',order);
     u.hash='indexPane';history.replaceState(history.state,'',u);
   }
-  function clear(){form.value='';kind='all';order='default';filter();form.focus({preventScroll:true})}
+  function clear(){form.value='';volume='all';source='all';order='default';filter();form.focus({preventScroll:true})}
   form.addEventListener('input',filter);sort.addEventListener('change',()=>{order=sort.value;filter()});
-  buttons.forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.kind;filter()}));
+  volumeSelect.addEventListener('change',()=>{volume=volumeSelect.value;filter()});sourceSelect.addEventListener('change',()=>{source=sourceSelect.value;filter()});
+  buttons.forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.kind;if(k==='all'){volume=source='all'}else if(['single','extra'].includes(k)){volume=k}else source=k;filter()}));
   reset.addEventListener('click',clear);empty.querySelector('button')?.addEventListener('click',clear);
   for(const a of document.querySelectorAll('[data-jump]'))a.addEventListener('click',e=>{
     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;

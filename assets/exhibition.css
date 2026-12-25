@@ -330,3 +330,13 @@
   :lang(en) .kx-discovery-intro button.kx-spin{grid-column:1/-1}
   .kx-discovery-modes button{white-space:normal;overflow-wrap:anywhere;padding-inline:4px}
 }
+
+/* Mobile view: keep the chosen costume as large as the viewport permits. */
+@media(max-width:760px){
+ .kx-reel{grid-template-columns:minmax(0,1fr);gap:0;padding:0;overflow:hidden;border-radius:13px 13px 0 0}
+ .kx-reel .kx-reel-side{display:none}
+ .kx-reel .kx-reel-center{width:100%;border:0;border-radius:9px 9px 0 0;box-shadow:none}
+ #indexPane .kx-ex-toolbar{margin:8px 0 10px;gap:0}
+ #indexPane .kx-ex-toolbar .kx-ex-controls{max-width:none}
+ #indexPane .kx-ex-toolbar .kx-ex-status{position:absolute;width:1px;height:1px;border:0;padding:0;margin:-1px;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap}
+}
