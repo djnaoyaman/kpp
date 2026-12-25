@@ -68,7 +68,6 @@
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "pamyu-revo-pompon-2012": "31bc11e7a8bceec621950f25759d47a274504fd3bae32003cebb0dbb9aacd436",
     "heavens-door-angel-2014": "73fd350aafe94556319c1677fd69920c67d5f2068ec5583bbcf056bda24ba73d",
     "space-theater-earth-2013": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
     "space-theater-white-2013": "fbed0f51692fbeb18e61f96ceeda83f0ae964a41f8bea45491e2ce2f4cf21471",
@@ -1768,6 +1767,117 @@
           "measure": "nativeCrestDelta",
           "min": 10.24,
           "max": 10.31,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "pamyu-revo-pompon-2012",
+      "rendererSHA256": "fae3f08f247902256dc7e1c1133b460cb04721cd9540ca5d8f08af4669337110",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/pamyu-revo-pompon-2012/wear.webp",
+      "realSource": "https://new-img.barks.jp/image/review/1000081082/003.jpg",
+      "fitReason": "Use canonical body, real wide ball skirt volume with round dense pink, orange and lime pompons, screenable sheen, deep pink ruche, orange puff sleeves, lime vertical bands and cyan ribbon, brown pigtails and colored head ornaments, lime socks pink boots yellow laces. Rear inferred from approved reconstruction. Rigid 17° pose is first robust all-zero broadphase, no garment narrowing or body scaling.",
+      "shoulderHeightEvidence": "Actual ruff outer x16–20 crest −33.2→−36.25 vs PON −36.25 to −36.169. Native and matched 94.604px vs PON94.981–95.253, same H188 dy−15.9; cuff Y−17 minimum clearance2.29234, root822/862 full154/162 lite. Head neck legs XYZ exact; arms/hands exact rigid 17°.",
+      "landmarks": [
+        "Identical canonical body and display scale, true shoulder and minimal safe rigid pose",
+        "Wide round source skirt, connected dense pompons, deep pink ruche",
+        "Original orange puff and green/cyan trim; blunt fringe and paired ornaments physically connected to hair",
+        "Lime socks and pink boots with yellow laces mirrored exactly, no penetration"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt",
+            "pompon",
+            "dome"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.76,
+          "max": 1.78
+        },
+        {
+          "parts": [
+            "skirt",
+            "pompon",
+            "dome"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 24.17,
+          "max": 24.22
+        },
+        {
+          "parts": [
+            "skirt",
+            "pompon",
+            "dome"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 1.53,
+          "max": 1.58
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.1,
+          "max": 0.02,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 1.48,
+          "max": 1.53,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 3.14,
+          "max": 3.2
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": -0.05,
+          "max": 0.01,
           "bilateral": true
         }
       ]

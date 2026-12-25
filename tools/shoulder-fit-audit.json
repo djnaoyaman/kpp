@@ -686,15 +686,7 @@
     },
     {
       "slug": "pamyu-revo-pompon-2012",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": -16.6,
-      "rendererSHA256": "31bc11e7a8bceec621950f25759d47a274504fd3bae32003cebb0dbb9aacd436",
-      "source": "https://new-img.barks.jp/image/review/1000081082/003.jpg",
+      "rendererSHA256": "fae3f08f247902256dc7e1c1133b460cb04721cd9540ca5d8f08af4669337110",
       "angles": [
         0,
         32,
@@ -703,29 +695,39 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Orange rounded gathered fabric remains; sleeve and border descend around arm.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
-          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0400-pompon-code.md",
+          "reviewSHA256": "320314bd1eb9202dc7574d61f72fe4c82eea415c4a08d7b124a139614ca06555",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
-          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0400-pompon-visual.md",
+          "reviewSHA256": "789862ca6e7b15da9e603b040697de13bf88e24cd53544434d54b37021ce9f48",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
-          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0400-pompon-style.md",
+          "reviewSHA256": "58bf08830fb3d86492a1c13ab4542a8612348d99413c81be6cdb781148b003bc",
           "status": "pass"
         }
       ],
-      "poseDegrees": 20,
-      "poseReason": "Retain original rigid shoulder pose for clearance from the wide skirt, not a change of body dimensions."
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -17,
+      "poseDegrees": 17,
+      "poseReason": "The source has a genuine broad round skirt and dense pompons. At 13 degrees actual triangle intersections 162+105 full and 82+52 lite; 14 degrees first clear but residual broadphase, 17 degrees first robust all-zero broadphase. Exact rigid original arm and hand coordinates; no anatomy scaling or narrowing the skirt.",
+      "openingType": "loose-drape",
+      "openingReason": "Actual orange gathered puff extends around arm. Cuff at Y−17 has positive clearances all directions, minimum 2.29234, roots 822/862 full and 154/162 lite.",
+      "source": "https://new-img.barks.jp/image/review/1000081082/003.jpg",
+      "visualEvidence": "2012 contemporary BARKS stage photo and Lounge copy (same scene), approved wear. Real orange puff, lime vertical bands, cyan neck bow, hot pink bodice, dense round colorful pompons beneath shiny transparent-look dome, dark pink ruched hem, lime socks and pink boots with yellow laces. True outer shoulder from −33.2 to −36.25, actual native and matched 94.604 px near PON94.981–95.253; H188/dy−15.9 identical. Exact PON body aside from rigid 17° pose, connected skirt/hair/paired shoes and genuine paired ornaments."
     },
     {
       "slug": "coca-cola-halloween-pumpkin-2015",
