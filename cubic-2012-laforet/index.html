@@ -709,11 +709,11 @@ function makeCostume(lite){
   part='ruff';
   for(let stripe=0;stripe<4;stripe++){
    grid(38,62,(a,t)=>{
-    const q=a/TAU,ang=(stripe+q)*TAU/4,rad=3.5+5.0*sin(PI*t)**.72,fold=.62*sin(PI*t)*cos(9*ang+.4*t)+quilt(q,t,5,9),x=16.0+3.5*t;
-    return[s*x+(rad+fold)*sin(ang),-34+19.25*t+.3*sin(6*ang),.45+(rad*.91+fold)*cos(ang),q,t,1];
+    const q=a/TAU,ang=(stripe+q)*TAU/4,rad=3.5+5.0*sin(PI*t)**.72+.75*t*t*t,fold=.62*sin(PI*t)*cos(9*ang+.4*t)+quilt(q,t,5,9)*sin(PI*t),x=16.0+3.37*t;
+    return[s*x+(rad+fold)*sin(ang),-34+19.25*t+.3*sin(6*ang),.45-.37*t+(rad*.97+fold)*cos(ang),q,t,1];
    },colors[stripe],15,.27);
   }
-  grid(96,10,(a,t)=>{const r=3.93+.17*cos(12*a)+.12*sin(PI*t);return[s*(19.5+.1*t)+r*sin(a),-16.1+1.55*t,.45+r*.92*cos(a),a/TAU,t,1]},s<0?cyan:blue,15,.20);
+  grid(96,10,(a,t)=>{const r=4.30+.17*cos(12*a)+.12*sin(PI*t);return[s*(19.1+.27*t)+r*sin(a),-16.1+1.55*t,.08+r*.97*cos(a),a/TAU,t,1]},s<0?cyan:blue,15,.20);
  }
  // Angular soft-sided skirt, modeled as a rounded cube rather than a bell-shape.
  const skirtRows=[[.35,14.1,10.3],[5.0,18.1,12.4],[12.3,25.9,17.8],[22.5,31.1,22.7],[34.6,31.5,23.2],[45.8,30.4,22.4],[53.0,27.4,20.8],[56.5,23.8,18.8]];

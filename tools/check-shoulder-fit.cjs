@@ -9,7 +9,7 @@ function getCode(slug,folder=root){const h=fs.readFileSync(path.join(folder,slug
 function model(src,mode){return vm.runInNewContext(src.split('function run(){')[0]+'return {makeCostume};})()',{}, {timeout:30000}).makeCostume(mode)}
 function band(m,parts,sign,y){let xs=[],zs=[];const add=(x,z)=>{if(x*sign>0){xs.push(x*sign);zs.push(z)}};for(const g of m.groups.filter(g=>parts.includes(g.part)))for(let j=g.first;j<g.end;j+=3){const ids=[m.f[j]*9,m.f[j+1]*9,m.f[j+2]*9];for(let k=0;k<3;k++){let u=ids[k],v=ids[(k+1)%3],a=m.v[u+1],b=m.v[v+1];if(Math.abs(a-y)<1e-6)add(m.v[u],m.v[u+2]);if((a-y)*(b-y)<0){let t=(y-a)/(b-a);add(m.v[u]+t*(m.v[v]-m.v[u]),m.v[u+2]+t*(m.v[v+2]-m.v[u+2]))}}}assert(xs.length,'empty sleeve/arm cross-section');return {minX:Math.min(...xs),maxX:Math.max(...xs),minZ:Math.min(...zs),maxZ:Math.max(...zs),n:xs.length};}
 function rootConnection(m,parts,sign){let n=0;for(const g of m.groups.filter(g=>parts.includes(g.part)))for(let i=g.offset;i<g.last;i++){let [x,y,z]=m.v.slice(i*9,i*9+3);x*=sign;if(y>=-35.7&&y<=-29&&x>=10.5&&x<=17.6&&Math.abs(z)<=6.1)n++;}return n}
-function bodyPositions(m,part,ref){let gs=m.groups.filter(g=>g.part===part);if(ref&&part==='hand')gs=gs.filter(g=>g.material===0xfffbfd&&[.13,.12,.09].includes(g.shine));let a=[];for(const g of gs)for(let i=g.offset;i<g.last;i++)a.push(...m.v.slice(i*9,i*9+3));return a}
+function bodyPositions(m,part,ref,legOverlay){let gs=m.groups.filter(g=>g.part===part);if(part==='leg'&&legOverlay)gs=gs.filter(g=>g.material===0xfff3df&&g.shine===.1);if(ref&&part==='hand')gs=gs.filter(g=>g.material===0xfffbfd&&[.13,.12,.09].includes(g.shine));let a=[];for(const g of gs)for(let i=g.offset;i<g.last;i++)a.push(...m.v.slice(i*9,i*9+3));return a}
 const P=getCode('ponponpon');
 for(const row of rows){
  const src=getCode(row.slug,override||root),start=src.indexOf('function makeCostume(lite)'),end=src.indexOf('function paint(',start),hash=crypto.createHash('sha256').update(src.split('function run(){')[0].trim()).digest('hex');
@@ -21,7 +21,8 @@ for(const row of rows){
   const m=model(src,lite),p=model(P,lite);
   assert(m.v.every(Number.isFinite)&&m.f.every(v=>v<m.v.length/9),row.slug+' invalid mesh');
   for(const part of ['head','neck','arm','hand','leg']){
-   const actual=bodyPositions(m,part,false),canonical=bodyPositions(p,part,true),pose=row.poseDegrees||0;
+   if(row.legOverlay)assert(typeof row.legOverlay==='string'&&row.legOverlay.length>5,row.slug+' missing leg overlay evidence');
+   const actual=bodyPositions(m,part,false,row.legOverlay),canonical=bodyPositions(p,part,true,row.legOverlay),pose=row.poseDegrees||0;
    assert(Number.isFinite(pose)&&pose>=0&&pose<=34,row.slug+' undocumented pose');
    if(!pose||!['arm','hand'].includes(part)){assert.deepEqual(actual,canonical,row.slug+' canonical '+part);continue;}
    assert(row.poseReason,row.slug+' pose requires garment clearance reason');

@@ -641,12 +641,13 @@ function makeCostume(lite){
 
  // 2015 Coca-Cola HALLOWEEN DANCE PARTY pumpkin costume, distinct from MV. Canonical PONPONPON body.
  const scarlet=0xdc3033,bright=0xe74842,black=0x242027,whiteEye=0xfff9ea,darkMouth=0x291d24;
+ const shoulderPose=(p,s)=>{const a=12*PI/180,dx=p[0]-s*17.153,dy=p[1]+24.827;return [s*17.153+dx*cos(a)+s*dy*sin(a),-24.827+dy*cos(a)-s*dx*sin(a),p[2],...p.slice(3)]};
  const armRows=[[-24.827,17.153,0,3.969,3.832],[-19.795,18.254,0.095,4.084,4.061],[-14.527,19.423,0.08,3.758,3.743],[-9.554,20.876,-0.08,3.197,3.242],[-4.89,22.447,-0.163,2.808,2.851],[-0.255,24.148,0.343,3.234,3.118],[5.562,26.406,1.218,2.97,2.799],[9.002,27.643,1.948,2.613,2.543],[15.549,30.085,3.485,2.09,2.023],[20.641,31.794,4.231,2.092,1.969]].map(q=>q),legRows=[[31.654,8.227,0.104,6.378,6.888],[36.485,8.006,0.264,5.802,6.503],[41.917,7.785,0.475,4.856,5.932],[47.327,7.823,1.079,4.15,5.03],[52.398,7.823,1.527,3.834,4.447],[54.851,7.895,1.344,3.666,4.262],[59.488,8.225,0.461,3.569,4.078],[64.925,8.681,-0.61,4.005,4.552],[69.908,8.849,-1.234,4.067,4.503],[74.567,8.88,-1.125,3.639,3.939],[80.44,8.812,-0.596,2.81,3.103],[84.52,8.81,-0.284,2.553,2.867],[89,8.811,-0.001,2.475,2.762],[92,8.811,0,2.48,2.78]];
  for(const s of [-1,1]){
-  part='arm';mirror=s;layer=4;const canonicalArm=(x,y,z)=>{x*=s;const S=x<0?-1:1,a=sat((y+21)/42);return [x*.827-S*(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a]};
+  part='arm';mirror=s;layer=4;const canonicalArm=(x,y,z)=>{x*=s;const S=x<0?-1:1,a=sat((y+21)/42);return shoulderPose([x*.827-S*(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a],s)};
   shape([[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]],porcelain,.079,34,3,canonicalArm);part='hand';
   canonicalBodyGrid=true;
-  const canonicalPalm=(x,y,z)=>{const p=[s*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x];const X=p[0],Y=p[1],Z=p[2],S=X<0?-1:1;return [S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)]};
+  const canonicalPalm=(x,y,z)=>{const p=[s*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x];const X=p[0],Y=p[1],Z=p[2],S=X<0?-1:1;return shoulderPose([S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)],s)};
   shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],porcelain,.13,34,3,canonicalPalm);
   for(let j=0;j<4;j++){
     const u=-2.34+j*1.69,r=[.87,.91,.83,.72][j],v=[13.7,14.45,13.95,12.1][j],ang=(j-1.6)*.35;
@@ -655,8 +656,8 @@ function makeCostume(lite){
   shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],porcelain,.09,18,3,canonicalPalm);
   canonicalBodyGrid=false;mirror=1;layer=0;
   // Black lace and red ribbon wrist ruffles wrap over the original wrist.
-  part='ruff';grid(110,35,(a,t)=>{let r=2.3+1.45*sin(PI*t)+.27*cos(12*a+4*t);return [s*(30.8+.65*t)+r*sin(a),17.5+3.5*t+.62*sin(12*a)*sin(PI*t),4.0+r*.92*cos(a),a/TAU,t,1]},black,34,.15);
-  grid(100,15,(a,t)=>{let r=2.38+.2*sin(15*a);return[s*(31.15+.5*t)+r*sin(a),19.9+1.1*t+.24*sin(10*a),4.0+r*.89*cos(a),a/TAU,t,1]},scarlet,15,.23);
+  part='ruff';grid(110,35,(a,t)=>{let r=2.3+1.45*sin(PI*t)+.27*cos(12*a+4*t);return shoulderPose([s*(30.8+.65*t)+r*sin(a),17.5+3.5*t+.62*sin(12*a)*sin(PI*t),4.0+r*.92*cos(a),a/TAU,t,1],s)},black,34,.15);
+  grid(100,15,(a,t)=>{let r=2.38+.2*sin(15*a);return shoulderPose([s*(31.15+.5*t)+r*sin(a),19.9+1.1*t+.24*sin(10*a),4.0+r*.89*cos(a),a/TAU,t,1],s)},scarlet,15,.23);
   part='leg';mirror=s;const canonicalLeg=(x,y,z)=>{x*=s;const S=x<0?-1:1,h=sat((y-25)/55),m=10+2.82*h;
    const slim=.804+.023*bell(y-53,7)-.03*bell(y-77,6),w=(.893-.068*bell(y-49,12)-.047*bell(y-64,10))*slim;
    const axis=8.56+.28*h-.54*bell(y-48,15),cz=.98*bell(y-55,7)-.96*bell(y-70,8);
@@ -701,9 +702,9 @@ function makeCostume(lite){
  // Puffed striped sleeves, proper fabric strips meet at seams.
  for(const s of [-1,1]){
   part='ruff';
-  const puff=(a,t,l=0)=>{let b=PI*(.001+.998*t),r=sin(b)**.62,f=1+.07*cos(10*a+3*t);return [s*(16.9+4.1*t)+(9.9*r*f+l)*sin(a),-34+22.3*t+2.1*r*cos(a),.15+(9.7*r*f+l)*cos(a),a/TAU,t,1]};
+  const puff=(a,t,l=0)=>{let b=PI*t,r=sin(b)**.62,f=1+.07*cos(10*a+3*t)*sin(b),base=2.5*(1-t)+4.5*t;return shoulderPose([s*(16.9+3.3*t)+((base+(9.9-base)*r)*f+l)*sin(a),-34+22.3*t+2.1*r*cos(a),.15+((base+(9.7-base)*r)*f+l)*cos(a),a/TAU,t,1],s)};
   const n=16;for(let j=0;j<n;j++)grid(15,74,(a,t)=>puff((j+a/TAU)*TAU/n,t,.03),j%2?black:scarlet,15,.39);
-  grid(106,19,(a,t)=>[s*20.9+(4.55+.32*cos(15*a))*sin(a),-12.7+2.3*t+.37*cos(13*a),.9+4.6*cos(a),a/TAU,t,1],black,34,.11);
+  grid(106,19,(a,t)=>shoulderPose([s*(20.0+.5*t)+(4.55+.32*cos(15*a))*sin(a),-12.7+2.3*t+.37*cos(13*a),.10+4.6*cos(a),a/TAU,t,1],s),black,34,.11);
  }
  // Balloon pumpkin skirt: continuous vertical red-black satin panels, gathered lower hem.
  const rows=[[.6,14.2,11.2],[5,20.2,17.0],[14,30.0,23.2],[25,37.9,31.0],[33,38.3,31.0],[39,35.0,28.3],[42,27.5,23.0]];

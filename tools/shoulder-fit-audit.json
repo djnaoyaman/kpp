@@ -721,6 +721,262 @@
       ],
       "poseDegrees": 20,
       "poseReason": "Retain original rigid shoulder pose for clearance from the wide skirt, not a change of body dimensions."
+    },
+    {
+      "slug": "coca-cola-halloween-pumpkin-2015",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -12,
+      "rendererSHA256": "6ee3a5c9a9a4a599d63af7af5789aed56c85e69866d4d32ce1d63349c5ac047e",
+      "source": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101482/201509233833/_prw_OI3fl_X861haIk.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Puff and cuff remain striped and gathered; 12° rigid PON pose preserves arm/hand dimensions and clears the balloon skirt; cuffs and wrist trims follow the same pose.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
+          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
+          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
+          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "status": "pass"
+        }
+      ],
+      "poseDegrees": 12,
+      "poseReason": "The unrotated canonical hands and forearms intersected the balloon skirt. Rigid 11 degrees first eliminated the sampled collision; 12 degrees preserves an additional safety margin. The sleeve and wrist trims follow the same shoulder pivot; body dimensions remain unchanged.",
+      "legOverlay": "Thin fishnet and black lace shell over identical porcelain leg."
+    },
+    {
+      "slug": "au-christmas-red-dress-2013",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -14,
+      "rendererSHA256": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
+      "source": "https://prtimes.jp/i/1475/81/resize/d1475-81-858525-2.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Authentic layered flower-petal cape sleeves, unchanged.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
+          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
+          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
+          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "status": "pass"
+        }
+      ],
+      "openingType": "loose-drape",
+      "openingReason": "Three layers of open folded cape sleeves with substantial clearance; preserve authentic broad opening.",
+      "legOverlay": "Cream socks and lace overlay on canonical leg."
+    },
+    {
+      "slug": "coca-cola-halloween-reporter-2015",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "bodice"
+      ],
+      "cuffY": 19.5,
+      "rendererSHA256": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
+      "source": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101482/201509233833/_prw_OI2fl_CYW0dHIC.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Tailored close-fitting long sleeves and white blouse cuff; upper sleeve and jacket share bodice group. Unchanged.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
+          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
+          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
+          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "slug": "nisshinbo-dog-theater-2016",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -24,
+      "rendererSHA256": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
+      "source": "https://prtimes.jp/i/18779/2/resize/d18779-2-603889-12.jpeg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Original angular metallic wing-like cap sleeve retained, not converted to round cloth puff.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
+          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
+          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
+          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "status": "pass"
+        }
+      ],
+      "openingType": "decorative-attachment",
+      "openingReason": "Sculpted horizontal silver shoulder cap: measure actual upper-arm attachment rather than a closed downward cuff.",
+      "legOverlay": "Cyan socks overlay on canonical leg."
+    },
+    {
+      "slug": "candy-wave-rose-2022",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -14.25,
+      "rendererSHA256": "ada528ac601f95e8dba8504fab139f83c6a0d79b859c243abd491933c4e40b3e",
+      "source": "https://asobisystem.com/wp-content/uploads/2022/05/sub5-1.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Rose/paisley short puff retained; aligned and opened cuff with no change to body. ",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
+          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
+          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
+          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "status": "pass"
+        }
+      ],
+      "legOverlay": "Blue sock overlay on canonical leg."
+    },
+    {
+      "slug": "cubic-2012-laforet",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -14.55,
+      "rendererSHA256": "ba3f144cdf1b0d8f97985baf81f83068f4d07da30f78f146b8df9f3c45db6331",
+      "source": "https://media.eiga.com/images/buzz/32541/1_large.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Original colorful quilted sleeve panels; correct lower opening to maintain cuff continuity.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
+          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
+          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
+          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "status": "pass"
+        }
+      ]
     }
   ],
   "legacyUnreviewedSlugs": [
@@ -794,13 +1050,7 @@
     "seibu-kpp-train-2016",
     "space-shower-awards-2016",
     "crazy-party-night-birdcage-2015",
-    "aquos-kimono-ballroom-2015",
-    "coca-cola-halloween-pumpkin-2015",
-    "au-christmas-red-dress-2013",
-    "coca-cola-halloween-reporter-2015",
-    "nisshinbo-dog-theater-2016",
-    "candy-wave-rose-2022",
-    "cubic-2012-laforet"
+    "aquos-kimono-ballroom-2015"
   ],
   "legacyRendererSHA256": {
     "ponponpon": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
@@ -873,13 +1123,7 @@
     "seibu-kpp-train-2016": "da507a7b275effc2342b08d500deda41fb510f508fb65be09fdd131119c5d01f",
     "space-shower-awards-2016": "466af89a24c3499098c6794166ec2f2f4fc58fb5225ab0e595be3046db2a2ef6",
     "crazy-party-night-birdcage-2015": "ec31de3b5ac7235c3e5083009a1948b8b1e5c463974e933877deaf3dad202b03",
-    "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac",
-    "coca-cola-halloween-pumpkin-2015": "4aa875ba8817dee4018f5df0a83593ea0c3225e58de5337e27be3a08b5220bd1",
-    "au-christmas-red-dress-2013": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
-    "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
-    "nisshinbo-dog-theater-2016": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
-    "candy-wave-rose-2022": "7927ed1ad43541b9d5391f6c6dad9eb3676433a00e64c6d794594ff02a13d18f",
-    "cubic-2012-laforet": "c42ad93ee68de0ca0208ed06f5a652082c450a521c58dc9355c0a89df0201ea3"
+    "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac"
   },
   "proofExemptRendererSHA256": {
     "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
