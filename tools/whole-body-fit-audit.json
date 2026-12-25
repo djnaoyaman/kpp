@@ -14,7 +14,6 @@
     "yume-no-hajima-ring-ring": "ff395950376a939c1f08724ec29db9eb3816220ae8282c6cec43625772b48f26",
     "family-party": "aea9f779ab299fe08a2c8b7705e5fc2fe1d0270675d47bd1ceece3effd667a05",
     "kira-kira-killer": "470871b28cfe31764e8775e3f11990d7ffd5e43a521b77e7a0b7a9507c15b3cf",
-    "mondai-girl": "0bce101980c9c15b419695688102fbe6421e2246af0d5eb84e7b97b13bd5928b",
     "crazy-party-night": "12bd7402c4088deb9fefe91e5d9211c3cb9cfacfe70fc4c290f0609a0e15130f",
     "sai-and-kou": "2817abb7113c964803b564a925298d2b59df45e1ec1ac777481dff81ae2ad49d",
     "harajuku-iyahoi": "f905ad5f594ffed53d2d16cea7b1fafcf2453fc8b74eb7c49341829340fb61c6",
@@ -3233,6 +3232,110 @@
           "measure": "nativeCrestDelta",
           "min": 0.35,
           "max": 0.41,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "mondai-girl",
+      "rendererSHA256": "16d506bfc3fa98a2844f82353afa68846552d7c8e25a22fbaa289a665720a0b6",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/mondai-girl/wear.webp",
+      "realSource": "https://i.ytimg.com/vi/f712UmUYHyA/hq2.jpg",
+      "fitReason": "Source yellow angular caps and pink cuff band, pale pink/cream/yellow triangular chest stripes and iconic geometrical skirt frames, coral-pink bob and two asymmetric triangle head ornaments, pale ankle socks and platforms with toe triangle. Retain all 13 skirt frame geometries and two head frames, unchanged posed mannequin geometry; back inferred. Existing pinkish leg surface material retained (not established if tights). Same-scale comparison crops the tops of tall triangles by definition, native views show complete head accessory.",
+      "shoulderHeightEvidence": "Official public MV still hq2 (face/shoulder/upper arm), existing linked full-frame fan-blog still (image contains subtitles and is secondary; original chain unverified), approved wear/flat/turn. Original visible arms seemed long because shoulder cap was high/overwide and opening ended at y−24.24 almost exactly at PON arm origin. All body canonical XYZ had already matched full pose0 and arms/hands/legs matched lite. New yellow wing cap retains raised sharp outer edge, crest−40.335 (original−43.680; PON puff−36.25), width48.52 vs old57.98. Real pink upper arm cuff now y−19.86, hand max32.75 unchanged; visible vertical arm span56.99→52.61 (−7.7%) with no body shortening. Cuff measured y−21 center dx≤.254,z≤.176, all four margins≥1.680, root413/413 full,83/83 lite. Common body reference frame at matched scale, native frame H195 dy−10.2 chosen to fit tall triangle head ornaments and very wide skirt, native crest +1.7894–1.8238pp difference justified by source angular shoulder.",
+      "landmarks": [
+        "PON0° exact body positions all five groups full/lite; no arms, fingers, legs or extra ankle shortening",
+        "Source yellow raised angular cap, pink trim, pale triangular torso stripes",
+        "Preserved 13 skirt frames and two head triangles; coral bob, pale socks and cream triangular platforms"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.63,
+          "max": 1.66
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 28.42,
+          "max": 28.45
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 0.16,
+          "max": 0.18
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -4.16,
+          "max": -4.07,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": -2.08,
+          "max": -2.04,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": -2.26,
+          "max": -2.2
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 1.78,
+          "max": 1.84,
           "bilateral": true
         }
       ]

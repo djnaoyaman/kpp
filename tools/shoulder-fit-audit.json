@@ -1393,6 +1393,49 @@
       "source": "https://www.pics.tokyo/manage/wp-content/uploads/2020/05/49cce3539b9e547f35b7904b25caed71.jpg",
       "visualEvidence": "P.I.C.S. official MV production stills (1920×1080 full/close hair/extended cuff) and ASOBISYSTEM still (900×506); approved wear/flat/turn. Pale pink pant suit, white high collar button blouse, tailored jacket and real generous bell cuffs, brown/plum side tied hair and gold drop hoops, pink low platforms. Original sleeve-driven nonrigid arm centerline means upper-arm maximum y−33.786 and hand tip y25.124, versus reference true arm root−24.827 and hand tip32.751. Old full PON comparison max coordinate errors arm9.686/hand7.956 and head missing ears. Restore five canonical PON mesh groups exact XYZ full/lite pose0 including canonical ears; adjust cloth around real body. New hand tips +7.626 down from old, wrist y19 loose source bell dx≤.333/z≤.234, margins≥3.361. Root630/641 full124/141 lite. Native common scale H188 dy−15.9, external crest +.356–.399pp. Real raised wrist flared cuffs need loose-drape opening. Rear inferred.",
       "openingReason": "Source extended-wrist bell sleeves are deliberately wide; do not narrow the hem to fit the wrist. All four measured cuff margins exceed 3.361, with centre deviations negligible."
+    },
+    {
+      "slug": "mondai-girl",
+      "rendererSHA256": "16d506bfc3fa98a2844f82353afa68846552d7c8e25a22fbaa289a665720a0b6",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-mondai-girl-code.md",
+          "reviewSHA256": "e0e21da2a75efe145556abb12b9bd958df5ad22e51c83c7265c6679b04ab91c4",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-mondai-girl-visual.md",
+          "reviewSHA256": "7423cae007d9eb5d606bfd9787cb84a03a1e0c6ed717dd03ec9bb20861631907",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-mondai-girl-style.md",
+          "reviewSHA256": "3296fdfcc4f599c6b752550f37dc57a2d242a8e835fcc6536b7cc50300cfed34",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -21,
+      "poseDegrees": 0,
+      "poseReason": "Source raised angular short cap with fitted pink trim; canonical PON0° unchanged, real outer garment shape rather than anatomical shoulder. Cuff clearances positive, normal fitted upper arm opening.",
+      "source": "https://i.ytimg.com/vi/f712UmUYHyA/hq2.jpg",
+      "visualEvidence": "Official public MV still hq2 (face/shoulder/upper arm), existing linked full-frame fan-blog still (image contains subtitles and is secondary; original chain unverified), approved wear/flat/turn. Original visible arms seemed long because shoulder cap was high/overwide and opening ended at y−24.24 almost exactly at PON arm origin. All body canonical XYZ had already matched full pose0 and arms/hands/legs matched lite. New yellow wing cap retains raised sharp outer edge, crest−40.335 (original−43.680; PON puff−36.25), width48.52 vs old57.98. Real pink upper arm cuff now y−19.86, hand max32.75 unchanged; visible vertical arm span56.99→52.61 (−7.7%) with no body shortening. Cuff measured y−21 center dx≤.254,z≤.176, all four margins≥1.680, root413/413 full,83/83 lite. Common body reference frame at matched scale, native frame H195 dy−10.2 chosen to fit tall triangle head ornaments and very wide skirt, native crest +1.7894–1.8238pp difference justified by source angular shoulder."
     }
   ],
   "legacyUnreviewedSlugs": [
