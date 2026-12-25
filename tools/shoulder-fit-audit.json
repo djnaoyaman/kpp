@@ -40,15 +40,7 @@
     },
     {
       "slug": "luckyfes-orange-2026",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": -4.9,
-      "rendererSHA256": "e8685ce87ef2f1ca29d3f0497f292609152932c1b33a9bc467c3b5f7f9579ca9",
-      "source": "https://barks.jp/news/1082041",
+      "rendererSHA256": "0dcb2997fe60a05fddc8cae6c48b5df1e5d985cdbfd79466d51ffd7b9fa2378c",
       "angles": [
         0,
         32,
@@ -57,21 +49,37 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. オーガンジー袖を横に膨らむ半球から上腕に縦に沿う形に修正。",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-luckyfes-orange-2026-code.md",
+          "reviewSHA256": "9e75fc115093585c6e342d40cb721935a6a0ec2d68a1f1435295a0fd8009ddc4",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-luckyfes-orange-2026-visual.md",
+          "reviewSHA256": "d2be2a08ecdbd756530c27d2589141cac2b598304b0171f0cc33a6319509b7f2",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-luckyfes-orange-2026-style.md",
+          "reviewSHA256": "eba58964fefbe62a63e797b7629807f1d8cffa8c57d62418f0f42f67ab2b9c7a",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -4.9,
+      "openingType": "loose-drape",
+      "openingReason": "Actual voluminous folded organza wraps original arm with clearance ≥2.22003 throughout both modes at cuff Y-4.9. Source transparency and fabric overlap preserved; opacity reduced gradually on lower fabric only to avoid geometric root visibility.",
+      "source": "https://barks.jp/news/1082041",
+      "visualEvidence": "Three stage stills and approved wear/flat/turn; genuine layered orange tier skirt and light organza puff sleeves, white flower apron, pink inner, cream headwear orange underside and paired white braid ribbons, black cross straps. Actual external shoulder x16–20 crest−36.25 matched94.592 vs PON94.981–95.253; native102.116 authentic headwear nonclip H190/dy−13.1. Canonical body exact. V6 removes unnatural sleeve rectangles and apron waves; all geometry identical, solo frame adjusted to keep both ribbons."
     },
     {
       "slug": "countdown-japan-2526-pink",

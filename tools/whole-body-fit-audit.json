@@ -75,7 +75,6 @@
     "rune-boutique-runway-2011": "fd31b0a89425fcf541d11d154128709bc152322b849c52d16697714c2927b485",
     "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
     "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
-    "luckyfes-orange-2026": "e8685ce87ef2f1ca29d3f0497f292609152932c1b33a9bc467c3b5f7f9579ca9",
     "countdown-japan-2526-pink": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
     "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5"
   },
@@ -2089,6 +2088,114 @@
           "measure": "nativeCrestDelta",
           "min": -0.05,
           "max": 0.01,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "luckyfes-orange-2026",
+      "rendererSHA256": "0dcb2997fe60a05fddc8cae6c48b5df1e5d985cdbfd79466d51ffd7b9fa2378c",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/luckyfes-orange-2026/wear.webp",
+      "realSource": "https://barks.jp/news/1082041",
+      "fitReason": "Identical PON body with true source layered voluminous orange skirt, white embroidered apron and pink underskirt, organza sleeves, headwear and braid ribbons retained. Real volume and hem asymmetry preserved, no body scaling. Back inferred from approved reconstruction.",
+      "shoulderHeightEvidence": "Actual x16–20 ruff crest−36.25, matched94.592px vs PON94.981–95.253; native102.116px for genuine headwear nonclip H190 dy−13.1. Cuff −4.9 positive margin2.22003, connected sleeve root934/911 full180/179 lite. All body XYZ exact pose0.",
+      "landmarks": [
+        "External shoulder, sleeve cuff and identical PON body",
+        "Layered gathered orange skirt and pink inner, actual volume",
+        "White flower apron and waist band, natural organza opacity",
+        "Cream/orange headwear, separate braid ribbons, connected hair and mirrored shoes"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt",
+            "cascade"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.64,
+          "max": 1.661
+        },
+        {
+          "parts": [
+            "skirt",
+            "cascade"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 47.43,
+          "max": 47.45
+        },
+        {
+          "parts": [
+            "skirt",
+            "cascade"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 5.91,
+          "max": 5.92
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.09,
+          "max": 0.01,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 13.74,
+          "max": 13.77,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.55,
+          "max": 1.59
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 1.72,
+          "max": 1.77,
           "bilateral": true
         }
       ]

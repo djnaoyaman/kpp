@@ -675,36 +675,42 @@ function makeCostume(lite){
  oval(footX,94.6,7.7,4.55,3.1,5.0,blackShine,.45,50);
  oval(footX,93.15,1.0,3.85,2.75,3.8,black,.42,42);
  grid(72,8,(a,t)=>[footX+3.82*sin(a),88.0+1.55*t,.05+3.95*cos(a),a/TAU,t,1],blackShine,15,.43);
- for(const k of [-1,1])grid(32,30,(a,t)=>[footX+k*(3.15-6.3*t),89.3+5.8*t+.38*sin(a),3.0+5.8*t+.67*cos(a),a/TAU,t,1],blackShine,15,.49);
+ for(const k of [-1,1])grid(32,30,(a,t)=>[footX+k*(3.15-6.3*t),89.3+5.8*t+.38*sin(k*a),3.0+5.8*t+.67*cos(k*a),a/TAU,t,1],blackShine,15,.49);
  pad(footX+s*3.3,88.8,2.2,.55,.82,.6,0x91949c);pad(footX,92.5,7.65,1.24,.60,.34,0x66636b);pad(footX,92.5,8.05,.82,.32,.13,0x2c272b);
  part='sock';layer=0;
  // White calf mesh outside original body. Render a fine net weave, not altered calf thickness.
- const sr2=[[65.1,8.67,-.2,4.3,4.44],[68.0,8.69,-.4,4.22,4.35],[74.1,8.78,-.8,3.85,4.0],[79.4,8.81,-.7,3.2,3.6],[86.5,8.81,0,2.86,3.18],[89,8.81,.0,2.7,3.14]];
- grid(95,52,(a,t)=>{let[y,x,z,rx,rz]=interp(sr2,t);return[s*x+rx*sin(a),y,z+rz*cos(a),a/TAU,t,1]},0xfff8f1,16,.08);
- grid(90,8,(a,t)=>[s*8.67+4.34*sin(a),65.1+1.9*t,-.2+4.5*cos(a),a/TAU,t,1],0xfff9ec,15,.12);
- }
- const apricot=0xffa15d,orange=0xf88a39,orangeLight=0xffac68,orangeDark=0xec7633,creamL=0xf7eadb,apronWhite=0xf9e8e6,belt=0xb7642e,hair=0x713b2c;
- const jRows=[[-37,6.75,6.9],[-32,10.8,8.4],[-25,14.5,10.1],[-20,14.2,10.25],[-10,11.9,9.05],[-.5,12.8,9.8]];
- function bodice(a,t,l=0){let[y,rx,rz]=interp(jRows,t),w=l+.22*cos(14*a+4*t);return[(rx+w)*sin(a),y+1.2*max(0,cos(a))*(1-t)**8,(rz+w)*cos(a),a/TAU,t,1]}
- part='bodice';layer=0;grid(112,70,bodice,creamL,15,.20);
- // Lace front in pale beige and small high neck trim.
- grid(70,64,(a,t)=>{let u=a/TAU,p=bodice((2*u-1)*1.18,.05+.91*t,.17);return[p[0],p[1],p[2],u,t,1]},0xfff4e3,16,.13);
- part='neckline';grid(96,16,(a,t)=>[6.7*sin(a),-38.1+2.72*t,6.5*cos(a),a/TAU,t,1],creamL,16,.15);
- for(let j=0;j<19;j++){let q=-1.32+j*2.64/18;oval(6.6*sin(q),-35.9,6.65*cos(q),.37,.42,.31,0xfbf2e3,.34,18)}
- // Translucent organza balloon sleeves with round folded neck and elbow gathers.
- for(const s of [-1,1]){
- part='ruff';layer=4;const shoulderSections=[[-34.2,13.55,1.85,2.35],[-30.0,16.1,4.1,4.75],[-24.2,18.1,7.1,7.45],[-16.8,19.9,8.15,8.1],[-9.1,21.55,6.9,7.0],[-4.9,22.45,3.45,3.55]];
- const puff=(a,t)=>{let[y,x,rx,rz]=interp(shoulderSections,t),w=1+.09*cos(7*a+3*t)+.035*cos(13*a-2*t),u=rx*w*sin(a);return[s*x+u,y-.23*s*u*sin(PI*t)+.57*sin(8*a)*sin(PI*t),rz*w*cos(a),a/TAU,t,1]};
- grid(108,66,puff,apricot,0,.29);grid(103,20,(a,t)=>{let p=puff(a,.91+.09*t);p[0]+=s*.13*t;p[1]+=.75*sin(17*a)*t;return p},orangeLight,15,.27);
- grid(92,12,(a,t)=>{let p=puff(a,1);p[0]+=.22*sin(a)*(1-t)+s*.12*t;p[1]+=.8*t;p[2]+=.22*cos(a)*(1-t);return p},orangeDark,15,.24);
+ const sr2=[[65.1,12.13,-.65,6.0,6.3],[68.43,12.4,-1.35,6.07,6.39],[73.1,12.61,-1.47,5.59,5.83],[77.55,12.78,-1.12,4.76,4.87],[82.15,12.78,-.6,3.76,4.11],[89.7,12.78,0,3.46,3.81]];
+ function sock(a,t,l=0){let[y,x,z,rx,rz]=interp(sr2,t),f=.86+l,q=canonicalLeg(x+(rx+f)*sin(s*a),y,z+(rz+f)*cos(s*a));return[...q,a/TAU,t,1]}
+ grid(112,95,sock,0xfff8f1,16,.08);
+ grid(112,22,(a,t)=>sock(a,.0001+.07*t,-.19+.41*sin(PI*t)),0xfff9ec,15,.12);
 
  }
- part='belt';layer=0;grid(100,20,(a,t)=>[13.25*sin(a),-4.1+6.8*t,10.4*cos(a),a/TAU,t,1],belt,15,.25);
- for(let j=0;j<21;j++)for(let k=0;k<2;k++){let a=-2.8+j*5.6/20;let x=13.38*sin(a),z=10.52*cos(a);oval(x,-2.55+3.0*k,z,.39,.43,.42,0xc3b5a5,.43,18);oval(x+.12*sin(a),-2.55+3.0*k,z+.16*cos(a),.23,.22,.23,0x4c3e38,.15,16)}
- pad(0,-.65,10.9,3.4,2.25,.42,0xd3c6b2);pad(0,-.65,11.3,2.5,1.45,.32,belt);cord([0,-.65,11.65],[3.15,-.65,11.58],.22,0xbfb4a7,.45);
+ const apricot=0xffa15d,orange=0xf88a39,orangeLight=0xffac68,orangeDark=0xec7633,creamL=0xf7eadb,apronWhite=0xf9e8e6,belt=0xb7642e,hair=0x713b2c;
+ const jRows=[[-37,7.75,7.4],[-34.5,13.3,8.0],[-31.9,13.05,8.7],[-25,12.3,10.1],[-20,12.25,10.25],[-10,11.9,9.05],[-.5,12.8,9.8]];
+ function bodice(a,t,l=0){let[y,rx,rz]=interp(jRows,t),w=l+.22*cos(14*a+4*t);return[(rx+w)*sin(a),y+1.2*max(0,cos(a))*(1-t)**8,(rz+w)*cos(a),a/TAU,t,1]}
+ part='bodice';layer=0;grid(112,70,bodice,creamL,0,.20);
+ // Lace front in pale beige and small high neck trim.
+ grid(70,64,(a,t)=>{let u=a/TAU,p=bodice((2*u-1)*1.18,.05+.91*t,.17);return[p[0],p[1],p[2],u,t,1]},0xfff4e3,40,.13);
+ part='neckline';layer=0;
+ function collar(a,t){let b=bodice(a,.046,-.12);return[lerp(7.0*sin(a),b[0],t),lerp(-38.1,b[1],t),lerp(7.0*cos(a),b[2],t),a/TAU,t,1]}
+ grid(96,24,collar,creamL,16,.15);
+ for(let j=0;j<19;j++){let a=-1.32+j*2.64/18,q=collar(a,.66);oval(q[0]+.10*sin(a),q[1],q[2]+.10*cos(a),.37,.42,.37,0xfbf2e3,.34,18)}
+ // Translucent organza balloon sleeves with round folded neck and elbow gathers.
+ for(const s of [-1,1]){
+ part='ruff';layer=4;const shoulderSections=[[-36.25,17.0,2.1,2.65],[-33.0,16.8,4.8,5.0],[-25.0,18.1,8.1,8.1],[-16.8,19.9,9.0,8.9],[-9.1,21.55,6.9,7.0],[-4.9,22.45,4.66,4.76]];
+ const puff=(a,t)=>{let[y,x,rx,rz]=interp(shoulderSections,t),w=1+.14*cos(7*a+3*t)+.025*cos(13*a-2*t),u=rx*w*sin(a);return[s*x+u,y-.23*s*u*sin(PI*t)+.57*sin(8*a)*sin(PI*t),rz*w*cos(a),a/TAU,t,1]};
+ grid(108,66,puff,apricot,39,.27);
+ grid(108,18,(a,t)=>{let p=puff(a,1);p[0]+=.18*sin(a)*sin(PI*t);p[1]+=.85*t;p[2]+=.18*cos(a)*sin(PI*t);return p},orangeLight,39,.21);
+
+ }
+ part='belt';layer=0;
+ function yParam(fn,a,y){let lo=0,hi=1;for(let i=0;i<28;i++){let t=(lo+hi)*.5;if(fn(a,t)[1]<y)lo=t;else hi=t}return (lo+hi)*.5}
+ function beltSurf(a,t){let hi=bodice(a,yParam(bodice,a,-4.1),-.10),lo=sk(a,1.05/(hem(a)-1.7),-.12),lift=.5*sin(PI*t);return[lerp(hi[0],lo[0],t)+lift*sin(a),lerp(hi[1],lo[1],t),lerp(hi[2],lo[2],t)+lift*cos(a),a/TAU,t,1]}
+ grid(120,42,beltSurf,0xd57b36,38,.31);
+ {let q=beltSurf(0,.50),Y=q[1],Z=q[2];pad(0,Y,Z+.25,3.4,2.25,.68,0xd3c6b2);pad(0,Y,Z+.65,2.5,1.45,.40,0xb7642e);cord([0,Y,Z+1.05],[3.15,Y,Z+.90],.22,0xbfb4a7,.45)}
  // Pink undershorts visible through open side of skirt, then real cascading orange tiers.
  part='inner';layer=0;
- for(const s of [-1,1])grid(72,34,(a,t)=>[s*(8.2+.9*t)+(7.1-1.4*t)*sin(a),9.5+16.5*t, (8.5-1.2*t)*cos(a),a/TAU,t,1],0xf3b6b2,15,.24);
+ grid(128,60,(a,t)=>{let[y,rx,rz]=interp([[1.7,13.6,10.6],[10.1,16.9,10.5],[18,18.4,11.0],[26.4,18.6,10.5],[35.8,18.2,10.0]],t),q=sk(a,0),m=sat(t*8);return[lerp(q[0],rx*sin(a),m),lerp(q[1],y,m),lerp(q[2],rz*cos(a),m),a/TAU,t,1]},0xf3b6b2,15,.24);
  function hem(a){
   const delta=Math.atan2(sin(a+.44),cos(a+.44));const open=exp(-((delta/.55)*(delta/.55)));
   return 70-43*open+3*max(0,-sin(a));
@@ -714,79 +720,56 @@ function makeCostume(lite){
   const clear=1-.13*bell(y-27,12)*abs(sin(a))**3;
   return[(r+w)*sin(a)*clear,y+.44*u*sin(14*a),(10.6+19.9*u**.75+w)*cos(a),a/TAU,t,1]
  }
+ function apronEnd(a){const th=Math.atan2(sin(a),cos(a));if(abs(th)<=1.48){let u=(th+1.48)/2.96;return min(.994,max(.03,(min(hem(th)-1.8,23+8*u+3*sin(PI*u))-1.7)/(hem(th)-1.7)))}let u=sat(((th<0?th+TAU:th)-1.32)/3.64);return .38+.035*sin(PI*u)}
  part='skirt';grid(168,78,sk,orange,15,.22);
  for(let j=0;j<4;j++){
-  const start=.25+.18*j,end=min(1,start+.23);
-  // A continuous sewn tier: small radial offset at top, outward fold toward the lower edge.
-  grid(180,64,(a,t)=>{
-   let q=start+(end-start)*t,ext=.45+.63*j+2.8*t*t+1.24*(1+.15*j)*sin(20*a+2.0*t)*t*t;
-   let p=sk(a,q,ext);p[1]+=.65*sin(20*a+2*t)*t*t;return p;
-  },j%2?0xff9949:orange,15,.24);
-  grid(180,18,(a,t)=>{
-   let ext=.45+.63*j+2.8+1.4*sin(20*a+2)+1.4*sin(PI*t);let p=sk(a,end,ext);
-   p[1]+=2.3*t+.63*sin(20*a+2*t);return p;
-  },orangeLight,15,.26);
+  function tier(a,t){let base=max(.20,apronEnd(a)-.045),start=base+(1-base)*j/4,end=min(1,base+(1-base)*(j+1.05)/4),q=start+(end-start)*t,ext=-.20+(.86+.42*j)*t+2.1*t*t+1.14*(1+.14*j)*sin(36*a+2.0*t)*t*t;let p=sk(a,q,ext);p[1]+=.7*sin(36*a+2*t)*t*t;return p}
+  grid(180,64,tier,j%2?0xffa45f:orange,36,.20);
+  grid(180,20,(a,t)=>{let p=tier(a,1),d=.44*sin(PI*t)+.14*sin(36*a)*t;p[0]+=d*sin(a);p[2]+=d*cos(a);p[1]+=2.05*t+.22*sin(36*a)*t;return p},orangeLight,36,.19);
  }
  // Longer loose source cascade at viewer left: narrow soft folds, attached to waistband.
  part='cascade';layer=0;
- grid(100,65,(a,t)=>{
-  const u=a/TAU,theta=-1.44+.78*u;let r=sin(PI*t);
-  let p=sk(theta,.12+.86*t,3.0+2.35*r+.6*cos(16*u+4*t));p[1]+=5.3*t*t*(1-u);return p;
- },orange,15,.28);
- for(let j=0;j<3;j++)grid(100,23,(a,t)=>{
-  const u=a/TAU,theta=-1.44+.78*u,along=.34+.24*j;
-  let p=sk(theta,along+.07*t,3.15+1.3*sin(16*u+2*t)+.9*sin(PI*t));
-  p[1]+=2.3+3.2*j+1.9*t;return p;
- },orangeLight,15,.26);
+ function cas(a,t,l=0){const u=a/TAU,theta=-1.44+.78*u,r=sin(PI*t);let base=max(.20,apronEnd(theta)-.04),p=sk(theta,base+(1-base)*t,-.19+3.3*t+2.0*r+.9*sin(24*u+3*t)*t+l);p[1]+=5.3*t*t*(1-u);return p}
+ grid(100,65,cas,orange,36,.20);
+ for(let j=0;j<3;j++)grid(100,26,(a,t)=>{let p=cas(a,.34+.24*j+.07*t,-.13+.68*sin(PI*t));p[1]+=1.9*t;return p},orangeLight,36,.19);
  // Pale pink-white short apron with orange flower embroidery, bounded by the visible front panel.
  part='apron';layer=0;
- function apr(a,t,ext=0){let u=sat(a/TAU),theta=-1.48+2.96*u;const p=sk(theta,.02+t*(.35+.18*u),5.35+ext+1.15*sin(10*theta)*t);p[1]+=.6*t*sin(7*theta);return[p[0],p[1],p[2],u,t,1]}
- grid(130,62,apr,apronWhite,15,.35);
- grid(130,9,(a,t)=>{let p=apr(a,1,.3);p[1]+=1.0*t+.46*sin(32*a)*t;return p},creamL,15,.25);
- // Rear apron is an interpretive continuation of the white waist panel, consistent with the approved rear view.
- function aprRear(a,t,ext=0){let u=sat(a/TAU),theta=1.32+3.64*u;let p=sk(theta,.02+t*(.36+.035*sin(PI*u)),5.08+ext+.80*sin(10*theta)*t);return[p[0],p[1],p[2],u,t,1]}
- grid(148,64,aprRear,apronWhite,15,.35);
- grid(148,9,(a,t)=>{let p=aprRear(a,1,.3);p[1]+=.9*t+.40*sin(32*a)*t;return p},creamL,15,.25);
- for(const u of [.31,.69])for(let j=0;j<3;j++)grid(72,6,(a,t)=>{let r=.043*(.42+.46*j)+.009*cos(5*a);let p=aprRear(TAU*(u+r*cos(a)),sat(.49+1.45*r*sin(a)),.24+.23*t);return p},0xe78043,15,.22);
- // Draw tiny rose embroidery curves on the fabric, not an arbitrary photo texture.
- part='embroidery';layer=0;
- for(const [u,v,sc] of [[.16,.46,.8],[.73,.43,1.0],[.82,.58,.72]]){
-  for(let j=0;j<3;j++)for(let k=0;k<48;k++){
-    let a=k*TAU/48,b=(k+1)*TAU/48;
-    const r=q=>.041*sc*(.38+.43*j)+.010*sc*cos(5*q+1.3*j);
-    let A=apr(TAU*(u+r(a)*cos(a)),sat(v+1.5*r(a)*sin(a)),.52),B=apr(TAU*(u+r(b)*cos(b)),sat(v+1.5*r(b)*sin(b)),.52);
-    cord(A.slice(0,3),B.slice(0,3),.105,0xe78043,.18);
-  }
-  for(let j=0;j<2;j++)for(let k=0;k<12;k++){
-   let t=k/12,f=(k+1)/12;let A=apr(TAU*(u+(j?1:-1)*.027*t),sat(v+.12*t),.52),B=apr(TAU*(u+(j?1:-1)*.027*f),sat(v+.12*f),.52);cord(A.slice(0,3),B.slice(0,3),.10,0xe7a16b,.20)
-  }
- }
-
+ function apr(a,t,ext=0){let u=sat(a/TAU),theta=-1.48+2.96*u,endY=min(hem(theta)-1.8,23+8*u+3*sin(PI*u)),v=.02+(max(.03,(endY-1.7)/(hem(theta)-1.7))-.02)*t,p=sk(theta,v,-.14+6.9*sin(PI*.5*t)+ext+1.15*sin(10*theta)*t);p[1]+=.6*t*sin(7*theta);return[p[0],p[1],p[2],u,t,1]}
+ grid(130,62,apr,apronWhite,37,.28);
+ grid(130,14,(a,t)=>{let p=apr(a,1,.27*sin(PI*t));p[1]+=.95*t+.25*sin(32*a)*t;return p},creamL,15,.20);
+ function aprRear(a,t,ext=0){let u=sat(a/TAU),theta=1.32+3.64*u,p=sk(theta,.02+t*(.36+.035*sin(PI*u)),-.14+6.0*sin(PI*.5*t)+ext+.80*sin(10*theta)*t);return[p[0],p[1],p[2],u,t,1]}
+ grid(148,64,aprRear,apronWhite,37,.28);
+ grid(148,14,(a,t)=>{let p=aprRear(a,1,.28*sin(PI*t));p[1]+=.95*t+.25*sin(32*a)*t;return p},creamL,15,.20);
  part='wig';layer=0;
- grid(116,66,(a,t)=>{let f=max(0,cos(a)),q=.02+t*(2.25-1.04*f*f),r=sin(q)*(1+.019*cos(64*a+3*t));return[10.3*r*sin(a),-58.4-12.5*cos(q),-.55+10*r*cos(a),a/TAU,t,1]},hair,5,.23);
- grid(120,42,(a,t)=>{let u=a/TAU,x=-7.7+15.4*u,y=-66+7.5*t+.15*cos(11*a)*t,z=8.7-.048*x*x+.57*sin(PI*t);return[x,y,z,a/TAU,t,1]},hair,5,.21);
- // Long side braids rest on the front of the bodice.
- for(const s of [-1,1]){
-  for(let i=0;i<3;i++)grid(32,85,(a,t)=>{let q=TAU*i/3+7.2*PI*t,r=1.18*(1-.44*t*t);return[s*(9.05+.95*sin(PI*t)+.35*t)+1.15*cos(q)+r*sin(a),-54+41.0*t,1.9+7.4*t+1.14*sin(q)+r*cos(a),a/TAU,t,1]},[hair,0x854735,0x66382b][i],5,.26);
-  part='ribbon';layer=1;
-  for(const z of [.18,.89]){
-   const X=s*(9.3+.6*sin(PI*z)),Y=-54+41*z,Z=3.0+7.4*z;oval(X,Y,Z,.7,.5,.58,creamL,.25,22);
-   for(const k of [-1,1]){grid(28,20,(a,t)=>[X+k*2.8*t,Y+1.1*sin(PI*t)*sin(a),Z+.82*sin(PI*t)*cos(a),a/TAU,t,1],creamL,15,.26);grid(20,23,(a,t)=>[X+k*(.5+1.0*t)+(a/TAU-.5)*.85,Y+3.8*t,Z+.35*sin(PI*t),a/TAU,t,1],creamL,15,.23)}
-  }
+ const capRows=[[-70.8,.2,.2,-.85],[-68.6,5.2,6.8,-.85],[-65.0,8.7,10.1,-.85],[-61.5,10.0,11.5,-.65],[-58.0,10.5,11.8,-.5],[-54.0,10.9,11.8,-.55],[-49.5,11.15,11.6,-.35],[-44.2,11.3,11.0,-.9]];
+ function cap(a,t){let front=max(0,cos(a)),end=-46.7-10.4*sat((front-.33)/.31),y=lerp(-70.8,end,t)+.55*sin(9*a)*t**7;let i=capRows.findIndex(r=>r[0]>=y);i=max(1,i<0?capRows.length-1:i);let A=capRows[i-1],B=capRows[i],f=sat((y-A[0])/(B[0]-A[0])),rx=lerp(A[1],B[1],f),rz=lerp(A[2],B[2],f),z=lerp(A[3],B[3],f),d=1+.008*cos(70*a+6*t);return[rx*sin(a)*d,y,z+rz*cos(a)*d,a/TAU,t,1]}
+ grid(146,85,cap,hair,5,.23);
+ for(let i=0;i<5;i++){let off=i-2,theta=PI+off*.43,k=off%2===0?1:-1;grid(38,65,(a,t)=>{let e=sat(t*5),phi=TAU*(.85*t+.09*i),d=1.1+.55*sin(phi)*e,tx=theta+.1*k*sin(phi)*e,x=(10.85-d*t)*sin(tx),y=-53.1+(9.6+.7*cos(1.35*i))*t,z=-.45+(11.55-d*t)*cos(tx),r=(1.40+.72*sin(PI*t))*(1-.52*t**4),w=sin(a),v=cos(a);return[x+r*(w*cos(tx)+.92*v*sin(tx)),y,z+r*(-w*sin(tx)+.92*v*cos(tx)),a/TAU,t,1]},[hair,0x784432,0x66382b][i%3],5,.22)}
+ for(const side of [-1,1]){
   part='wig';layer=0;
+  for(let i=0;i<3;i++)grid(42,106,(a,t)=>{let q=TAU*i/3+7.2*PI*t,env=sat(t*5),r=1.48*(1-.40*t*t);return[side*(10.88+1.05*sin(PI*t)+.35*t)+.95*cos(q)*env+r*sin(a),-54+40*t,2.3+9.4*t+1.1*sin(q)*env+r*cos(a),a/TAU,t,1]},[hair,0x854735,0x66382b][i],5,.26);
+  part='ribbon';layer=1;
+  for(const t0 of [.80]){
+   const X=side*(10.88+1.05*sin(PI*t0)+.35*t0),Y=-54+40*t0,Z=2.3+9.4*t0;
+   oval(X,Y,Z+1.76,.90,.67,1.03,creamL,.25,22);
+   for(const k of [-1,1]){grid(36,28,(a,t)=>{t=.002+.996*t;return[X+k*(.3+2.6*sin(PI*t*.88)),Y+1.1*sin(PI*t)*sin(a),Z+1.92+.98*sin(PI*t)*cos(a),a/TAU,t,1]},creamL,15,.23);grid(30,32,(a,t)=>[X+k*(.5+1.0*t)+.45*sin(a)*(1-.2*t),Y+4.0*t,Z+1.9+.30*cos(a)+.34*sin(PI*t),a/TAU,t,1],creamL,15,.22)}
+  }
  }
  // Broad soft hat with irregular wave at brim, matching orange source rather than a generic top hat.
  part='hat';layer=1;
- grid(115,58,(a,t)=>{let q=.015+PI*.5*t,r=sin(q),y=-70.1-10.5*cos(q);return[10.8*r*sin(a),y,11.1*r*cos(a)-.60,a/TAU,t,1]},0xf4bc83,15,.24);
- grid(144,55,(a,t)=>{let rx=10.8+11.6*t,rz=11.1+10.6*t,w=1.0*sin(5*a+.7)*t*t;return[(rx+w)*sin(a),-70.2+4.65*t*t+2.0*cos(4*a+.5)*t*t,(rz+w)*cos(a)-.6,a/TAU,t,1]},0xf6b981,15,.26);
- grid(144,17,(a,t)=>{let rx=22.4+.65*sin(PI*t),rz=21.7+.6*sin(PI*t),w=1.0*sin(5*a+.7);return[(rx+w)*sin(a),-65.55+2.0*cos(4*a+.5)+.55*sin(TAU*t),(rz+w)*cos(a)-.6,a/TAU,t,1]},0xf4a063,15,.23);
+ grid(144,73,(a,t)=>{let q=.0005+PI*.5*.99968*t,r=sin(q),y=-64.8-12.0*cos(q);return[11.5*r*sin(a),y,12.0*r*cos(a)-.60,a/TAU,t,1]},0xffe6c6,15,.24);
+ function brim(a,t){let rx=11.5+13.0*t,rz=12+11.4*t,w=1.65*sin(5*a+.7)*t*t;return[(rx+w)*sin(a),-64.8+(-1.7-6.4*max(0,cos(a))+5.4*cos(3*a+.8))*t*t,(rz+w)*cos(a)-.6,a/TAU,t,1]}
+ grid(144,64,brim,0xffe6c6,15,.20);
+ grid(144,64,(a,t)=>{let p=brim(a,t);p[1]+=.54*sin(PI*t);return p},0xff9b57,0,.20);
+ grid(144,24,(a,t)=>{const rx=11.5-1.76*t,rz=12-1.28*t;return[rx*sin(a),-64.8+1.65*t,rz*cos(a)-.60,a/TAU,t,1]},0xf7d9b0,15,.18);
+
  layer=0;const merged=[];for(const g of groups){const prev=merged.at(-1);if(prev&&prev.end===g.first&&prev.last===g.offset&&['part','layer','material','mode','shine'].every(k=>prev[k]===g[k])){prev.end=g.end;prev.last=g.last}else merged.push({...g})}
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups:merged};
 }
 function framing(W,H,focus,item,only){
- const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:55,scale:Math.min(H/64,W/75),shifts}}
+ const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:47.3,scale:Math.min(H/66,W/60),shifts}}
  shifts[0]=shifts[4]=shifts[5]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-11.7,192,110],[11,90,108],[-24,105,115],[55,108,92],[-82,65,75]][focus];
+ const [dy,h,w]=[[-13.1,190,110],[11,90,108],[-24,105,115],[55,108,92],[-82,65,75]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){
@@ -921,6 +904,13 @@ function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
         alpha=255*(.19+.56*petal+.14*max(0,stitch)+.09*max(0,cos(35*r)));
         if(focus===3)alpha*=.91;
        }
+
+       if(mode===36){const ridge=.5+.5*cos(226.2*u+5.5*sin(18*t)),soft=.5+.5*cos(98*t+2*sin(25*u));L=(.30+.70*L)*(.91+.092*ridge+.038*soft);gloss+=12*ridge;alpha=255*(.55+.15*ridge+.10*soft);}
+       if(mode===37){let ink=0;for(const U of [.19,.74]){let x=(u-U)/.082,y=(t-.52)/.13,r=Math.hypot(x,y),p=Math.atan2(y,x);let line=min(abs(r-(.28+.10*cos(5*p))),abs(r-(.59+.12*cos(5*p+.9))),abs(r-(.87+.14*cos(5*p+1.5))));ink=max(ink,max(0,1-line/.070));let stem=max(0,1-abs(x-.23*cos(6*y))/.10)*+(y>.65&&y<1.5);ink=max(ink,.80*stem);}col=packetTint(col,0xec9755,.81*ink);L=(.42+.58*L)*(.995+.004*cos(197*u+3*sin(39*t)));gloss*=.43;}
+       if(mode===38){let x=u*21-floor(u*21+.5),y=t<.5?t-.25:t-.75,r=Math.hypot(x,2.65*y);let ring=1-min(1,abs(r-.20)/.075);col=packetTint(col,0xd4c4ad,ring*.92);if(r<.12)col=packetTint(col,0x493729,.88);gloss+=26*ring;}
+
+       if(mode===39){let q=max(0,min(1,(t-.46)/.44));q=q*q*(3-2*q);const ridge=.5+.5*cos(226.2*u+5.5*sin(18*t));L=(.34+.66*L)*(.96+.055*ridge);gloss+=6*ridge;alpha=255*(1-.24*q);}
+       if(mode===40){let x=u*38-floor(u*38+.5),y=t*25-floor(t*25+.5),r=Math.hypot(x,y),p=Math.atan2(y,x),petal=max(0,1-17*abs(r-(.25+.08*cos(6*p))));L=(.45+.55*L)*(.95+.04*petal);alpha=255*(.72+.22*petal);}
        if(mode===17){
         const weave=cos(452*u+6*t)*cos(333*t+14*u);
         L*=.984+.094*cos(326*t+3*sin(19*u))+.068*weave;
@@ -944,7 +934,7 @@ function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
        let grain=((hash&63)-31)*.14;
        grain*=.68;
        const j=k*4;
-       const dest=mode===16?sheer:pixels;
+       const dest=(mode===16||mode===36||mode===39||mode===40)?sheer:pixels;
        dest[j]=(col>>>16)*L+gloss+grain;
        dest[j+1]=(col>>8&255)*L+gloss+grain;
        dest[j+2]=(col&255)*L+gloss+grain+max(0,1-L)*15;
@@ -1137,6 +1127,13 @@ uint packetInk(uint col,float u,float t,int pattern){
       float stitch=cos(89.*p.x)*cos(89.*p.y);
       a=.19+.56*petal+.14*max(0.,stitch)+.09*max(0.,cos(35.*r));
     }
+
+    if(style==36){float ridge=.5+.5*cos(226.2*u+5.5*sin(18.*t)),soft=.5+.5*cos(98.*t+2.*sin(25.*u));L=(.30+.70*L)*(.91+.092*ridge+.038*soft);gloss+=.047*ridge;a=.55+.15*ridge+.10*soft;}
+    if(style==37){float ink=0.;for(int i=0;i<2;i++){float U=i==0?.19:.74,x=(u-U)/.082,y=(t-.52)/.13,r=length(vec2(x,y)),p=atan(y,x);float line=min(min(abs(r-(.28+.10*cos(5.*p))),abs(r-(.59+.12*cos(5.*p+.9)))),abs(r-(.87+.14*cos(5.*p+1.5))));ink=max(ink,max(0.,1.-line/.070));float stem=max(0.,1.-abs(x-.23*cos(6.*y))/.10)*float(y>.65&&y<1.5);ink=max(ink,.80*stem);}col=mix(col,vec3(236.,151.,85.)/255.,.81*ink);L=(.42+.58*L)*(.995+.004*cos(197.*u+3.*sin(39.*t)));gloss*=.43;}
+    if(style==38){float x=u*21.-floor(u*21.+.5),y=t<.5?t-.25:t-.75,r=length(vec2(x,2.65*y));float ring=1.-min(1.,abs(r-.20)/.075);col=mix(col,vec3(212.,196.,173.)/255.,ring*.92);if(r<.12)col=mix(col,vec3(73.,55.,41.)/255.,.88);gloss+=.102*ring;}
+
+    if(style==39){float q=smoothstep(.46,.90,t),ridge=.5+.5*cos(226.2*u+5.5*sin(18.*t));L=(.34+.66*L)*(.96+.055*ridge);gloss+=.024*ridge;a=1.-.24*q;}
+    if(style==40){vec2 xy=fract(vec2(u*38.+.5,t*25.+.5))-.5;float r=length(xy),p=atan(xy.y,xy.x),petal=max(0.,1.-17.*abs(r-(.25+.08*cos(6.*p))));L=(.45+.55*L)*(.95+.04*petal);a=.72+.22*petal;}
     if(style==17){
       float weave=cos(452.*u+6.*t)*cos(333.*t+14.*u);
       L*=.984+.094*cos(326.*t+3.*sin(19.*u))+.068*weave;
@@ -1189,7 +1186,7 @@ uint packetInk(uint col,float u,float t,int pattern){
    if(pass===2){g.enable(g.BLEND);g.blendFunc(g.ONE,g.ONE_MINUS_SRC_ALPHA)}
    let prevLayer=-1;
    for(const {first,end,material,mode,shine,layer,part} of model.groups){
-   if(!shifts[layer]||(foc===3&&!hairGroup(part,layer))||(pass===0)===(mode===16))continue;
+   if(!shifts[layer]||(foc===3&&!hairGroup(part,layer))||(pass===0)===(mode===16||mode===36||mode===39||mode===40))continue;
    if(prevLayer!==layer){g.uniform3fv(props.translation,shifts[layer]);prevLayer=layer}
    g.uniform1i(props.style,mode);if(mode>=30&&mode<30+fabricGL.length)g.bindTexture(g.TEXTURE_2D,fabricGL[mode-30]);g.uniform1f(props.shine,shine);
    g.uniform3f(props.albedo,(material>>16)/255,(material>>8&255)/255,(material&255)/255);
