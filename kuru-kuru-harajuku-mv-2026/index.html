@@ -497,7 +497,7 @@ function makeCostume(lite){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
    }else if(part==='shoe'){
-    p[0]=s*8.811+(x-s*12.7)*.85;p[2]=z*.90;
+    const q=s*(s*8.811+(x-s*12.7)*.85),d=q-.65;p[0]=s*(.65+.5*(d+Math.sqrt(d*d+.0016)));p[2]=z*.90;
    }
    return p;
  }
@@ -538,7 +538,7 @@ function makeCostume(lite){
    let q=[x+rx*sin(a),y,z+rz*cos(a)];
    if(transform)q=transform(...q,a,t);
    return [q[0],q[1],q[2],a/TAU,part==="leg"?y:t,ao??1]
-  },color,0,spec)
+  },color,color===0xa41c2c?39:0,spec)
  }
  
 // KPP HAND STANDARD v3: wrist collar, elongated palm, four tapered fingers and opposed thumb.
@@ -610,13 +610,13 @@ function makeCostume(lite){
  const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
  const sub=(a,b)=>a.map((v,i)=>v-b[i]), add=(a,b,s=1)=>a.map((v,i)=>v+b[i]*s);
  // surface of revolution about an arbitrary line; sections are measured along that axis.
- function turned(A,D,profile,col,spec=.24,mode=0,div=28){
+ function turned(A,D,profile,col,spec=.24,mode=0,div=28,local=null){
   const K=norm(D),I=norm(cross(K,abs(K[2])>.91?[0,1,0]:[0,0,1])),J=cross(I,K);
   grid(div,profile.length-1,(a,t)=>{
    const u=t*(profile.length-1),j=min(profile.length-2,Math.floor(u)),v=u-j;
    const y=lerp(profile[j][0],profile[j+1][0],v),r=lerp(profile[j][1],profile[j+1][1],v);
    const p=add(add(add(A,K,y),I,r*sin(a)),J,r*cos(a));
-   return [...p,a/TAU,y,1];
+   return [...(local?local(p):p),a/TAU,y,1];
   },col,mode,spec);
  }
  function tube(A,B,r,c,spec=.22,mode=0,div=24){
@@ -641,22 +641,40 @@ function makeCostume(lite){
 
  // KURU KURU HARAJUKU (2026) white padded-point coat. Geometry interpretation of KASSEN reference stills.
  const frost=0xe7e9e5, offwhite=0xf0eeea, seam=0xb6bec0, shade=0xd0d5d5, dark=0x717a83, redleg=0xa41c2c, hair=0x9c674c;
- function softPoint(A,D,l,r,col=frost){
-   turned(A,D,[[0,r*.96],[l*.10,r],[l*.30,r*.81],[l*.57,r*.49],[l*.80,r*.23],[l*.93,r*.09],[l,.04]],col,.11,13,34)
+ function softPoint(A,D,l,r,col=frost,local=null){
+   turned(A,D,[[0,r*.96],[l*.10,r],[l*.30,r*.81],[l*.57,r*.49],[l*.80,r*.23],[l*.93,r*.09],[l,.04]],col,.11,13,34,local)
  }
  // Padded coat: a sequence of rounded horizontal insulated channels. Narrow centre-front seam.
  part='bodice';layer=0;
  const bodyRows=[[-38,8.5,8.9],[-32,19.8,14.5],[-22,23.5,17.1],[-12,24.2,18.4],[0,24.9,19.1],[12,25.3,19.7],[26,24.9,18.7],[40,24.0,17.3],[46,20.1,15.2]];
- for(let j=0;j<bodyRows.length-1;j++){
-   const p=bodyRows[j],q=bodyRows[j+1];
-   grid(100,22,(a,t)=>{let y=lerp(p[0],q[0],t),u=sin(PI*t)**.72,w=lerp(p[1],q[1],t)+u*2.25,z=lerp(p[2],q[2],t)+u*1.65;let wrinkles=(.29+.59*u)*sin(a*19.+j*1.6+t*3.)+.13*sin(a*43.+t*11.);w+=wrinkles;z+=wrinkles*.7;let seamFront=1.0*exp(-pow(a/0.12,2))+1.0*exp(-pow((a-TAU)/.12,2));return [(w-seamFront)*sin(a),y,(z-seamFront)*cos(a),a/TAU*5.0,t,.92+.08*u]},j%2?offwhite:frost,30,.12);
+ function shell(a,t,j,lift=0){
+  const p=bodyRows[j],q=bodyRows[j+1],y=lerp(p[0],q[0],t),u=sin(PI*t)**.72;
+  let w=lerp(p[1],q[1],t)+u*2.25,z=lerp(p[2],q[2],t)+u*1.65;let wrinkles=(.29+.59*u)*sin(a*19.+j*1.6+t*3.)+.13*sin(a*43.+t*11.);w+=wrinkles;z+=wrinkles*.7;
+  let seamFront=1.0*exp(-pow(a/.12,2))+1.0*exp(-pow((a-TAU)/.12,2)),X=(w-seamFront+lift)*sin(a),Z=(z-seamFront+lift)*cos(a),limit=10.7+.40*(y+25);
+  const fade=sat((y+35)/9)*sat((20-y)/3)*sat((9-abs(Z))/3.0),smooth=fade*fade*(3-2*fade),d=abs(X)-max(8.0,limit);X-=Math.sign(X)*max(0,d)*smooth;
+  return[X,y,Z,a/TAU*5,t,.92+.08*u]
  }
- // central zipper tape following the puffer on front; avoid fabric-covered hand spikes
  for(let j=0;j<bodyRows.length-1;j++){
-   const P=bodyRows[j],Q=bodyRows[j+1];cord([0,P[0],P[2]+.70],[0,Q[0],Q[2]+.70],.43,seam,.12);
-   for(let k=0;k<12;k++){let t=(k+.5)/12,y=lerp(P[0],Q[0],t),z=lerp(P[2],Q[2],t)+.85;oval(-.24,y,z,.25,.16,.31,0xd2d7d8,.16,10);oval(.24,y+.28,z,.25,.16,.31,0xe9eeee,.16,10)}
+  grid(100,22,(a,t)=>shell(a,t,j),j%2?offwhite:frost,30,.12);
+  if(j){const y=bodyRows[j][0];grid(98,10,(a,t)=>{let q=t<.5?shell(a,1-(.5-t)*.11,j-1):shell(a,(t-.5)*.11,j);const d=-.14+.36*sin(PI*t);q[0]+=d*sin(a);q[2]+=d*cos(a);return q},frost,0,.10)}
+  // zipper tape stays on the actual padded surface.
+  grid(18,38,(a,t)=>{const ang=(a/TAU-.5)*.049,q=shell(ang<0?TAU+ang:ang,t,j,-.08+.36*sin(PI*a/TAU));return q},seam,0,.13);
+  for(let k=0;k<12;k++){let t=(k+.5)/12,P=shell(0,t,j);oval(-.24,P[1],P[2]+.12,.25,.16,.26,0xd2d7d8,.16,10);const Q=shell(0,min(.995,t+.28/(bodyRows[j+1][0]-bodyRows[j][0])),j);oval(.24,Q[1],Q[2]+.08,.26,.17,.29,0xe9eeee,.16,10)}
  }
- part='ruff';for(const s of [-1,1]){
+  // For three inward/rear decorative cone tips, keep their root and outer sleeve,
+  // but recess only portions which penetrate the inner back panel. Other cones are untouched.
+  function recessInnerRear(p){
+    const [x,y,z]=p;if(z>=0||abs(x)>=23||y<bodyRows[0][0]||y>=bodyRows.at(-1)[0])return p;
+    let j=bodyRows.findIndex(r=>r[0]>y)-1;j=max(0,min(bodyRows.length-2,j));
+    const t=sat((y-bodyRows[j][0])/(bodyRows[j+1][0]-bodyRows[j][0])),sg=x>=0?1:-1,xx=abs(x);
+    let lo=PI/2,hi=PI,angle=q=>sg>0?q:TAU-q;
+    let peak=0;for(let k=0;k<=44;k++){let a=PI/2+k*PI/88,ax=abs(shell(angle(a),t,j)[0]);if(ax>peak){peak=ax;lo=a;}}if(peak<xx+.08)return p;
+    for(let k=0;k<21;k++){let a=(lo+hi)/2;if(abs(shell(angle(a),t,j)[0])>xx)lo=a;else hi=a;}
+    const back=shell(angle((lo+hi)/2),t,j)[2],target=back+.62,d=target-z;
+    if(d<=0)return p;const fall=sat((23-xx)/3),fade=fall*fall*(3-2*fall);
+    return[x,y,z+(d-.035*d)*fade];
+  }
+  part='ruff';for(const s of [-1,1]){
   const shoulder=[s*17.4,-31.5,.15],elbow=[s*25,-10,.45],wrist=[s*32.0,14.2,2.7];
   // concealed anatomical arm, bilateral, same neutral mannequin proportions
   part='arm';layer=4;mirror=s;
@@ -673,28 +691,29 @@ function makeCostume(lite){
   canonicalBodyGrid=false;
   mirror=1;layer=0;part='ruff';
   // soft drop-shoulder tubular jacket sleeves with channels and outward spikes
-  const levels=[{y:-31.5,x:19,r:10.7},{y:-23,x:22,r:11.4},{y:-14,x:25,r:12.0},{y:-5,x:28,r:11.6},{y:5,x:30,r:10.9},{y:15,x:32,r:8.5}];
+  const levels=[{y:-31.5,x:20.4,r:10.7},{y:-23,x:22,r:11.4},{y:-14,x:25,r:12.0},{y:-5,x:28,r:11.6},{y:5,x:30,r:10.9},{y:15,x:32,r:8.5}];
   for(let j=0;j<levels.length-1;j++){
     const p=levels[j],q=levels[j+1];
-    grid(76,22,(a,t)=>{let u=sin(PI*t)**.75,r=lerp(p.r,q.r,t)+1.18*u+.34*u*sin(13*a+t*4+j),x=s*lerp(p.x,q.x,t),y=lerp(p.y,q.y,t);return [x+r*sin(a),y,1.0+r*.84*cos(a),a/TAU*3.0,t,.94+.06*u]},frost,30,.13)
+    grid(76,22,(a,t)=>{let u=sin(PI*t)**.75,r=lerp(p.r,q.r,t)+1.18*u+.34*u*sin(13*a+t*4+j),x=s*lerp(p.x,q.x,t),y=lerp(p.y,q.y,t);return [x+r*sin(a),y,1.0+r*.84*cos(a),a/TAU*3.0,t,.94+.06*u]},frost,30,.13);if(j){grid(78,12,(a,t)=>{let d=-.12+.32*sin(PI*t),r=p.r+d;return[s*p.x+r*sin(a),p.y+.70*(t-.5),1+r*.84*cos(a),a/TAU,t,1]},frost,0,.12)}
   }
   for(let j=0;j<5;j++){
     const p=levels[j],q=levels[j+1],y=(p.y+q.y)/2,x=s*(p.x+q.x)/2,r=(p.r+q.r)/2;
-    for(let k=0;k<5;k++){let a=(k*TAU/5)+.23*(j%2);let dx=sin(a),dz=cos(a),A=[x+dx*(r-.8),y,.8+dz*(r*.84-.4)];let direction=[dx,.12+((k+j)%3-1)*.26,dz];if(s*dx<-.62)continue;softPoint(A,direction,10.6+((j+k)%3)*2.65,5.1+((j+k)%2)*.9,k%2?offwhite:frost)}
+    for(let k=0;k<5;k++){let a=(k*TAU/5)+.23*(j%2);let dx=sin(a),dz=cos(a),A=[x+dx*(r-.8),y,.8+dz*(r*.84-.4)];let direction=[dx,.12+((k+j)%3-1)*.26,dz];if(s*dx<-.62)continue;softPoint(A,direction,10.6+((j+k)%3)*2.65,5.1+((j+k)%2)*.9,k%2?offwhite:frost,((s<0&&j===0&&k===2)||(s>0&&(j===0||j===2)&&k===3))?recessInnerRear:null)}
   }
   // Tipped shoulder fan and extended cuff spikes visible across the music video
   for(let n=0;n<3;n++)softPoint([s*(23+n*5),-32+n*3,1.0],[s*.64,-.76,.16*(n-1)],12.5-n*.6,5.4,frost);
-  part='ruff';grid(58,14,(a,t)=>{let r=8.1+.5*sin(PI*t);return [s*32+r*sin(a),15.4+5.5*t,2+r*.8*cos(a),a/TAU,t,1]},shade,0,.12)
+  part='cuff';grid(78,24,(a,t)=>{let r=lerp(8.55,8.1,t)+.3*sin(PI*t);return [s*(32+.3*t)+r*sin(a),14.55+6.25*t,lerp(1,2,t)+r*lerp(.84,.80,t)*cos(a),a/TAU,t,1]},shade,0,.12)
  }
  // Warm-brown blunt fringe inside the white fabric hood, face kept blank.
  part='wig';grid(96,44,(a,t)=>{let b=.02+(1.57+.46*max(0,-cos(a)))*t,r=sin(b)*(1+.018*cos(36*a));return [10.7*r*sin(a),-56.5-14.1*cos(b),-.8+10.5*r*cos(a),a/TAU,t,.99+.06*cos(36*a)]},hair,5,.24);
  grid(80,26,(a,t)=>{let q=(a/PI-1)*(1.19-.20*t),b=.47+(1.03-.07*(a/PI-1)**2)*t,r=sin(b);return [10.8*r*sin(q),-56.4-13.8*cos(b),-.6+11*r*cos(q),a/TAU,t,1]},0xb07a57,5,.24);
- part='hat';
- grid(72,22,(a,t)=>{let r=8.2+3.6*sin(PI*t);return [r*sin(a),-43+7*t,-1+(r*.86)*cos(a),a/TAU,t,1]},offwhite,0,.13);
- part='hat';layer=1;const hood=(a,t)=>{let beta=.035+(1.12+.95*max(0,-cos(a)))*t;return [13.7*sin(beta)*sin(a),-56.7-15.8*cos(beta),-2.1+13.3*sin(beta)*cos(a)]};
- grid(130,65,(a,t)=>{let p=hood(a,t);p[3]=a/TAU*3.;p[4]=t;return p},offwhite,30,.13);
- grid(128,32,(a,t)=>{let b=TAU*t,r=2.05+.16*cos(13*a);return [(10.8+r*cos(b))*sin(a),-56.0+(13.0+r*cos(b))*cos(a),8.6+r*sin(b),a/TAU*3.,t,.98]},offwhite,15,.13);
- grid(100,8,(a,t)=>{let p=hood(a,.94+.06*t);p[0]*=1.008;p[2]*=1.008;p[3]=a/TAU;return p},frost,15,.12);
+ part='necktrim';layer=0;
+ grid(96,35,(a,t)=>{let r=8.85+2.65*sin(PI*t);return [r*sin(a),-41.2+6.4*t,-.8+(r*.91)*cos(a),a/TAU,t,1]},offwhite,0,.13);
+ part='hat';layer=1;
+ const hoodRows=[[-15.7,.14,.16,-56.7],[-14.4,5.3,6.3,-56.6],[-11,10.8,12.8,-56.4],[-6,13.5,15.5,-56.3],[0,14.0,16.0,-56.2],[5.0,13.2,15.2,-56.0],[10.4,11.0,13.0,-56.0]];
+ const hood=(a,t)=>{const[z,rx,ry,cy]=interp(hoodRows,t),u=a/TAU,cut=1.06*bell(z+2,11)*sat((10.4-z)/3.8)*sat((z+11.5)/3.5),a2=cut+u*(TAU-2*cut),d=.18*sin(13*a2)*sin(PI*t);return[(rx+d)*sin(a2),cy+(ry+d)*cos(a2),z,u*3,t,1]};
+ grid(130,78,hood,offwhite,30,.13);grid(52,44,(a,t)=>{let u=a/TAU,q=hood(PI+(u-.5)*.76,.45+.28*t);q[1]+=-.014+2.0*sin(PI*u)*sin(PI*t);return q},offwhite,30,.13);
+ grid(128,34,(a,t)=>{let b=TAU*t,r=1.70+.13*cos(13*a);return [(11.0+r*cos(b))*sin(a),-56.0+(13.0+r*cos(b))*cos(a),10.4+r*sin(b),a/TAU*3.,t,.98]},offwhite,0,.13);
  // face opening and cap rim; petal-like protrusions surround both sides near ears.
  for(const s of [-1,1]){
   for(let k=0;k<7;k++){let a=TAU*k/7;softPoint([s*12.0,-55+4.2*sin(a),-2+4.1*cos(a)],[s*.79,.62*sin(a),.62*cos(a)],6.5+((k%2)*1.65),3.2,offwhite)}
@@ -709,22 +728,23 @@ function makeCostume(lite){
    return [S*axis+(x-S*m)*w,y-2.4*bell(y-45,14),cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7))]};
   shape([[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]],redleg,.1,42,3,canonicalLeg);
  canonicalBodyGrid=false;
-  grid(18,30,(a,t)=>{let [y,x,z,rx,rz]=interp(rows,t),ang=PI*.37+(a/TAU-.5)*.48;return [s*(x+(rx+.16)*sin(ang)),y,(rz+.16)*cos(ang),a/TAU,t,1]},offwhite,0,.11);
+
   const leg=[[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]];
   // Sock shell follows the exact reference calf surface instead of intersecting it.
-  grid(68,44,(a,t)=>{let [y,x,z,rx,rz]=interp(leg,.72+.28*t),r=.85+.12*cos(a*27);let p=canonicalLeg(x+(rx+r)*sin(a),y,z+(rz+r)*cos(a));return [...p,a/TAU*2.4,t,1]},0xe4dfd2,33,.13);
+  if(s<0)continue;part='sock';grid(68,44,(a,t)=>{let [y,x,z,rx,rz]=interp(leg,.72+.28*t),r=.85+.12*cos(a*27);let p=canonicalLeg(x+(rx+r)*sin(a),y,z+(rz+r)*cos(a));return [...p,a/TAU*2.4,t,1]},0xe4dfd2,33,.13);
   mirror=1;part='shoe';
   let x=s*12.7;
-  shape([[83.5,x,-.6,6.35,7.2],[87.0,x,.45,7.2,8.8],[90.5,x,2.8,9.2,12.3],[94.3,x,4.3,10.5,15.1],[96.3,x,4.5,10.6,15.1]],frost,.11,82,15);
-  oval(x,92.8,5.1,10.0,5.0,14.0,offwhite,.12,60);
+  const bootRows=[[83.5,x,-.6,6.35,7.2],[87.0,x,.45,7.2,8.8],[90.5,x,2.8,9.2,12.3],[94.3,x,4.3,10.5,15.1],[96.3,x,4.5,10.6,15.1]];function bootSurf(a,t,lift=0){let[y,c,z,rx,rz]=interp(bootRows,t);return[c+(rx+lift)*sin(a),y,z+(rz+lift)*cos(a),a/TAU,t,1]}grid(82,60,bootSurf,frost,0,.11);
+  // The boot vamp is the connected outer loft above; no redundant solid oval that intersects the concealed leg.
   // Stitched toe cap and vamp seams, rather than a flat cylindrical boot.
-  for(let j=0;j<2;j++)grid(94,10,(a,t)=>{let f=.5+.5*cos(a);return [x+(9.6+.25*sin(PI*t))*sin(a),93.0+j*1.65+.43*t-.25*f,4.7+(14.2+.25*sin(PI*t))*cos(a),a/TAU,t,1]},0xd1d8d9,15,.10);
+  for(let j=0;j<2;j++)grid(94,14,(a,t)=>bootSurf(a,.65+j*.125+.04*t,-.12+.33*sin(PI*t)),0xd1d8d9,0,.10);
   grid(64,16,(a,t)=>{let r=sin(PI*t)**.50;return [x+(10.4+r*.7)*sin(a),96.1+5.0*t,4.4+(15.3+r*.65)*cos(a),a/TAU,t,1]},offwhite,0,.15);
-  grid(64,8,(a,t)=>[x+10.4*sin(a),100.6+.55*t,4.4+15.3*cos(a),a/TAU,t,1],dark,0,.07);
+  grid(64,8,(a,t)=>[x+10.4*sin(a),100.6+.55*t,4.4+15.3*cos(a),a/TAU,t,1],dark,0,.07);grid(86,18,(a,t)=>[x+10.48*(1-.998*t)*sin(a),101.10-.18*sin(PI*t),4.4+15.37*(1-.998*t)*cos(a),a/TAU,t,1],dark,0,.09);
   grid(86,26,(a,t)=>{let r=7.3+.35*sin(PI*t)+.2*sin(17*a);return [x+r*sin(a),78.7+11.2*t,-.3+(r*1.12)*cos(a),a/TAU*2,t,1]},frost,30,.14);
  for(let j=0;j<3;j++)grid(88,6,(a,t)=>[x+(7.7+.24*sin(PI*t))*sin(a),81.1+j*2.45+1.02*t,-.3+8.3*cos(a),a/TAU,t,1],offwhite,15,.14);
-  softPoint([x+s*6.7,87.1,-.9],[s*.45,-.9,-.03],9.1,4.9,offwhite);
+  softPoint([x+s*8.05,87.1,-.9],[s*.50,-.866,-.03],9.1,4.9,offwhite);
  }
+ const footwearGroups=groups.filter(g=>['shoe','sock'].includes(g.part));for(const g of footwearGroups){const offset=verts.length/9,first=faces.length;for(let i=g.offset;i<g.last;i++){const q=verts.slice(i*9,i*9+9);q[0]*=-1;q[3]*=-1;verts.push(...q)}for(let i=g.first;i<g.end;i+=3){const v=i=>offset+faces[i]-g.offset;faces.push(v(i),v(i+2),v(i+1))}groups.push({...g,offset,last:verts.length/9,first,end:faces.length})}
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
 }
 
@@ -855,6 +875,7 @@ function paint(model,pixels,W,H,deg,focus=0,item=0,only=false){
        let u=d[a+3]*A+d[b+3]*B+d[c+3]*C,t=d[a+4]*A+d[b+4]*B+d[c+4]*C;
        let col=material,L=d[a+5]*A+d[b+5]*B+d[c+5]*C,gloss=d[a+6]*A+d[b+6]*B+d[c+6]*C;
 
+       if(mode===39&&sin(2*PI*u+.36)>.925&&t<72)col=0xf4f2ec;
        if(mode===15)L*=.992+.053*sin(887*u+134*t)*cos(904*u-178*t)+.033*cos(967*u+59*sin(26*t));
        let alpha=255;
        if(mode>=30&&mode<30+fabricMaps.length){col=fabricColor(mode,u,t);L=(.24+.76*L)*(.98+.025*cos(739*u)*sin(614*t));gloss*=.45;}
@@ -1072,6 +1093,7 @@ uint packetInk(uint col,float u,float t,int pattern){
     float u=uv.x,t=uv.y;
     if(style>=30&&style<34){col=texture(fabric,vec2(u,t)).rgb;L=(.24+.76*L)*(.98+.025*cos(739.*u)*sin(614.*t));gloss*=.45;}
 
+    if(style==39&&sin(6.28318530718*u+.36)>.925&&t<72.)col=vec3(244,242,236)/255.;
     if(style==15)L*=.992+.053*sin(887.*u+134.*t)*cos(904.*u-178.*t)+.033*cos(967.*u+59.*sin(26.*t));
     float a=1.;
     if(style==16){

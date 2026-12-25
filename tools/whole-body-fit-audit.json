@@ -54,7 +54,6 @@
     "kohaku-hime": "e3c5f53b3fdf68a240164ad4991751425752af78fc628e97083941aec599b823",
     "icenomi-mi": "5376c736b07721c01ab8d088fc938299462865f8566dbb496970610b8754b435",
     "pamyu-fes-red-queen": "a10e86313d958ffc41e01f30b19d77b814c80849b4c3afc52671f662872f7ffd",
-    "kuru-kuru-harajuku-mv-2026": "9c5115501529e9cbdb0eb9db00941e32cb5c2d8fae9dc29be00e33344228a13a",
     "izumo-otohime-2019": "c8425cef9a99808d3d65aaa8141b8caba3f476f549d28f53172bdd8c2307f9ce",
     "midnight-sun-2023": "8f13ca86e6a9b562405ef1256adedae480c97bd885b9ca621952b73998ecaf9f",
     "dreamin-dreamin-apron-2025": "164c7fd3c0d77f16ad2bcbecc5b410e3869fd6b9f0640015b3bb24b066b2c1c8",
@@ -3645,6 +3644,110 @@
           "measure": "nativeCrestDelta",
           "min": 6.119,
           "max": 6.164,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "kuru-kuru-harajuku-mv-2026",
+      "rendererSHA256": "019a207ee819e658c02a780f14af6b962adafbc4273b5100632263277f2c1463",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/kuru-kuru-harajuku-mv-2026/wear.webp",
+      "realSource": "https://kassen.tokyo/wp-content/uploads/2026/12/kp_55940a648ce5_highlight_02.jpg",
+      "fitReason": "Three KASSEN static official front, side and rear MV production stills and approved wear/flat/turn show white long inflated spike puffer coat, sculptural shoulder spikes not anatomy, authentic oversized open long cuff near hand, white separate spiked hood, red leggings white side stripe, cream ribbed separate leg warmers and chunky spiked boots. All canonical PON five parts full/lite exactly coordinate-equal 0° including red-mapped leg. Former leg multi overlays under wrong tag fixed without changing anatomy: side stripe same exact canonical surface via CPU/GL mode39, separate sock. Coat torso hidden side seam locally tucked inside actual sleeve to eliminate arm crossing; original external spikes/full coat volume preserved. Actual cuff opening type loose-drape due giant sleeve, Y19 true cuff only, rootParts ruff. Min four clearances 2.60864, center dx≤.941, dz≤2.332 within quarter of opening width/depth, roots≥11. External spike crest −5.21...−5.30 vs PON is genuine costume spikes; true anatomical shoulder unchanged; long sleeve cuffDelta +38.59...38.62. Same PON frame H188 dy−15.9 width114, check-frame exit0 scale2.133 recommended2.133, min6.921px.",
+      "shoulderHeightEvidence": "Three KASSEN static official front, side and rear MV production stills and approved wear/flat/turn show white long inflated spike puffer coat, sculptural shoulder spikes not anatomy, authentic oversized open long cuff near hand, white separate spiked hood, red leggings white side stripe, cream ribbed separate leg warmers and chunky spiked boots. All canonical PON five parts full/lite exactly coordinate-equal 0° including red-mapped leg. Former leg multi overlays under wrong tag fixed without changing anatomy: side stripe same exact canonical surface via CPU/GL mode39, separate sock. Coat torso hidden side seam locally tucked inside actual sleeve to eliminate arm crossing; original external spikes/full coat volume preserved. Actual cuff opening type loose-drape due giant sleeve, Y19 true cuff only, rootParts ruff. Min four clearances 2.60864, center dx≤.941, dz≤2.332 within quarter of opening width/depth, roots≥11. External spike crest −5.21...−5.30 vs PON is genuine costume spikes; true anatomical shoulder unchanged; long sleeve cuffDelta +38.59...38.62. Same PON frame H188 dy−15.9 width114, check-frame exit0 scale2.133 recommended2.133, min6.921px.",
+      "landmarks": [
+        "Exact PON5 full/lite neutral; leg red material uses same actual canonical coordinates, stripe mapped on surface; no separate legOverlay flag",
+        "Authentic oversized down puffer side spikes and long loose cuffs, seams fixed under sleeve, zipper and insulated channels retained",
+        "Separate spiked white fabric hood with continuous face rim, brown fringe and black soles on mirrored boots plus separate cream ribbed legwarmers"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.054,
+          "max": 1.065
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 17.308,
+          "max": 17.313
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": -33.79,
+          "max": -33.786
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -5.298,
+          "max": -5.215,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "cuff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 38.59,
+          "max": 38.614,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 0.553,
+          "max": 0.587
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": -2.818,
+          "max": -2.774,
           "bilateral": true
         }
       ]
