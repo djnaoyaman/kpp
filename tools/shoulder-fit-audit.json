@@ -597,15 +597,7 @@
     },
     {
       "slug": "aquos-ushiwakamaru-2016",
-      "sleeveParts": [
-        "sleeve"
-      ],
-      "rootParts": [
-        "sleeve"
-      ],
-      "cuffY": 11.65,
-      "rendererSHA256": "57ae4ba624c1cfd8f7ce5ba0e8f63f60807af64b141e141a93c5dd9f9d897591",
-      "source": "https://corporate.jp.sharp/news/160616-a.html",
+      "rendererSHA256": "bccefc4267887f903671b34096b6e58fed1d2b142dbf2148efccf2d5e8e1a950",
       "angles": [
         0,
         32,
@@ -614,29 +606,38 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Authentic broad hanging kimono sleeve preserved, arm exits inside opening; framing restored.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
-          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0200-ushi-code.md",
+          "reviewSHA256": "f3fbc5b4ebfff16a2ad3090aee8c38b3bb8947d586d2c9faf9b8518f1e45e8c4",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
-          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0200-ushi-visual.md",
+          "reviewSHA256": "6b0336c9153a2b3dd9488d56ed2bdf28127b337665a2ed7c616b4858ae65011a",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
-          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0200-ushi-style.md",
+          "reviewSHA256": "ae0b4405101fa572edfca6af886b37ec1c384f3c63a53b42992a8a46f92a6b6e",
           "status": "pass"
         }
       ],
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": 13.15,
+      "poseDegrees": 0,
       "openingType": "loose-drape",
-      "openingReason": "Genuine broad hanging sleeves; all four enclosure margins >3.33 in both mesh modes. Opening remains centered to within half its own half width."
+      "openingReason": "Genuine broad hanging short kimono sleeves in official source. Actual cuff at Y13.15 surrounds canonical arms, four margins all positive min3.319, centered X1.076–1.479/Z2.297 below loose opening tolerance; no body drift.",
+      "source": "https://corporate.jp.sharp/news/images/160616-a.jpg",
+      "visualEvidence": "Official June 16 2016 SHARP static still, contemporary press same still (not independent angle), approved wear. Red patterned short wrap kimono, broad sleeve, puffed red hakama, lime ties, pale pink hood and green gaiters, dark decorated shoes. Actual shoulder cap x16–20 rises from −32 to−36.15, PON exact body pose0. Native and matched frame exactly PON. All visible garment contacts and hood solo connected. V5 WebGL discontinuous lapel; V6 integrates continuous crossing trim in fabric surface, physical garment24→1 and all body contacts zero."
     },
     {
       "slug": "toybox-strawberry-2014",
