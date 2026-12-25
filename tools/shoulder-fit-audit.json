@@ -145,15 +145,7 @@
     },
     {
       "slug": "countdown-japan-2122-red",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": -11.2,
-      "rendererSHA256": "75cfc823d1c18722be7a4bd4ca59cb5b9d78ec18c4e0890ecca0ab222192d276",
-      "source": "https://rockinon.com/quick/cdj2122/detail/201084",
+      "rendererSHA256": "273543f361199d025c4518cec25fc243577bc9c2b7c301988624afb2557325dd",
       "angles": [
         0,
         32,
@@ -162,21 +154,35 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 角を保った光沢のある折り袖、黒袖口帯、原型腕軸への接続（角の指数.42）。",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2122-red-code.md",
+          "reviewSHA256": "1a039bd1b43644aa598fe96a2ed497f2360312fe755417cc4989c06009e63be0",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2122-red-visual.md",
+          "reviewSHA256": "9bb79c6086419a54453e5deebec74ad361c5ca2ffaed88ad691c6c8d1d22ecf9",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2122-red-style.md",
+          "reviewSHA256": "50f6cd3fb53bbe02f94f0a013b6982f56f5b547bcc896464cb2aedffee61e67f",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -11.2,
+      "source": "https://rockinon.com/quick/cdj2122/detail/201084",
+      "visualEvidence": "Three contemporary stage photographs and accepted wear/flat/turn, real red glossy folded puffs, black sleeve bands, black buttons, red fitted waistband and A-line skirt, dark stockings, black platforms, cat-ear headphones, short curly brown bob. Actual outer shoulder x16–20 raw crest -36.25, same-scale 94.577px vs PON94.981–95.253. Native100.898px due tall headphones fixed nonclip H191/dy-13.9, canonical body XYZ exact. V8 removes WebGL artifacts, not body shape."
     },
     {
       "slug": "countdown-japan-2223-gingham",

@@ -78,7 +78,6 @@
     "luckyfes-orange-2026": "e8685ce87ef2f1ca29d3f0497f292609152932c1b33a9bc467c3b5f7f9579ca9",
     "countdown-japan-2526-pink": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
     "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5",
-    "countdown-japan-2122-red": "75cfc823d1c18722be7a4bd4ca59cb5b9d78ec18c4e0890ecca0ab222192d276",
     "countdown-japan-2223-gingham": "d5db96b6b5a11354ae66b92bb7c4dffca10b1a479ecefae8b59d154faa5178f7"
   },
   "items": [
@@ -1878,6 +1877,111 @@
           "measure": "nativeCrestDelta",
           "min": -0.05,
           "max": 0.01,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "countdown-japan-2122-red",
+      "rendererSHA256": "273543f361199d025c4518cec25fc243577bc9c2b7c301988624afb2557325dd",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/countdown-japan-2122-red/wear.webp",
+      "realSource": "https://rockinon.com/quick/cdj2122/detail/201084",
+      "fitReason": "Canonical PON head/neck/arm/hand/leg exact pose 0; retain authentic folded red PU-like puff sleeves, black bands, fitted waist and A-line, buttons, dark stockings, black platform ankle straps and short curled bob with cat-ear headphones. Back inferred from approved reconstruction.",
+      "shoulderHeightEvidence": "External ruff actual x16–20 crest -36.25 same-scale94.577px; PON94.981–95.253. Native100.898px for authentic tall cat ears, H191/dy-13.9. Cuff Y-11.2 minimum clearance1.30889 and roots both >8; all body XYZ exact.",
+      "landmarks": [
+        "Canonical body exact; external shoulder, cuff and neckline aligned",
+        "Source authentic glossy angular folded puff red fabric and black cuff band",
+        "Fitted waistband, black buttons and A-line skirt retained",
+        "Cat-ear headphones, brown bob with curled ends, mirrored stockings/platform shoes, physical attachments"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 0.843,
+          "max": 0.848
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 13.98,
+          "max": 14
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 6.66,
+          "max": 6.67
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.09,
+          "max": 0.01,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 8.39,
+          "max": 8.42,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.95,
+          "max": 1.99
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 1.43,
+          "max": 1.49,
           "bilateral": true
         }
       ]
