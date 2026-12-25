@@ -3,7 +3,6 @@
   "referenceRendererSHA256": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
   "legacyUnreviewedRendererSHA256": {
     "ponponpon": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
-    "tsukematsukeru": "78014f2326c486d5bb42dba27f3df698b7302a706ef0fa713ad590d1c3d82389",
     "candy-candy": "508e1fb2b2c0def898ef4ba0dcf6a3650cae3216b31f82c538f561d807d52d42",
     "fashion-monster": "998320e454565867976cc2e3e74a9bde4e3e60ce131dab4f6e7cc258dfcd5722",
     "kimi-100": "ac07ed329c141671f15d89d39f00a3778b8af54c50ebcdcd34db4a5c107ab57c",
@@ -3954,6 +3953,110 @@
           "measure": "nativeCrestDelta",
           "min": 3.041,
           "max": 3.118,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "tsukematsukeru",
+      "rendererSHA256": "dc4c4ae8a0bbcffdbe1fbcc53c21875ff05e2cbd8cf9d37f5d4870986e49d25b",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/tsukematsukeru/wear.webp",
+      "realSource": "https://www.fashionsnap.com/article/2013-02-28/kyary-pamyupamyu-costume/#lg=1&slide=5",
+      "fitReason": "実衣装展示FASHIONSNAP/Fashion Press公式静止写真およびApple静止MV画、既承認wear/flat/turn。大きなピンクサテンリボン、金茶ボブ、黒縁ラベンダー円盤型肩装飾と黒まつ毛、実菓子パッケージ4段のふくらみ、黒ベルト、ミント色タイツ、ピンク編み上げ靴。原MVの腕は曲げ姿勢、承認中立。現行PON0°では手と菓子裾の貫通多数。角度sweep 9°full124以上、10°full0だがlite12、11°両LOD0。PON頭首脚XYZ0、左右腕手は既存肩ピボットから厳密11°剛体、全残差<.000004、形状変更なし。菓子袋体積・模様・大きな肩円盤は実造形を維持。真袖は円盤と別の下袖でY−21、全方余裕≥.8486、中心≤1.253/.054、根≥85、通常開口を適用。実衣装の円盤外肩−2.685..−2.335、真袖頂+3.169..3.251は部位の違いで体型差ではない。円盤/袋/裾長保持、腰飾りの接続、靴・編上げ左右完全鏡像。原書籍は選択式solo、初期表示item0は本なし（従来仕様）、別操作維持。背面実写真未確認、承認turn推定。 V7後面のみ: 原実物資料は前斜まで、承認turn後頭覆いに基づく非公式推定桃サテン一続きの後頭面を左右の正規既存サッシュ後側中央シームに同XYZで連結。前布、結び目、髪そのもの、衣装・人体等15非bow部位と旧bow全組geometry/material exact。",
+      "shoulderHeightEvidence": "実衣装展示FASHIONSNAP/Fashion Press公式静止写真およびApple静止MV画、既承認wear/flat/turn。大きなピンクサテンリボン、金茶ボブ、黒縁ラベンダー円盤型肩装飾と黒まつ毛、実菓子パッケージ4段のふくらみ、黒ベルト、ミント色タイツ、ピンク編み上げ靴。原MVの腕は曲げ姿勢、承認中立。現行PON0°では手と菓子裾の貫通多数。角度sweep 9°full124以上、10°full0だがlite12、11°両LOD0。PON頭首脚XYZ0、左右腕手は既存肩ピボットから厳密11°剛体、全残差<.000004、形状変更なし。菓子袋体積・模様・大きな肩円盤は実造形を維持。真袖は円盤と別の下袖でY−21、全方余裕≥.8486、中心≤1.253/.054、根≥85、通常開口を適用。実衣装の円盤外肩−2.685..−2.335、真袖頂+3.169..3.251は部位の違いで体型差ではない。円盤/袋/裾長保持、腰飾りの接続、靴・編上げ左右完全鏡像。原書籍は選択式solo、初期表示item0は本なし（従来仕様）、別操作維持。背面実写真未確認、承認turn推定。 V7後面のみ: 原実物資料は前斜まで、承認turn後頭覆いに基づく非公式推定桃サテン一続きの後頭面を左右の正規既存サッシュ後側中央シームに同XYZで連結。前布、結び目、髪そのもの、衣装・人体等15非bow部位と旧bow全組geometry/material exact。",
+      "landmarks": [
+        "PON head neck leg exact; both arms/hands rigid 11° same shoulder pivot, minimum tested angle clearing authentic snack-package skirt full/lite",
+        "Actual large disk shoulder, black edging and eyelash top, original colourful inflated candy wrappers and black waist, pink satin head bow and blonde bob",
+        "Cyan tights exact canonical upper legs, mirror pink ballet shoes and each ribbon; original book is selectable separate prop, no default floating object"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.506,
+          "max": 1.52
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 11.995,
+          "max": 11.997
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": -2.082,
+          "max": -2.003
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -2.685,
+          "max": -2.335,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": -2.769,
+          "max": -2.747,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 2.053,
+          "max": 2.087
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 1.699,
+          "max": 1.88,
           "bilateral": true
         }
       ]

@@ -1614,6 +1614,50 @@
       "openingReason": "Source elbow-height roomy black short sleeves. Actual four-sided clearances >3 at Y−4; keep source bulk without shifting anatomy.",
       "source": "https://ogre.natalie.mu/media/news/music/2013/0320/DSC_5534.JPG?imdensity=1&impolicy=m&imwidth=750",
       "visualEvidence": "2013「にんじゃりばんばん」公式静止MV資料・ナタリー東京ランウェイ実写・承認wear/flat/turnを照合。黒サテンの大きな短袖、赤黄青紫の稲妻/三角柄、黒の巻き襟と裾、左右黒スタッズ腕輪、長い茶髪と銀の額帯、縞靴下灰赤白靴。原資料は腕を曲げた姿勢だが承認中立展示。PON0°5×両LOD直接XYZ完全一致、人体寸法変更なし。袖中心・襟開口・袖付け内側、腕輪膜、髪根、靴上面のみ局所修正。実長袖口Y−4は緩い開口、既存外袖量感と稲妻柄を保全。衣装装飾面の隠れた根/縁のみ接合。長ズボン丈・幅は実衣装で人体脚長差ではない。背面は承認turnと既存model推定、源静止後面未確認。既存衣装展示小道具形状と操作は変更しない。 V5局所: 実画面黒い腰柄欠損はID624基布・748welt・716重ね灰パッチ。赤銀雷柄だけ外側布面投影・高密度化、不要灰重ねと浮いたwelt線除去、後髪上端をcapへ滑らかに連続化。非skirt/tailsの12部位全indexed geometry/material exact、頭髪前面額帯・全身・衣装など変更なし。"
+    },
+    {
+      "slug": "tsukematsukeru",
+      "rendererSHA256": "dc4c4ae8a0bbcffdbe1fbcc53c21875ff05e2cbd8cf9d37f5d4870986e49d25b",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-tsukematsukeru-code.md",
+          "reviewSHA256": "ac466cd4abc9587ae3d8f81e957c0c3399dcf1f15282edf645d447915818bbb5",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-tsukematsukeru-visual.md",
+          "reviewSHA256": "1195e673e92946f658a878c3610678bf9ca24c031b21ae8f4b148d0db4bd30c4",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-tsukematsukeru-style.md",
+          "reviewSHA256": "2b9a2468d87f8098d92b39689779a9509aa363c2420cea076d0363304a051023",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve",
+        "ruff"
+      ],
+      "cuffY": -21,
+      "poseDegrees": 11,
+      "poseReason": "Measured minimum rigid angle 11° for body-clearance from authentic package skirt in both full/lite; PON shoulder pivot fixed, no body dimension changes.",
+      "source": "https://www.fashionsnap.com/article/2013-02-28/kyary-pamyupamyu-costume/#lg=1&slide=5",
+      "visualEvidence": "実衣装展示FASHIONSNAP/Fashion Press公式静止写真およびApple静止MV画、既承認wear/flat/turn。大きなピンクサテンリボン、金茶ボブ、黒縁ラベンダー円盤型肩装飾と黒まつ毛、実菓子パッケージ4段のふくらみ、黒ベルト、ミント色タイツ、ピンク編み上げ靴。原MVの腕は曲げ姿勢、承認中立。現行PON0°では手と菓子裾の貫通多数。角度sweep 9°full124以上、10°full0だがlite12、11°両LOD0。PON頭首脚XYZ0、左右腕手は既存肩ピボットから厳密11°剛体、全残差<.000004、形状変更なし。菓子袋体積・模様・大きな肩円盤は実造形を維持。真袖は円盤と別の下袖でY−21、全方余裕≥.8486、中心≤1.253/.054、根≥85、通常開口を適用。実衣装の円盤外肩−2.685..−2.335、真袖頂+3.169..3.251は部位の違いで体型差ではない。円盤/袋/裾長保持、腰飾りの接続、靴・編上げ左右完全鏡像。原書籍は選択式solo、初期表示item0は本なし（従来仕様）、別操作維持。背面実写真未確認、承認turn推定。 V7後面のみ: 原実物資料は前斜まで、承認turn後頭覆いに基づく非公式推定桃サテン一続きの後頭面を左右の正規既存サッシュ後側中央シームに同XYZで連結。前布、結び目、髪そのもの、衣装・人体等15非bow部位と旧bow全組geometry/material exact。"
     }
   ],
   "legacyUnreviewedSlugs": [

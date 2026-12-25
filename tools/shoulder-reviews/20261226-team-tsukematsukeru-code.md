@@ -1,0 +1,5 @@
+AI 3D mesh and canonical anatomy reviewer
+tsukematsukeru dc4c4ae8a0bbcffdbe1fbcc53c21875ff05e2cbd8cf9d37f5d4870986e49d25b PASS
+独立再計測 root-review-v7：PON頭首脚5x両LODのうち3部位XYZ0、左右腕・手は肩pivot固定の対称11°剛体のみ、残差≤3.7475e−6。旧0°手が実菓子袋裙に没入、9°full交差多数、10°lite12、11°full/lite両0（担当sweep確認）、根拠ある最小角度。110 body-clothing pairs0、32法線群zero/bad0、真袖口Y−21の最小余裕.848663697・中心差≤1.252591/.053788・根380/389 full、85/88 lite。左右靴/legExtension/legAccessory鏡像XYZ0、normal最大3.726e−9。400保守的全身/書籍選択・単体/靴単体画角最小6.199px。FASHIONSNAP/Fashion Press実衣装展示静止2+Apple公式静止画像、承認wear/flat/turn、ラベンダー円盤肩とまつ毛、ピンク巨大リボンと金茶ボブ、菓子包装裙の真正な幅と4段、黒帯、ミント色タイツ、桃編上げ靴を保全。円盤と真袖を区別し衣装本来量感を体型問題にしない。既存初期item0と書籍の選択仕様、画像・題字維持。背面実写真未確認・承認既存推定。幾何のみPASS、実WebGLにて円盤根・袋縁・根髪・靴踵・手/袖・操作保存を別独立検品する。費用0。
+
+V6は実180°で桃布の後ろが大きく開き、承認turnの連続カーテンと異なる金髪根露出を確認、HOLD。V7は既存左右前サッシュの背側シームを同じXYZで連続させ、結び目から後方の波裾を結ぶ桃サテン2groupのみ追加。原写真の背面は未確認で、承認turnに合わせた非公式推定。独立再計測全30非bow hash exact（15部位×2）、旧bow7group×2 exact、新規2groups×2のみ、110交差0/32法線・400画角を再確認。Root PC原寸0/90/180で連続後面布、前髪/結び/外周/真正な肩円盤・菓子裙/身体・手足等保全。90°の白色は同一布面光沢で貫通ではなく、180°背面髪露出消失。独立style/visualの最終PC/SP、選択操作/PNGがすべてPASSの時にのみ公開する。
