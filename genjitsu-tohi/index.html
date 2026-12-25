@@ -450,9 +450,9 @@
    <div class="prop-zone">
     <div class="lab" id="propsLabel">マイク・靴<button id="solo" type="button" aria-pressed="false" aria-controls="studio">マイクだけ見る</button></div>
     <div id="propRow" role="group" aria-label="マイクと靴の表示を選ぶ">
-     <button type="button" data-prop="1" aria-pressed="true"><canvas width="150" height="114" aria-hidden="true"></canvas><span>マイク</span></button>
+     <button type="button" data-prop="1" aria-pressed="false"><canvas width="150" height="114" aria-hidden="true"></canvas><span>マイク</span></button>
      <button type="button" data-prop="2" aria-pressed="false"><canvas width="150" height="114" aria-hidden="true"></canvas><span>靴</span></button>
-     <button type="button" data-prop="0" aria-pressed="false"><i aria-hidden="true"></i><span>なし</span></button>
+     <button type="button" data-prop="0" aria-pressed="true"><i aria-hidden="true"></i><span>なし</span></button>
     </div>
     <span id="propChange" role="status"></span>
    </div>
@@ -473,7 +473,7 @@
    </div>
    <button type="button" id="save"><i aria-hidden="true"></i><span>画像を保存</span><small>PNG</small></button>
   </div>
-<p class="modelnote"><span id="pieceText" aria-live="polite">黒いリボンのドレスに白いマイクを添えた全身。撮影時の曲名は未確認です。</span> <a id="pieceSrc" href="https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&amp;bg-color=fff&amp;fit=bounds&amp;format=jpeg&amp;height=1350&amp;quality=85%2C65&amp;width=1950" target="_blank" rel="noopener noreferrer">足元が見える当日の公演写真｜PR TIMES</a></p>
+<p class="modelnote"><span id="pieceText" aria-live="polite">中立姿勢で衣装を展示しています。公演の白いマイクは単体で確認できます。</span> <a id="pieceSrc" href="https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&amp;bg-color=fff&amp;fit=bounds&amp;format=jpeg&amp;height=1350&amp;quality=85%2C65&amp;width=1950" target="_blank" rel="noopener noreferrer">足元が見える当日の公演写真｜PR TIMES</a></p>
  </div>
 </section>
 <div id="prints" hidden>
@@ -537,16 +537,7 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
-   }else if(part==='arm'){
-    const a=sat((y+21)/42);
-    p[0]=x*.827-s*(.71+3.76*a)+s*(1+6*a);
-    p[1]=-20.95+(y+17.41)*1.08;
-    p[2]=z*.817+.8*a;
-   }else if(part==='hand'){
-    p[0]=s*38.26+.865*(x-s*43.07)-s*.185*(y-19.5);
-    p[1]=18.93+.948*(y-19.5)+s*.19*(x-s*43.07);
-    p[2]=4.35+.9*(z-4.31);
-   }else if(part==='leg'){
+   }else if(part==='leg'||part==='ankle'){
     const h=sat((y-25)/55),m=10+2.82*h;
     const slim=.804+.023*bell(y-53,7)-.03*bell(y-77,6);
     const w=(.893-.068*bell(y-49,12)-.047*bell(y-64,10))*slim;
@@ -562,7 +553,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const bodyGrid=(part==='posedArm'&&n===34&&m===33)||part==='posedHand'||(part==='leg'&&n===42&&m===42);n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
+  if(lite&&part!=='microphone'){const bodyGrid=(['head','neck'].includes(part))||(part==='arm'&&n===34&&m===33)||part==='hand'||(part==='leg'&&n===42&&m===42);n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -658,6 +649,7 @@ function makeCostume(lite){
  }
  part='neck';shape([[-51,0,-1,4,4,.76],[-44,0,-.8,4.75,4.9,.71],[-40,0,-.4,4.94,5.55,.93],[-37,0,-.25,6.4,6.22,1],[-33,0,0,8.2,7.1,.87],[-29,0,0,8.5,7.3,.69]],porcelain,.08,48);
  part='head';shape([[-68.9,0,-1.05,.06,.08],[-68.27,0,-.9,3.54,4.1],[-66.2,0,-.96,6.38,7.27],[-63,0,-1,8.09,9.13],[-59,0,-1,8.93,10.32],[-55.25,0,-.6,8.8,10.18],[-51.48,0,-.03,8.04,9.46],[-48,0,.88,6.98,8.27],[-45.44,0,2.61,5.58,6.12],[-43.48,0,4.2,3.3,4.2],[-42.79,0,5.6,.16,.35]],porcelain,.095,58,4);
+ for(const sign of [-1,1]){part='head';oval(sign*8.42,-54.22,-.25,.85,2.23,1.52,porcelain);}
  mirror=1;layer=0;part="base";
  const norm=v=>{let s=hypot(...v)||1;return v.map(x=>x/s)};
  const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
@@ -736,8 +728,8 @@ function makeCostume(lite){
  }
  part='bodice';
  const bodice=[
-  [-43.5,5.35,5.05,-.53],[-41.25,5.73,5.53,-.43],[-38.5,8.77,6.44,-.52],[-34.2,13.6,7.65,-.76],
-  [-30.5,14.42,8.71,-.75],[-25.4,13.25,9.15,-.19],[-20.4,12.25,8.41,.01],[-14.8,11.29,7.68,-.20],
+  [-40.5,6.45,6.5,-.53],[-39.7,7.40,7.15,-.43],[-38.5,8.77,7.35,-.52],[-34.2,12.5,7.65,-.76],
+  [-30.5,12.5,8.71,-.75],[-25.4,12.65,9.15,-.19],[-20.4,12.25,8.41,.01],[-14.8,11.29,7.68,-.20],
   [-9.0,10.32,7.11,-.3],[-3.5,10.15,6.98,-.26],[.1,10.54,7.21,-.24],[2,10.96,7.82,-.16]
  ];
  function fitted(a,t,lift=0){
@@ -750,59 +742,37 @@ function makeCostume(lite){
  for(const [a0,width] of [[0,.024],[.49,.025],[-.49,.025],[PI,.017],[1.62,.021],[-1.62,.021]]){
   grid(8,53,(a,t)=>fitted(a0+width*(a/PI-1),.26+.73*t,.064+.054*sin(a*.5)),0x312c37,0,.34);
  }
- grid(97,12,(a,t)=>fitted(a,.866+.040*t,.18+.13*sin(PI*t)),0x38313e,0,.42);
- grid(99,10,(a,t)=>fitted(a,.009+.111*t,.153+.066*sin(PI*t)),0x221f2a,0,.32);
+ grid(97,12,(a,t)=>fitted(a,.866+.040*t,-.10+.34*sin(PI*t)),0x38313e,0,.42);
+ grid(99,10,(a,t)=>fitted(a,.009+.111*t,-.10+.31*sin(PI*t)),0x221f2a,0,.32);
  for(let i=0;i<4;i++){
   const p=fitted(PI,.36+i*.126,.096);
   oval(p[0],p[1],p[2],.27,.26,.13,0x38323c,.35,12);
  }
  part='chestbow';
  satinBow([0,-27.5,9.30],[[1,0,0],[0,1,0],[0,0,1]],14.15,6.45,3.32,14.2,3.15,2.7);
- const sleeveProfiles=[
-  [[-12.89,-34.65,-.6,3.2,3.93],[-15.48,-34.43,-.76,5.12,5.18],[-18.03,-32.41,-.50,6.31,6.42],[-19.59,-29.29,.01,5.83,5.76],[-21.73,-26.50,.63,4.76,4.69],[-22.79,-24.69,1.23,3.65,3.78]],
-  [[12.76,-34.78,-.33,3.2,3.9],[15.32,-34.23,-.42,5.29,5.26],[17.98,-32.57,.15,6.52,6.43],[19.92,-29.68,.55,5.82,5.79],[21.97,-27.27,.88,4.75,4.72],[23.15,-25.72,1.49,3.76,3.83]]
- ];
- const arms=[[[-20.7,-28.3,0,3.8,3.95],[-24.1,-21.7,0.85,3.86,3.91],[-27.05,-14.65,1.33,3.5,3.6],[-29.3,-8.3,1.55,2.83,2.91],[-30.25,-1.59,2.32,2.77,2.85],[-31.75,5.1,3.55,2.1,2.16],[-33.05,11.7,4.7,1.77,1.82]],[[21.83,-29.18,0.95,3.8,3.95],[24.2,-22.6,0.93,3.86,3.91],[25.85,-15.4,0.8,3.5,3.6],[26.91,-8.6,0.77,2.83,2.91],[27.75,-13.8,5.57,2.77,2.85],[28.2,-19,10.34,2.1,2.16],[28.11,-24.07,15.22,1.77,1.82]]];
- const endArm=(rows,t)=>interp(rows,t);
- function axialRibbon(rows,a,t,folded=0){
-  const [x,y,z,rx,rz]=endArm(rows,t);
-  const K=norm(sub(endArm(rows,min(1,t+.001)).slice(0,3),endArm(rows,max(0,t-.001)).slice(0,3)));
-  const X=norm(cross(K,[0,0,1])),B=cross(X,K);
-  const gathered=folded*(.46*sin(7*a+.55*t)+.24*cos(12*a-7*t)+.13*sin(a*17+9*t))*(.45+.55*t);
-  return [...add(add([x,y,z],X,(rx+gathered)*sin(a)),B,(rz+gathered)*cos(a)),a/TAU,t,.921+.073*cos(7*a+t*18)*folded];
- }
+ const sleeveProfiles=[-1,1].map(side=>[
+ [12.4,-35.0,-.42,3.8,5.05],[14.65,-33.75,-.34,5.4,6.25],[16.65,-30.7,-.12,6.1,6.85],[17.20,-27.0,.01,5.98,6.6],[17.65,-23.9,.06,5.55,5.92],[18.20,-21.4,.13,5.2,5.5]
+ ].map(([x,...rest])=>[side*x,...rest]));
  for(const [i,path] of sleeveProfiles.entries()){
-  part='sleeve';
+  part='sleeve';const side=i?1:-1;
+  function axialRibbon(rows,a,t,folded=1){const [x,y,z,rx,rz]=interp(rows,sat(t)),u=sin(a),v=cos(a),g=(.30*sin(7*a+.55*t)+.14*cos(12*a-7*t))*folded;return [x+(rx+g)*u,y-.40*u*side,z+(rz+g)*v,a/TAU,t,.95+.05*cos(7*a+t*18)]}
   grid(90,43,(a,t)=>axialRibbon(path,a,t,1),satinBlack,0,.36);
-  for(let j=0;j<3;j++)grid(78,8,(a,t)=>axialRibbon(path,a,.833+.055*j+.017*t,1.17),j===1?0x312a38:onyx,0,.34);
-  const side=i?1:-1;
-  satinBow([side*20.1,-27.8,5.75],[[.92,side*.38,0],[-side*.38,.92,0],[0,0,1]],3.83,2.16,1.40,5.40,4.1+i);
-  // Retain each documented arm gesture. Match the initial mannequin's true arc length and radii.
-  const restRows=[[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]];
-  const rest=t=>{const [y,x,z,rx,rz]=interp(restRows,t),a=sat((y+21)/42);return [x*.827-(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a,rx*.827,rz*.817]};
-  const old=t=>{const [x,y,z]=interp(arms[i],t),a=sat((y+21)/42),S=x<0?-1:1;return [x*.827-S*(.71+3.76*a)+S*(1+6*a),-20.95+(y+17.41)*1.08,z*.817+.8*a]};
-  const M=lite?max(3,Math.round(33*.42)):33,arc=f=>{let total=0,q=f(0);for(let j=1;j<=M;j++){const r=f(j/M);total+=hypot(r[0]-q[0],r[1]-q[1],r[2]-q[2]);q=r}return total};
-  const ratio=arc(rest)/arc(old),root=old(0),pose=t=>old(t).map((x,k)=>root[k]+ratio*(x-root[k]));
-  part='posedArm';
-  grid(34,33,(a,t)=>{const P=pose(t),[,,,rx,rz]=rest(t),K=norm(sub(pose(min(1,t+.001)),pose(max(0,t-.001)))),X=norm(cross(K,[0,0,1])),B=cross(X,K);return [...add(add(P,X,rx*sin(a)),B,rz*cos(a)),a/TAU,t,1];},0xf1e8e1,0,.17);
-  part='posedHand';
-  const origin=pose(1),prev=pose(.96),K=norm(sub(origin,prev)),sx=norm(cross(K,[0,0,1])),sz=cross(sx,K),skin=0xf1e8e1;
-  const local=(x,y,z)=>add(add(add(origin,K,y),sx,x*side),sz,z),keepMirror=mirror;mirror=side;
-  if(i===0){
-      // Rigidly orient the initial mannequin free hand; retain its shape and size.
-      const rf=rest(1).slice(0,3),rp=rest(.96).slice(0,3);rf[0]*=side;rp[0]*=side;
-      const refK=norm(sub(rf,rp)),refX=norm(cross(refK,[0,0,1])),refB=cross(refX,refK),targetK=K,targetX=norm(cross(targetK,[0,0,1])),targetB=cross(targetX,targetK);
-      const dot3=(a,b)=>a.reduce((sum,x,i)=>sum+x*b[i],0);
-  const canonicalPalm=(x,y,z)=>{const P=[side*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x],X=P[0],Y=P[1],Z=P[2],S=X<0?-1:1;const q=sub([S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)],rf);return add(add(add(origin,targetK,dot3(q,refK)),targetX,dot3(q,refX)),targetB,dot3(q,refB))};
-  shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],skin,.13,34,3,canonicalPalm);
+  for(let j=0;j<3;j++)grid(78,8,(a,t)=>{const p=axialRibbon(path,a,.833+.055*j+.017*t,1);return [p[0]+(-.12+.30*sin(PI*t))*sin(a),p[1],p[2]+(-.12+.30*sin(PI*t))*cos(a),a/TAU,t,1]},j===1?0x312a38:onyx,0,.34);
+  part='sleeveBow';satinBow([side*19.75,-25.6,6.65],[[.92,side*.38,0],[-side*.38,.92,0],[0,0,1]],3.83,2.16,1.40,5.40,4.1+i);
+  layer=4;part='arm';mirror=side;
+  // PONPONPON canonical naked arm, preserving the surrounding garment geometry.
+  const posePON=([x,y,z])=>{const S=x<0?-1:1,dx=x-S*17.153,dy=y+24.827,A=Math.PI*8/180,c=cos(A),sn=sin(A);return[S*17.153+dx*c+S*dy*sn,-24.827+dy*c-S*dx*sn,z]};const canonicalArm=(x,y,z)=>{x*=side;const S=x<0?-1:1,a=sat((y+21)/42);return posePON([x*.827-S*(.71+3.76*a),-20.95+(y+17.41)*1.08,z*.817+.8*a])};
+  shape([[-21,21.6,0,4.82,4.69,.72],[-17.4,23,0,4.97,4.96,.68],[-14.2,24.33,0,4.84,4.87,.96],[-10,26,-.21,4.38,4.4,1],[-5.45,28.4,-.52,3.67,3.78,1],[-2.54,30,-.63,3.41,3.49,.98],[.5,31.73,-.27,3.83,3.8,1],[4.48,34.27,.29,3.98,3.72,1],[8.6,36.68,1.19,3.38,3.26,1],[13.85,39.72,2.66,2.79,2.82,1],[17.55,41.98,3.68,2.47,2.36,1],[21.1,43.85,4.2,2.54,2.41,1]],porcelain,.079,34,3,canonicalArm);
+  part='hand';
+  const canonicalPalm=(x,y,z)=>{const p=[side*(43.07+.465*y+x*.85-z*.24),19.5+.885*y-.43*x,.2*y+4.31+z*.96+.3*x];const X=p[0],Y=p[1],Z=p[2],S=X<0?-1:1;return posePON([S*31.26+.865*(X-S*43.07)-S*.185*(Y-19.5),18.93+.948*(Y-19.5)+S*.19*(X-S*43.07),4.35+.9*(Z-4.31)])};
+  shape([[-3.1,0,0,3.08,2.88],[-2.9,0,0,3.41,3.19],[-2.28,0,0,3.18,3.02],[-1.9,0,0,2.91,2.75],[.84,0,0,2.69,2.42],[4.2,0,.07,3.27,2.17],[6.43,.14,.1,3.54,1.86],[7.89,.25,.05,3.17,1.61],[8.48,.25,-.07,2.31,1.24]],porcelain,.13,34,3,canonicalPalm);
   for(let j=0;j<4;j++){
     const u=-2.34+j*1.69,r=[.87,.91,.83,.72][j],v=[13.7,14.45,13.95,12.1][j],ang=(j-1.6)*.35;
-    shape([[6.81,u,0,r*1.08,1.37],[8.47,u,0,r,1.01],[11.1,u+ang*.55,-.25,r*.91,.94],[v-1.43,u+ang-.19,-.81,r*.78,.79],[v-.42,u+ang-.22,-1.22,r*.62,.62],[v,u+ang-.3,-1.43,.28,.29]],skin,.12,14,2,canonicalPalm)
+    shape([[6.81,u,0,r*1.08,1.37],[8.47,u,0,r,1.01],[11.1,u+ang*.55,-.25,r*.91,.94],[v-1.43,u+ang-.19,-.81,r*.78,.79],[v-.42,u+ang-.22,-1.22,r*.62,.62],[v,u+ang-.3,-1.43,.28,.29]],porcelain,.12,14,2,canonicalPalm)
   }
-  shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],skin,.09,18,3,canonicalPalm);
-  }
-  else {mirror=1;armMicDelta=sub(origin,arms[i].at(-1).slice(0,3));const top=add([20.80,-34.70,12.25],armMicDelta),base=add([32.80,-23.60,19.70],armMicDelta),axis=norm(sub(base,top));kppMicHand(origin,add(top,axis,12.1),axis,skin,-1,1.28);}
-  mirror=keepMirror;
+  shape([[1.9,-1.61,-.12,.96,1.43],[4.4,-2.84,-.3,1.24,1.52],[6.55,-4.1,-.8,1,1.17],[8.15,-4.82,-1.37,.86,.92],[8.7,-4.9,-1.58,.40,.43]],porcelain,.09,18,3,canonicalPalm);
+
+  mirror=1;layer=0;
  }
 
 {
@@ -831,7 +801,7 @@ function makeCostume(lite){
    const idx=i+level*31;
    const a=TAU*(i+(.31*level%1)+.66*(noise(idx,1)-.5))/count;
    const t=min(.984,t0+.091*(noise(idx,2)-.5));
-   const C=skirtSurface(a,t,1.23+.62*noise(idx,3)).slice(0,3);
+   const C=skirtSurface(a,t,.22+.36*noise(idx,3)).slice(0,3);
    const U=norm([cos(a),.052*sin(i),-sin(a)]);
    const tangent=sub(skirtSurface(a,min(1,t+.004)).slice(0,3),skirtSurface(a,max(0,t-.004)).slice(0,3));
    // The ribbon hangs just above the fabric even where the bell is steepest.
@@ -850,47 +820,26 @@ function makeCostume(lite){
 {
  part='wig';
  const hairBlack=0x221d26,edging=0x2f2932,dark=0x16131a;
- function scalp(a,t,lift=0){
-  const f=cos(a),side=sat((.72-f)/.59),nape=sat((.16-f)/.78);
-  const end=lerp(-60.2,-50.6,side)+3.05*nape+.13*cos(a*7);
-  const y=lerp(-70.3,end,1-cos(PI*.5*t)),q=sin(PI*.657*t);
-  const grain=.104*sin(52*a+5*t)+.067*sin(a*99-4.2*t)+.068*cos(a*140+8*t);
-  return [(9.43+grain+lift)*q*sin(a),y,-1.22+(10.48+grain+lift)*q*cos(a),a/TAU,t,.873+.14*cos(5*a+.82*t)+.043*cos(17*a+6*t)];
- }
- grid(153,59,scalp,hairBlack,0,.39);
- for(let j=0;j<61;j++)grid(7,27,(a,t)=>scalp(TAU*j/61+.012*(a/PI-1)+.020*sin(t*5+j*.8),.22+.766*t,.072),
-  [0x332936,0x231e26,0x37313d,0x2b2533,0x282631][j%5],0,.41);
- function bang(a,t,lift=0){
-  const u=a/PI-1,w=abs(u),bend=sin(PI*(.18+.70*t));
-  const y=-69.16+(10.55+.32*cos(u*2.8)+.42*u*u)*t+2.7*w*w*(1-t)+.17*cos(29*u)*t**9;
-  const r=.095*cos(41*u+2*t)+.053*sin(65*u-4*t);
-  const x=(1.69+6.6*sat(t/.89)**.89)*u+.10*sin(u*8+t);
-  const z=.94+10.13*bend*cos(u*(.57+.51*t))-.33*t**12+lift+r;
-  return [x,y,z,a/TAU,t,.932+.073*cos(16*u+.3*t)+.08*sin(37*u)];
- }
- grid(114,69,bang,hairBlack,0,.42);
- for(let j=0;j<38;j++){
-  const u=-.99+1.98*j/37;
-  grid(7,26,(a,t)=>bang(PI*(1+u+.013*(a/PI-1)),.39+.60*t,.073),[edging,hairBlack,0x37313e,0x25212d,0x3e3343][j%5],0,.39);
- }
+ const capRows=[[-70.8,.2,.2,-.85],[-68.6,5.2,6.8,-.85],[-65,8.7,10.1,-.85],[-61.5,10,11.5,-.65],[-58,10.5,11.8,-.5],[-54,10.9,11.8,-.55],[-49.5,11.15,11.6,-.35],[-44.2,11.3,11,-.9]];
+ function scalp(a,t){const front=max(0,cos(a)),end=-48.4-9.8*sat((front-.34)/.35),y=lerp(-70.8,end,t)+(.35*sin(7*a)+.17*cos(12*a))*t**7;let i=capRows.findIndex(r=>r[0]>=y);i=max(1,i<0?capRows.length-1:i);let A=capRows[i-1],B=capRows[i],f=sat((y-A[0])/(B[0]-A[0])),rx=lerp(A[1],B[1],f),rz=lerp(A[2],B[2],f),z=lerp(A[3],B[3],f),d=1+.013*cos(70*a+6*t);return[rx*sin(a)*d,y,z+rz*cos(a)*d,a/TAU,t,1]}
+ grid(146,85,scalp,hairBlack,5,.29);
  for(const s of [-1,1]){
   part='hairlength';
   const volume=[
-   [s*7.32,-60.89,5.75,1.29,1.45],[s*8.19,-57.68,6.32,.99,1.01],
-   [s*8.42,-54.03,6.19,.62,.73],[s*8.68,-48.29,5.83,.54,.67],
+   [s*8.9,-60.89,6.5,1.29,1.45],[s*9.45,-57.68,6.75,.99,1.01],
+   [s*9.55,-54.03,6.35,.62,.73],[s*9.65,-48.29,5.96,.54,.67],
    [s*9.40,-43.76,5.06,.47,.61],[s*10.15,-39.72,4.66,.33,.54],[s*10.83,-37.31,4.14,.035,.049]
   ];
   function lock(a,t,lift=0){
    const [x,y,z,w,d]=interp(volume,t),r=1+.055*sin(13*a+t*12);
    return [x+(w*r+lift)*sin(a),y+.11*cos(a*6+t*9),z+(d*r+lift)*cos(a),a/TAU,t,.951+.053*cos(a)];
   }
-  grid(61,52,lock,hairBlack,0,.40);
-  for(let j=0;j<12;j++)grid(7,35,(a,t)=>lock(TAU*j/12+.020*(a/PI-1),.12+.87*t,.045),[edging,dark,0x38333e][j%3],0,.41);
+  grid(61,52,lock,hairBlack,5,.40);
   part='wig';
-  oval(s*8.43,-54.45,-4.98,2.41,3.47,3.51,dark,.36,36);
-  const turn=s*.70,localX=[cos(turn),0,sin(turn)],localY=[0,1,0],localZ=[-sin(turn),0,cos(turn)];
-  satinBow([s*8.54,-54.5,-2.93],[localX,localY,localZ],3.18,1.85,1.44,6.22,8.73+s);
-  satinBow([s*9.24,-52.2,-4.38],[localX,localY,localZ],2.35,1.26,1.37,5.1,2.44+s);
+  oval(s*11.05,-54.45,-4.98,1.90,3.47,3.51,dark,.36,36);
+  const turn=-s*1.32,localX=[cos(turn),0,sin(turn)],localY=[0,1,0],localZ=[-sin(turn),0,cos(turn)];
+  satinBow([s*11.9,-54.5,-2.93],[localX,localY,localZ],3.18,1.85,1.44,6.22,8.73+s);
+  satinBow([s*12.0,-52.2,-4.38],[localX,localY,localZ],2.35,1.26,1.37,5.1,2.44+s);
  }
 }
 
@@ -898,12 +847,12 @@ function makeCostume(lite){
  part='leg';
  const legRows=[[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]];
  for(const side of [-1,1]){
-  part='leg';mirror=side;shape(legRows,0xf1e8e1,.1,42,3,(x,y,z)=>[side*x,y,z]);
+  part='leg';mirror=side;shape(legRows,porcelain,.1,42,3,(x,y,z)=>[side*x,y,z]);
   // Continue the ankle smoothly into the original shoe opening without changing its shape.
-  shape([[89,12.78,0,3.46,3.81,.77],[92,12.80,.05,3.5,3.80,.86],[94.3,12.82,.4,3.58,4.02,.89]],0xf1e8e1,.1,42,3,(x,y,z)=>[side*x,y,z]);mirror=1;
+  part='ankle';shape([[89,12.78,0,3.46,3.81,.77],[92,12.80,.05,3.5,3.80,.86],[94.3,12.82,.4,3.58,4.02,.89]],porcelain,.1,42,3,(x,y,z)=>[side*x,y,z]);mirror=1;
  }
  layer=2;part='shoes';
- for(const side of [-1,1]){
+ for(const side of [1]){
   const x=8.811*side,z=0,yaw=side*.12;
   const j=side<0?0:1;
   const canonicalLeg=(x,y,z)=>{x*=side;const S=x<0?-1:1,h=sat((y-25)/55),m=10+2.82*h;
@@ -926,35 +875,41 @@ function makeCostume(lite){
   }
   grid(102,50,(a,t)=>heel(-a,t),0x24212a,0,.38);
   grid(101,8,(a,t)=>heel(-a,.03+.12*t),0x191720,0,.29);
-  grid(102,11,(a,t)=>heel(-a,.70+.027*t),0x36313b,0,.43);
+  // Integral heel surface already has satin profile, no detached extra stripe.
   grid(105,9,(a,t)=>{
    const [qx,qz]=outline(a);
-   return shoe(qx*(.963-.961*t),101.061-.29*cos(a)*(1-t),qz*(.963-.961*t));
+   return shoe(qx*(.976-.974*t),101.04-.31*cos(a)-.50*max(0,cos(a))**4*(1-t),qz*(.976-.974*t));
   },0x14121a,0,.22);
   function vamp(a,t,lift=0){
    const [x0,z0]=outline(a),v=cos(a),f=max(0,v),r=t**1.21;
    const y=lerp(95.0-.56*f**4,87.7+2.22*f-.40*sin(a),t)+1.31*f*sin(PI*t)**1.55;
-   return shoe(lerp(x0*.964,(3.30+lift)*sin(a),r),y,lerp(z0*.98,(3.20+lift)*v,r));
+   return shoe(lerp(x0*.964,(4.05+lift)*sin(a),r),y,lerp(z0*.98,(4.05+lift)*v,r));
   }
   grid(111,59,(a,t)=>vamp(-a,t),0x24212d,0,.44);
   grid(91,7,(a,t)=>{
-   const p=vamp(a,.90+.028*t,.17);
+   const p=vamp(a,.90+.028*t,-.08+.29*sin(PI*t));
    return p;
   },0x3a3440,0,.42);
+  part='sock';layer=2;
   function strip(a,t,dir,start,end,inner=false){
    const y=lerp(start,end,t),phi=dir*(.18+TAU*1.07*t)+.24*j;
-   const r=3.66+.11*(87.5-y);
-   const u=a/PI-1,w=.73+.15*cos(PI*t);
-   const bend=(inner?0:.11)+.18*sin(PI*(u+1)*.50);
-   const q=legSurface(y+w*u,phi+.14*u,.24+bend);return [...q,a/TAU,t,.94+.079*cos(14*t+2*u)];
+   const u=a/PI-1,w=.73+.15*cos(PI*t),bend=(inner?0:.11)+.18*sin(PI*(u+1)*.50);
+   const q=legSurface(y+w*u,phi+.14*u,.52+bend);return [...q,a/TAU,t,.94+.079*cos(14*t+2*u)];
   }
   for(const [dir,start,end] of [[1,91.3,72.9],[-1,91.1,75.1],[-1,87.43,73.4]]){
    grid(19,49,(a,t)=>strip(a,t,dir,start,end),0x29232f,0,.49);
-   grid(13,39,(a,t)=>strip(TAU-a,t,dir,start,end,true),0x1d1924,0,.36);
+   grid(19,49,(a,t)=>strip(TAU-a,t,dir,start,end,true),0x1d1924,0,.36);
   }
-  for(const [k,height] of [74.15,78.06,81.55,85.02,89.72].entries()){
-   satinBow(legSurface(height,side*(.065+.43*(k%2)),.5),[[.98,.09*side,0],[-.09*side,.98,0],[0,0,1]],2.58+(.23*k),1.27,1.04,4.27+k*.44,1.41+j+2*k);
+  // Black cuffs visible in approved flat tights; join all upper straps.
+  for(const [y0,y1] of [[72.2,75.4],[90.7,92.6]])grid(82,12,(a,t)=>legSurface(lerp(y0,y1,t),a,.53+.17*sin(PI*t)),0x24202a,0,.35);
+  // Actual boots have front lace intervals; belong to boot vamp, not bare leg.
+  part='shoes';layer=2;
+  for(let q=0;q<4;q++){
+   const t=.44+.10*q;
+   grid(27,9,(a,u)=>{const az=(a/PI-1)*.51,tt=t+.038*az+.026*(u-.5);return vamp(az,tt,-.09+.25*sin(PI*u))},0x3a3440,0,.28);
+   grid(27,9,(a,u)=>{const az=(a/PI-1)*.51,tt=t-.038*az+.026*(u-.5);return vamp(az,tt,-.09+.25*sin(PI*u))},0x292730,0,.30);
   }
+
  }
  layer=1;part='microphone';
  const top=add([20.80,-34.70,12.25],armMicDelta),base=add([32.80,-23.60,19.70],armMicDelta),axis=norm(sub(base,top)),h=hypot(...sub(base,top));
@@ -965,6 +920,7 @@ function makeCostume(lite){
  layer=0;
 }
 
+ const footwearGroups=groups.filter(g=>['shoes','sock'].includes(g.part));for(const g of footwearGroups){const offset=verts.length/9,first=faces.length;for(let i=g.offset;i<g.last;i++){const q=verts.slice(i*9,i*9+9);q[0]*=-1;q[3]*=-1;verts.push(...q)}for(let i=g.first;i<g.end;i+=3){const v=i=>offset+faces[i]-g.offset;faces.push(v(i),v(i+2),v(i+1))}groups.push({...g,offset,last:verts.length/9,first,end:faces.length})}
  return {v:new Float32Array(verts),f:new Uint32Array(faces),groups};
 }
 
@@ -979,13 +935,13 @@ function framing(W,H,focus,item,only){
   return {dy:0,scale:Math.min(H/25,W/26),shifts};
  }
  shifts[0]=shifts[2]=shifts[4]=origin;
- if(item===1&&(focus===0||focus===1))shifts[1]=origin;
- const [dy,h,w]=[[-15.4, 196, 130], [35, 81, 89], [-35, 91, 110], [55.0, 43, 39], [-85.8, 49, 53]][focus];
+ // Neutral outfit. Microphone separate solo.
+ const [dy,h,w]=[[-15.9, 188, 130], [35, 81, 89], [-35, 91, 110], [55.0, 43, 39], [-85.8, 49, 53]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function focusPart(focus,part,layer){
  switch(focus){
-  case 1: return ['bodice','chestbow','sleeve','arm','neck','head','wig','hairlength','microphone'].includes(part);
+  case 1: return ['bodice','chestbow','sleeve','sleeveBow','arm','hand','neck','head','wig','hairlength','microphone'].includes(part);
   case 2: return part==='skirt';
   case 3: return ['head','wig','hairlength'].includes(part);
   case 4: return layer===2||part==='leg'||part==='calf';
@@ -1357,7 +1313,7 @@ function run(){
  const root=document.getElementById('ppp-study'),$=id=>root.querySelector('#'+id);
  const dress=$('dress'),studio=$('studio'),slider=$('angle'),play=$('play'),save=$('save'),catalog=$('catalog');
  const choices=[['藤色','#e5e1ed'],['水色','#d6eafa'],['グレー','#d5d4dc'],['白','#ffffff'],['黒','#201e29'],['透明',null]];
- let item=1,accessoryOn=true,solo=false,sweet=true,deg=0,foc=0,bg=0,turning=false,drag=null,frame=0,last=0,round=false,startedAt=0,active=true;
+ let item=0,accessoryOn=false,solo=false,sweet=true,deg=0,foc=0,bg=0,turning=false,drag=null,frame=0,last=0,round=false,startedAt=0,active=true;
  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  let mesh=null,fast=null;let kxStarted=false,kxFailed=false;
  const buffer=document.createElement('canvas'),buf=buffer.getContext('2d');
@@ -1435,7 +1391,7 @@ function run(){
  function endDrag(e){if(drag&&e.pointerId===drag.id){drag=null;draw()}}
  for(const name of ['pointercancel','pointerup','lostpointercapture'])dress.addEventListener(name,endDrag);
  const propLabel=['なし',"マイク",'靴'],propFiles=['plain',"white-microphone",'shoes'];
- const notes=[["白いマイクを外した全身。大きな胸の蝶結びから、黒いリボンを重ねた釣鐘形のドレスへ。", "https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950", "足元が見える当日の公演写真｜PR TIMES"], ["胸を覆う大きな蝶結び。高い襟と短いパフ袖に、光沢のある細い腰の身頃を合わせています。", "https://asobisystem.com/wp-content/uploads/2025/11/YYY8744.jpg", "胸と袖が見える当日の公演写真｜ASOBISYSTEM"], ["釣鐘形の表面を小さな蝶結びが覆い、輪の奥に影が落ちます。垂れ端は長さが違い、裾より下にも伸びます。", "https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950", "足元が見える当日の公演写真｜PR TIMES"], ["黒い前髪を眉の高さでそろえ、頬の左右に長い毛束。耳の後ろに小さな黒い結びを添えています。", "https://asobisystem.com/wp-content/uploads/2025/11/YYY8744.jpg", "胸と袖が見える当日の公演写真｜ASOBISYSTEM"], ["足首に交差する細い帯と黒い結び。厚底靴の接地面は公演写真で隠れており、底の形は推定です。", "https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950", "足元が見える当日の公演写真｜PR TIMES"], ["交差する帯と結びを含めた黒い厚底靴の単体。厚底を確認できる記事と足元の写真を参照しています。", "https://encount.press/archives/886187/", "厚底靴と曲順の公演記事｜ENCOUNT"], ["写真に写る白いハンドマイク。表面の細かなメッシュとリングは展示用に推定しました。", "https://asobisystem.com/wp-content/uploads/2025/11/YYY8744.jpg", "胸と袖が見える当日の公演写真｜ASOBISYSTEM"], ["黒いリボンのドレスに白いマイクを添えた全身。撮影時の曲名は未確認です。", "https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950", "足元が見える当日の公演写真｜PR TIMES"]];
+ const notes=[["中立姿勢の全身展示。大きな胸の蝶結びと黒いリボンのドレス。白いマイクは単体で確認できます。", "https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950", "足元が見える当日の公演写真｜PR TIMES"], ["胸を覆う大きな蝶結び。高い襟と短いパフ袖に、光沢のある細い腰の身頃を合わせています。", "https://asobisystem.com/wp-content/uploads/2025/11/YYY8744.jpg", "胸と袖が見える当日の公演写真｜ASOBISYSTEM"], ["釣鐘形の表面を小さな蝶結びが覆い、輪の奥に影が落ちます。垂れ端は長さが違い、裾より下にも伸びます。", "https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950", "足元が見える当日の公演写真｜PR TIMES"], ["黒い前髪を眉の高さでそろえ、頬の左右に長い毛束。耳の後ろに小さな黒い結びを添えています。", "https://asobisystem.com/wp-content/uploads/2025/11/YYY8744.jpg", "胸と袖が見える当日の公演写真｜ASOBISYSTEM"], ["足首に交差する細い帯と黒い結び。厚底靴の接地面は公演写真で隠れており、底の形は推定です。", "https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950", "足元が見える当日の公演写真｜PR TIMES"], ["交差する帯と結びを含めた黒い厚底靴の単体。厚底を確認できる記事と足元の写真を参照しています。", "https://encount.press/archives/886187/", "厚底靴と曲順の公演記事｜ENCOUNT"], ["写真に写る白いハンドマイク。表面の細かなメッシュとリングは展示用に推定しました。", "https://asobisystem.com/wp-content/uploads/2025/11/YYY8744.jpg", "胸と袖が見える当日の公演写真｜ASOBISYSTEM"], ["中立姿勢で衣装を展示しています。公演の白いマイクは単体で確認できます。", "https://prcdn.freetls.fastly.net/release_image/17258/619/17258-619-d49457c0139b21b65e8d49050dc87f22-2500x1667.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950", "足元が見える当日の公演写真｜PR TIMES"]];
  const initialLabel=dress.getAttribute('aria-label');
  const focusLabel=['全身','上半身','スカート','髪と結び','靴'];
  const refreshControls=()=>{
@@ -1444,12 +1400,12 @@ function run(){
    b.setAttribute('aria-pressed',String(solo?selected===item:selected===(accessoryOn?1:0)));
   }
   for(const b of root.querySelectorAll('[data-focus]'))b.setAttribute('aria-pressed',String(!solo&&+b.dataset.focus===foc));
-  $('solo').disabled=!solo&&!accessoryOn;
+  $('solo').disabled=false;
   $('solo').textContent=solo?'全身に戻る':'マイクだけ見る';
   $('solo').setAttribute('aria-pressed',String(solo));
   studio.classList.toggle('cropped',!!foc);
   studio.classList.toggle('alone',solo);
-  const hasAccessory=item===1&&foc===0;
+  const hasAccessory=false;
   const [caption,href,label]=notes[solo?(item===2?5:6):foc||(hasAccessory?7:0)];
   $('pieceText').textContent=caption;
   Object.assign($('pieceSrc'),{href,textContent:label,target:href.startsWith('#')?'_self':'_blank',rel:'noopener noreferrer'});
@@ -1469,11 +1425,10 @@ function run(){
  }
  for(const b of root.querySelectorAll('button[data-prop]'))b.addEventListener('click',()=>{
   const next=+b.dataset.prop;
-  if(next===2){showProp(next,true);return}
-  accessoryOn=next===1;
-  showProp(next,false,0);
+  if(next===2||next===1){accessoryOn=false;showProp(next,true);return}
+  accessoryOn=false;showProp(0,false,0);
  });
- $('solo').addEventListener('click',()=>showProp(accessoryOn?1:0,!solo));
+ $('solo').addEventListener('click',()=>solo?showProp(0,false):showProp(1,true));
  function propPlates(){
   for(const b of root.querySelectorAll('button[data-prop]')){
     const thumb=b.querySelector('canvas');if(!thumb)continue;

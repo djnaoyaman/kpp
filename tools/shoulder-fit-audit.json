@@ -1479,6 +1479,49 @@
       "poseReason": "Official ASOBISYSTEM 2025 live static stills 1YY3280/1YY3483 and current approved wear/flat/turn. The original pointed glitter shoulder wings and round short sleeves are garment structure, not anatomical shoulders. Original bent microphone arm and custom grip hand were not canonical; head had missing ears. Full/lite body now matches PON at symmetrical rigid 8° (max coordinate residual 3.84e-6), with no scale or body-length change. At 0° hand/skirt and arm/skirt intersected 495/243 full; at 4° and 6° broadphase nearby pairs remained; 8° first both clear beyond broadphase. At cuff Y−22 standard opening: root ≥388, dx≤.311, dz≤.221 and all four clearances≥1.015. Source pointed external crest ~9 units above PON puff is intentional, original preserved rather than flattened.",
       "source": "https://asobisystem.com/wp-content/uploads/2025/07/1YY3280-scaled.jpg",
       "visualEvidence": "Official ASOBISYSTEM 2025 live static stills 1YY3280/1YY3483 and current approved wear/flat/turn. The original pointed glitter shoulder wings and round short sleeves are garment structure, not anatomical shoulders. Original bent microphone arm and custom grip hand were not canonical; head had missing ears. Full/lite body now matches PON at symmetrical rigid 8° (max coordinate residual 3.84e-6), with no scale or body-length change. At 0° hand/skirt and arm/skirt intersected 495/243 full; at 4° and 6° broadphase nearby pairs remained; 8° first both clear beyond broadphase. At cuff Y−22 standard opening: root ≥388, dx≤.311, dz≤.221 and all four clearances≥1.015. Source pointed external crest ~9 units above PON puff is intentional, original preserved rather than flattened."
+    },
+    {
+      "slug": "genjitsu-tohi",
+      "rendererSHA256": "a8055af50519ec7745da939cfdd2bfde30909cd3d61db0e667d9b2eb364a9860",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-genjitsu-tohi-code.md",
+          "reviewSHA256": "5fac89c07708247b70d57de88fd35a08ebe137b942e5a8c03f0313f60ce656e2",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-genjitsu-tohi-visual.md",
+          "reviewSHA256": "b66928276895e3366db80f8f4f1a7f5e156d7c21f97090c680bb9729b8ff249d",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-genjitsu-tohi-style.md",
+          "reviewSHA256": "a1bd38609f3c29822c8050f7587bd5add7793d679db0f39f8b9dd94c5ea3166a",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -23,
+      "poseDegrees": 8,
+      "poseReason": "2025 ZEROTOKYO official PR TIMES full stage and ASOBISYSTEM front/side (approved wear/flat/turn as secondary). Source black round featherless puff sleeves, separate ribbon-covered bell dress and high black lace-up platforms. Earlier bent asymmetric microphone pose and grip hand were not canonical. All full/lite PON head/neck/arm/hand/leg now exactly canonical rigid symmetrical 8° arm/hand pose (max 3.84e-6), former custom grip gone. 0° hand/skirt intersections 440 full/247 lite, 8° zero with zero broadphase; PON H188/dy−15.9. Real sleeve crest +.77 to +.851 vs PON puff, cuffY−23 clearance≥1.131, dx≤.327 dz≤.151 root≥153. Sleeve bow separately labeled for accurate cuff measurement; attached to sleeve, included in focus.",
+      "source": "https://asobisystem.com/wp-content/uploads/2025/11/YYY8744.jpg",
+      "visualEvidence": "2025 ZEROTOKYO official PR TIMES full stage and ASOBISYSTEM front/side (approved wear/flat/turn as secondary). Source black round featherless puff sleeves, separate ribbon-covered bell dress and high black lace-up platforms. Earlier bent asymmetric microphone pose and grip hand were not canonical. All full/lite PON head/neck/arm/hand/leg now exactly canonical rigid symmetrical 8° arm/hand pose (max 3.84e-6), former custom grip gone. 0° hand/skirt intersections 440 full/247 lite, 8° zero with zero broadphase; PON H188/dy−15.9. Real sleeve crest +.77 to +.851 vs PON puff, cuffY−23 clearance≥1.131, dx≤.327 dz≤.151 root≥153. Sleeve bow separately labeled for accurate cuff measurement; attached to sleeve, included in focus."
     }
   ],
   "legacyUnreviewedSlugs": [

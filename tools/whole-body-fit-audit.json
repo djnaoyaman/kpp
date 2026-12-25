@@ -25,7 +25,6 @@
     "isshindoutai": "356ae4d4d80cb88edb18cbcaa0b005529f874f357788cc5b623dc9bd7399e2d9",
     "oedoedo": "71cfcd3b47e2eea82ba75dac5a649ffc3aac1b075adbaccc24804d359ed4d23d",
     "dreamin-dreamin": "424a3ae6daf0887dea6aaac8537102449b89d6fa9f3b2dc63fbb65d7fd2a82b8",
-    "genjitsu-tohi": "7d6fed6be2369c0effd616802c0e07c3d7d25ed89834761207e8c32f6c6aff19",
     "focus-focus": "e691039eda6f7d6e4a8094e6caded4fbbc3dfeec8a4aef28c20fc1623397d9c4",
     "tsukihime": "73ea60fdd1adc3e212e29712f9e50875fb3c4999def423017134d0c17083311f",
     "pang-pang-pang": "fa1378021a3637c1a3cf4afb52e65ad356f289ef295d2bed4a33dfde83ecaa2e",
@@ -3439,6 +3438,110 @@
           "measure": "nativeCrestDelta",
           "min": -4.84,
           "max": -4.78,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "genjitsu-tohi",
+      "rendererSHA256": "a8055af50519ec7745da939cfdd2bfde30909cd3d61db0e667d9b2eb364a9860",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/genjitsu-tohi/wear.webp",
+      "realSource": "https://asobisystem.com/wp-content/uploads/2025/11/YYY8744.jpg",
+      "fitReason": "2025 ZEROTOKYO official PR TIMES full stage and ASOBISYSTEM front/side (approved wear/flat/turn as secondary). Source black round featherless puff sleeves, separate ribbon-covered bell dress and high black lace-up platforms. Earlier bent asymmetric microphone pose and grip hand were not canonical. All full/lite PON head/neck/arm/hand/leg now exactly canonical rigid symmetrical 8° arm/hand pose (max 3.84e-6), former custom grip gone. 0° hand/skirt intersections 440 full/247 lite, 8° zero with zero broadphase; PON H188/dy−15.9. Real sleeve crest +.77 to +.851 vs PON puff, cuffY−23 clearance≥1.131, dx≤.327 dz≤.151 root≥153. Sleeve bow separately labeled for accurate cuff measurement; attached to sleeve, included in focus. Source-approved wear shows neutral hands with separate white mic in flat; render neutral default, mic solo only with disclosure. Black ribbon top/skirts, white/skin visible in crossed black gaiter ribbons, platform boots; source posterior not documented.",
+      "shoulderHeightEvidence": "2025 ZEROTOKYO official PR TIMES full stage and ASOBISYSTEM front/side (approved wear/flat/turn as secondary). Source black round featherless puff sleeves, separate ribbon-covered bell dress and high black lace-up platforms. Earlier bent asymmetric microphone pose and grip hand were not canonical. All full/lite PON head/neck/arm/hand/leg now exactly canonical rigid symmetrical 8° arm/hand pose (max 3.84e-6), former custom grip gone. 0° hand/skirt intersections 440 full/247 lite, 8° zero with zero broadphase; PON H188/dy−15.9. Real sleeve crest +.77 to +.851 vs PON puff, cuffY−23 clearance≥1.131, dx≤.327 dz≤.151 root≥153. Sleeve bow separately labeled for accurate cuff measurement; attached to sleeve, included in focus.",
+      "landmarks": [
+        "PON5 full/lite, symmetric rigid 8°; no anatomical scaling, ear restored",
+        "Black volume shoulder puffs, satin bow corset, 8 courses dense black ribbon bows, round silhouette preserved",
+        "Side bow hair and long thin locks, crossed calf ribbons and shoe lace surfaces, white mic accessible solo only"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.63,
+          "max": 1.642
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 51.17,
+          "max": 51.18
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 1.9,
+          "max": 1.991
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": 0.77,
+          "max": 0.851,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": -3.211,
+          "max": -3.188,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": -1.947,
+          "max": -1.913
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 0.409,
+          "max": 0.453,
           "bilateral": true
         }
       ]
