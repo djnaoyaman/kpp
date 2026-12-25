@@ -557,13 +557,17 @@ function makeCostume(lite){
   const offset=verts.length/9,first=faces.length;
   if(lite){
    // Match PONPONPON tessellation for canonical body lofts only; do not change garments.
-   const bodyGrid=(part==='arm'&&n===34&&m===33)||(part==='hand')||(['leg','calf','pants'].includes(part)&&n===42&&m===42);
+   const bodyGrid=(['head','neck'].includes(part))||(part==='arm'&&n===34&&m===33)||(part==='hand')||(['leg','calf','pants'].includes(part)&&n===42&&m===42);
    n=max(bodyGrid?16:7,Math.round(n*(bodyGrid?.39:.42)));m=max(3,Math.round(m*(bodyGrid?.42:.45)));
   }
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
    let nx=dy*ez-dz*ey,ny=dz*ex-dx*ez,nz=dx*ey-dy*ex,len=hypot(nx,ny,nz)||1;
+   if(nx===0&&ny===0&&nz===0&&!['head','neck','arm','hand','leg'].includes(part)){
+    for(const q of [.0008,.003,.012,.035]){let tt=sat(t+ (t>.5?-q:q)),aa=a+(i===0?q:i===n?-q:0),u=f(aa+.0008,tt),v=f(aa-.0008,tt),w=f(aa,min(1,tt+.0008)),j0=f(aa,max(0,tt-.0008)),D=u.map((x,k)=>x-v[k]),E=w.map((x,k)=>x-j0[k]);nx=D[1]*E[2]-D[2]*E[1];ny=D[2]*E[0]-D[0]*E[2];nz=D[0]*E[1]-D[1]*E[0];len=hypot(nx,ny,nz)||1;if(nx||ny||nz)break}
+   }
+
    verts.push(p[0],p[1],p[2],nx/len,ny/len,nz/len,p[3]??u,p[4]??t,p[5]??1);
    if(j&&i){let v=offset+j*(n+1)+i;faces.push(v-n-2,v-n-1,v,v-n-2,v,v-1)}
   }
@@ -612,6 +616,9 @@ function makeCostume(lite){
  for(const sign of [-1,1]){
   part='head';
   oval(sign*8.42,-54.22,-.25,.85,2.23,1.52,porcelain);
+ }
+ mirror=1;
+ for(const sign of [-1,1]){
   // Upper arms and forearms
   layer=4;part='arm';mirror=sign;
   const m=(x,y,z)=>[sign*x,y,z];
@@ -681,16 +688,21 @@ function makeCostume(lite){
   const fall=.46*crease(a-2.97+.31*t,.17)+.33*crease(a-3.63-.4*t,.12);
   const tuck=taper*(.59*diagonal*bell(g,.93)+fall+.39*cos(7*a+4*t)*bell(y+29,6.7));
   const throat=3.8*bell(g,.55)*(1-sat(t/.47))**2;
-  return [(rx+tuck*.78+lift)*u,y+throat,cz+(rz+tuck+lift)*v,a/TAU,t,.97-.043*max(0,-tuck)];
+  const neckClear=2.1*(1-sat(t/.23))**2, armClear=4.0*bell(y+24.6,6.5)*side**6;return [(rx+tuck*.78+lift+neckClear-armClear)*u,y+throat,cz+(rz+tuck+lift+neckClear)*v,a/TAU,t,.97-.043*max(0,-tuck)];
  };
  const mark=(surface,points,color,lift=.12,shine=.26)=>{
   const area=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
   const winding=points.reduce((sum,p,i)=>sum+area([0,0],p,points[(i+1)%points.length]),0)>=0?points:points.slice().reverse();
   const corners=winding.slice();
-  const facet=(a,b,c)=>grid(17,14,(theta,t)=>{
+  const facet=(a,b,c)=>{grid(17,14,(theta,t)=>{
    const u=theta/TAU, v=(1-t)*(1-u),w=(1-t)*u;
    return surface(a[0]*v+b[0]*w+c[0]*t,a[1]*v+b[1]*w+c[1]*t,lift);
   },color,0,shine);
+  for(const [A,B] of [[a,b],[b,c],[c,a]])grid(17,4,(theta,t)=>{
+   let u=theta/TAU, d=lerp(-.18,lift+.014,t);
+   return surface(lerp(A[0],B[0],u),lerp(A[1],B[1],u),d);
+  },color,0,shine);
+  };
   while(corners.length>3){
    const count=corners.length;
    const index=corners.findIndex((b,i)=>{
@@ -706,13 +718,13 @@ function makeCostume(lite){
  const edge=(surface,line,width,color,shine=.23)=>{
   grid(8,40,(a,t)=>{
    const u=a/TAU-.5,[x,y,d]=line(t);
-   return surface(x+u*width,y,d+.10*cos(u*PI));
+   return surface(x+u*width,y,d+.10*cos(u*PI)-.20*abs(2*u)**6);
   },color,0,shine);
  };
  const rivet=(center,normal,r=.37,h=.25)=>{
   const N=norm(normal),X=norm(cross(abs(N[1])>.9?[0,0,1]:[0,1,0],N)),Y=cross(N,X);
   for(const [sections,col] of [
-   [[[r*1.06,0],[r*1.1,h*.24],[r*.82,h*.58]],silverShade],
+   [[[r*1.06,-.25],[r*1.1,h*.24],[r*.82,h*.58]],silverShade],
    [[[r*.82,h*.58],[r*.47,h],[r*.026,h*1.09]],silverLight]
   ]){
    grid(8,3,(a,t)=>{
@@ -753,10 +765,10 @@ function makeCostume(lite){
  for(const [a,t] of chestStuds)rivet(torso(a,t,.13).slice(0,3),[sin(a),-.06,cos(a)],.31,.17);
 
  const sleeveProfile=[
-  [12.65,-28.4,-.19,4.1,6.95],[16.6,-23.5,-.12,6.8,8.3],
-  [20.9,-19.5,-.39,8.45,9.35],[24.4,-14.9,-.20,8.87,9.43],
-  [26.6,-10.1,.11,8.16,8.6],[28.1,-5.2,.37,7.37,7.58],
-  [29.4,-.5,.70,6.25,6.51]
+  [12.65,-28.4,-.19,4.1,6.95],[16.1,-23.5,-.12,6.8,8.3],
+  [18.8,-19.5,-.39,8.45,9.35],[21.2,-14.9,-.20,8.87,9.43],
+  [22.6,-10.1,.11,8.16,8.6],[23.5,-5.2,.37,7.37,7.58],
+  [24.7,-.5,.70,6.25,6.51]
  ];
  for(const s of [-1,1]){
   part='ruff';
@@ -771,13 +783,9 @@ function makeCostume(lite){
   grid(94,53,sleeve,black,0,.38);
   grid(82,8,(a,t)=>sleeve(a,.979+.021*t,.10+.17*sin(PI*t)),hem,0,.28);
   grid(88,11,(a,t)=>{
-   const p=sleeve(-a,1,.13-.59*t);
-   return [p[0]-s*.63*t,p[1]-.74*t,p[2]];
+   const p=sleeve(-a,1,.13-.28*t);
+   return [p[0],p[1]-.25*t,p[2]];
   },lining,0,.16);
-  grid(77,9,(a,t)=>{
-   const outer=sleeve(a,1,-.42),cx=s*28.58,cy=-1.39,cz=.70,r=1-t;
-   return [lerp(cx+3.65*.868*sin(a),outer[0],r),lerp(cy-s*3.65*.496*sin(a),outer[1],r),lerp(cz+3.72*cos(a),outer[2],r)];
-  },lining,0,.19);
   const print=s<0?[
    [[[-.52,.19],[.56,.05],[.65,.297],[.19,.487],[.32,.66],[-.09,.80],[.052,.54],[-.34,.69],[-.14,.45],[-.62,.50]],amber,.12],
    [[[-.54,.195],[.50,.077],[.42,.285],[.08,.468],[.239,.649],[-.09,.80],[-.015,.524],[-.36,.662],[-.195,.429],[-.64,.499]],yellow,.17],
@@ -801,16 +809,16 @@ function makeCostume(lite){
   part='bodice';
   const band=(a,t,lift=0)=>{
    const x=lerp(28.10,31.50,t),y=lerp(12.74,19.16,t),z=lerp(2.59,4.15,t);
-   const round=.17*sin(PI*t),u=sin(a),v=cos(a),r=lerp(3.42,3.36,t)+round+lift;
-   return [s*x+.91*r*u,y-.418*s*r*u-.20*v,z+(lerp(3.19,3.03,t)+round+lift)*v];
+   const round=.17*sin(PI*t),u=sin(a),v=cos(a),r=lerp(4.65,4.8,t)+round+lift;
+   return [s*x+.91*r*u,y-.418*s*r*u-.20*v,z+(lerp(4.45,4.45,t)+round+lift)*v];
   };
   grid(56,20,band,0x13111a,0,.32);
   for(const end of [0,1]){
    grid(53,11,(a,t)=>{
     const f=TAU*t, u=end?1-t*.085:t*.085;
-    return band(a,u,.055+.18*sin(PI*t)+.035*cos(f));
+    return band(a,u,-.13+.365*sin(PI*t)+.035*cos(f));
    },edging,0,.28);
-   grid(49,8,(a,t)=>band(a,end,(end?t:1-t)*-.88),lining,0,.16);
+   grid(49,8,(a,t)=>band(a,end,(end?t:1-t)*-.20),lining,0,.16);
   }
   for(let row=0;row<3;row++){
    for(let j=0;j<10;j++){
@@ -866,22 +874,23 @@ function makeCostume(lite){
   return [x+(puff+lift)*sin(a),.52+t*end,z+(puff+lift)*cos(a),u,t,.94+.05*sin(PI*u)-.032*sin(23*u-3*t)];
  };
  grid(74,40,(a,t)=>overlap(a/TAU,t),0x18141f,0,.63);
- grid(74,4,(a,t)=>overlap(a/TAU,.984+.016*t,.075+.09*sin(PI*t)),0x352b39,0,.55);
+ grid(74,4,(a,t)=>overlap(a/TAU,.984+.016*t,-.09+.255*sin(PI*t)),0x352b39,0,.55);
 
  // Triangulate flat pattern pieces in fabric coordinates, then sample the loft beneath each piece.
  const cross2=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
- function applique(surface,points,color,lift=.27,gloss=.49){
+ function applique(surface,points,color,lift=.27,gloss=.49,detailed=false){
   const area=points.reduce((sum,p,i)=>{
    const q=points[(i+1)%points.length];
    return sum+p[0]*q[1]-p[1]*q[0];
   },0);
   const boundary=area>0?points.slice():points.slice().reverse();
   function tile(A,B,C){
-   grid(12,10,(a,t)=>{
+   grid(detailed?42:12,detailed?36:10,(a,t)=>{
     const u=a/TAU;
     const px=lerp(lerp(A[0],B[0],u),C[0],t),py=lerp(lerp(A[1],B[1],u),C[1],t);
     return surface(px,py,lift);
    },color,0,gloss);
+   for(const [P,Q] of [[A,B],[B,C],[C,A]])grid(detailed?42:12,4,(a,t)=>surface(lerp(P[0],Q[0],a/TAU),lerp(P[1],Q[1],a/TAU),lerp(detailed?-.25:-.22,lift+.02,t)),color,0,gloss);
   }
   while(boundary.length>3){
    const ear=boundary.findIndex((B,i)=>{
@@ -898,14 +907,15 @@ function makeCostume(lite){
  function welt(surface,from,to,width,color,lift=.19,gloss=.46){
   grid(7,32,(a,t)=>{
    const u=a/TAU-.5;
-   return surface(lerp(from[0],to[0],t)+width*u,lerp(from[1],to[1],t),lift+.045*cos(PI*u));
+   return surface(lerp(from[0],to[0],t)+width*u,lerp(from[1],to[1],t),lift+.045*cos(PI*u)-.28*abs(2*u)**6);
   },color,0,gloss);
  }
  function studs(surface,places,size=.26){
   for(const [a,t] of places){
-   const [x,y,z]=surface(a,t,.22);
+   const [x,y,z]=surface(a,t,.10);
+   const I=surface(a,t,-.28).slice(0,3),O=surface(a,t,.10).slice(0,3); cord(I,O,.10,darkAlloy,.33);
    oval(x,y,z,size*1.19,size,size*1.19,darkAlloy,.71,10);
-   const [p,q,r]=surface(a,t,.42);
+   const [p,q,r]=surface(a,t,.32);
    oval(p,q,r,size*.91,size*.83,size*.91,alloy,.87,10);
   }
  }
@@ -917,15 +927,16 @@ function makeCostume(lite){
  applique(sash,[[2.77,.28],[3.63,.66],[2.85,.84]],0x272130);
  studs(sash,[[-1.53,.62],[-1.43,.65],[.82,.13],[.92,.17],[1.03,.2],[1.65,.7],[2.21,.27],[2.41,.28],[2.57,.29]],.24);
 
- applique(overlap,[[.1,.14],[.52,.22],[.29,.57],[.6,.49],[.54,.89],[.34,.66],[.12,.65]],redSilk,.34,.59);
- applique(overlap,[[.51,.49],[.9,.14],[.78,.72]],alloy,.33,.57);
- applique(overlap,[[.11,.15],[.41,.16],[.24,.38]],darkAlloy,.34);
+ const waistPrint=(u,t,lift=0)=>{const p=overlap(u,t,0),a=-1.27+2.33*u-.11*sin(PI*u)*t;let lo=0,hi=1;for(let i=0;i<18;i++){let k=(lo+hi)/2;if(drape(a,k)[1]<p[1])lo=k;else hi=k}let q=drape(a,(lo+hi)/2,0),d=(q[0]-p[0])*sin(a)+(q[2]-p[2])*cos(a)+.22,edgeFade=1-sat((p[1]-drape(a,1)[1]-.16)/1.2),outer=.5*(d+hypot(d,.075))*edgeFade;const off=outer+lift+.06;return [p[0]+off*sin(a),p[1],p[2]+off*cos(a),p[3],p[4],p[5]]};
+ applique(waistPrint,[[.1,.14],[.52,.22],[.29,.57],[.6,.49],[.54,.89],[.34,.66],[.12,.65]],redSilk,.68,.59,true);
+ applique(waistPrint,[[.51,.49],[.9,.14],[.78,.72]],alloy,.54,.57,true);
+ // Removed unsupported gray overlay inside red print; original silver shape retained.
  applique(drape,[[.91,.2],[1.28,.18],[1.17,.63],[1.56,.43],[1.05,.94]],vermilion,.28);
  applique(drape,[[-.95,.28],[-1.43,.57],[-.96,.92]],alloy,.25,.60);
  applique(drape,[[2.37,.16],[2.7,.82],[3.06,.42]],0x342334,.25);
  applique(drape,[[3.39,.22],[3.89,.82],[4.02,.37]],0x522034,.23);
  applique(drape,[[-2.19,.48],[-1.94,.88],[-1.72,.45]],darkAlloy,.25);
- welt(overlap,[.34,.27],[.39,.73],.011,0x482835,.42);
+ welt(overlap,[.34,.27],[.39,.73],.011,0x482835,.045);
  studs(overlap,[[.25,.71],[.29,.73],[.34,.75],[.76,.53],[.78,.56],[.8,.61]],.25);
  studs(drape,[[1.21,.7],[1.25,.74],[1.3,.8],[-1.47,.75],[-1.49,.82],[2.42,.65],[2.46,.69],[2.5,.74]],.27);
 
@@ -986,7 +997,7 @@ function makeCostume(lite){
    welt(fabric,[a-.025,.1],[a+.075,.978],.028,0x25222c,.13,.45);
   }
   grid(96,12,(a,t)=>fabric(a,.97+.03*t,.07+.14*sin(PI*t)),0x18151f,0,.57);
-  grid(96,4,(a,t)=>fabric(a,.985+.01*t,.24+.046*sin(PI*t)),0x2e2834,0,.54);
+  grid(96,4,(a,t)=>fabric(a,.985+.01*t,-.045+.331*sin(PI*t)),0x2e2834,0,.54);
  }
  layer=0;mirror=1;
 }
@@ -1031,7 +1042,7 @@ function makeCostume(lite){
  // The nape is an overlapping curtain. Small shifts in the section carry the wave
  // around the back, while the locks in front remain individually lofted.
  const curtain=[
-  [-62.5,7.7,10.1,-1.08],[-57,9.8,11.15,-1.12],[-51,9.7,10.9,-1.38],
+  [-64.6,6.4,8.0,-1.08],[-61.2,9.0,10.5,-1.08],[-57,10.65,11.75,-1.12],[-51,10.4,11.4,-1.38],
   [-45,9.36,10.45,-1.95],[-39,9.65,10.86,-2.74],[-34,10.37,10.77,-3.15],
   [-30,10.6,10.24,-3.15],[-27.03,9.6,9.07,-3.35]
  ];
@@ -1044,8 +1055,8 @@ function makeCostume(lite){
    .91+.084*cos(21*theta+2.8*t)-.12*t**10];
  },underHair,5,.269);
  const mass=[
-  [-62,7.26,1.2,1.95,3.2],[-57,8.53,2.61,2.15,3.5],[-51,9.35,3.73,2.34,3.66],
-  [-45,9.05,5.18,2.77,3.72],[-39,9.65,6.99,3.11,3.32],[-34,11.02,9.85,3.24,2.77],
+  [-62,8.8,1.2,.55,1.6],[-57,10.35,2.61,1.55,3.25],[-51,10.85,3.73,2.0,3.66],
+  [-45,10.06,5.18,2.55,3.72],[-39,9.65,6.99,3.11,3.32],[-34,11.02,9.85,3.24,2.77],
   [-30,11.9,12.58,3.15,2.72],[-26.5,11.23,13.65,2.34,2.14],[-23.45,10.23,13.81,.16,.18]
  ];
  const hairLock=(rows,col,phase,shine)=>{
@@ -1056,7 +1067,7 @@ function makeCostume(lite){
    const depth=cos(11.2*t+phase)*swing;
    const b=a+.48*sin(8*t+phase)+.23*t;
    const ridge=1+.051*cos(11*b+phase)+.018*cos(23*b-1.5*t);
-   return [x+1.34*side+max(.025,rx)*sin(a)*ridge,y+.12*rx*sin(a+.32)*sin(PI*t),
+   let xx=x+1.34*side+max(.025,rx)*sin(a)*ridge; if(z>0&&y<-44){let limit=interp([[-62.5,7.7],[-59,8.73],[-55,8.87],[-51,8.35],[-47,7.24],[-44,4.5]],sat((y+62.5)/18.5))[1];if(abs(xx)<limit)xx=(x<0?-1:1)*(limit+.015*abs(xx));} return [xx,y+.12*rx*sin(a+.32)*sin(PI*t),
     z+.67*depth+max(.025,rz)*cos(a)*ridge,b/TAU,t,.95+.059*sin(11*b)+.028*cos(3*b)-.14*t**10];
   },col,5,shine);
  };
@@ -1071,7 +1082,7 @@ function makeCostume(lite){
  }
  for(let i=0;i<7;i++){
   const u=(i-3)/3;
-  hairLock([[-56,8.6*u,-10.1+3.1*u*u,1.33,.79],[-49,9.5*u,-11.2+3.1*u*u,1.62,1.04],
+  hairLock([[-61.1,8.15*u,-10.65+2.2*u*u,.17,.14],[-56,8.6*u,-11.6+2.3*u*u,1.33,.79],[-49,9.5*u,-11.8+2.7*u*u,1.62,1.04],
    [-42,9.2*u+.43*sin(i),-12.2+3.25*u*u,1.83,1.12],[-35,10.4*u+.48*cos(2*i),-13.8+3.21*u*u,1.78,1.08],
    [-30,10.1*u+.44*sin(2*i),-13.1+3.19*u*u,1.64,.89],
    [-26.1+.86*cos(i*2.03),9.51*u+.45*sin(i),-12.35+3*u*u,.13,.11]],
@@ -1209,7 +1220,7 @@ function makeCostume(lite){
  {
   part='shoes';layer=2;mirror=1;
   const sock=[[82.5,0,4.58,4.48],[85.2,.02,4.57,4.43],[89.5,-.22,4.34,4.26],[93.8,-.19,4.36,4.54],[96.2,.16,4.55,4.88]];
-  const upper=[[-5.25,97.98,0],[-4.8,89.37,2.9],[-3.7,88.86,4.34],[-1,88.77,4.66],
+  const upper=[[-5.25,97.98,0],[-4.8,89.95,2.9],[-3.7,89.48,4.34],[-1,89.4,4.66],
     [2.35,90.75,4.8],[4.6,91.72,4.98],[7.55,93.0,5.08],[10.2,94.6,4.93],
     [12.2,96.02,4.4],[13.35,96.94,2.98],[13.95,98.0,0]];
   const cuts=[[0,3.28,0x474752],[3.28,3.55,0x171821],[3.55,4.29,0x5e5d66],[4.29,4.60,0x181824],
@@ -1235,7 +1246,7 @@ function makeCostume(lite){
      return (from+to)/2;
     };
     const from=along(lo),to=along(hi);
-    grid(44,3,(a,t)=>sockSurface(a,lerp(from,to,t),.045),color,0,.07);
+    grid(44,3,(a,t)=>sockSurface(a,lerp(from,to,t),-.025+.07*sin(PI*t)),color,0,.07);
    }
    for(const [lo,hi,color] of cuts){
     grid(48,Math.max(4,Math.ceil((hi-lo)*4)),(a,t)=>{
@@ -1270,7 +1281,7 @@ function framing(W,H,focus,item,only,angle){
  }
  shifts[0]=shifts[2]=shifts[4]=origin;
  if(!focus&&item===1)shifts[1]=shifts[3]=origin;
- const dy=[-15.5,18,-46,54,-86.5][focus],h=[193,61,82,53,37][focus],w=[95,92,68,52,46][focus];
+ const dy=[-15.9,18,-46,54,-86.5][focus],h=[188,61,82,53,37][focus],w=[110,92,68,52,46][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function packetTint(col,accent,amount){

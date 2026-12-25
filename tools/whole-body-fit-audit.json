@@ -8,7 +8,6 @@
     "fashion-monster": "998320e454565867976cc2e3e74a9bde4e3e60ce131dab4f6e7cc258dfcd5722",
     "kimi-100": "ac07ed329c141671f15d89d39f00a3778b8af54c50ebcdcd34db4a5c107ab57c",
     "furisodation": "5211334aee3852b9a6fa16d697c16677690a0dc09436c9d1aa731cdf6630b967",
-    "ninjari-ban-ban": "b4f9790d99b7630a645445bbcc315d201119884c20af0eb7803c9ada2fa18f8a",
     "invader-invader": "9dea24402746af190a5c72334ed23d3a37a9086ef1446a072f485127e0b073e9",
     "mottai-nightland": "3393406b32065d02e7a72c8a6fe7a9095b3411afba07bfc36c0ad5a0e87e2cb5",
     "yume-no-hajima-ring-ring": "ff395950376a939c1f08724ec29db9eb3816220ae8282c6cec43625772b48f26",
@@ -3851,6 +3850,110 @@
           "measure": "nativeCrestDelta",
           "min": 6.94,
           "max": 6.986,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "ninjari-ban-ban",
+      "rendererSHA256": "55ecfd1cc3dabbe842f000eebd92bb9a7fa63cd601d313bdfb9e5d478f27cd4d",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/ninjari-ban-ban/wear.webp",
+      "realSource": "https://ogre.natalie.mu/media/news/music/2013/0320/DSC_5534.JPG?imdensity=1&impolicy=m&imwidth=750",
+      "fitReason": "2013「にんじゃりばんばん」公式静止MV資料・ナタリー東京ランウェイ実写・承認wear/flat/turnを照合。黒サテンの大きな短袖、赤黄青紫の稲妻/三角柄、黒の巻き襟と裾、左右黒スタッズ腕輪、長い茶髪と銀の額帯、縞靴下灰赤白靴。原資料は腕を曲げた姿勢だが承認中立展示。PON0°5×両LOD直接XYZ完全一致、人体寸法変更なし。袖中心・襟開口・袖付け内側、腕輪膜、髪根、靴上面のみ局所修正。実長袖口Y−4は緩い開口、既存外袖量感と稲妻柄を保全。衣装装飾面の隠れた根/縁のみ接合。長ズボン丈・幅は実衣装で人体脚長差ではない。背面は承認turnと既存model推定、源静止後面未確認。既存衣装展示小道具形状と操作は変更しない。 V5局所: 実画面黒い腰柄欠損はID624基布・748welt・716重ね灰パッチ。赤銀雷柄だけ外側布面投影・高密度化、不要灰重ねと浮いたwelt線除去、後髪上端をcapへ滑らかに連続化。非skirt/tailsの12部位全indexed geometry/material exact、頭髪前面額帯・全身・衣装など変更なし。",
+      "shoulderHeightEvidence": "2013「にんじゃりばんばん」公式静止MV資料・ナタリー東京ランウェイ実写・承認wear/flat/turnを照合。黒サテンの大きな短袖、赤黄青紫の稲妻/三角柄、黒の巻き襟と裾、左右黒スタッズ腕輪、長い茶髪と銀の額帯、縞靴下灰赤白靴。原資料は腕を曲げた姿勢だが承認中立展示。PON0°5×両LOD直接XYZ完全一致、人体寸法変更なし。袖中心・襟開口・袖付け内側、腕輪膜、髪根、靴上面のみ局所修正。実長袖口Y−4は緩い開口、既存外袖量感と稲妻柄を保全。衣装装飾面の隠れた根/縁のみ接合。長ズボン丈・幅は実衣装で人体脚長差ではない。背面は承認turnと既存model推定、源静止後面未確認。既存衣装展示小道具形状と操作は変更しない。 V5局所: 実画面黒い腰柄欠損はID624基布・748welt・716重ね灰パッチ。赤銀雷柄だけ外側布面投影・高密度化、不要灰重ねと浮いたwelt線除去、後髪上端をcapへ滑らかに連続化。非skirt/tailsの12部位全indexed geometry/material exact、頭髪前面額帯・全身・衣装など変更なし。",
+      "landmarks": [
+        "PON 5 body types all XYZ0 full/lite neutral",
+        "Original lightning patches and black crossing collar; real sleeve bulk, two independent studded bracelets, patterned drape, gathered black trouser hems",
+        "Silver headband over long chestnut hair, striped ankle sock and gray red white shoes; original display-only costume prop untouched"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 0.729,
+          "max": 0.734
+        },
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 54.168,
+          "max": 54.173
+        },
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 13.211,
+          "max": 13.213
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": 5.718,
+          "max": 5.861,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 20.159,
+          "max": 20.228,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.653,
+          "max": 1.687
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 3.041,
+          "max": 3.118,
           "bilateral": true
         }
       ]

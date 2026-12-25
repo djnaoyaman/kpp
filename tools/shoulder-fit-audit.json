@@ -1569,6 +1569,51 @@
       "openingReason": "Authentic oversized insulated puffer cuff and numerous stuffed spikes; opening positively surrounds the forearm with ample real clearance. Separate cuff part excludes decorative spike projections.",
       "source": "https://kassen.tokyo/wp-content/uploads/2026/12/kp_55940a648ce5_highlight_02.jpg",
       "visualEvidence": "Three KASSEN static official front, side and rear MV production stills and approved wear/flat/turn show white long inflated spike puffer coat, sculptural shoulder spikes not anatomy, authentic oversized open long cuff near hand, white separate spiked hood, red leggings white side stripe, cream ribbed separate leg warmers and chunky spiked boots. All canonical PON five parts full/lite exactly coordinate-equal 0° including red-mapped leg. Former leg multi overlays under wrong tag fixed without changing anatomy: side stripe same exact canonical surface via CPU/GL mode39, separate sock. Coat torso hidden side seam locally tucked inside actual sleeve to eliminate arm crossing; original external spikes/full coat volume preserved. Actual cuff opening type loose-drape due giant sleeve, Y19 true cuff only, rootParts ruff. Min four clearances 2.60864, center dx≤.941, dz≤2.332 within quarter of opening width/depth, roots≥11. External spike crest −5.21...−5.30 vs PON is genuine costume spikes; true anatomical shoulder unchanged; long sleeve cuffDelta +38.59...38.62. Same PON frame H188 dy−15.9 width114, check-frame exit0 scale2.133 recommended2.133, min6.921px."
+    },
+    {
+      "slug": "ninjari-ban-ban",
+      "rendererSHA256": "55ecfd1cc3dabbe842f000eebd92bb9a7fa63cd601d313bdfb9e5d478f27cd4d",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-ninjari-ban-ban-code.md",
+          "reviewSHA256": "908535509f6fbfdcc2ef365c81befadea124d1b7e5b104f183705071c12997a9",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-ninjari-ban-ban-visual.md",
+          "reviewSHA256": "36dc2f0ad51f3bbcd74feb1cc61a34a90db47d90ba5c33f8a17c58b35a15a5c4",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-ninjari-ban-ban-style.md",
+          "reviewSHA256": "f0b579b95dc74004e55d8fdd2889cdd1b07421ba70754205dcc2b22a357d21ee",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -4,
+      "poseDegrees": 0,
+      "poseReason": "PON neutral exact preserving approved neutral body; actual original MV has bent arms, but neutral display required.",
+      "openingType": "loose-drape",
+      "openingReason": "Source elbow-height roomy black short sleeves. Actual four-sided clearances >3 at Y−4; keep source bulk without shifting anatomy.",
+      "source": "https://ogre.natalie.mu/media/news/music/2013/0320/DSC_5534.JPG?imdensity=1&impolicy=m&imwidth=750",
+      "visualEvidence": "2013「にんじゃりばんばん」公式静止MV資料・ナタリー東京ランウェイ実写・承認wear/flat/turnを照合。黒サテンの大きな短袖、赤黄青紫の稲妻/三角柄、黒の巻き襟と裾、左右黒スタッズ腕輪、長い茶髪と銀の額帯、縞靴下灰赤白靴。原資料は腕を曲げた姿勢だが承認中立展示。PON0°5×両LOD直接XYZ完全一致、人体寸法変更なし。袖中心・襟開口・袖付け内側、腕輪膜、髪根、靴上面のみ局所修正。実長袖口Y−4は緩い開口、既存外袖量感と稲妻柄を保全。衣装装飾面の隠れた根/縁のみ接合。長ズボン丈・幅は実衣装で人体脚長差ではない。背面は承認turnと既存model推定、源静止後面未確認。既存衣装展示小道具形状と操作は変更しない。 V5局所: 実画面黒い腰柄欠損はID624基布・748welt・716重ね灰パッチ。赤銀雷柄だけ外側布面投影・高密度化、不要灰重ねと浮いたwelt線除去、後髪上端をcapへ滑らかに連続化。非skirt/tailsの12部位全indexed geometry/material exact、頭髪前面額帯・全身・衣装など変更なし。"
     }
   ],
   "legacyUnreviewedSlugs": [
