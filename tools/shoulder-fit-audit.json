@@ -1262,6 +1262,49 @@
       "poseReason": "Minimum rigid rotation of the canonical shoulder pivot to keep the actual wide kimono overskirt and black opera glove separate. At 4 degrees 76 full and 42 lite hand-skirt triangle pairs intersected; at 5 degrees all zero.",
       "source": "https://corporate.jp.sharp/news/150609-a.html",
       "visualEvidence": "Official June and November Sharp visuals and actual ASCII press still, approved wear compare: rounded teal/pink silk puff, red floral high open collar with gold-edged diagonal overlap, black floral obi, six colored stripes and front tulle, gold long rear hem and red lining, black opera gloves and gold patterned tights, lace-up shoes, stacked asymmetric temari. Exact PON head/neck/leg XYZ and rigid arms/hands, full/lite cuff rooted and no glove pinholes. Corrected real obi-tail and black lining interpenetrations; all garment and arm/hand intersections zero. Five directions native/matched and full/lite, high-resolution shoulders, actual PC/SP controls, three independent exact SHA reviews."
+    },
+    {
+      "slug": "kimi-no-mikata",
+      "rendererSHA256": "aaa1b4a338b48013656d3975f2158be4822902211be2a8daa86cf580f186eafa",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kimi-no-mikata-code.md",
+          "reviewSHA256": "f2a88acd29d95745e13f5a9e138309015fa79f812bd467019a7ea652050d6098",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kimi-no-mikata-visual.md",
+          "reviewSHA256": "770b71d652a72d49e98ae2c1f4301354d0b14087b08e9ab5d591fdcec74d719a",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kimi-no-mikata-style.md",
+          "reviewSHA256": "060ad2ae3a6f206deb3b26b16578219df7f10f88eb67e82d4ee442d0d1cd3d66",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -17,
+      "poseDegrees": 0,
+      "poseReason": "Actual short lightly-full silk blouse around rigid canonical 0° arms. All intersections zero after garment fit correction; no pose change needed. Standard near arm opening, not loose drape.",
+      "source": "https://www.billboard-japan.com/scale/news/00000062/62143/800x_sub_image145096.jpg",
+      "visualEvidence": "Billboard JAPAN MV stills 145096 group and 145094 arms raised; existing same-bathroom full-body still on Ameba (source chain not verified), approved wear/flat/turn secondary. Source pale rose silk blouse with short lightly full sleeve and cream lace cuff/front, matching shorts, bob, jewelry and white translucent lace-up platform boots; back not established by stills. Old sleeve width61.72/lowest Y−8.01 created visually shortened arm despite exact PON0° arm+hand. Final width50.10, bottom−14.79, same canonical hand-tipY32.75; visible arm length grows ≥16% without any body change. PON native H188 dy−15.9 now exactly same frame, external shoulder differs only +0.364–0.407% of viewport; actual cuff Y−17, root 816 each full/160 each lite, center dx≤.318,dz≤.270, four clearances≥1.496. Source shoulder actual modest volume; prior wide puff not faithful."
     }
   ],
   "legacyUnreviewedSlugs": [
