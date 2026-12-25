@@ -394,15 +394,7 @@
     },
     {
       "slug": "magical-castle-light-pink-2014",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": -16.2,
-      "rendererSHA256": "b64c8549fa4ab8c3a6383c8bf0ac63a75b6a3c510c2efbdb7d84be738a6c305e",
-      "source": "https://music.fanplus.co.jp/datas/article/3407/lp_6__SG_5234_590.jpg",
+      "rendererSHA256": "d21848ca8f9692ae428814fcae7cc60ac8787eb19ad0054359697024fedc7e05",
       "angles": [
         0,
         32,
@@ -411,29 +403,37 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
-          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-magical-castle-light-pink-2014-code.md",
+          "reviewSHA256": "367d90110ad53f4ad2e2c9acb5d1d17143736dc73e5cea47ff3b195d50e94092",
+          "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
-          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-magical-castle-light-pink-2014-visual.md",
+          "reviewSHA256": "172ef89dc50a417dbdbbac1a9ec4e68becca00c8c6c3365c291e18a7dd9db51e",
+          "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
-          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-magical-castle-light-pink-2014-style.md",
+          "reviewSHA256": "f47ff0df7d31ae5e0ee0e075ce70ca3a5922d2e01e7413cbf7c909d9e2af9e9e",
+          "status": "pass"
         }
       ],
-      "poseDegrees": 15,
-      "poseReason": "Existing rigid arm rotation retained to avoid broad skirt interference; no change to original bone lengths or cross-section radii."
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -18.8,
+      "poseDegrees": 10,
+      "poseReason": "The wide source light-up circle skirt needs a rigid canonical pose. At 8° hand-to-skirt broadphase candidate count840 even if triangle intersections0; 10° broadphase0. Adopt minimal guarded clearance with body unchanged and fitted source round puffs. Existing prior15° now reduced. Standard fitted short cuff with actual positive all-side margins, not hanging drape.",
+      "source": "https://music.fanplus.co.jp/datas/article/3407/lp_6__SG_5234_590.jpg",
+      "visualEvidence": "Fanplus stage photos SG_5234 and VG_5471, RO69 actual close-up, approved wear. Original bright pink round short puffs with light piping and blouse spiral motif, radial light stripes across full circle skirt, dark woven-gold underskirt edge, pink twin pointed-ear cap with luminous crossed bow, long straight/tapered blond-brown pigtails and pink Mary Janes. Canonical PON10° no body resizing; external actual puff crest y−36.25, same-scale PON, native +3.619–3.663pp due genuine tall hat/full wide skirt frame H195 dy−10.7. Cuff y−18.8 center≤1.071x/.164z, positive clearances≥1.488, roots1140/1140 full222/221 lite."
     },
     {
       "slug": "rune-boutique-runway-2011",
