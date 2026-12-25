@@ -1068,6 +1068,49 @@
       "source": "https://wmg.jp/kyary/news/69471",
       "visualEvidence": "Confirmed four event stills and September 23 Seibu exhibition PDF: two-tone salmon/cyan jacket and narrow above-knee skirt, fitted long sleeves with white gloves, white inset and gold buttons, striped soft bow, tilted cap, ash blonde bob, blue shoes with pink crossed straps. Reconnected canonical shoulder head and continuous cuffs; exact ordered PON anatomy, same native and PON scale, corrected panel normals and scarf folds, shoe strap contact. Three independent exact checks of five directions full/lite and PC/mobile. Rear seams are inferred. Final upper bodice loft joins sleeve without V-shaped shoulder seam gap, verified at high resolution.",
       "legOverlay": "Turquoise ankle socks overlay unchanged canonical porcelain legs."
+    },
+    {
+      "slug": "space-shower-awards-2016",
+      "rendererSHA256": "bebdde23ed28d1959e29bc22a29b603482bc36dfcbecbde95040fba5f5b822c6",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1800-space-code.md",
+          "reviewSHA256": "097581b6ed2ce9ce7db7ceb19e21152e5f0a329cecd9dd9b08421092bcd124c5",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1800-space-visual.md",
+          "reviewSHA256": "dc18802ee1b1432599386b1cfc609affe3370f71ed14c309fd7242b45552981a",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1800-space-style.md",
+          "reviewSHA256": "a44266597ed03b6e12be6f54d74f92d4f7bb25b523856d4f9d6510566628907b",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -16.5,
+      "poseDegrees": 9,
+      "poseReason": "Smallest tested rigid rotation around the original PON shoulder that clears the broad source-specific blue feather skirt. At 8 degrees full had 65 intersecting triangle pairs (38 hand tris); 9 degrees full/lite zero. No body stretching.",
+      "source": "https://prtimes.jp/main/html/rd/p/000000656.000002929.html",
+      "visualEvidence": "Official exhibition photo and 2016 award stills show metallic turquoise/blue dress, white collar, cosmetic ornaments, blue feather tiers, large rear bow, curled bob, pink cross strap shoes. Canonical shoulder crest, cuff and root restored; exact head/neck/leg and rigid arm/hand pose. True feather mesh width remains broad, locally parted to reveal hands without penetrations. Cosmetics and shoe straps attached, reduced lite third tier aligns silhouette. Cross-angle native and same-scale full/lite, high-resolution shoulder seam and PC/mobile controls. Rear and fabric details not visible are reconstructed. Solo compact framing corrected and 360-degree bounds verified; whole geometry and default framing identical to previous verified candidate."
     }
   ],
   "legacyUnreviewedSlugs": [
@@ -1137,7 +1180,6 @@
     "kabuki-bukkaeri-2019",
     "kabuki-izumo-okuni-2019",
     "icenomi-junihitoe-2015",
-    "space-shower-awards-2016",
     "crazy-party-night-birdcage-2015",
     "aquos-kimono-ballroom-2015"
   ],
@@ -1208,7 +1250,6 @@
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "space-shower-awards-2016": "466af89a24c3499098c6794166ec2f2f4fc58fb5225ab0e595be3046db2a2ef6",
     "crazy-party-night-birdcage-2015": "ec31de3b5ac7235c3e5083009a1948b8b1e5c463974e933877deaf3dad202b03",
     "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac"
   },
