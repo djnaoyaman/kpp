@@ -1,0 +1,3 @@
+AI 3D mesh and canonical anatomy reviewer
+space-theater-earth-2013 0c093c8bbcdf42ed13d6525dda60881970e0da62c4c7444a6577f5b3a1ddbc09 PASS
+独立再計測 root-review、PON頭首脚 exact、左右腕手=18°剛体のみ、full/lite residual max3.812e−6、旧34°→18°（16/17°手と裙交差、18°最小全件解消）。巨大な袋パフと白青地球裙の実物固有量感を保全、上中段を7.2%滑らか整形、下段幅107+維持。資料当時のBARKS/Natalie公演静止3＋承認着用/平置/回転を参照、背面推定。80衣装人体交差0、normal26群bad0。cuffY−18.7 余裕≥1.746081、dx≤.211/dz≤.081, root516/533 full・94/100 lite、銀靴左右XYZ/normal完全鏡像。V3からV4はframing tuple[-7.4,203,116]のみ、60測定（40distinct）min6.391px, scale1.975＝推奨、native crest差+6.120〜6.164% 可視地球衣装/巻触角高さのため。A-v3公表候補は独立完全互換、既存着用/平置/題字保持、費用0。

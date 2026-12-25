@@ -310,15 +310,7 @@
     },
     {
       "slug": "space-theater-earth-2013",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": -16.2,
-      "rendererSHA256": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
-      "source": "https://ogre.natalie.mu/media/news/music/2013/1124/kyary_live1123_08.jpg",
+      "rendererSHA256": "0c093c8bbcdf42ed13d6525dda60881970e0da62c4c7444a6577f5b3a1ddbc09",
       "angles": [
         0,
         32,
@@ -327,29 +319,37 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
-          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-space-theater-earth-2013-code.md",
+          "reviewSHA256": "8f654a84f980d71949a0349a0ef60f4b5908c680228c738b4ae272c9be153740",
+          "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
-          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-space-theater-earth-2013-visual.md",
+          "reviewSHA256": "c4a24b1eb1e3fe20b78e202357b19df390c68dc314bcc27fe8549653970dd9b1",
+          "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
-          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-space-theater-earth-2013-style.md",
+          "reviewSHA256": "4878f15d69ee8556115256dc1b562031e38270bd64a62880d84ccf27132f1a3a",
+          "status": "pass"
         }
       ],
-      "poseDegrees": 34,
-      "poseReason": "Existing rigid arm rotation retained to avoid broad skirt interference; no change to original bone lengths or cross-section radii."
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -18.7,
+      "poseDegrees": 18,
+      "poseReason": "Original BARKS Isehara 2013 stage photo and two Natalie Omiya 11/23 static stills, approved wear/flat/turn secondary. Genuine enormous crumpled blue bag puffs, white chest frill, round blue/white bundle skirt, tall curled antenna crown, curled chestnut twin hair, silver boots. Body PON5 stays exact full/lite; old 34° pose judged excessive and lowered by source. Original skirt verses pose0/8/12/16/20/24 showed hand collisions 1357/575/475/223/34/0 full; only after narrow upper-mid bag by 7.2% smoothly and correct inner leg clearance, pose16 137 hits,17 68/24 full/lite,18 first both 0; actual source dress genuine lower width remains 107+ units, no body scale or length change. 18° needed, body residual<3.82e−6. True cuff Y−18.7 full/lite center dx≤.211 dz≤.081 and each clearance≥1.746; roots≥94. Same-scale shoulder crest−.15 to−.231 vs PON. Native +6.120–6.164 percentage points from optimal tall antenna framing H203 dy−7.4 width116 (minimum 6.391px all poses/frames; official check-framing exit 0, scale1.975 exactly recommended), not anatomical shoulder height.",
+      "source": "https://new-img.barks.jp/image/review/1000094210/002.jpg",
+      "visualEvidence": "Original BARKS Isehara 2013 stage photo and two Natalie Omiya 11/23 static stills, approved wear/flat/turn secondary. Genuine enormous crumpled blue bag puffs, white chest frill, round blue/white bundle skirt, tall curled antenna crown, curled chestnut twin hair, silver boots. Body PON5 stays exact full/lite; old 34° pose judged excessive and lowered by source. Original skirt verses pose0/8/12/16/20/24 showed hand collisions 1357/575/475/223/34/0 full; only after narrow upper-mid bag by 7.2% smoothly and correct inner leg clearance, pose16 137 hits,17 68/24 full/lite,18 first both 0; actual source dress genuine lower width remains 107+ units, no body scale or length change. 18° needed, body residual<3.82e−6. True cuff Y−18.7 full/lite center dx≤.211 dz≤.081 and each clearance≥1.746; roots≥94. Same-scale shoulder crest−.15 to−.231 vs PON. Native +6.120–6.164 percentage points from optimal tall antenna framing H203 dy−7.4 width116 (minimum 6.391px all poses/frames; official check-framing exit 0, scale1.975 exactly recommended), not anatomical shoulder height."
     },
     {
       "slug": "space-theater-white-2013",
