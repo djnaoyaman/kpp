@@ -3,7 +3,6 @@
   "referenceRendererSHA256": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
   "legacyUnreviewedRendererSHA256": {
     "ponponpon": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
-    "candy-candy": "508e1fb2b2c0def898ef4ba0dcf6a3650cae3216b31f82c538f561d807d52d42",
     "fashion-monster": "998320e454565867976cc2e3e74a9bde4e3e60ce131dab4f6e7cc258dfcd5722",
     "kimi-100": "ac07ed329c141671f15d89d39f00a3778b8af54c50ebcdcd34db4a5c107ab57c",
     "furisodation": "5211334aee3852b9a6fa16d697c16677690a0dc09436c9d1aa731cdf6630b967",
@@ -4057,6 +4056,110 @@
           "measure": "nativeCrestDelta",
           "min": 1.699,
           "max": 1.88,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "candy-candy",
+      "rendererSHA256": "b2275606200f64ae251f089c637e3abbf7a8ed6ba6be3a45c4bc0b5c644c6b65",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/candy-candy/wear.webp",
+      "realSource": "https://www.fashionsnap.com/article/2013-02-28/kyary-pamyupamyu-costume/#lg=1&slide=21",
+      "fitReason": "FASHIONSNAP実衣装展・原MV静止画・実展示来訪写真および承認wear/flat/turn。巨大桃樹脂リボン、赤茶の長い三つ編み、赤スパンコールのセーラー襟・白三本線・赤ハート、桃青交互の樹脂花弁と桃インナー、桃ロングブーツ。原ポーズと既承認中立展示を区別。PON頭首脚5×両LODの該当3部XYZ0、腕手は同肩ピボットから6°剛体（4°full手16交差、6°full/lite0）、残差≤3.72e−6、身体寸法変更なし。旧ピンクイヤリングを人体headタグからheadAccessoryへ分離、旧lite head/neck LODのみ正規化。真パフ袖口Y−10は実衣装のゆったり短袖、min四方1.8653、center≤.565/.082、根≥149。赤白セーラー後襟と袖縁の接続、樹脂花弁のボリュームは保持、内裾だけ脚クリア。髪の根/首周り局所クリア、耳飾り左右独立1組ずつ、桃ブーツカラー開口と左右鏡像正規化、元の素材/ヒール/全体形保持。別展示のトーストは従来選択時のみ、初期item0。背面写真未確認、承認turn推定。",
+      "shoulderHeightEvidence": "FASHIONSNAP実衣装展・原MV静止画・実展示来訪写真および承認wear/flat/turn。巨大桃樹脂リボン、赤茶の長い三つ編み、赤スパンコールのセーラー襟・白三本線・赤ハート、桃青交互の樹脂花弁と桃インナー、桃ロングブーツ。原ポーズと既承認中立展示を区別。PON頭首脚5×両LODの該当3部XYZ0、腕手は同肩ピボットから6°剛体（4°full手16交差、6°full/lite0）、残差≤3.72e−6、身体寸法変更なし。旧ピンクイヤリングを人体headタグからheadAccessoryへ分離、旧lite head/neck LODのみ正規化。真パフ袖口Y−10は実衣装のゆったり短袖、min四方1.8653、center≤.565/.082、根≥149。赤白セーラー後襟と袖縁の接続、樹脂花弁のボリュームは保持、内裾だけ脚クリア。髪の根/首周り局所クリア、耳飾り左右独立1組ずつ、桃ブーツカラー開口と左右鏡像正規化、元の素材/ヒール/全体形保持。別展示のトーストは従来選択時のみ、初期item0。背面写真未確認、承認turn推定。",
+      "landmarks": [
+        "PON head neck leg exact; both arms/hands rigid 6° same shoulder pivot, minimum tested sufficient angle",
+        "Original giant pink bow, reddish braids and paired pink earrings, red sequined sailor top and stripes/heart, molded pink/blue skirt petals",
+        "Original long pink patent boots with mirrored XYZ/normals, separate toast stage prop retained only when selected"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.394,
+          "max": 1.405
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 4.178,
+          "max": 4.188
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": -2.189,
+          "max": -2.187
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": 2.468,
+          "max": 2.54,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 12.168,
+          "max": 12.189,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 2.553,
+          "max": 2.587
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 4.583,
+          "max": 4.622,
           "bilateral": true
         }
       ]

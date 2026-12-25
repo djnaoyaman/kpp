@@ -1658,6 +1658,51 @@
       "poseReason": "Measured minimum rigid angle 11° for body-clearance from authentic package skirt in both full/lite; PON shoulder pivot fixed, no body dimension changes.",
       "source": "https://www.fashionsnap.com/article/2013-02-28/kyary-pamyupamyu-costume/#lg=1&slide=5",
       "visualEvidence": "実衣装展示FASHIONSNAP/Fashion Press公式静止写真およびApple静止MV画、既承認wear/flat/turn。大きなピンクサテンリボン、金茶ボブ、黒縁ラベンダー円盤型肩装飾と黒まつ毛、実菓子パッケージ4段のふくらみ、黒ベルト、ミント色タイツ、ピンク編み上げ靴。原MVの腕は曲げ姿勢、承認中立。現行PON0°では手と菓子裾の貫通多数。角度sweep 9°full124以上、10°full0だがlite12、11°両LOD0。PON頭首脚XYZ0、左右腕手は既存肩ピボットから厳密11°剛体、全残差<.000004、形状変更なし。菓子袋体積・模様・大きな肩円盤は実造形を維持。真袖は円盤と別の下袖でY−21、全方余裕≥.8486、中心≤1.253/.054、根≥85、通常開口を適用。実衣装の円盤外肩−2.685..−2.335、真袖頂+3.169..3.251は部位の違いで体型差ではない。円盤/袋/裾長保持、腰飾りの接続、靴・編上げ左右完全鏡像。原書籍は選択式solo、初期表示item0は本なし（従来仕様）、別操作維持。背面実写真未確認、承認turn推定。 V7後面のみ: 原実物資料は前斜まで、承認turn後頭覆いに基づく非公式推定桃サテン一続きの後頭面を左右の正規既存サッシュ後側中央シームに同XYZで連結。前布、結び目、髪そのもの、衣装・人体等15非bow部位と旧bow全組geometry/material exact。"
+    },
+    {
+      "slug": "candy-candy",
+      "rendererSHA256": "b2275606200f64ae251f089c637e3abbf7a8ed6ba6be3a45c4bc0b5c644c6b65",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-candy-candy-code.md",
+          "reviewSHA256": "3538a6b93a7bc792459ed2c5815b04564691dae7a16941dd6fe8754d0a02ae19",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-candy-candy-visual.md",
+          "reviewSHA256": "cd69afb2ec55dab3836c8013510a7ccaf15459a89a645a017bf78b43920476bd",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-candy-candy-style.md",
+          "reviewSHA256": "2c64fda10aecba8599063d4928be26ad820c256c6b1a7678b20722b11a294d4e",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -10,
+      "poseDegrees": 6,
+      "poseReason": "Source skirt molded petal flourish requires modest rigid shoulder pose. Sweep 4° full hand16 hits, 6° both LOD zero. Direct PON shoulder pivot and limb volume retained.",
+      "openingType": "loose-drape",
+      "openingReason": "Actual red sequined elbow-height puff sleeves with wide band have positive four-sided clearance at Y−10≥1.865; keep source sleeve volume, not anatomy.",
+      "source": "https://www.fashionsnap.com/article/2013-02-28/kyary-pamyupamyu-costume/#lg=1&slide=21",
+      "visualEvidence": "FASHIONSNAP実衣装展・原MV静止画・実展示来訪写真および承認wear/flat/turn。巨大桃樹脂リボン、赤茶の長い三つ編み、赤スパンコールのセーラー襟・白三本線・赤ハート、桃青交互の樹脂花弁と桃インナー、桃ロングブーツ。原ポーズと既承認中立展示を区別。PON頭首脚5×両LODの該当3部XYZ0、腕手は同肩ピボットから6°剛体（4°full手16交差、6°full/lite0）、残差≤3.72e−6、身体寸法変更なし。旧ピンクイヤリングを人体headタグからheadAccessoryへ分離、旧lite head/neck LODのみ正規化。真パフ袖口Y−10は実衣装のゆったり短袖、min四方1.8653、center≤.565/.082、根≥149。赤白セーラー後襟と袖縁の接続、樹脂花弁のボリュームは保持、内裾だけ脚クリア。髪の根/首周り局所クリア、耳飾り左右独立1組ずつ、桃ブーツカラー開口と左右鏡像正規化、元の素材/ヒール/全体形保持。別展示のトーストは従来選択時のみ、初期item0。背面写真未確認、承認turn推定。"
     }
   ],
   "legacyUnreviewedSlugs": [

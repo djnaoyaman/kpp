@@ -1,0 +1,3 @@
+AI 3D mesh and canonical anatomy reviewer
+candy-candy b2275606200f64ae251f089c637e3abbf7a8ed6ba6be3a45c4bc0b5c644c6b65 PASS
+独立再計測 root-review-v5：PON頭首脚 両LOD XYZ0、両腕手は肩pivot固定6°剛体のみ、残差≤3.7102e−6、4°full16交差→6°両ゼロ（担当pose sweep）。90 body/cloth pairs0、28法線群zero/bad0、実袖口Y−10 四方余裕min1.865393949、dx≤.564458 dz≤.081018、根≥149。左右boot鏡面XYZ/normal exact、400全身・トースト選択・各solo画角min5.406px。現rendererは手続き型のみ、旧hybrid誤認（角度未渡しNaN）訂正。FASHIONSNAP実衣装展示写真・公式MV静止画・展示来場者写真と承認wear/flat/turnを比較、赤スパンコールパフ、赤白セーラー襟/白カフ、胸ハート、桃大リボン・赤茶巻髪、桃青花弁量、桃色靴、左右耳飾りを維持。実袖と衣装量感を人体差扱いしない。襟・縁・髪根・靴口を局所修正、トースト既存選択式と初期item0を維持、背面実物写真未確認・承認推定。幾何PASSのみ、別独立style/visualでactual全方向・選択/保存の必須ゲートを完結させる。費用0。
