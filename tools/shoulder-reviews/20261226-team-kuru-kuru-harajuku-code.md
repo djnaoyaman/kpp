@@ -1,0 +1,3 @@
+AI 3D mesh and canonical anatomy reviewer
+kuru-kuru-harajuku 29ee01ab7b06c93e9eb158bddd5ba6711d377d222d179f404d98d432b4a61575 PASS
+独立再計測（root-review/）full/lite PON頭首脚XYZ exact、腕手は既存肩pivotの左右対称8°剛体回転 residual≤3.834e−6、体格/長さ/太さを変えず。0°では広裙へ実干渉、4/6°も近接し最小8°。実資料公式ASOBISYSTEM静止2と承認着用/平置/回転、CPU三方向を独立実見、尖った肩翼・丸短袖は実衣装意匠、桃グリッター二段非対称裙・青リボン・編み髪・青靴下/桃靴保全、背面推定。承認着用は中立でflatにマイク別体、元の握り手を捨てて同一人体へ戻すためマイクは宙浮き防止し単体展示（既存意匠/閲覧ボタン保持、説明を追加）。90 body-cloth＋18 extra ankle-cloth交差all0、30 normal groups bad0、袖Y−22余裕min1.015373、dx≤.311,z≤.221、左右root1859/1855 full・393/388 lite。靴靴下厳密鏡像。通常/solo 60画角 min10.34px、native framing 2.133＝推奨。機能の変更は承認された中立/単体操作に限定、A-v3と衣装素材を保全。追加費用0。

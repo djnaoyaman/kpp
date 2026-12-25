@@ -1436,6 +1436,49 @@
       "poseReason": "Source raised angular short cap with fitted pink trim; canonical PON0° unchanged, real outer garment shape rather than anatomical shoulder. Cuff clearances positive, normal fitted upper arm opening.",
       "source": "https://i.ytimg.com/vi/f712UmUYHyA/hq2.jpg",
       "visualEvidence": "Official public MV still hq2 (face/shoulder/upper arm), existing linked full-frame fan-blog still (image contains subtitles and is secondary; original chain unverified), approved wear/flat/turn. Original visible arms seemed long because shoulder cap was high/overwide and opening ended at y−24.24 almost exactly at PON arm origin. All body canonical XYZ had already matched full pose0 and arms/hands/legs matched lite. New yellow wing cap retains raised sharp outer edge, crest−40.335 (original−43.680; PON puff−36.25), width48.52 vs old57.98. Real pink upper arm cuff now y−19.86, hand max32.75 unchanged; visible vertical arm span56.99→52.61 (−7.7%) with no body shortening. Cuff measured y−21 center dx≤.254,z≤.176, all four margins≥1.680, root413/413 full,83/83 lite. Common body reference frame at matched scale, native frame H195 dy−10.2 chosen to fit tall triangle head ornaments and very wide skirt, native crest +1.7894–1.8238pp difference justified by source angular shoulder."
+    },
+    {
+      "slug": "kuru-kuru-harajuku",
+      "rendererSHA256": "29ee01ab7b06c93e9eb158bddd5ba6711d377d222d179f404d98d432b4a61575",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kuru-kuru-harajuku-code.md",
+          "reviewSHA256": "dc4d8ab52dc1988952b2c28c625d3bc3a348635a087426592a8594dd98a4577f",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kuru-kuru-harajuku-visual.md",
+          "reviewSHA256": "3481a7e340c78431c88d2680b10a0b29ead889c349775a9a73fec780f20a1ce3",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kuru-kuru-harajuku-style.md",
+          "reviewSHA256": "579de1ee0a1807f0ab3d44baa9ee2b0933a3b76722614a011e010d70c3912537",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -22,
+      "poseDegrees": 8,
+      "poseReason": "Official ASOBISYSTEM 2025 live static stills 1YY3280/1YY3483 and current approved wear/flat/turn. The original pointed glitter shoulder wings and round short sleeves are garment structure, not anatomical shoulders. Original bent microphone arm and custom grip hand were not canonical; head had missing ears. Full/lite body now matches PON at symmetrical rigid 8° (max coordinate residual 3.84e-6), with no scale or body-length change. At 0° hand/skirt and arm/skirt intersected 495/243 full; at 4° and 6° broadphase nearby pairs remained; 8° first both clear beyond broadphase. At cuff Y−22 standard opening: root ≥388, dx≤.311, dz≤.221 and all four clearances≥1.015. Source pointed external crest ~9 units above PON puff is intentional, original preserved rather than flattened.",
+      "source": "https://asobisystem.com/wp-content/uploads/2025/07/1YY3280-scaled.jpg",
+      "visualEvidence": "Official ASOBISYSTEM 2025 live static stills 1YY3280/1YY3483 and current approved wear/flat/turn. The original pointed glitter shoulder wings and round short sleeves are garment structure, not anatomical shoulders. Original bent microphone arm and custom grip hand were not canonical; head had missing ears. Full/lite body now matches PON at symmetrical rigid 8° (max coordinate residual 3.84e-6), with no scale or body-length change. At 0° hand/skirt and arm/skirt intersected 495/243 full; at 4° and 6° broadphase nearby pairs remained; 8° first both clear beyond broadphase. At cuff Y−22 standard opening: root ≥388, dx≤.311, dz≤.221 and all four clearances≥1.015. Source pointed external crest ~9 units above PON puff is intentional, original preserved rather than flattened."
     }
   ],
   "legacyUnreviewedSlugs": [

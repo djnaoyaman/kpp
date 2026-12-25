@@ -24,7 +24,6 @@
     "maybe-baby": "6c92454dfdcc699853651b95030b3e4657e99210310936323f17e6059d35717a",
     "isshindoutai": "356ae4d4d80cb88edb18cbcaa0b005529f874f357788cc5b623dc9bd7399e2d9",
     "oedoedo": "71cfcd3b47e2eea82ba75dac5a649ffc3aac1b075adbaccc24804d359ed4d23d",
-    "kuru-kuru-harajuku": "c2a2c6afc4901a3ea987aa446677933d4d48b4259ad287794a6ae9bb25e6cfe2",
     "dreamin-dreamin": "424a3ae6daf0887dea6aaac8537102449b89d6fa9f3b2dc63fbb65d7fd2a82b8",
     "genjitsu-tohi": "7d6fed6be2369c0effd616802c0e07c3d7d25ed89834761207e8c32f6c6aff19",
     "focus-focus": "e691039eda6f7d6e4a8094e6caded4fbbc3dfeec8a4aef28c20fc1623397d9c4",
@@ -3336,6 +3335,110 @@
           "measure": "nativeCrestDelta",
           "min": 1.78,
           "max": 1.84,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "kuru-kuru-harajuku",
+      "rendererSHA256": "29ee01ab7b06c93e9eb158bddd5ba6711d377d222d179f404d98d432b4a61575",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/kuru-kuru-harajuku/wear.webp",
+      "realSource": "https://asobisystem.com/wp-content/uploads/2025/07/1YY3280-scaled.jpg",
+      "fitReason": "Official ASOBISYSTEM 2025 live static stills 1YY3280/1YY3483 and current approved wear/flat/turn. The original pointed glitter shoulder wings and round short sleeves are garment structure, not anatomical shoulders. Original bent microphone arm and custom grip hand were not canonical; head had missing ears. Full/lite body now matches PON at symmetrical rigid 8° (max coordinate residual 3.84e-6), with no scale or body-length change. At 0° hand/skirt and arm/skirt intersected 495/243 full; at 4° and 6° broadphase nearby pairs remained; 8° first both clear beyond broadphase. At cuff Y−22 standard opening: root ≥388, dx≤.311, dz≤.221 and all four clearances≥1.015. Source pointed external crest ~9 units above PON puff is intentional, original preserved rather than flattened. Approved standing display also shows neutral hands, with mic separately in flat-lay. Neutral 3D outfit default without mic; existing white mic selectable as solo, no unsupported floating or custom grip hand. Source posterior not documented, inferred from approved turn.",
+      "shoulderHeightEvidence": "Official ASOBISYSTEM 2025 live static stills 1YY3280/1YY3483 and current approved wear/flat/turn. The original pointed glitter shoulder wings and round short sleeves are garment structure, not anatomical shoulders. Original bent microphone arm and custom grip hand were not canonical; head had missing ears. Full/lite body now matches PON at symmetrical rigid 8° (max coordinate residual 3.84e-6), with no scale or body-length change. At 0° hand/skirt and arm/skirt intersected 495/243 full; at 4° and 6° broadphase nearby pairs remained; 8° first both clear beyond broadphase. At cuff Y−22 standard opening: root ≥388, dx≤.311, dz≤.221 and all four clearances≥1.015. Source pointed external crest ~9 units above PON puff is intentional, original preserved rather than flattened.",
+      "landmarks": [
+        "Canonical PON head/neck/arm/hand/leg full/lite, bilateral 8° rigid pose only; restored ears and canonical LOD",
+        "Pink glitter angular shoulder wings, round short sleeves, asymmetric skirt, turquoise bow trim and twin braids",
+        "White microphone separate solo, white/pink platforms and turquoise socks exact bilateral mirror"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.62,
+          "max": 1.64
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 40.5,
+          "max": 40.52
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 4.3,
+          "max": 4.32
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -9.09,
+          "max": -8.99,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": -3.22,
+          "max": -3.18,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": -2.15,
+          "max": -2.11
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": -4.84,
+          "max": -4.78,
           "bilateral": true
         }
       ]
