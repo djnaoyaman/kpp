@@ -981,6 +981,50 @@
       ],
       "poseDegrees": 3,
       "poseReason": "Three degree rigid rotation about canonical shoulder only, needed to clear the authentic rounded cuboid skirt; no change to limb lengths/thickness, shoulder pivots, head, neck, legs."
+    },
+    {
+      "slug": "full-control-tokyo-2013",
+      "rendererSHA256": "be77a7d0b8df3c6464d755315c99ba60830cb8e77a66aa65dd77543ed1788b6d",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1600-full-control-code.md",
+          "reviewSHA256": "670ba00ba6820c5c6150e3426e4577bab6180682dddd0830c4120df8d15b16a2",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1600-full-control-visual.md",
+          "reviewSHA256": "2db9e07c7f7841893dccc1bf403722152f9ae55728c8359028e7a67674f55fbe",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1600-full-control-style.md",
+          "reviewSHA256": "f3c893304f79ffffd63d69a4dfc6128ed78df6fc7b141b60e094c4eefa6a935d",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -17,
+      "poseDegrees": 6,
+      "poseReason": "Smallest tested rigid rotation around the canonical PON shoulder pivot preserving exact limb dimensions, clearing the genuine bell-shaped pink skirt with both hands and fitted forearm guards.",
+      "legOverlay": "Red shin guards are modeled over canonical porcelain legs; neither calf dimension nor leg vertex positions are changed.",
+      "source": "https://prtimes.jp/main/html/rd/p/000000064.000001475.html",
+      "visualEvidence": "2013 event photographs and approved wear compared; raised and reshaped genuine translucent balloon puffs with rooted collar and cuff, waist and above-knee wavy petticoat; both arms and fitted guards rotate rigidly six degrees, preserving PON anatomy. Both wrist and shin gold bow attachment checked, original foil pinwheels and back obi preserved. Full/lite five directions, native and equal PON scale; tall pink head ribbon retained without crop. Three exact independent reviews and PC/mobile rotation."
     }
   ],
   "legacyUnreviewedSlugs": [
@@ -1050,7 +1094,6 @@
     "kabuki-bukkaeri-2019",
     "kabuki-izumo-okuni-2019",
     "icenomi-junihitoe-2015",
-    "full-control-tokyo-2013",
     "seibu-kpp-train-2016",
     "space-shower-awards-2016",
     "crazy-party-night-birdcage-2015",
@@ -1123,7 +1166,6 @@
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "full-control-tokyo-2013": "d8e299cd2b63662cd2b9febe2e0b8365c97f85598d4ea5cf43a30aaefb7394ea",
     "seibu-kpp-train-2016": "da507a7b275effc2342b08d500deda41fb510f508fb65be09fdd131119c5d01f",
     "space-shower-awards-2016": "466af89a24c3499098c6794166ec2f2f4fc58fb5225ab0e595be3046db2a2ef6",
     "crazy-party-night-birdcage-2015": "ec31de3b5ac7235c3e5083009a1948b8b1e5c463974e933877deaf3dad202b03",

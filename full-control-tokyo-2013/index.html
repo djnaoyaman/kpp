@@ -482,6 +482,14 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
+   }else if(['arm','hand','guard'].includes(part)){
+    // Preserve the canonical anatomy: only rotate the whole arm and the fitted gauntlet
+    // around the original fixed shoulder by the smallest source-compatible clearance angle.
+    const a=6*PI/180,dx=x-s*17.153,dy=y+24.827;
+    p[0]=s*17.153+dx*cos(a)+s*dy*sin(a);p[1]=-24.827+dy*cos(a)-s*dx*sin(a);
+   }else if(part==='hat'){
+    // Actual fabric bow sits on the crown rather than above it.
+    p[1]=y+.8;
    }else if(part==='shoe'){
     p[0]=s*8.811+(x-s*11.7)*.85;p[2]=z*.90;
    }
@@ -648,12 +656,12 @@ function makeCostume(lite){
    return [S*axis+(x-S*m)*w,y-2.4*bell(y-45,14),cz+(z*.88-cz)*(.824+.024*bell(y-52,7)-.015*bell(y-75,7))]};
   shape([[17,10,0,9.9,10,.6],[26,10.01,-.2,9.44,9.86,.57],[31,10.08,.04,9.13,9.64,.8],[36.47,10.29,.34,8.7,9.14,.94],[42.35,10.34,.43,7.63,8.5,.99],[48,10.71,1.14,6.44,7.2,.98],[52,10.83,1.66,5.83,6.04,.99],[55,10.9,1.82,5.61,5.95,.97],[58.67,11.22,.95,5.2,5.42,.93],[63.6,11.98,-.31,5.84,6.14,1],[68.43,12.4,-1.35,6.07,6.39,1],[73.1,12.61,-1.47,5.59,5.83,1],[77.55,12.78,-1.12,4.76,4.87,1],[82.15,12.78,-.6,3.76,4.11,.96],[89,12.78,0,3.46,3.81,.77]],porcelain,.1,42,3,canonicalLeg);mirror=1;
   // Red forearm guards, use the same arm centerline, smooth tapered cloth.
-  part='ruff';mirror=s;shape(armRows.slice(5).map(([y,x,z,r,q])=>[y,x,z,r+.57,q+.57]),red,.23,40,4,(x,y,z)=>[s*x,y,z]);mirror=1;
+  part='guard';mirror=s;shape(armRows.slice(5).map(([y,x,z,r,q])=>[y,x,z,r+.73,q+.73]),red,.23,40,4,(x,y,z)=>[s*x,y,z]);mirror=1;
   for(let j=0;j<3;j++){let y=[1,10,19][j],x=[24.6,28.2,31.3][j]*s,z=[3.8,5.0,6.5][j];
    bowSmall(x,y,z,1.5,1.1,s);}
   // Red shin guards are not extra calves: fitted over the standard leg geometry.
   part='leg';mirror=s;shape(legRows.filter(r=>r[0]>65).map(([y,x,z,rx,rz])=>[y,x,z,rx+.5,rz+.5]),red,.20,42,4,(x,y,z)=>[s*x,y,z]);mirror=1;
-  for(let j=0;j<3;j++)bowSmall(s*9.0,72+8.5*j,4.5,1.75,1.15,s);
+  for(let j=0;j<3;j++)bowSmall(s*9.0,72+8.5*j,[3.35,2.55,2.75][j],1.75,1.15,s);
   part='shoe';const x=s*11.7;
   // High-top tabi inspired sneaker: a flattened toe-box, ankle upper, distinct stable sole and toe split.
   grid(96,42,(a,t)=>{let yy=89.2+9.0*t,rx=4.8+1.2*sin(PI*.84*t),rz=5.8+4.4*t,zz=2.9+3.0*t;return [x+rx*sin(a),yy,zz+rz*cos(a),a/TAU,t,1]},red,15,.22);
@@ -676,22 +684,25 @@ function makeCostume(lite){
  part='tails';
  for(let j=0;j<7;j++)grid(50,65,(a,t)=>{let q=j*TAU/7,r=2.9*(1-.62*t),x=2.2*sin(q)+1.6*sin(t*TAU+q),y=-63+25*t+2*sin(t*PI+q),z=-8.7-5.4*sin(t*PI/2)-2.1*cos(q)+2.1*sin(t*TAU+q);return [x+r*cos(a),y+.64*r*sin(a)*cos(q),z+r*sin(a),a/TAU,t,.97]},j%2?hair:light,5,.24);
  // Body: shiny fitted pink bodice, V-neck, wide bright silk puffs.
- const br=[[-37,5.5,5.7],[-33,11.6,8.3],[-27,16.0,10.1],[-18,14.7,10.2],[-9,12.1,9.4],[.3,14.1,10.9]];
- const bod=(a,t,lift=0)=>{let [y,w,z]=interp(br,t),f=.13*cos(16*a+4*t)+lift;return [(w+f)*sin(a),y,(z+f)*cos(a),a/TAU,t,.98]};
+ // Fitted bodice on the fixed shoulder/neck, with the rounded front collar shown in the 2013 stills.
+ const br=[[-38.38,7.3,6.8],[-33.8,11.9,8.5],[-28.6,15.3,10.0],[-20.3,14.1,10.0],[-12.8,12.1,9.4],[-3.4,14.1,10.9]];
+ const bod=(a,t,lift=0)=>{let [y,w,z]=interp(br,t),f=.13*cos(16*a+4*t)+lift;return [(w+f)*sin(a),y+3.0*max(0,cos(a))**2*(1-t)**3,(z+f)*cos(a),a/TAU,t,.98]};
  part='bodice';grid(144,72,bod,hot,15,.24);
- // neckline V: dense raised pink binding at center.
- for(const sg of [-1,1])grid(64,30,(a,t)=>{let w=(a/TAU-.5)*.09;return bod(sg*(.75-.73*t)+w,.11+.48*t,.40)},rose,0,.30);
+ // Narrow binding follows the true collar; pinwheels re-use the same fitted bodice loft.
+ grid(128,10,(a,t)=>bod(a,.035*t,.38),rose,0,.28);
  for(const s of [-1,1]){
   part='ruff';
-  grid(132,80,(a,t)=>{let b=PI*(.00001+.99998*t),r=sin(b)**.61,rib=1+.041*cos(7*a+2*t)*sin(PI*t)**.4;let cx=s*(17.3+2.7*t),cy=-34.5+22*t;
-   return [cx+11.7*r*rib*sin(a),cy+(1.5+2.2*r)*cos(a),1.0+(10.2*r*rib)*cos(a),a/TAU,t,.97+.03*cos(7*a)]},pinkSilk,0,.30);
-  grid(100,28,(a,t)=>{let r=4.35+.6*sin(17*a)*sin(PI*t)+.38*sin(PI*t);return [s*20.0+r*sin(a),-13.2+2.4*t+.35*cos(17*a),1.0+(4.5+.5*sin(17*a))*cos(a)]},rose,15,.20);
+  // Real translucent puff: upper attachment overlaps the bodice, expands outwards gently,
+  // then closes on the upper arm instead of a separate spherical shoulder cap.
+  const sr=[[-36.25,17.5,.05,.62,.75],[-35.1,17.8,.04,4.5,4.8],[-32.1,18.7,.08,8.6,8.1],[-27.3,19.2,.12,10.1,10.1],[-22.9,19.25,.11,9.0,8.7],[-19.8,19.15,.08,6.15,5.8],[-17.15,19.6,.08,4.75,4.65]];
+  grid(132,74,(a,t)=>{let [y,x,z,rx,rz]=interp(sr,t),rib=.36*cos(11*a+3*t)+.23*sin(17*a-1.6*t);return [s*x+(rx+rib)*sin(a),y+.16*cos(7*a+2*t)*sin(PI*t),(rz+rib)*cos(a)+z,a/TAU,t,.97+.025*cos(7*a)]},pinkSilk,0,.30);
+  grid(100,28,(a,t)=>{let r=4.95+.35*sin(17*a)*sin(PI*t)+.30*sin(PI*t);return [s*(19.6+.32*t)+r*sin(a),-17.45+1.75*t+.18*cos(17*a),.08+(4.83+.25*sin(17*a))*cos(a)]},rose,15,.20);
  }
  // Gold spirals are part of the red-orange obi at the waist, not logos.
  part='bodice';
- grid(144,30,(a,t)=>[(13.4+.25*sin(PI*t))*sin(a),-10+11*t,(10.4+.22*sin(PI*t))*cos(a),a/TAU,t],0xe24b31,17,.35);
+ grid(144,30,(a,t)=>[(13.4+.25*sin(PI*t))*sin(a),-13.6+10.95*t,(10.4+.22*sin(PI*t))*cos(a),a/TAU,t],0xe24b31,17,.35);
  for(let i=0;i<7;i++){let a0=i*TAU/7;let points=[];
-  for(let j=0;j<=60;j++){let u=j/60,phi=TAU*1.55*u,r=.02+.18*u,a=a0+r*cos(phi),y=-4.5+4.05*u*sin(phi);points.push([13.9*sin(a),y,10.82*cos(a)])}
+  for(let j=0;j<=60;j++){let u=j/60,phi=TAU*1.55*u,r=.02+.18*u,a=a0+r*cos(phi),y=-8.25+4.05*u*sin(phi);points.push([13.9*sin(a),y,10.82*cos(a)])}
   for(let j=1;j<points.length;j++)cord(points[j-1],points[j],.20,gold,.33);
  }
  // Tied large red bow at the back, photographed from behind.
@@ -700,12 +711,12 @@ function makeCostume(lite){
    return [cx+sg*l,cy+(h*f*sin(a))*rib-tilt*l,cz+d*f*cos(a)+.28*l,a/TAU,t,1]},col,15,.32)
  }
  for(const sg of [-1,1]){
-  ribbon(0,-4.5,-11.5,13.2,5.1,3.1,0xd84030,sg,.12);
-  grid(36,60,(a,t)=>{let q=a/TAU-.5;return [sg*(1.1+8.5*t)+4.1*q,-2+17*t+1.8*q*q,-12.6-1.3*t+.6*sin(PI*t),a/TAU,t,1]},red,17,.29);
+  ribbon(0,-8.25,-11.5,13.2,5.1,3.1,0xd84030,sg,.12);
+  grid(36,60,(a,t)=>{let q=a/TAU-.5;return [sg*(1.1+8.5*t)+4.1*q ,-5.75+17*t+1.8*q*q,-12.6-1.3*t+.6*sin(PI*t),a/TAU,t,1]},red,17,.29);
  }
- oval(0,-4.5,-13.4,3.0,3.3,2.2,0xdf432e,.32,32);
+ oval(0,-8.25,-13.4,3.0,3.3,2.2,0xdf432e,.32,32);
  // Ruffled silver-grey petticoat and flared pink skirt. Wavy hem from the documented stage garment.
- const rows=[[.3,14,10.6],[9,21.9,15.7],[18.5,29.3,20.5],[29,35.4,25.8],[39.4,39.6,28.8],[44,41.7,30.4]];
+ const rows=[[-3.4,14,10.6],[5.4,21.2,15.4],[13.8,27.3,19.5],[22.6,31.8,23.4],[29.7,34.0,25.7],[34.2,35.0,26.6]];
  const sk=(a,t,lift=0)=>{let [y,rx,rz]=interp(rows,t),f=(.48+1.0*t)*sin(12*a+3.8*t),wave=2.0*t**5*sin(8*a+.3);return [(rx+f+lift)*sin(a),y+wave,(rz+.7*f+lift)*cos(a),a/TAU,t,.98+.04*cos(12*a)]};
  part='skirt';
  for(let i=0;i<5;i++){
@@ -723,12 +734,12 @@ function makeCostume(lite){
  }
  for(let i=0;i<7;i++)pinwheel(sk,i*TAU/7+.16,.48,.27,.19,i*.10);
  for(let i=0;i<8;i++)pinwheel(sk,i*TAU/8+.07,.79,.23,.17,.4+i*.10);
- for(let i=0;i<4;i++)pinwheel(bod,-1.02+i*.68,.42,.27,.20,i*.2);
+ part='bodice';for(let i=0;i<4;i++)pinwheel(bod,-1.02+i*.68,.42,.27,.20,i*.2);
  // Large pink hair ribbon with sculpted satin folds. The center is a small reflective pinwheel.
  part='hat';layer=1;
  for(const sg of [-1,1]){
-  grid(100,60,(a,t)=>{let l=13.4*t,f=.24+.76*t**.72,round=n=>Math.sign(n)*abs(n)**.57,rib=1+.05*cos(5*a+4*t);
-   return [sg*(2.1+l),-73.6-.055*l+8.0*f*round(sin(a))*rib,1.7+(2.6+.5*sin(PI*t))*f*(1-.98*t**12)*round(cos(a))*rib,a/TAU,t,1]},pinkSilk,15,.36);
+  grid(100,60,(a,t)=>{let l=13.3*t,f=(.26+.74*t**.72)*(1-.44*t**12),round=n=>Math.sign(n)*abs(n)**.66,rib=1+.07*cos(5*a+4*t);
+   return [sg*(2.1+l),-73.6-.055*l+8.0*f*round(sin(a))*rib,1.7+(3.8+.55*sin(PI*t))*f*round(cos(a))*rib,a/TAU,t,1]},pinkSilk,15,.36);
   grid(65,32,(a,t)=>{let q=a/TAU-.5;return [sg*(2+9.6*t)+2.2*q,-71.3+8.1*t+2.7*q*q,1.5+2*sin(PI*t)+.5*q,a/TAU,t,1]},hot,15,.26)
  }
  oval(0,-72.7,1.4,3.1,3.1,3.35,hot,.35,44);
@@ -739,7 +750,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:76,scale:Math.min(H/34,W/52),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-9.8,194,110],[8,95,115],[-38,115,115],[53,58,85],[-79,65,75]][focus];
+ const [dy,h,w]=[[-10.8,192,110],[8,95,115],[-38,115,115],[53,58,85],[-79,65,75]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){
@@ -943,7 +954,7 @@ function refit(model,head,hair,shoulder,waist,width,caliber=0){
     }else if(part==='grip'){
      const m=clamp((z-3)/10),q=clamp((-y-8)/12)*(1-m);
      dx=s*shoulder*.157*q;
-    }else if(part==='arm'||part==='hand'||part==='microphone'){
+    }else if(part==='arm'||part==='hand'||part==='guard'||part==='microphone'){
      const a=clamp((y+21)/38);
      dx=s*(shoulder*(.177-.042*a)+width*.18*a);
     }
