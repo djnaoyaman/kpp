@@ -300,3 +300,6 @@
 
 
 ;(()=>{const s=document.createElement('script');s.src='/kpp/assets/exhibition.js?v=8';document.head.append(s)})();
+
+// Personal collection tools stay on the device; independent late initializer.
+;(()=>{const s=document.createElement('script');s.src='/kpp/assets/gallery-tools.js?v=1';document.head.append(s)})();
