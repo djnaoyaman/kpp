@@ -1348,6 +1348,51 @@
       "poseReason": "Real gathered rounded short puff with fitted opening. Rigid PON0° arm/hand canonical in both LOD, no anatomy or pose edits; garment fit clears the true shoulder/arm. Positive cuff margin, normal fitted opening not loose drape.",
       "source": "https://asobisystem.com/wp-content/uploads/2021/08/kyary_mv_a.jpg",
       "visualEvidence": "ASOBISYSTEM original running still, official MV public still thumbnails hq1/hq2 show red bow scene but same top/sleeve/hand. The 3D page explicitly reconstructs the running scene with no head ribbon, while approved wear/flat/turn show the separate bow scene; giant prop/head ribbon is not added or redesigned. Source red gathered rounded puff sleeves, white bib/lacing, white wide belt and pale aqua satin skirt, red socks, white sneakers black heel/red sole. Old full/lite arm/hand already canonical 0°; no new hand pose or dimension. Old sleeve crest −40.697/width57.79 appeared too broad, new −35.414/width48.29 (−16.4%); native same PON frame H188 dy−15.9, external crest difference +.403–.445pp. Fitted cuff Y−20.5 center dx≤.115,z≤.046, positive four margins≥1.459, true roots1218/1218 full and241/241 lite. Old body crosses arm bodice76/ruff628, head wig420/tails2301, neck bodice167, leg shoe259/sock3383, now zero."
+    },
+    {
+      "slug": "kimi-ga-iine-kuretara",
+      "rendererSHA256": "ded7ae2b104590ca63d6ab108024173d40a3b508d3c32d46b4d81ea43457f8f4",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kimi-ga-iine-kuretara-code.md",
+          "reviewSHA256": "e79d781e6d48ec191349063ca4de750a575349ec092230cf217879d28656d8f5",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kimi-ga-iine-kuretara-visual.md",
+          "reviewSHA256": "478afe1624469a56bad8fb8e3d5d6b750cd091f9e80342459cc3393ac85f0f87",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kimi-ga-iine-kuretara-style.md",
+          "reviewSHA256": "eea6fe0a14449552fd63fd1934b6acdb9e12690a5b96db5ced515b5093a175ca",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": 19,
+      "poseDegrees": 0,
+      "poseReason": "Original sleeve-driven pose moved body shoulder/wrist high; source neutral relaxed standing mannequin fits true canonical PON rigid 0° body. Long tailored pink sleeve and wide bell opening, no arbitrary shortening/elongation.",
+      "openingType": "loose-drape",
+      "source": "https://www.pics.tokyo/manage/wp-content/uploads/2020/05/49cce3539b9e547f35b7904b25caed71.jpg",
+      "visualEvidence": "P.I.C.S. official MV production stills (1920×1080 full/close hair/extended cuff) and ASOBISYSTEM still (900×506); approved wear/flat/turn. Pale pink pant suit, white high collar button blouse, tailored jacket and real generous bell cuffs, brown/plum side tied hair and gold drop hoops, pink low platforms. Original sleeve-driven nonrigid arm centerline means upper-arm maximum y−33.786 and hand tip y25.124, versus reference true arm root−24.827 and hand tip32.751. Old full PON comparison max coordinate errors arm9.686/hand7.956 and head missing ears. Restore five canonical PON mesh groups exact XYZ full/lite pose0 including canonical ears; adjust cloth around real body. New hand tips +7.626 down from old, wrist y19 loose source bell dx≤.333/z≤.234, margins≥3.361. Root630/641 full124/141 lite. Native common scale H188 dy−15.9, external crest +.356–.399pp. Real raised wrist flared cuffs need loose-drape opening. Rear inferred.",
+      "openingReason": "Source extended-wrist bell sleeves are deliberately wide; do not narrow the hem to fit the wrist. All four measured cuff margins exceed 3.361, with centre deviations negligible."
     }
   ],
   "legacyUnreviewedSlugs": [

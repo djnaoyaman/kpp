@@ -19,7 +19,6 @@
     "sai-and-kou": "2817abb7113c964803b564a925298d2b59df45e1ec1ac777481dff81ae2ad49d",
     "harajuku-iyahoi": "f905ad5f594ffed53d2d16cea7b1fafcf2453fc8b74eb7c49341829340fb61c6",
     "easta": "c91da9fff5168647b4b3f2ce65979c401658576e77d96f4c897a27da7bd382c0",
-    "kimi-ga-iine-kuretara": "42cdc30289e5a57e264ba29353b5573d1a990efb814cd78da8c4287d9c3a5429",
     "kamaitachi": "197b60817d2b25a34f3184ed2c0ef98ca5b484f92e42c775eaa8d2e5f221a926",
     "ninjari-steve-aoki-remix": "ed6698349a69f54a3bd5b3da514f457f9b04d143bf17ab6334b08e2b92ca5e1b",
     "gum-gum-girl": "80294a761a6ce5ad28a319a718c6e52671c24cde0804bce5d71c4f491ba751b1",
@@ -3130,6 +3129,110 @@
           "measure": "nativeCrestDelta",
           "min": 0.39,
           "max": 0.46,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "kimi-ga-iine-kuretara",
+      "rendererSHA256": "ded7ae2b104590ca63d6ab108024173d40a3b508d3c32d46b4d81ea43457f8f4",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/kimi-ga-iine-kuretara/wear.webp",
+      "realSource": "https://www.pics.tokyo/manage/wp-content/uploads/2020/05/49cce3539b9e547f35b7904b25caed71.jpg",
+      "fitReason": "Real pink jacket, white high-neck button blouse and pale pink trousers, wide bell cuffs, brown/plum tied side hair, gold earrings and pink platform shoes. Source full and cuff close stills and approved static reconstruction. Existing neutral standing pose rather than dynamic dance. True anatomy restored to PON0° all LOD. Rear details inferred.",
+      "shoulderHeightEvidence": "P.I.C.S. official MV production stills (1920×1080 full/close hair/extended cuff) and ASOBISYSTEM still (900×506); approved wear/flat/turn. Pale pink pant suit, white high collar button blouse, tailored jacket and real generous bell cuffs, brown/plum side tied hair and gold drop hoops, pink low platforms. Original sleeve-driven nonrigid arm centerline means upper-arm maximum y−33.786 and hand tip y25.124, versus reference true arm root−24.827 and hand tip32.751. Old full PON comparison max coordinate errors arm9.686/hand7.956 and head missing ears. Restore five canonical PON mesh groups exact XYZ full/lite pose0 including canonical ears; adjust cloth around real body. New hand tips +7.626 down from old, wrist y19 loose source bell dx≤.333/z≤.234, margins≥3.361. Root630/641 full124/141 lite. Native common scale H188 dy−15.9, external crest +.356–.399pp. Real raised wrist flared cuffs need loose-drape opening. Rear inferred.",
+      "landmarks": [
+        "PON body 5 groups exact full/lite, restored canonical neutral arm/wrist rather than old sleeve-driven nonrigid positioning",
+        "Pale pink tailored suit, white buttoned blouse, turned lapels and wide bell cuffs",
+        "Long dark plum side hair/earrings, pink straight pants and symmetric platform sneakers"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 0.695,
+          "max": 0.71
+        },
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 63.58,
+          "max": 63.61
+        },
+        {
+          "parts": [
+            "pants"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 1.2,
+          "max": 1.23
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": 0.66,
+          "max": 0.77,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 43.08,
+          "max": 43.13,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": -2.65,
+          "max": -2.58
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 0.35,
+          "max": 0.41,
           "bilateral": true
         }
       ]
