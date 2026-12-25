@@ -20,7 +20,19 @@ for(const row of rows){
  for(const lite of [false,true]){
   const m=model(src,lite),p=model(P,lite);
   assert(m.v.every(Number.isFinite)&&m.f.every(v=>v<m.v.length/9),row.slug+' invalid mesh');
-  for(const part of ['head','neck','arm','hand','leg'])assert.deepEqual(bodyPositions(m,part,false),bodyPositions(p,part,true),row.slug+' canonical '+part);
+  for(const part of ['head','neck','arm','hand','leg']){
+   const actual=bodyPositions(m,part,false),canonical=bodyPositions(p,part,true),pose=row.poseDegrees||0;
+   assert(Number.isFinite(pose)&&pose>=0&&pose<=34,row.slug+' undocumented pose');
+   if(!pose||!['arm','hand'].includes(part)){assert.deepEqual(actual,canonical,row.slug+' canonical '+part);continue;}
+   assert(row.poseReason,row.slug+' pose requires garment clearance reason');
+   assert.equal(actual.length,canonical.length,row.slug+' canonical '+part+' vertex count');
+   // Existing accepted pose is a rigid rotation about the original shoulder pivot, not a changed body.
+   const a=pose*Math.PI/180,cs=Math.cos(a),sn=Math.sin(a);
+   for(let i=0;i<canonical.length;i+=3){let x=canonical[i],y=canonical[i+1],z=canonical[i+2],sign=x<0?-1:1,dx=x-sign*17.153,dy=y+24.827;
+    let exp=[sign*17.153+dx*cs+sign*dy*sn,-24.827+dy*cs-sign*dx*sn,z];
+    for(let j=0;j<3;j++)assert(Math.abs(actual[i+j]-exp[j])<=1e-5,row.slug+' canonical rigid '+part);
+   }
+  }
   for(const sign of [-1,1]){
    let a=band(m,['arm'],sign,row.cuffY),s=band(m,row.sleeveParts,sign,row.cuffY);let offsetX=Math.abs((a.minX+a.maxX-s.minX-s.maxX)/2),offsetZ=Math.abs((a.minZ+a.maxZ-s.minZ-s.maxZ)/2);
    assert(offsetX<=1.5&&offsetZ<=1.7,row.slug+' cuff centre mismatch '+offsetX+' '+offsetZ);

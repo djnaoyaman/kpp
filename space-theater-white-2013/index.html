@@ -688,10 +688,12 @@ function makeCostume(lite){
  part='bodice';
  for(let j=0;j<8;j++){let yy=-27+j*2.25,n=[8,7,6,6,5,4,3,1][j];for(let i=0;i<n;i++){let xx=(i-(n-1)/2)*1.8+.23*sin(i*3+j),zz=10.2-.026*xx*xx;const cs=[0xbcc6dc,0xf4f2f6,0x818da7,0xe5e7f1];oval(xx,yy,zz,.70,1.02,.60,cs[(i+j)%4],.83,18)}}
  for(const k of [-1,1]){part='ruff';layer=4;
- grid(86,44,(a,t)=>{let r=3.2+6.7*sin(PI*t)**.8,fl=1+.14*cos(10*a+2*t);return[k*(17.4+3.2*t)+r*fl*sin(a),-31.8+13.2*t+.66*cos(14*a)*sin(PI*t),.3+r*.9*fl*cos(a),a/TAU,t,1]},whiteDress,0,.23);
+ const puffRows=[[-34.0,13.4,2.0,2.6],[-30.6,16.0,4.7,5.3],[-27.3,17.2,6.0,6.5],[-23.6,18.0,6.6,6.6],[-20.6,18.3,5.25,5.2],[-18.7,18.52,4.24,4.25]];
+ function puffFit(a,t){let[y,x,rx,rz]=interp(puffRows,t),f=1+.125*cos(10*a+2*t)*sin(PI*t),u=rx*f*sin(a);return[k*x+u,y-.25*k*u*sin(PI*t)+.55*cos(14*a)*sin(PI*t),.12+rz*f*cos(a),a/TAU,t,1]}
+ grid(94,52,puffFit,whiteDress,0,.23);
  // Layered angular organza shoulders, preserve sleeve volume and exact body underneath.
- for(let j=0;j<9;j++){let a=j*TAU/9,xx=k*18.5+6.3*sin(a),zz=5.1*cos(a),yy=-29.5;grid(30,16,(q,t)=>{let d=1+.22*cos(5*q);return[xx+3.9*d*sin(q)*sin(PI*t),yy-3.4*cos(PI*t)+1.7*sin(a),zz+2.7*d*cos(q)*sin(PI*t),q/TAU,t,1]},j%2===0?tulle:whiteShade,0,.21)}
- for(let i=0;i<16;i++){let a=i*TAU/16;oval(k*20.2+4.6*sin(a),-18.8,4.0*cos(a),.32,.33,.35,0xfefcf8,.35,12)}
+ for(let j=0;j<3;j++)grid(96,22,(a,t)=>{let u=.07+j*.14+.18*t,q=puffFit(a,u),r=(.25+.62*sin(PI*t))*(1+.28*cos(10*a+j));q[0]+=r*sin(a);q[2]+=r*cos(a);q[1]+=.38*cos(12*a+j)*sin(PI*t);return q},j%2===0?tulle:whiteShade,0,.21);
+ for(let i=0;i<16;i++){let a=i*TAU/16,q=puffFit(a,1);oval(q[0],q[1],q[2],.32,.33,.35,0xfefcf8,.35,12)}
  }
  part='belt';layer=0;grid(84,9,(a,t)=>[14.0*sin(a),-.4+1.4*t,10.2*cos(a),a/TAU,t,1],whiteShade,0,.18);
  // Two broad culotte-like front panels; exact internal sewing unknown.
@@ -914,8 +916,9 @@ function refit(model,head,hair,shoulder,waist,width,caliber=0){
      if(part==='tails'){
       dy+=hair*.021*Math.max(0,y+62);
      }
-    }else if(part==='ruff'){
-     sx=1+.01*shoulder;
+    }else if(['ruff','sleeve','sleeves','light-trim'].includes(part)){
+     const a=clamp((y+21)/38),q=clamp((Math.abs(x)-9)/5);
+     dx=s*(shoulder*(.177-.042*a)+width*.18*a)*q;
      }else if(part==='bodice'){
      dy=-waist*.31*clamp((y+26)/21);
      sx=1+.004*shoulder*clamp((-y-6)/15);

@@ -683,12 +683,12 @@ function makeCostume(lite){
  function b(a,t,l=0){let[y,rx,rz]=interp(rowsB,t),f=.24*cos(12*a+4*t)+l;return[(rx+f)*sin(a),y+3.1*max(0,cos(a))*(1-t)**7,(rz+f)*cos(a),a/TAU,t,1]}
  grid(106,64,b,0xf74f86,15,0.48);
  for(const k of [-1,1]){part='ruff';layer=4;const c=0xf74f86;
- grid(96,48,(a,t)=>{let r=3.8+6.5*sin(PI*t)**.76,f=1+.1*cos(13*a+2*t);return[k*(17.2+5.6*t)+r*f*sin(a),-32.8+15*t+.5*sin(8*a)*sin(PI*t),.3+r*.9*f*cos(a),a/TAU,t,1]},c,15,0.48);
- grid(84,17,(a,t)=>{let r=4.5+.2*cos(10*a)+.5*sin(PI*t);return[k*(22.8+.2*t)+r*sin(a),-19+2.9*t,r*.9*cos(a),a/TAU,t,1]},0xf99bb4,15,0.48)}
+ grid(96,48,(a,t)=>{let q=t*t*t,r=3.8+6.5*sin(PI*t)**.76+.7*q,f=1+.1*cos(13*a+2*t)*(1-.7*q);return[k*(17.2+5.6*t-2.05*q)+r*f*sin(a),-32.8+15*t+.5*sin(8*a)*sin(PI*t),.3+r*.9*f*cos(a),a/TAU,t,1]},c,15,0.48);
+ grid(84,17,(a,t)=>{let r=4.65+.16*cos(10*a)+.18*sin(PI*t);return[k*(20.14+1.42*t)+r*sin(a),-19+2.9*t,r*.91*cos(a),a/TAU,t,1]},0xf99bb4,15,0.48)}
  part='belt';layer=0;grid(96,13,(a,t)=>[13.5*sin(a),-2.3+3.6*t,10.2*cos(a),a/TAU,t,1],0xf99bb4,15,.35);
  
  part='light-trim';layer=4;
- for(const k of [-1,1])for(let j=0;j<5;j++){let th=j*TAU/5;grid(10,45,(a,t)=>{let r=3.8+6.5*sin(PI*t)**.76,f=1+.1*cos(13*th+2*t);return[k*(17.2+5.6*t)+(r*f+.13)*sin(th+.035*cos(a)),-32.8+15*t+.5*sin(8*th)*sin(PI*t),.3+(r*.9*f+.15)*cos(th+.035*cos(a)),a/TAU,t,1]},0xffe6ef,15,.22)}
+ for(const k of [-1,1])for(let j=0;j<5;j++){let th=j*TAU/5;grid(10,45,(a,t)=>{let q=t*t*t,r=3.8+6.5*sin(PI*t)**.76+.7*q,f=1+.1*cos(13*th+2*t)*(1-.7*q);return[k*(17.2+5.6*t-2.05*q)+(r*f+.13)*sin(th+.035*cos(a)),-32.8+15*t+.5*sin(8*th)*sin(PI*t),.3+(r*.9*f+.15)*cos(th+.035*cos(a)),a/TAU,t,1]},0xffe6ef,15,.22)}
  const rows=[[.8,13.8,10.5],[10.5,22.4,17.0],[22,29.7,24.1],[33.5,39.4,30.2],[37.5,42.2,32.3]];
  function sk(a,t,l=0){let[y,rx,rz]=interp(rows,t),f=l+.85*cos(12*a)*t;return[(rx+f)*sin(a),y+1.5*t*t*sin(12*a),(rz+f)*cos(a),a/TAU,t,1]}
  part='skirt';layer=0;grid(148,76,sk,0xfa5a90,15,.43);
@@ -911,8 +911,9 @@ function refit(model,head,hair,shoulder,waist,width,caliber=0){
      if(part==='tails'){
       dy+=hair*.021*Math.max(0,y+62);
      }
-    }else if(part==='ruff'){
-     sx=1+.01*shoulder;
+    }else if(['ruff','sleeve','sleeves','light-trim'].includes(part)){
+     const a=clamp((y+21)/38),q=clamp((Math.abs(x)-9)/5);
+     dx=s*(shoulder*(.177-.042*a)+width*.18*a)*q;
      }else if(part==='bodice'){
      dy=-waist*.31*clamp((y+26)/21);
      sx=1+.004*shoulder*clamp((-y-6)/15);

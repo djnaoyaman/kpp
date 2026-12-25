@@ -11,6 +11,15 @@ for(const item of JSON.parse(read('assets/exhibition/manifest.json'))){
  assert(src,item.slug+' missing 3D renderer');const fingerprint=require('node:crypto').createHash('sha256').update(src.split('function run(){')[0].trim()).digest('hex');if(!row){assert.equal(fingerprint,shoulderAudit.legacyRendererSHA256[item.slug],item.slug+' unreviewed change to legacy 3D; independent review required');continue;}assert.equal(fingerprint,row.rendererSHA256,item.slug+' unreviewed 3D change');
  assert(row.reviewers.length===3&&new Set(row.reviewers.map(x=>x.role)).size===3&&row.reviewers.every(x=>x.status==='pass'),item.slug+' must pass three independent 3D reviews');
  assert.deepEqual(row.angles,[0,32,90,180,270]);assert(row.wearComparison&&row.source&&row.visualEvidence,item.slug+' missing 3D visual review record');
+ if(shoulderAudit.proofExemptRendererSHA256?.[item.slug]!==fingerprint){
+  assert.equal(new Set(row.reviewers.map(x=>x.reviewOutput)).size,3,item.slug+' needs three separate review outputs');
+  for(const review of row.reviewers){
+   assert(/^tools\/shoulder-reviews\/[a-zA-Z0-9_-]+\.md$/.test(review.reviewOutput||''),item.slug+' missing review output');
+   const report=read(review.reviewOutput);assert.equal(require('node:crypto').createHash('sha256').update(report).digest('hex'),review.reviewSHA256,item.slug+' review output hash');
+   assert(report.includes(review.role)&&report.split('\n').some(l=>l.includes(item.slug)&&l.includes(fingerprint)&&l.includes('PASS')),item.slug+' review verdict not tied to renderer');
+  }
+ }
+
 }
 const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(d=>d.isDirectory()?walk(path.join(p,d.name)):[path.join(p,d.name)]);
 const htmls=walk(root).filter(x=>x.endsWith('.html'));let looks=0,videos=0,images=0,art=0;

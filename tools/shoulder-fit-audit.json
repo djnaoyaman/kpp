@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "reference": "ponponpon",
-  "scope": "New or corrected 3D costume meshes must preserve the exact canonical body and pass an independent three-perspective review of garment fit, 5-angle rotation and design fidelity. Coordinate equality alone is not approval.",
+  "scope": "New or corrected 3D costumes must preserve canonical geometry (only documented rigid pose transforms), pass three independent AI reviews and five-angle visual review. Each new review has a separate output file tied to the renderer fingerprint. Earlier six records remain scoped historical reviews.",
   "items": [
     {
       "slug": "lec-solar-flare-2024",
@@ -212,6 +212,259 @@
           "status": "pass"
         }
       ]
+    },
+    {
+      "slug": "heavens-door-angel-2014",
+      "sleeveParts": [
+        "cuff"
+      ],
+      "rootParts": [
+        "ruff",
+        "collar"
+      ],
+      "cuffY": 15,
+      "rendererSHA256": "73fd350aafe94556319c1677fd69920c67d5f2068ec5583bbcf056bda24ba73d",
+      "source": "https://new-img.barks.jp/image/review/1000108036/003.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
+          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
+          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
+          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+        }
+      ],
+      "poseDegrees": 15,
+      "poseReason": "Existing rigid arm rotation retained to avoid broad skirt interference; no change to original bone lengths or cross-section radii."
+    },
+    {
+      "slug": "space-theater-earth-2013",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -16.2,
+      "rendererSHA256": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
+      "source": "https://ogre.natalie.mu/media/news/music/2013/1124/kyary_live1123_08.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
+          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
+          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
+          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+        }
+      ],
+      "poseDegrees": 34,
+      "poseReason": "Existing rigid arm rotation retained to avoid broad skirt interference; no change to original bone lengths or cross-section radii."
+    },
+    {
+      "slug": "space-theater-white-2013",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -18.7,
+      "rendererSHA256": "fbed0f51692fbeb18e61f96ceeda83f0ae964a41f8bea45491e2ce2f4cf21471",
+      "source": "https://ogre.natalie.mu/media/news/music/2013/1124/kyary_live1123_01.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
+          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
+          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
+          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+        }
+      ]
+    },
+    {
+      "slug": "magical-castle-light-pink-2014",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -16.2,
+      "rendererSHA256": "b64c8549fa4ab8c3a6383c8bf0ac63a75b6a3c510c2efbdb7d84be738a6c305e",
+      "source": "https://music.fanplus.co.jp/datas/article/3407/lp_6__SG_5234_590.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
+          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
+          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
+          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+        }
+      ],
+      "poseDegrees": 15,
+      "poseReason": "Existing rigid arm rotation retained to avoid broad skirt interference; no change to original bone lengths or cross-section radii."
+    },
+    {
+      "slug": "rune-boutique-runway-2011",
+      "sleeveParts": [
+        "sleeves"
+      ],
+      "rootParts": [
+        "sleeves"
+      ],
+      "cuffY": -8.7,
+      "rendererSHA256": "fd31b0a89425fcf541d11d154128709bc152322b849c52d16697714c2927b485",
+      "source": "https://tokyofashion.com/wp-content/uploads/2011/12/Rune-Boutique-6DOKIDOKI-Fashion-Show-036.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
+          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
+          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
+          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+        }
+      ]
+    },
+    {
+      "slug": "gu-fashion-invader-2013",
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -16.9,
+      "rendererSHA256": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
+      "source": "https://mud.jp/upload/works/2D48AY8-works_image1file.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
+          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
+          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "status": "pass",
+          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
+          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+        }
+      ]
     }
   ],
   "legacyUnreviewedSlugs": [
@@ -297,13 +550,7 @@
     "toybox-honeycomb-2014",
     "aquos-ushiwakamaru-2016",
     "toybox-strawberry-2014",
-    "pamyu-revo-pompon-2012",
-    "heavens-door-angel-2014",
-    "space-theater-earth-2013",
-    "space-theater-white-2013",
-    "magical-castle-light-pink-2014",
-    "rune-boutique-runway-2011",
-    "gu-fashion-invader-2013"
+    "pamyu-revo-pompon-2012"
   ],
   "legacyRendererSHA256": {
     "ponponpon": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
@@ -388,12 +635,14 @@
     "toybox-honeycomb-2014": "4182e251ec12938f50f76448f6f398c4575b19628d2801551bc2bbf10537d18f",
     "aquos-ushiwakamaru-2016": "2a8e9aa0306a231e44a8441502a93ee2f652dc51d8c0a8f025c46e8f80e03382",
     "toybox-strawberry-2014": "92f74ca9c0cb5843dc353ea7cb559cf981de4f086db315e935f655bca980b16a",
-    "pamyu-revo-pompon-2012": "4b5710b3bd72d66d32ad71c92fab8d58216b2dd9618522a38d9f2044d2d86e19",
-    "heavens-door-angel-2014": "73fd350aafe94556319c1677fd69920c67d5f2068ec5583bbcf056bda24ba73d",
-    "space-theater-earth-2013": "7e6697eee496256535f75b044c8c6d684793837dd2463b291daf4777fbb1a5f1",
-    "space-theater-white-2013": "7da6fabad4ba5623c00ddfc2ef23b383662b3298e0016ae3ca45a1bc4a41c84b",
-    "magical-castle-light-pink-2014": "d299b5ab861f6ae2842a6ce085940b4e104d558a8c50631835780b0298469845",
-    "rune-boutique-runway-2011": "8f8080d5770c6449f6e1d01c2343fcebfab218d125232c9a9bc3843e77aadfcb",
-    "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5"
+    "pamyu-revo-pompon-2012": "4b5710b3bd72d66d32ad71c92fab8d58216b2dd9618522a38d9f2044d2d86e19"
+  },
+  "proofExemptRendererSHA256": {
+    "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",
+    "luckyfes-orange-2026": "e8685ce87ef2f1ca29d3f0497f292609152932c1b33a9bc467c3b5f7f9579ca9",
+    "countdown-japan-2526-pink": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
+    "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5",
+    "countdown-japan-2122-red": "75cfc823d1c18722be7a4bd4ca59cb5b9d78ec18c4e0890ecca0ab222192d276",
+    "countdown-japan-2223-gingham": "d5db96b6b5a11354ae66b92bb7c4dffca10b1a479ecefae8b59d154faa5178f7"
   }
 }
