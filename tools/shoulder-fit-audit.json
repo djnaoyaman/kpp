@@ -93,15 +93,7 @@
     },
     {
       "slug": "countdown-japan-2526-pink",
-      "sleeveParts": [
-        "sleeve"
-      ],
-      "rootParts": [
-        "sleeve"
-      ],
-      "cuffY": 20.5,
-      "rendererSHA256": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
-      "source": "https://rockinon.com/quick/cdj2526/detail/213984",
+      "rendererSHA256": "ea8b7b0ffefdbf81ac4bd68e9575fecb83a865abbb9e64133252822aa7cab560",
       "angles": [
         0,
         32,
@@ -110,21 +102,41 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 JST / PONPONPON same-scale front, three-quarter, side, back, opposite side; compared with approved worn display and source photographs. 立体花飾りは不変、袖口をPON手首中心へ合わせた。",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2526-pink-code.md",
+          "reviewSHA256": "50f5ba60aa268fca141e5366bab25c617e477405e94497ec556dfbcf814c22b8",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2526-pink-visual.md",
+          "reviewSHA256": "ef36aa172dfe4a7a32444c1284d29bf0bca829c08c20da97ce275fccdd9cbcc0",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-countdown-japan-2526-pink-style.md",
+          "reviewSHA256": "8a3cd891c121e0ed49d9aefb440b143af0b49ea9d774cd1a2fc15e064d3eb7d0",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "sleeve",
+        "cuff"
+      ],
+      "rootParts": [
+        "sleeve",
+        "cuff"
+      ],
+      "cuffY": 12.5,
+      "openingType": "loose-drape",
+      "openingReason": "Real voluminous translucent gathered organza long sleeves wrap canonical arm, and white wrist frills; wide positive all-side margin≥2.365497 and centered. Giant pink flower shoulder overlays are authentic source garments and not the arm root.",
+      "poseDegrees": 6,
+      "poseReason": "PON rigid body, 0° hand/skirt actual collision; 2/4° actual clearance but broadphase 25911/3755; 6° hand-skirt broadphase0. Actual long sleeve rotates in same rigid trajectory around shoulder. Source volume unchanged.",
+      "source": "https://rockinon.com/quick/cdj2526/detail/213984",
+      "visualEvidence": "Four contemporary Rockinon actual stage stills 1,2,6,8 and approved flat/turn. The real large upper-body organza rosettes are intentionally higher/wider than the PON puff. Raw actual flower crest about 6.44–6.53 model units ABOVE PON, native −3.48…−3.42 percentage points due genuine adornment; this is the source garment, not changed body. Canonical PON6° rigid. Cuff y12.5 positive all-side margins≥2.365497 and center≤.256x/.148z; roots825/840 full162/166 lite."
     },
     {
       "slug": "rock-in-japan-2025-cream",

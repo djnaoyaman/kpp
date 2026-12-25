@@ -71,7 +71,6 @@
     "space-theater-earth-2013": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
     "magical-castle-light-pink-2014": "b64c8549fa4ab8c3a6383c8bf0ac63a75b6a3c510c2efbdb7d84be738a6c305e",
     "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
-    "countdown-japan-2526-pink": "621848bb400ae64e805bc16a5bf612a6d5b8de168f698bd79041f92ec523e328",
     "rock-in-japan-2025-cream": "9fa73b8da1fac77eef4f8bf379880d94e86725d36e16aed6fd8addf7d3d42ae5"
   },
   "items": [
@@ -2612,6 +2611,111 @@
           "measure": "nativeCrestDelta",
           "min": -0.05,
           "max": 0.01,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "countdown-japan-2526-pink",
+      "rendererSHA256": "ea8b7b0ffefdbf81ac4bd68e9575fecb83a865abbb9e64133252822aa7cab560",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/countdown-japan-2526-pink/wear.webp",
+      "realSource": "https://rockinon.com/quick/cdj2526/detail/213984",
+      "fitReason": "Canonical PON rigid6° arms and genuine 2025-26 pink rosette top, large organza balloon long sleeves and white cuffs, metallic silver waist and stiff champagne-gold/coral peplum, wide crushed-velvet magenta trousers with attached gathered flounce, white chunky boots, blue floral bonnet and long brown curls. Genuine flower shoulder height exception backed by original photos.",
+      "shoulderHeightEvidence": "Four contemporary Rockinon actual stage stills 1,2,6,8 and approved flat/turn. The real large upper-body organza rosettes are intentionally higher/wider than the PON puff. Raw actual flower crest about 6.44–6.53 model units ABOVE PON, native −3.48…−3.42 percentage points due genuine adornment; this is the source garment, not changed body. Canonical PON6° rigid. Cuff y12.5 positive all-side margins≥2.365497 and center≤.256x/.148z; roots825/840 full162/166 lite.",
+      "landmarks": [
+        "PON canonical body and 6° safe pose, true source shoulder height exception",
+        "Oversized pastel pink layered organza rosettes and authentic balloon sleeves",
+        "Gold-peach metallic flared peplum and coral underside, silver waist",
+        "Wide pink crushed velvet trousers with physically attached flared hems; white platform boots, blue floral bonnet"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.24,
+          "max": 1.26
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": -2.12,
+          "max": -2.07
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 5.55,
+          "max": 5.57
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -6.54,
+          "max": -6.43,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 11.6,
+          "max": 11.64,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.95,
+          "max": 1.99
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": -3.48,
+          "max": -3.42,
           "bilateral": true
         }
       ]
