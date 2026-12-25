@@ -3,7 +3,8 @@
  const docEn=()=>document.documentElement.lang==='en';
  const en=()=>docEn()||(location.hash==='#english'&&!!document.querySelector('.kf-en'));
  const SOUNDS='kpp.sound.enabled',ROOT=document.documentElement;
- let enabled=true;try{enabled=localStorage.getItem(SOUNDS)!=='0'}catch{}
+ // Default silent for gallery visitors; honor any explicitly saved choice.
+ let enabled=false;try{enabled=localStorage.getItem(SOUNDS)==='1'}catch{}
  let ctx=null;
  function ping(){
   if(!enabled)return;
