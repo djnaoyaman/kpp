@@ -68,7 +68,6 @@
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "toybox-strawberry-2014": "a9f8dc9595331a429fbe26c87616ca3f2c8f3ee4527084e7e652ead8414cdaaa",
     "pamyu-revo-pompon-2012": "31bc11e7a8bceec621950f25759d47a274504fd3bae32003cebb0dbb9aacd436",
     "heavens-door-angel-2014": "73fd350aafe94556319c1677fd69920c67d5f2068ec5583bbcf056bda24ba73d",
     "space-theater-earth-2013": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
@@ -1664,6 +1663,111 @@
           "measure": "nativeCrestDelta",
           "min": 0,
           "max": 0.06,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "toybox-strawberry-2014",
+      "rendererSHA256": "c4ef35ce13bb7679ff170a01adb29e7c83c3d89b2690c77c3d021af1c77da6c3",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/toybox-strawberry-2014/wear.webp",
+      "realSource": "https://ogre.natalie.mu/media/news/music/2014/1110/_N1A3064.jpg",
+      "fitReason": "Keep original real gown width and tall strawberry headpiece, and canonical anatomy. Integrated gown fabric and teal swag with white ruche and sliced strawberry motifs avoid surface overlaps and preserve source fullness; pink satin sleeves green cuffs, long blonde hair and cream drape, striped socks/shoes. Back details inferred. Exact PON head neck and legs, arms/hands same rigid geometry at minimal safe 12° (8° intersects, 9° first clear, 12° first zero broadphase with robust clearance).",
+      "shoulderHeightEvidence": "Actual crest x16–20 −33→−36.25 vs PON−36.17–−36.25; pitch-aware matched scale 94.62 vs PON94.98–95.25 px, native 138.52 due giant fruit hat H213 dy−.9; native difference 10.255–10.298 pp. Green trim cuffY−15 root635/661 full112/118 lite, 3.509 minimum opening margin, end −14.2 min1.4827. PON exact canonical dimensions, 12° rigid pose.",
+      "landmarks": [
+        "True shoulder crest and canonical body, rigid arm pose only",
+        "Source wide asymmetric dress, pink and teal scallops, white ruche and sliced fruit motifs",
+        "Giant tall seeded fruit hat with green leaves, cream ribbon drape, blonde curls physically attached",
+        "Socks and pink shoes connected, no clipping or detached pieces"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.6,
+          "max": 1.612
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 50.6,
+          "max": 50.64
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 3.4,
+          "max": 3.43
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.1,
+          "max": 0.02,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 3.58,
+          "max": 3.63,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 3.14,
+          "max": 3.2
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 10.24,
+          "max": 10.31,
           "bilateral": true
         }
       ]

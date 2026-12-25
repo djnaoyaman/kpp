@@ -641,15 +641,7 @@
     },
     {
       "slug": "toybox-strawberry-2014",
-      "sleeveParts": [
-        "sleeve"
-      ],
-      "rootParts": [
-        "sleeve"
-      ],
-      "cuffY": -14.3,
-      "rendererSHA256": "a9f8dc9595331a429fbe26c87616ca3f2c8f3ee4527084e7e652ead8414cdaaa",
-      "source": "https://ogre.natalie.mu/media/news/music/2014/1110/_N1A3064.jpg",
+      "rendererSHA256": "c4ef35ce13bb7679ff170a01adb29e7c83c3d89b2690c77c3d021af1c77da6c3",
       "angles": [
         0,
         32,
@@ -658,29 +650,39 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Genuine pink gathered puff retained; green sleeve edge follows arm, no protruding horizontal rim.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
-          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0300-strawberry-code.md",
+          "reviewSHA256": "455fbaa02f7932ade6d40731bf60bf794706f3262b7d047853c6ccb1e3ae974d",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
-          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0300-strawberry-visual.md",
+          "reviewSHA256": "d76c40d10f3e2396f926338e9a58a0d59b49b004600807a64680d4cc08165ef5",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
-          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0300-strawberry-style.md",
+          "reviewSHA256": "3eb5a213dcf9a4a71f08c6743aba8b59250df9adb277fb5dd7cb8be6f8a539f0",
           "status": "pass"
         }
       ],
-      "poseDegrees": 15,
-      "poseReason": "Retain original rigid shoulder pose for clearance from the wide skirt, not a change of body dimensions."
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -15,
+      "poseDegrees": 12,
+      "openingType": "loose-drape",
+      "openingReason": "Authentic gathered pink puff sleeve and green ribbon trim with a loose opening around canonical arms. At Y−15 all four opening margins positive, minimum 3.509, actual lower end −14.2 has 1.4827 minimum; no body clipping.",
+      "source": "https://ogre.natalie.mu/media/news/music/2014/1110/_N1A3064.jpg",
+      "visualEvidence": "2014-11-09 contemporary standing and seated photos, two wide stage photos and approved wear. Pink puff/green gathered sleeve, giant strawberry hat, cream drape, green leaves, blonde curls, full asymmetric pink gown with teal drape, ruche and strawberry motifs. True outer shoulder rises −33 to −36.25; common PON scale 94.62 px. Native frame includes real tall hat. Body exact PON apart from rigid 12° arm pose. Connected gown, hat/hair and mirror-corrected footwear (V7).",
+      "poseReason": "Genuine broad asymmetric source gown must remain full. At 8 degrees hand-skirt indexed triangles cross 93/50 full/lite; 9 degrees first zero, 12 degrees first robust zero broadphase, preserving exact rigid canonical arm and hand coordinates."
     },
     {
       "slug": "pamyu-revo-pompon-2012",
