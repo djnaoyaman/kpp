@@ -859,8 +859,8 @@
       "rootParts": [
         "ruff"
       ],
-      "cuffY": -24,
-      "rendererSHA256": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
+      "cuffY": -24.7,
+      "rendererSHA256": "f2751562e7d4db82fc888718b9d0795907bc32aa344b7cc72eb45be65b91c2a3",
       "source": "https://prtimes.jp/i/18779/2/resize/d18779-2-603889-12.jpeg",
       "angles": [
         0,
@@ -870,30 +870,32 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 11:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Original angular metallic wing-like cap sleeve retained, not converted to round cloth puff.",
+      "visualEvidence": "12/25 15:00 JST: actual official 2016 static sources, original angular silver cap and scooped neck, elevated collar and waist, authentic short cap retained. Two tapered soft pink inclined orbit hoops, gentle local organza relief to preserve continuous exterior loops and attachment, zero arm/hand cloth/ring penetration. Full/lite 5 directions native and common PON scale, actual PC/mobile rotation and source documented tall hair mobile. Three independent reviewers.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-code.md",
-          "reviewSHA256": "38047a6fd14a41268131830a59fed2d802d4a199b49fff3cb31e9253303554c2",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1500-nisshinbo-code.md",
+          "reviewSHA256": "75659e84f218977eab060aeb734c9655062a2113ec754e8bb9dc8f9ae053d1b5",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-rotation.md",
-          "reviewSHA256": "4f7123038443b751abf78df1b8546662c93e75acb6cb3daec565c0897e294946",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1500-nisshinbo-visual.md",
+          "reviewSHA256": "898fda4643548c6594a84d9d6bfb176c00dbea74ad041bf9972c5f974d5a33be",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1100-style.md",
-          "reviewSHA256": "63dbe4dacbfb0eaf300daade04b9263f030cde5d566feb019dce1535cff38a33",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1500-nisshinbo-style.md",
+          "reviewSHA256": "d2f688fcf50f7fff47158ef98d4691b09dc079e3c4daebdf3fc9860a550ce899",
           "status": "pass"
         }
       ],
       "openingType": "decorative-attachment",
       "openingReason": "Sculpted horizontal silver shoulder cap: measure actual upper-arm attachment rather than a closed downward cuff.",
-      "legOverlay": "Cyan socks overlay on canonical leg."
+      "legOverlay": "Cyan socks overlay on canonical leg.",
+      "poseDegrees": 3,
+      "poseReason": "Rigid rotation of 3 degrees around the unchanged PON shoulder pivot to keep hands clear of the documented pink orbital loops. Same body dimensions and limbs, cyan sock overlay retained."
     },
     {
       "slug": "candy-wave-rose-2022",

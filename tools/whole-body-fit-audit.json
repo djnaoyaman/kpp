@@ -75,7 +75,6 @@
     "aquos-kimono-ballroom-2015": "806ff3bf70b8bdbeba468456d26488c56edebe5e48f4fc72f1575b72aca4c7ac",
     "au-christmas-red-dress-2013": "126ec78124931973f5aee06a60a259b0c24023a814bfa263ab49db502eaafadb",
     "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
-    "nisshinbo-dog-theater-2016": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
     "japan-expo-2012-paris": "734f828e158d6c6c5d8c3a7f34ec87c1219636f581cc9a5af075166a85ed25a0",
     "record-awards-2012-green-tuxedo": "cc9dbf53131211f0fed58f705ad161caee240103d27fb0ddcb01871fc955ecb1",
     "toybox-honeycomb-2014": "516172eb71f866565984d88e637f47966b0ed695b0a37924fb4de2ab728eecea",
@@ -414,6 +413,111 @@
           "bilateral": true,
           "min": 6,
           "max": 7
+        }
+      ]
+    },
+    {
+      "slug": "nisshinbo-dog-theater-2016",
+      "rendererSHA256": "f2751562e7d4db82fc888718b9d0795907bc32aa344b7cc72eb45be65b91c2a3",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/nisshinbo-dog-theater-2016/wear.webp",
+      "realSource": "https://prtimes.jp/i/18779/2/resize/d18779-2-603889-12.jpeg",
+      "fitReason": "2016 official static photos https://prtimes.jp/i/18779/2/resize/d18779-2-992690-4.jpeg and https://prtimes.jp/i/18779/2/resize/d18779-2-690955-14.jpeg show angular folded silver shoulders, visibly scooped front neck, narrow turquoise belt, blue pastel skirt and two soft inclined pink orbits. Match actual shoulder crest without replacing short angular cap with the PON puff; move natural waist/hem up using canonical body. Retain front scoop, foil texture, colors, bob and both original orbital tilts. Correct oversized floating loops with source-supported relative diameter and local soft cloth relief; loops stay continuous, contact cloth without disappearance, arms/hands remain outside with minimal 3 degree rigid pose. The crown-mounted tall planetary mobile must remain fully visible, so default H/197 dy−8.9 leaves a source-specific native height difference. All real dimensions inferred where unknown.",
+      "shoulderHeightEvidence": "PON crest −36.25, previous −35.71, revised −36.257; cuff −23.616 vs −17.794, authentic high short horizontal metallic cap opening rather than tubular puff; cap connection Y−24.7 positive margins. Collar outer edge −36.9 vs PON −38.586; original round scoop preserved with lowered center front. Same-scale shoulders align within one pixel. Native crest ~115.4 vs reference94.8 at 380×426 (old116.5), 4.8pp difference due tall documented mobile over bob, verified smallest no-clipping frame. Full/lite body identical except exact 3 degree rigid pose and sock overlay, source and approved wear compared.",
+      "landmarks": [
+        "canonical face/neck/body crest, true structured metallic short sleeve edge and scoop, native and same-scale",
+        "narrow belt natural waist and above-knee hem, sphere/mobile source preserved",
+        "both complete pink loops with measured attachment, no cloth/arm/hand interpenetration",
+        "above-knee skirt and canonical feet/body, no camera stretch or cropping"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 1.17,
+          "max": 1.24
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 9,
+          "max": 10.5
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 1.2,
+          "max": 2.2
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "bilateral": true,
+          "min": -0.3,
+          "max": 0.3
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "bilateral": true,
+          "min": -6.3,
+          "max": -5.3
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.3,
+          "max": 2.1
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "bilateral": true,
+          "min": 4.5,
+          "max": 5.2
         }
       ]
     }

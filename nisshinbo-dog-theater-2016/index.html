@@ -492,6 +492,19 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
+   }else if(part==='arm'||part==='hand'){
+    // Minimal rigid shoulder rotation lets the hands remain outside the real orbital accessories.
+    const a=3*PI/180,dx=x-s*17.153,dy=y+24.827;
+    p[0]=s*17.153+dx*cos(a)+s*dy*sin(a);p[1]=-24.827+dy*cos(a)-s*dx*sin(a);
+   }else if(part==='bodice'){
+    // Raise scoop collar and waist to the canonical body without flattening the documented silver folds.
+    const q=sat((y+33.5)/36.22);p[1]=y-3.4-1.2*q;
+   }else if(part==='ruff'){
+    // Preserve the angular metallic caps, including their short open edge.
+    p[1]=y-.55;
+   }else if(part==='skirt'){
+    // Preserve the relative orbital tilt and garment silhouette; fit the waist above the hip.
+    p[1]=y-4.6;
    }else if(part==='shoe'){
     p[0]=s*8.811+(x-s*11.7)*.85;p[2]=z*.90;
    }
@@ -676,7 +689,7 @@ function makeCostume(lite){
  const br=[[-33.5,6.9,6.7],[-29.7,11.9,8.2],[-24.3,15.3,10.35],[-17.5,14.8,10.0],[-7.8,12.6,9.25],[.8,14.0,10.8]];
  part='bodice';
  function silverTop(a,t,l=0){let [y,rx,rz]=interp(br,t),f=.54*sin(12*a+5*t+.55*sin(8*t))+.31*cos(25*a-8*t)+.15*sin(55*a+13*t)+l;
-  return[(rx+f)*sin(a),y+1.25*sin(5*a)*sin(PI*t), (rz+.81*f)*cos(a),a/TAU,t,1]}
+  return[(rx+f)*sin(a),y+1.25*sin(5*a)*sin(PI*t)+5.6*max(0,cos(a))*(1-t)**5, (rz+.81*f)*cos(a),a/TAU,t,1]}
  grid(205,125,silverTop,foil,30,.90);
  // Deliberate relief creases converge and taper rather than flat silver paint.
  for(let j=0;j<15;j++){
@@ -700,9 +713,21 @@ function makeCostume(lite){
  // Wide aqua satin waistband with overlapping folded diagonal bands.
  part='bodice';grid(178,40,(a,t)=>{let y=-4.5+7.0*t,r=14.2+1.2*t+.14*cos(12*a+14*t)+.18*cos(5*PI*t+2*sin(a));return[r*sin(a),y+.22*sin(6*a+t*3),(11.05+1.05*t+.17*cos(14*a+8*t))*cos(a),a/TAU,t,1]},cyan,32,.55);
  // Pastel aqua/purple organza over the rounded turquoise skirt.
+ const orbitSpecs=[[15.0,31.5,26.0,5.8,0.58],[24.0,32.5,26.8,-13.4,-.43]];
  const skRows=[[2.1,14.3,11.0],[6.0,19.6,15.7],[13.0,26.9,20.9],[22.0,31.1,23.7],[31.0,32.8,24.8],[38.0,32.2,24.1],[41.5,26.9,21.7]];
  function sk(a,t,l=0){let [y,rx,rz]=interp(skRows,t),f=(.38+1.85*sin(PI*t*.91))*cos(15*a+.8*sin(PI*t))+.67*sin(29*a+4*t)+l;
-  let relief=9.1*max(0,(abs(sin(a))-.68)/.32)*min(1,max(0,(43-y)/9));return[(rx+f-relief)*sin(a),y+1.14*sin(15*a+1.3*t)*t**7,(rz+.80*f)*cos(a),a/TAU,t,1]};
+  let relief=9.1*max(0,(abs(sin(a))-.68)/.32)*min(1,max(0,(43-y)/9));
+  let X=(rx+f-relief)*sin(a),Y=y+1.14*sin(15*a+1.3*t)*t**7,Z=(rz+.80*f)*cos(a);
+  // Soft organza yields locally beneath the two real orbital hoops, keeping their exterior visible.
+  // The angular taper keeps the loops clear of the mannequin's hands; the body itself is unchanged.
+  for(const [cy,R,Q,tilt,phase] of orbitSpecs){
+   let ang=a, ry,r;
+   for(let k=0;k<3;k++){ry=cy+tilt*sin(ang+phase);r=min(R,20.5+.36*(ry-4.6));ang=Math.atan2(X/r,Z/Q)}
+   ry=cy+tilt*sin(ang+phase);r=min(R,20.5+.36*(ry-4.6));
+   const d=abs(Y-ry),w=sat((5.2-d)/3.0),rad=Math.hypot(X/r,Z/Q),limit=1-.85/min(r,Q);
+   const inset=rad>limit?1-w*w*(3-2*w)*(1-limit/rad):1;X*=inset;Z*=inset;
+  }
+  return[X,Y,Z,a/TAU,t,1]};
  part='skirt';grid(206,119,sk,sky,31,.37);
  // Secondary irregular shiny organza folds rise from the waist and wrap into the hem.
  for(let j=0;j<15;j++){
@@ -711,8 +736,8 @@ function makeCostume(lite){
  }
  grid(182,15,(a,t)=>sk(a,.97+.03*t,.16),0x90d5df,31,.25);
  // Two inclined soft pink elliptical orbital hoops cross around the skirt without bending the mannequin.
- for(const [cy,rx,rz,tilt,phase] of [[15.0,39.2,29.8,5.8,0.58],[24.0,40.0,30.8,-13.4,-.43]]){
-  part='skirt';grid(210,34,(a,t)=>{let b=t*TAU,y=cy+tilt*sin(a+phase),x=rx*sin(a),z=rz*cos(a);return[x+1.65*sin(a)*cos(b),y+1.65*sin(b),z+1.65*cos(a)*cos(b),a/TAU,t,1]},orbitPink,15,.34)
+ for(const [cy,rx,rz,tilt,phase] of orbitSpecs){
+  part='skirt';grid(210,34,(a,t)=>{let b=t*TAU,y=cy+tilt*sin(a+phase),radius=Math.min(rx,20.5+.36*(y-4.6)),x=radius*sin(a),z=rz*cos(a);return[x+1.65*sin(a)*cos(b),y+1.65*sin(b),z+1.65*cos(a)*cos(b),a/TAU,t,1]},orbitPink,15,.34)
  }
  // Blunt blonde bob, lavender-pink dip-dyed ends. Hair shell retains the original head.
  part='wig';layer=0;
