@@ -46,3 +46,36 @@ const pairs=[
 ];
 for(const [v,w,r] of pairs)assert(ctx.read(v).some(x=>x[0]===w&&x[1]===r),JSON.stringify({v,w,r,actual:ctx.read(v)}));
 console.log('ruby reading regression cases passed:',pairs.length);
+
+// Display-only policy must not weaken the existing pronunciation checks above.
+// Inspect the exact runtime policy; retain aid for unusual/ambiguous readings, proper names,
+// artist-specific titles, and words containing kanji beyond primary grade 4.
+const policy=(base,reading,w=base,left='')=>vm.runInContext('suppressEasyRuby('+[base,reading,w,left].map(JSON.stringify).join(',')+')',ctx);
+assert.equal(vm.runInContext('grade4Kanji.size',ctx),642,'MEXT grade 1–4 count');
+assert.equal(vm.runInContext("[...'一田音回着最愛栃奈梨録'].every(c=>grade4Kanji.has(c))",ctx),true);
+assert.equal(vm.runInContext("[...'展示装髪飾繊維'].every(c=>!grade4Kanji.has(c))",ctx),true);
+const displayCases=[
+ ['写真','しゃしん','写真','',true],
+ ['全身','ぜんしん','全身','',true],
+ ['回転','かいてん','回転','',true],
+ ['最高','さいこう','最高','',true],
+ ['水色','みずいろ','水色','',true],
+ ['公式','こうしき','公式','',true],
+ ['見','み','見','',true],
+ ['最高','さいたか','最高','',false],
+ ['実','み','実','アイスの',false],
+ ['最&高','さいあんどこう','最&高','',false],
+ ['最＆高','さいあんどこう','最＆高','',false],
+ ['二曲目','にきょくめ','二曲目','',false],
+ ['曲目','きょくめ','曲目','4',false],
+ ['曲目','きょくもく','曲目','',false],
+ ['月姫','つきひめ','月姫','',false],
+ ['音ノ国','おとのくに','音ノ国','',false],
+ ['原宿','はらじゅく','原宿','',false],
+ ['生成','きな','生成り','',false],
+ ['十二単風','じゅうにひとえふう','十二単風','',false],
+ ['衣装展示','いしょうてんじ','衣装展示','',false],
+ ['毛皮','けがわ','毛皮','',false]
+];
+for(const [base,reading,w,left,expected] of displayCases)assert.equal(policy(base,reading,w,left),expected,JSON.stringify({base,reading,w,left}));
+console.log('ruby display grade 1–4 policy cases passed:',displayCases.length+3);
