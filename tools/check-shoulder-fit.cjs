@@ -35,8 +35,18 @@ for(const row of rows){
   }
   for(const sign of [-1,1]){
    let a=band(m,['arm'],sign,row.cuffY),s=band(m,row.sleeveParts,sign,row.cuffY);let offsetX=Math.abs((a.minX+a.maxX-s.minX-s.maxX)/2),offsetZ=Math.abs((a.minZ+a.maxZ-s.minZ-s.maxZ)/2);
-   assert(offsetX<=1.5&&offsetZ<=1.7,row.slug+' cuff centre mismatch '+offsetX+' '+offsetZ);
-   assert(s.minX<=a.minX+.75&&s.maxX>=a.maxX-.75&&s.minZ<=a.minZ+.75&&s.maxZ>=a.maxZ-.75,row.slug+' arm outside sleeve band');
+   // Broad hanging sleeves and sculptural shoulder ornaments must not be shortened or narrowed to imitate a fitted cuff.
+   // A documented loose opening must positively surround the arm with clearance on every side.
+   assert(!row.openingType||['loose-drape','decorative-attachment'].includes(row.openingType),row.slug+' unknown opening type');
+   if(row.openingType)assert(row.openingReason,row.slug+' a special opening/attachment needs a documented garment reason');
+   if(row.openingType==='loose-drape'){
+    const margins=[a.minX-s.minX,s.maxX-a.maxX,a.minZ-s.minZ,s.maxZ-a.maxZ];
+    assert(margins.every(m=>m>=1.5),row.slug+' loose opening does not surround arm');
+    assert(offsetX<=(s.maxX-s.minX)*.25&&offsetZ<=(s.maxZ-s.minZ)*.25,row.slug+' displaced loose opening');
+   }else{
+    assert(offsetX<=1.5&&offsetZ<=1.7,row.slug+' cuff/attachment centre mismatch '+offsetX+' '+offsetZ);
+    assert(s.minX<=a.minX+.75&&s.maxX>=a.maxX-.75&&s.minZ<=a.minZ+.75&&s.maxZ>=a.maxZ-.75,row.slug+' arm outside sleeve/attachment band');
+   }
    assert(rootConnection(m,row.rootParts||row.sleeveParts,sign)>8,row.slug+' missing shoulder attachment samples');
    console.log(row.slug,lite?'lite':'full',sign,'cuff center error',offsetX.toFixed(2),offsetZ.toFixed(2),'root samples',rootConnection(m,row.rootParts||row.sleeveParts,sign));
   }

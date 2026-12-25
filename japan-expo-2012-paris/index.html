@@ -721,13 +721,24 @@ function makeCostume(lite){
   return[x,-1.3+3.3*sin(PI*t)+1.3*u,-9.0-3.9*sin(PI*t)-1.4*t-.45*cos(a*2)*sin(PI*t),a/TAU,t,1];
  },royal,15,.49);
  // Short glossy puff sleeves and geometric motifs at the shoulders.
- for(const s of [-1,1]){part='sleeve';layer=4;const slRows=[[-32.2,13.8,3.5,6.1],[-28.2,17.2,7.5,8.4],[-23.4,20.2,7.6,8.5],[-17.2,22.0,6.4,7.0],[-13.5,22.2,3.7,3.8]];
+ for(const s of [-1,1]){part='sleeve';layer=4;const slRows=[[-32.2,13.8,3.5,6.1],[-28.2,17.2,7.5,8.4],[-23.4,20.2,7.6,8.5],[-17.2,18.8,6.4,7.0],[-13.5,19.67,4.12,4.1]];
  function sl(a,t,lift=0){const[y,x,rx,rz]=interp(slRows,t),d=.72*cos(5*a+2*t)*sin(PI*t)**.8+lift;return[s*x+(rx+d)*sin(a),y+.30*cos(4*a)*sin(PI*t),.25+(rz+d)*cos(a),a/TAU,t,1]}
  grid(106,64,sl,royal,15,.52);grid(96,9,(a,t)=>sl(a,.94+.06*t,.19),navy,15,.37);grid(96,9,(a,t)=>sl(TAU-a,.955+.045*t,-.18),neonPink,15,.21);
  // Pink triangle or cross on front/outer sleeve, outlined in neon yellow.
- part='applique';const X=s*20.7,Y=-23.2,Z=7.9;
- if(s>0){appliDisc(X+.6,Y+.8,Z+.12,3.8,3.6,neonYellow);appliDisc(X-.2,Y-1.1,Z+.32,3.15,3.0,neonPink);}
- else{quad([[X-1,Y-4.8,Z],[X+1.8,Y-4.8,Z],[X+1.8,Y+4.5,Z],[X-1,Y+4.5,Z]],neonYellow);quad([[X-4.7,Y-1.4,Z+.08],[X+4.5,Y-1.4,Z+.08],[X+4.5,Y+1.4,Z+.08],[X-4.7,Y+1.4,Z+.08]],neonYellow);quad([[X-.7,Y-4.4,Z+.22],[X+1.4,Y-4.4,Z+.22],[X+1.4,Y+4.1,Z+.22],[X-.7,Y+4.1,Z+.22]],neonPink);quad([[X-4.3,Y-1.1,Z+.26],[X+4.1,Y-1.1,Z+.26],[X+4.1,Y+1.1,Z+.26],[X-4.3,Y+1.1,Z+.26]],neonPink);}
+ // Preserve the documented circle and cross as fabric appliques that follow the curved sleeve surface.
+ part='applique';const X=s*20.7,Y=-23.2;
+ function onSleeve(x,y,lift,u,v){
+  let a=0,t=.5;
+  for(let k=0;k<3;k++){
+   let lo=0,hi=1;for(let j=0;j<13;j++){let mid=(lo+hi)/2;if(sl(a,mid)[1]<y)lo=mid;else hi=mid;}t=(lo+hi)/2;
+   lo=-PI*.49;hi=PI*.49;for(let j=0;j<13;j++){let mid=(lo+hi)/2;if(sl(mid,t)[0]<x)lo=mid;else hi=mid;}a=(lo+hi)/2;
+  }
+  let p=sl(a,t);p[2]+=lift;p[3]=u;p[4]=v;return p;
+ }
+ function discOn(cx,cy,rx,ry,col,lift){grid(48,22,(a,t)=>onSleeve(cx+rx*t*cos(a),cy+ry*t*sin(a),lift,a/TAU,t),col,0,.18)}
+ function rectOn(x1,y1,x2,y2,col,lift){grid(25,22,(a,t)=>onSleeve(x1+(x2-x1)*a/TAU,y1+(y2-y1)*t,lift,a/TAU,t),col,0,.19)}
+ if(s>0){discOn(X+.6,Y+.8,3.8,3.6,neonYellow,.20);discOn(X-.2,Y-1.1,3.15,3.0,neonPink,.36);}
+ else{rectOn(X-1,Y-4.8,X+1.8,Y+4.5,neonYellow,.20);rectOn(X-4.7,Y-1.4,X+4.5,Y+1.4,neonYellow,.20);rectOn(X-.7,Y-4.4,X+1.4,Y+4.1,neonPink,.36);rectOn(X-4.3,Y-1.1,X+4.1,Y+1.1,neonPink,.36);}
  }
  layer=0;part='wig';
  // Honey brown, straight fringe and long twin tails curling near the waist, as on 7 July and 23 June.
@@ -760,7 +771,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:70,scale:Math.min(H/52,W/70),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-3.7,215,110],[8,95,115],[-38,115,115],[46,120,95],[-79,65,75]][focus];
+ const [dy,h,w]=[[-10.4,195,110],[8,95,115],[-38,115,115],[46,120,95],[-79,65,75]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){

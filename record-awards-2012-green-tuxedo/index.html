@@ -725,7 +725,7 @@ function makeCostume(lite){
  part='belt';bow(0,-5.4,12.7,8.7,4.10,mintLight,mintDark,11.4);
  // Dramatic pleated short puff sleeves. Angular folded fabric from photographed original.
  for(const s of [-1,1]){
- layer=4;part='sleeve';const slRows=[[-34.7,12.9,3.8,5.9],[-31.8,16.6,7.8,8.7],[-27,21.2,9.4,10.0],[-19.9,23.1,8.8,9.2],[-14.0,23.5,6.1,6.2],[-11.0,23.5,3.7,3.8]];
+ layer=4;part='sleeve';const slRows=[[-34.7,12.9,3.8,5.9],[-31.8,16.6,7.8,8.7],[-27,18.2,9.4,10.0],[-19.9,18.8,8.8,9.2],[-14.0,19.55,6.1,6.2],[-11.0,20.40,3.9,4.0]];
  function sl(a,t,lift=0){let[y,x,rx,rz]=interp(slRows,t);const lobes=(1.6*cos(4*a+.6*t)+.85*cos(8*a-2*t))*sin(PI*t)**.62,rad=lobes+lift;let yy=y+1.35*cos(3*a+.5*t)*sin(PI*t);return[s*x+(rx+rad)*Math.sign(sin(a))*pow(abs(sin(a)),.72),yy,.2+(rz+rad*.68)*Math.sign(cos(a))*pow(abs(cos(a)),.70),a/TAU,t,.94+.10*cos(4*a+.6*t)]}
  grid(128,68,(a,t)=>sl(a,t),mint,15,.51);
  grid(112,10,(a,t)=>sl(a,.94+.06*t,.32),mintDark,15,.44);
@@ -755,7 +755,7 @@ function makeCostume(lite){
 function framing(W,H,focus,item,only){
  const origin=[0,0,0],shifts=[];if(only){shifts[1]=[0, 0, 0];return {dy:72,scale:Math.min(H/45,W/65),shifts}}
  shifts[0]=shifts[4]=origin;if(item===1)shifts[1]=origin;
- const [dy,h,w]=[[-3.7,215,110],[8,95,115],[-38,115,115],[46,120,95],[-79,65,75]][focus];
+ const [dy,h,w]=[[-12.4,192,110],[8,95,115],[-38,115,115],[46,120,95],[-79,65,75]][focus];
  return {dy,scale:Math.min(H/h,W/w),shifts};
 }
 function hairGroup(part,layer){

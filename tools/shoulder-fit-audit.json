@@ -465,6 +465,262 @@
           "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
         }
       ]
+    },
+    {
+      "slug": "japan-expo-2012-paris",
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -13.55,
+      "rendererSHA256": "734f828e158d6c6c5d8c3a7f34ec87c1219636f581cc9a5af075166a85ed25a0",
+      "source": "https://news.mynavi.jp/article/20130301-a111/images/006l.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Rounded glossy blue puff now fitted to neutral arm; circle and cross conform to actual curved sleeve. Original decoration preserved.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
+          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
+          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
+          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "slug": "record-awards-2012-green-tuxedo",
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -11.1,
+      "rendererSHA256": "cc9dbf53131211f0fed58f705ad161caee240103d27fb0ddcb01871fc955ecb1",
+      "source": "https://news.mynavi.jp/article/20130301-a111/images/008l.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Mint satin pleats and broad volume retained. Puff now descends toward sleeve opening around original arm.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
+          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
+          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
+          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "slug": "toybox-honeycomb-2014",
+      "sleeveParts": [
+        "shoulder-ball"
+      ],
+      "rootParts": [
+        "shoulder-ball"
+      ],
+      "cuffY": -24,
+      "rendererSHA256": "516172eb71f866565984d88e637f47966b0ed695b0a37924fb4de2ab728eecea",
+      "source": "https://ogre.natalie.mu/media/news/music/2014/1110/kyary2.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Genuine paper honeycomb balls, not fabric cuffs; documented shoulder overlap test. Corrected only unnecessarily reduced framing.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
+          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
+          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
+          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "status": "pass"
+        }
+      ],
+      "poseDegrees": 28,
+      "poseReason": "Retain original rigid shoulder pose for clearance from the wide skirt, not a change of body dimensions.",
+      "openingType": "decorative-attachment",
+      "openingReason": "Real shoulder balls are sculptural ornaments, not closed sleeves; check centered upper-arm contact at y=-24."
+    },
+    {
+      "slug": "aquos-ushiwakamaru-2016",
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": 11.65,
+      "rendererSHA256": "57ae4ba624c1cfd8f7ce5ba0e8f63f60807af64b141e141a93c5dd9f9d897591",
+      "source": "https://corporate.jp.sharp/news/160616-a.html",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Authentic broad hanging kimono sleeve preserved, arm exits inside opening; framing restored.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
+          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
+          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
+          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "status": "pass"
+        }
+      ],
+      "openingType": "loose-drape",
+      "openingReason": "Genuine broad hanging sleeves; all four enclosure margins >3.33 in both mesh modes. Opening remains centered to within half its own half width."
+    },
+    {
+      "slug": "toybox-strawberry-2014",
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -14.3,
+      "rendererSHA256": "a9f8dc9595331a429fbe26c87616ca3f2c8f3ee4527084e7e652ead8414cdaaa",
+      "source": "https://ogre.natalie.mu/media/news/music/2014/1110/_N1A3064.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Genuine pink gathered puff retained; green sleeve edge follows arm, no protruding horizontal rim.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
+          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
+          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
+          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "status": "pass"
+        }
+      ],
+      "poseDegrees": 15,
+      "poseReason": "Retain original rigid shoulder pose for clearance from the wide skirt, not a change of body dimensions."
+    },
+    {
+      "slug": "pamyu-revo-pompon-2012",
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -16.6,
+      "rendererSHA256": "31bc11e7a8bceec621950f25759d47a274504fd3bae32003cebb0dbb9aacd436",
+      "source": "https://new-img.barks.jp/image/review/1000081082/003.jpg",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Orange rounded gathered fabric remains; sleeve and border descend around arm.",
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
+          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
+          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
+          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "status": "pass"
+        }
+      ],
+      "poseDegrees": 20,
+      "poseReason": "Retain original rigid shoulder pose for clearance from the wide skirt, not a change of body dimensions."
     }
   ],
   "legacyUnreviewedSlugs": [
@@ -544,13 +800,7 @@
     "coca-cola-halloween-reporter-2015",
     "nisshinbo-dog-theater-2016",
     "candy-wave-rose-2022",
-    "cubic-2012-laforet",
-    "japan-expo-2012-paris",
-    "record-awards-2012-green-tuxedo",
-    "toybox-honeycomb-2014",
-    "aquos-ushiwakamaru-2016",
-    "toybox-strawberry-2014",
-    "pamyu-revo-pompon-2012"
+    "cubic-2012-laforet"
   ],
   "legacyRendererSHA256": {
     "ponponpon": "e68915be4285ad229fb52b8bb28d6c0b096361951c86bb79ac14923d9037c65e",
@@ -629,13 +879,7 @@
     "coca-cola-halloween-reporter-2015": "0bf9fdcb3aa4e89fd1decd60f9f60cabe6ccb99695619c7d1cdb7057dad42bf5",
     "nisshinbo-dog-theater-2016": "e9d143f8e0751fa235020579aadaf2330a99d66bd54db3faeffadaa5833b97f6",
     "candy-wave-rose-2022": "7927ed1ad43541b9d5391f6c6dad9eb3676433a00e64c6d794594ff02a13d18f",
-    "cubic-2012-laforet": "c42ad93ee68de0ca0208ed06f5a652082c450a521c58dc9355c0a89df0201ea3",
-    "japan-expo-2012-paris": "141da9facc50fb3be3589408c7e37ea26c89af497be34bb2770eda749db2e482",
-    "record-awards-2012-green-tuxedo": "d36e8ecdf7731c2d976cda972ca441bb4fb04da2dfb687ba3d4c5359eabfc33d",
-    "toybox-honeycomb-2014": "4182e251ec12938f50f76448f6f398c4575b19628d2801551bc2bbf10537d18f",
-    "aquos-ushiwakamaru-2016": "2a8e9aa0306a231e44a8441502a93ee2f652dc51d8c0a8f025c46e8f80e03382",
-    "toybox-strawberry-2014": "92f74ca9c0cb5843dc353ea7cb559cf981de4f086db315e935f655bca980b16a",
-    "pamyu-revo-pompon-2012": "4b5710b3bd72d66d32ad71c92fab8d58216b2dd9618522a38d9f2044d2d86e19"
+    "cubic-2012-laforet": "c42ad93ee68de0ca0208ed06f5a652082c450a521c58dc9355c0a89df0201ea3"
   },
   "proofExemptRendererSHA256": {
     "lec-solar-flare-2024": "35d7f3841d648495ebaec2f84bd878990338d478a0cc5e78beb9f75834d52785",

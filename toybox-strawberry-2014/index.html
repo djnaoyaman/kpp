@@ -690,8 +690,8 @@ function makeCostume(lite){
  grid(112,7,(a,t)=>{const theta=-1.22+a/TAU*2.44,depth=.41+.07*cos(4*theta)+.023*t;return bod(theta,depth,.80+.13*cos(22*a))},teal,15,.30);
  for(const side of [-1,1]){
   part='sleeve';layer=4;
-  const R=[[-33,15.5,4.7,5.6],[-28,20.5,8.6,9.0],[-22.5,22.4,9.6,10.1],[-17.4,25.0,7.0,7.4],[-14.2,27.4,5.4,5.3]];
-  function sleeve(a,t,l=0){let[y,x,rx,rz]=interp(R,t),f=l+.22*cos(12*a)*sin(PI*t);return[side*x+(rx+f)*sin(a),y+.50*sin(a)*t,(rz+f)*cos(a),a/TAU,t,.98+.04*sin(10*a)]}
+  const R=[[-33,15.5,4.7,5.6],[-28,17.8,8.6,9.0],[-22.5,19.2,9.6,10.1],[-17.4,20.95,7.0,7.4],[-14.2,22.61,5.0,4.8]];
+  function sleeve(a,t,l=0){let[y,x,rx,rz]=interp(R,t),f=l+.22*cos(12*a)*sin(PI*t);return[side*x+(rx+f)*sin(a),y+.50*sin(a)*sin(PI*t),(rz+f)*cos(a),a/TAU,t,.98+.04*sin(10*a)]}
   grid(100,52,sleeve,pinkSatin,15,.36);
   grid(108,16,(a,t)=>sleeve(a,.86+.14*t,1.8*sin(PI*t)+.3*cos(16*a)),greenSatin,15,.32);
   grid(100,5,(a,t)=>sleeve(a,.98+.02*t,.8),teal,15,.27);
