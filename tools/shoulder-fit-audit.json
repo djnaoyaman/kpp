@@ -321,15 +321,7 @@
     },
     {
       "slug": "space-theater-white-2013",
-      "sleeveParts": [
-        "ruff"
-      ],
-      "rootParts": [
-        "ruff"
-      ],
-      "cuffY": -18.7,
-      "rendererSHA256": "fbed0f51692fbeb18e61f96ceeda83f0ae964a41f8bea45491e2ce2f4cf21471",
-      "source": "https://ogre.natalie.mu/media/news/music/2013/1124/kyary_live1123_01.jpg",
+      "rendererSHA256": "5151d91ffdd75f0f28367ff906d74250a97542300777d92f213cf199ed649627",
       "angles": [
         0,
         32,
@@ -338,27 +330,35 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
-          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-space-theater-white-2013-code.md",
+          "reviewSHA256": "4d17badf9487f3867fbff6b291b7eec861a6d7b32ce8a6ae4e5c2078a80839dc",
+          "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
-          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-space-theater-white-2013-visual.md",
+          "reviewSHA256": "b43f3e5e4f80655726e000beeea6b6c50a7de0d6987e01dbce35e81c561fc5a5",
+          "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
-          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-space-theater-white-2013-style.md",
+          "reviewSHA256": "18d87bf7c456c49e766548270cf61dfb62353d82d6ea5dc28b58fbefd96ba61f",
+          "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -18.7,
+      "source": "https://ogre.natalie.mu/media/news/music/2013/1124/kyary_live1123_01.jpg",
+      "visualEvidence": "Actual Natalie two stage stills and approved wear/flat. External shoulder x16–20 crest−36.25 same-scale PON; native +3.984–4.028 percentage points from authentic tall crown nonclip H198 dy−10.7. Cuff y−18.7 centered ≤0.008 x and ≤0.013 z, clearance≥1.277917 all modes, sleeve roots full2917/2927 lite560/558. Exact PON pose0."
     },
     {
       "slug": "magical-castle-light-pink-2014",

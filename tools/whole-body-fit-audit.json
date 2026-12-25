@@ -69,7 +69,6 @@
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
     "space-theater-earth-2013": "fe4b1a49532561d99be549e2b095011428b7b20aa8ef6a38cfa5a67762c6f684",
-    "space-theater-white-2013": "fbed0f51692fbeb18e61f96ceeda83f0ae964a41f8bea45491e2ce2f4cf21471",
     "magical-castle-light-pink-2014": "b64c8549fa4ab8c3a6383c8bf0ac63a75b6a3c510c2efbdb7d84be738a6c305e",
     "rune-boutique-runway-2011": "fd31b0a89425fcf541d11d154128709bc152322b849c52d16697714c2927b485",
     "gu-fashion-invader-2013": "cc50950ef928f7fcfab357e0b0466bcfa853ce768b3ce93f873326d52a401cb5",
@@ -2291,6 +2290,111 @@
           "measure": "nativeCrestDelta",
           "min": 2.68,
           "max": 2.75,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "space-theater-white-2013",
+      "rendererSHA256": "5151d91ffdd75f0f28367ff906d74250a97542300777d92f213cf199ed649627",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/space-theater-white-2013/wear.webp",
+      "realSource": "https://ogre.natalie.mu/media/news/music/2013/1124/kyary_live1123_01.jpg",
+      "fitReason": "Authentic crystal chest bib and looping crown, white translucent layered sleeves, white split culottes and side tulle flounces, auburn twin hair, black platform ankle boots with white bow and silver accents. No body scaling. Back inferred.",
+      "shoulderHeightEvidence": "Actual Natalie two stage stills and approved wear/flat. External shoulder x16–20 crest−36.25 same-scale PON; native +3.984–4.028 percentage points from authentic tall crown nonclip H198 dy−10.7. Cuff y−18.7 centered ≤0.008 x and ≤0.013 z, clearance≥1.277917 all modes, sleeve roots full2917/2927 lite560/558. Exact PON pose0.",
+      "landmarks": [
+        "Canonical body, true external shoulders and cuff",
+        "White split culottes connected from waist, pale side frills",
+        "Actual silver crystal bib and looping crown, long auburn hair",
+        "Black platform shoes with white bow and silver hardware, mirror matched"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 0.988,
+          "max": 0.992
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 14.29,
+          "max": 14.31
+        },
+        {
+          "parts": [
+            "skirt"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 4.3,
+          "max": 4.34
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.09,
+          "max": 0.01,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": -0.12,
+          "max": -0.08,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": 1.95,
+          "max": 1.99
+        },
+        {
+          "parts": [
+            "ruff"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 3.98,
+          "max": 4.04,
           "bilateral": true
         }
       ]
