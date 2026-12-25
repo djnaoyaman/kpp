@@ -235,16 +235,7 @@
     },
     {
       "slug": "heavens-door-angel-2014",
-      "sleeveParts": [
-        "cuff"
-      ],
-      "rootParts": [
-        "ruff",
-        "collar"
-      ],
-      "cuffY": 15,
-      "rendererSHA256": "73fd350aafe94556319c1677fd69920c67d5f2068ec5583bbcf056bda24ba73d",
-      "source": "https://new-img.barks.jp/image/review/1000108036/003.jpg",
+      "rendererSHA256": "eca58c1c35b33204bcfa9b21d08687beca19ca6c3f1fb05d9f8a89ccd68d72dd",
       "angles": [
         0,
         32,
@@ -253,29 +244,37 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "Three independent AI reviewers passed final renderer at five native and common-scale angles; separate signed-off output references retained.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-code.md",
-          "reviewSHA256": "8eff0061efbc1e94a799146666f30737a19b127065af20630ec9940bd91fc5a9"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-heavens-door-angel-2014-code.md",
+          "reviewSHA256": "ad9da6a8567ea7605adff3db8f5402e34dfa0082f70e2abc574f6d64a701f4eb",
+          "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-rotation.md",
-          "reviewSHA256": "3f0879c586d49f607c9898474b4d3de5bbe0c7cd56a36d539d7630d609c53af0"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-heavens-door-angel-2014-visual.md",
+          "reviewSHA256": "2e57b217de6009ea6e5b95ae830dede383362d9210331f462bb09ab4628db463",
+          "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "status": "pass",
-          "reviewOutput": "tools/shoulder-reviews/20261225-0900-style.md",
-          "reviewSHA256": "b2d148f662eacd2105f5e87e1956746f5e959dcbbca633c421b4f615231bd537"
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-heavens-door-angel-2014-style.md",
+          "reviewSHA256": "b87dbf481d875e07b85d99e1928ec0d7d6017377436919a277039c689115f11d",
+          "status": "pass"
         }
       ],
-      "poseDegrees": 15,
-      "poseReason": "Existing rigid arm rotation retained to avoid broad skirt interference; no change to original bone lengths or cross-section radii."
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": -22.1,
+      "source": "https://barks.jp/news/725849/",
+      "visualEvidence": "Actual three BARKS stage stills and approved wear. y−36.25 external true shoulder, same-scale crest equivalent to PON, native +2.696–2.740 percentage points due genuine height/headwear (H193 dy−12). Canonical fixed body inverse pose 8° residual≤3.84e−6. Source-shaped white cloud hem, flower shoulder/collar, feather headwear, brown curls, white boots.",
+      "poseDegrees": 8,
+      "poseReason": "The real short feathered shoulder/sleeve sits close to the upper arm and wraps its opening, not a loose hanging drape. The separate wrist frills are dress accessories and not the sleeve opening. PON arms rigidly rotate 8° to clear the authentic broad A-line/feather skirt: 0–4° actual intersections, 5° first zero, 8° broadphase hand-vs-dress zero, preserving canonical dimensions and actual dress volume. Standard opening center error ≤0.737x/0.051z and all four clearances positive ≥1.012466 in both modes."
     },
     {
       "slug": "space-theater-earth-2013",
