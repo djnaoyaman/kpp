@@ -318,3 +318,15 @@
  #ppp-study .kx-photo-swatches{grid-template-columns:repeat(4,minmax(0,1fr))}
  #ppp-study .kx-photo-swatch small{font-size:11px!important}
 }
+
+/* Search-result trail controls: readable at 320px, same shared wardrobe order otherwise. */
+#ppp-study .kx-pager-scope{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:3px 0 4px}
+#ppp-study .kx-pager-scope a{flex:1 1 120px;max-width:230px;min-height:44px;display:flex;align-items:center;justify-content:center;padding:5px 8px;border:1px solid #34183e;border-radius:22px;background:#fff9ed;color:#34183e;font-size:12px;font-weight:800;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+#ppp-study .kx-pager-scope a[aria-current=true]{background:#34183e;color:#fff}
+#ppp-study .kx-pager-scope a:focus-visible{outline:3px solid #7841ba;outline-offset:2px}
+#ppp-study .kx-pager-card[aria-disabled=true]{opacity:.55;cursor:default}
+@media(max-width:760px){
+  :lang(en) .kx-discovery-intro .kx-discovery-modes{grid-column:1/-1;width:100%;max-width:none!important}
+  :lang(en) .kx-discovery-intro button.kx-spin{grid-column:1/-1}
+  .kx-discovery-modes button{white-space:normal;overflow-wrap:anywhere;padding-inline:4px}
+}

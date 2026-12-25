@@ -61,27 +61,62 @@ install3DPhotoSave();
 // Build both controls from the same manifest so future displays are included automatically.
 function installPager(rows,slug){
  const navBar=document.querySelector('#ppp-study .lookNav'),main=document.querySelector('#ppp-study main');
- const items=rows.filter(r=>r&&/^[a-z0-9][a-z0-9-]*$/.test(r.slug));
+ const all=rows.filter(r=>r&&/^[a-z0-9][a-z0-9-]*$/.test(r.slug));
+ const params=new URLSearchParams(location.search),token=params.get('browse'),trailKey='kpp.catalogue.trails';
+ let trail=null,results=[],trailFiltered=false;
+ try{
+  const trails=JSON.parse(sessionStorage.getItem(trailKey)||'{}'),saved=token&&trails[token];
+  if(saved&&Array.isArray(saved.slugs)){
+   const u=new URL(saved.url,location.origin);
+   if(u.origin===location.origin&&['/kpp/','/kpp/en/'].includes(u.pathname)&&u.hash==='#indexPane'){
+    trail=saved;trailFiltered=['q','group','sort'].some(k=>u.searchParams.has(k));const bySlug=new Map(all.map(r=>[r.slug,r]));
+    results=[...new Set(saved.slugs)].map(s=>bySlug.get(s)).filter(Boolean);
+    trail.slug=location.pathname.replace(/\/index\.html$/,'/');
+    if(results.some(r=>r.slug===slug))trail.matchedSlug=trail.slug;
+    sessionStorage.setItem(trailKey,JSON.stringify(trails));
+   }
+  }
+ }catch{}
+ const inResults=results.some(r=>r.slug===slug),resultScope=!!trail&&trailFiltered&&inResults&&params.get('scope')!=='all';
+ const items=resultScope?results:all;
  const i=items.findIndex(r=>r.slug===slug),n=items.length;
- if(i<0||n<2||!navBar||!main||document.querySelector('.kx-look-pager'))return;
+ if(i<0||n<1||!navBar||!main||document.querySelector('.kx-look-pager'))return;
  const label=r=>lang?(r.titleEn||r.title):r.title;
  const look=r=>lang?(r.lookEn||r.look):r.look;
  const link=(r,exhibit=false)=>{
    const u=new URL('/kpp/'+r.slug+'/',location.origin);
    if(lang)u.searchParams.set('lang','en');
-   if(new URLSearchParams(location.search).get('mina_internal')==='1')u.searchParams.set('mina_internal','1');
+   if(params.get('mina_internal')==='1')u.searchParams.set('mina_internal','1');
+   if(trail){u.searchParams.set('browse',token);if(!resultScope)u.searchParams.set('scope','all');}
    return u.pathname+u.search+(exhibit?'#kx-exhibit':'');
  };
  const prev=items[(i+n-1)%n],next=items[(i+1)%n];
  function position(){
    const s=el('span','kx-pager-count',String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0'));
-   s.setAttribute('aria-label',t('全'+n+'着のうち'+(i+1)+'着目','Costume '+(i+1)+' of '+n));
+   s.setAttribute('aria-label',resultScope?t('検索結果'+n+'着のうち'+(i+1)+'着目','Result '+(i+1)+' of '+n):t('全'+n+'着のうち'+(i+1)+'着目','Costume '+(i+1)+' of '+n));
    return s;
  }
+ function scopeSwitch(){
+   if(!trail||!trailFiltered||!results.length)return null;
+   const row=el('div','kx-pager-scope plain');
+   row.setAttribute('role','group');row.setAttribute('aria-label',t('衣装の前後の順序','Browse order'));
+   const selected=resultScope?'results':'all';
+   for(const [value,labelText] of [['results',t('検索結果の順','Search results')+' ('+results.length+')'],['all',t('全衣装の順','All costumes')+' ('+all.length+')']]){
+    const r=value==='results'&&!inResults?results.find(x=>'/kpp/'+x.slug+'/'===trail.matchedSlug)||results[0]:null;
+    const a=el('a','',labelText),u=new URL(location.href);
+    if(r)u.pathname='/kpp/'+r.slug+'/';
+    if(value==='results')u.searchParams.delete('scope');else u.searchParams.set('scope','all');
+    a.href=u.pathname+u.search+u.hash;
+    if(value===selected)a.setAttribute('aria-current','true');
+    row.append(a);
+   }
+   return row;
+ }
+ function placeScope(nav){const row=scopeSwitch();if(row)nav.append(row);}
  function direction(r,back,expanded,exhibit=false){
    const labelText=back?t('前の衣装','Previous costume'):t('次の衣装','Next costume');
    const a=el('a','kx-pager-card '+(back?'kx-pager-prev':'kx-pager-next'));
-   a.href=link(r,exhibit);a.rel=back?'prev':'next';
+   if(n>1){a.href=link(r,exhibit);a.rel=back?'prev':'next';}else{a.setAttribute('aria-disabled','true');a.tabIndex=-1;}
    a.setAttribute('aria-label',labelText+' · '+label(r)+' · '+look(r));
    const arrow=el('span','kx-pager-arrow');arrow.setAttribute('aria-hidden','true');arrow.append(lineIcon(back?'left':'right'));
    const words=el('span','kx-pager-words');
@@ -98,7 +133,7 @@ function installPager(rows,slug){
  if(old)old.remove();
  const top=el('nav','kx-look-pager kx-pager-top');
  top.setAttribute('aria-label',t('衣装を順に見る','Browse costumes'));
- top.append(direction(prev,true,false),position(),direction(next,false,false));
+ top.append(direction(prev,true,false),position(),direction(next,false,false));placeScope(top);
  navBar.after(top);
  const bottom=el('nav','kx-look-pager kx-pager-bottom');
  bottom.setAttribute('aria-label',t('前後の衣装','Previous and next costumes'));
@@ -106,18 +141,15 @@ function installPager(rows,slug){
  const title=el('strong','',t('次の衣装へ','Continue exploring'));
  const index=el('a','kx-pager-index',t('全衣装一覧','All costumes'));
  index.href=(lang?'/kpp/en/':'/kpp/')+'#indexPane';
- try{const saved=JSON.parse(sessionStorage.getItem('kpp.catalogue.return')||'null');if(saved&&saved.lang===(lang?'en':'ja')&&saved.slug===location.pathname&&typeof saved.url==='string'){
-  const u=new URL(saved.url,location.origin);
-  if(u.origin===location.origin&&u.pathname===(lang?'/kpp/en/':'/kpp/')&&u.hash==='#indexPane'){u.searchParams.set('return','1');index.href=u.pathname+u.search+u.hash;index.textContent=t('一覧に戻る','Back to results');}
- }}catch{}
+ if(trail){const u=new URL(trail.url,location.origin);u.pathname=lang?'/kpp/en/':'/kpp/';u.searchParams.set('return',token);if(params.get('mina_internal')==='1')u.searchParams.set('mina_internal','1');index.href=u.pathname+u.search+u.hash;index.textContent=t('一覧に戻る','Back to results');}
  const shortcuts=el('div','kx-pager-shortcuts');const random=el('a','kx-pager-index kx-pager-random',t('ルーレット','Roulette'));random.href=(lang?'/kpp/en/':'/kpp/')+'#roulette';shortcuts.append(index,random);head.append(title,position(),shortcuts);
  const grid=el('div','kx-pager-bottom-grid');
  grid.append(direction(prev,true,true),direction(next,false,true));
- bottom.append(head,grid);main.after(bottom);
+ bottom.append(head);placeScope(bottom);bottom.append(grid);main.after(bottom);
  return ()=>{
    const nav=el('nav','kx-look-pager kx-pager-exhibit');
    nav.setAttribute('aria-label',t('展示から前後の衣装を見る','Browse nearby costume displays'));
-   nav.append(direction(prev,true,true,true),position(),direction(next,false,true,true));
+   nav.append(direction(prev,true,true,true),position(),direction(next,false,true,true));placeScope(nav);
    return nav;
  };
 }
