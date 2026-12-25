@@ -483,6 +483,25 @@ function makeCostume(lite){
  const {sin,cos,PI,max,min,exp,pow,abs,hypot}=Math,TAU=2*PI;
  const sat=x=>max(0,min(x,1)),bell=(x,w)=>exp(-(x*x)/(w*w)), lerp=(a,b,t)=>a+(b-a)*t;
  const verts=[],faces=[], groups=[];
+
+ const headProfile=[[-68.9,0,-1.05,.06,.08],[-68.27,0,-.9,3.54,4.1],[-66.2,0,-.96,6.38,7.27],[-63,0,-1,8.09,9.13],[-59,0,-1,8.93,10.32],[-55.25,0,-.6,8.8,10.18],[-51.48,0,-.03,8.04,9.46],[-48,0,.88,6.98,8.27],[-45.44,0,2.61,5.58,6.12],[-43.48,0,4.2,3.3,4.2],[-42.79,0,5.6,.16,.35]];
+ // Dense analytic lookup of the canonical head profile avoids inverse iteration per wig vertex.
+ const headOuter=[];for(let i=0;i<=1024;i++){const v=interp(headProfile,i/1024);headOuter.push([v[0],v[2]*.935,v[3]*.94+.64,v[4]*.935+.64]);}
+ function wigFit(p){
+  const yr=-42.79+(p[1]+42.2)/.922;
+  if(yr>=headOuter[0][0]&&yr<=headOuter.at(-1)[0]){
+   let lo=0,hi=1024;while(hi-lo>1){let mid=(lo+hi)>>1;if(headOuter[mid][0]<yr)lo=mid;else hi=mid;}
+   const q=headOuter[lo],r=headOuter[hi],t=sat((yr-q[0])/(r[0]-q[0]||1)),zc=lerp(q[1],r[1],t),rx=lerp(q[2],r[2],t),rz=lerp(q[3],r[3],t),x=p[0],z=p[2]-zc,d=hypot(x/rx,z/rz);
+   if(d>1e-4&&d<1){p[0]=x/d;p[2]=zc+z/d;}
+  }
+  // Ear oval is canonical fixed. The visible earring mounts remain unlike the hair
+  // exterior, which clears both ears. Extra .4 clearance covers lite chord sag.
+  const side=p[0]<0?-1:1,ex=side*8.42*.94,ey=-42.2+(-54.22+42.79)*.922,ez=-.25*.935;
+  const dx=p[0]-ex,dy=p[1]-ey,dz=p[2]-ez,rx=.85*.94+.45,ry=2.23*.922+.45,rz=1.52*.935+.45,ed=hypot(dx/rx,dy/ry,dz/rz);
+  if(ed<1){p[0]=side*(abs(ex)+rx*Math.sqrt(max(0,1-(dy/ry)**2-(dz/rz)**2)));}
+  return p;
+ }
+
  let part='base',layer=0;
  function fit(p){
    const x=p[0],y=p[1],z=p[2],s=x<0?-1:1;
@@ -492,6 +511,7 @@ function makeCostume(lite){
    }else if(part==='neck'){
     const w=.848+.09*sat((y+38)/4);
     p[0]=w*x;p[2]=z*w;
+   }else if(part==='wig'){return wigFit(p);
    }else if(part==='shoe'){
     p[0]=s*8.811+(x-s*11.7)*.85;p[2]=z*.90;
    }
@@ -501,7 +521,7 @@ function makeCostume(lite){
  function grid(n,m,make,material,mode=0,shine=.12){
   const f=(a,t)=>fit(make(a,t));
   const offset=verts.length/9,first=faces.length;
-  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max(body?16:7,Math.round(n*(body?.39:.42)));m=max(3,Math.round(m*(body?.42:.45)))}
+  if(lite){const body=['head','neck','arm','hand','leg'].includes(part);n=max(body?16:7,Math.round(n*(body?.39:part==='wig'?.58:.42)));m=max(3,Math.round(m*(body?.42:part==='wig'?.58:.45)))}
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
    let u=i/n,a=TAU*u,t=j/m,p=f(a,t),r=f(a+.00045,t),l=f(a-.00045,t),h=f(a,min(1,t+.0001)),k=f(a,max(0,t-.0001));
    let dx=r[0]-l[0],dy=r[1]-l[1],dz=r[2]-l[2],ex=h[0]-k[0],ey=h[1]-k[1],ez=h[2]-k[2];
@@ -669,67 +689,89 @@ function makeCostume(lite){
  // Trousers: sculptural waist volume, soft broad pleats, tapered hem. Do not alter the body geometry.
  for(const s of [-1,1]){
   part='trousers';layer=0;
-  const trouserRows=[[0,7.0,7.4,9.0],[6,8.4,9.6,10.3],[15,10.0,11.3,11.4],[27,11.2,11.0,10.8],[40,11.4,9.8,9.7],[53,10.9,8.2,8.65],[67,10.1,6.35,6.85],[79,9.15,4.8,5.4],[86.2,8.82,4.1,4.32]];
-  function pants(a,t,lift=0){let [y,x,rx,rz]=interp(trouserRows,t),sa=sin(a)*s,ca=cos(a),r=.48*cos(3*a+1.4*t)*sin(PI*t)**.65+.18*cos(5*a-.8*t)+.35*sin(4*PI*t+a*1.7)*sin(a)**2+.35*bell(t-.48,.115)*cos(5*a+13*t)+.18*bell(t-.77,.08)*sin(4*a-15*t)+.40*bell(t-.72,.20),xx=max(.42,x+(rx+r+lift)*sa);return[s*xx,y+.23*sin(7*a+3*t),.2+(rz+r*.8+lift)*ca,a/TAU,t,.97+.036*cos(3*a+2*t)];}
-  grid(126,88,pants,mint,0,.36);grid(112,7,(a,t)=>pants(a,.966+.034*t,.12),mintDark,15,.32);
-  grid(14,63,(a,t)=>pants(s*.065+.016*cos(a),.15+.79*t,.20),mintLight,15,.40);
-  grid(14,56,(a,t)=>pants(s*1.52+.018*cos(a),.24+.70*t,.13),shadow,15,.24);
+  const trouserRows=[[-4.10,6.10,5.5,7.9],[4.5,7.8,8.5,9.6],[14,10.0,11.3,11.4],[25.7,10.8,11.0,10.8],[39,10.9,9.8,9.7],[53,10.6,8.2,8.65],[67,9.9,6.35,6.85],[79,9.1,4.8,5.4],[86.2,8.82,4.1,4.32]];
+  function pants(a,t,lift=0){let [y,x,rx,rz]=interp(trouserRows,t),sa=sin(a)*s,ca=cos(a),r=.48*cos(3*a+1.4*t)*sin(PI*t)**.65+.18*cos(5*a-.8*t)+.35*sin(4*PI*t+a*1.7)*sin(a)**2+.35*bell(t-.48,.115)*cos(5*a+13*t)+.18*bell(t-.77,.08)*sin(4*a-15*t)+.40*bell(t-.72,.20)+.28*bell(sin(a)-s*.065,.12)*max(0,cos(a))*sin(PI*t)+.14*bell(sin(a)-s*.995,.08)*sin(PI*t),xx=max(.006+.40*sat((y-18)/20),x+(rx+r+lift)*sa);return[s*xx,y+.23*sin(7*a+3*t)*sin(PI*t)**.4,.2+(rz+r*.8+lift)*ca,a/TAU,t,.97+.036*cos(3*a+2*t)];}
+  grid(126,88,pants,mint,0,.36);grid(112,7,(a,t)=>pants(a,.966+.034*t,-.12+.29*sin(PI*t)),mintDark,15,.32);
+  // Front creases and outseams are modeled into the satin drape itself. No discontinuous floating trim.
+
   // Black and chalkWhite lace-up platform brogue: upper sections follow one shared shoe shell.
   layer=0;part='shoe';const x=s*11.7,outline=(a,p=1)=>[x+(5.65*p)*sin(a),4.75+(10.1*p)*cos(a)];
   function sole(a,t,lift=0){const [xx,z]=outline(a,1+lift+.02*sin(PI*t));return[xx,99.2+4.0*t+.25*cos(a),z,a/TAU,t,1]};
-  grid(112,35,sole,rubber,15,.20);grid(112,7,(a,t)=>sole(a,.08+.09*t,.01),black,15,.17);grid(112,8,(a,t)=>sole(a,.87+.13*t,.01),0x342c25,15,.16);
-  grid(112,12,(a,t)=>{const [xx,z]=outline(a,1.02);return[xx,99.20+1.0*t,z,a/TAU,t,1]},black,0,.31);
-  for(let k=0;k<72;k++){let a=k*TAU/72;grid(9,7,(u,t)=>{let q=a+.016*cos(u);const [xx,z]=outline(q,1.029);return[xx,99.8+.075*sin(u)*t,z,a/TAU,t,1]},0xf1dec2,0,.12);}
-  const shoeRows=[[87.7,3.55,3.65,-.2],[90.1,3.8,4.2,.2],[93.8,4.75,6.3,2.9],[97.9,5.2,8.55,4.3],[99.4,5.45,9.1,4.65]];
+  grid(112,35,sole,rubber,15,.20);grid(112,7,(a,t)=>sole(a,.08+.09*t,-.015+.028*sin(PI*t)),black,15,.17);grid(112,8,(a,t)=>sole(a,.87+.13*t,-.015+.027*sin(PI*t)),0x342c25,15,.16);
+  grid(112,12,(a,t)=>{const [xx,z]=outline(a,1.015+.010*sin(PI*t));return[xx,99.20+1.0*t,z,a/TAU,t,1]},black,0,.31);
+  grid(144,12,(a,t)=>{const [xx,z]=outline(a,1.021+.011*cos(TAU*t));return[xx,99.75+.14*sin(TAU*t),z,a/TAU,t,1]},0xc7ac83,0,.14);
+  const shoeRows=[[87.7,3.55,3.65,-.2],[90.1,3.8,4.2,.2],[93.8,4.75,6.3,2.9],[97.9,5.2,8.55,4.3],[99.6,5.72,10.12,4.75]];
   function upper(a,t,lift=0){const [y,rx,rz,z]=interp(shoeRows,t),r=.11*sin(8*a+3*t)+lift;return[x+(rx+r)*sin(a),y+.14*cos(a),z+(rz+r)*cos(a),a/TAU,t,1]}
-  grid(112,60,upper,black,0,.44);
+  grid(112,60,upper,black,0,.44);grid(112,10,(a,t)=>{let p=upper(a,1-.045*(1-t)),q=outline(a,1.016);return[lerp(p[0],q[0],t),lerp(p[1],99.72,t),lerp(p[2],q[1],t),a/TAU,t,1]},black,0,.31);
   // White panels on the side and vamp; scalloped edges retain black toe/heel caps.
-  for(let side of [-1,1]){grid(56,33,(u,t)=>{let a=side*(.16+PI*.82*u/TAU),q=.27+.46*t-.11*sin(PI*u/TAU)*sin(PI*t);return upper(a,q,.18)},chalkWhite,15,.25);}
-  grid(64,23,(u,t)=>{const a=-.62+1.24*u/TAU;return upper(a,.40+.19*t-.07*cos(2*a),.2)},chalkWhite,15,.27);
-  for(let k=0;k<5;k++){let y=88.8+1.23*k,z=4.2+1.12*k;cord([x-2.03,y,z],[x+2.03,y+1.0,z+.55],.14,black,.21);cord([x+2.03,y,z],[x-2.03,y+1.0,z+.55],.14,black,.21);}
+  for(let side of [-1,1]){grid(56,33,(u,t)=>{let a=side*(.16+PI*.82*u/TAU),q=.27+.46*t-.11*sin(PI*u/TAU)*sin(PI*t);return upper(a,q,-.10+.29*sin(PI*t)*max(0,sin(PI*u/TAU))**.3)},chalkWhite,15,.25);}
+  grid(64,23,(u,t)=>{const a=-.62+1.24*u/TAU;return upper(a,.40+.19*t-.07*cos(2*a),-.08+.28*sin(PI*t)*max(0,sin(PI*u/TAU))**.3)},chalkWhite,15,.27);
+  function shoeFront(dx,y,lift=.10){let a=0,t=.5;for(let k=0;k<3;k++){let lo=0,hi=1;for(let j=0;j<14;j++){let m=(lo+hi)/2;if(upper(a,m)[1]<y)lo=m;else hi=m;}t=(lo+hi)/2;lo=-1.3;hi=1.3;for(let j=0;j<14;j++){let m=(lo+hi)/2;if(upper(m,t)[0]<x+dx)lo=m;else hi=m;}a=(lo+hi)/2;}const p=upper(a,t);return[p[0],p[1],p[2]+lift]}
+ for(let i=0;i<6;i++){const y=89.0+1.40*i;
+  for(const side of [-1,1]){let p=shoeFront(side*1.85,y);oval(...p,.23,.23,.19,black,.25,16);}
+  if(i<5)for(const sign of [-1,1])for(let j=0;j<6;j++){const u=j/6,v=(j+1)/6,A=shoeFront(sign*1.85*(1-2*u),y+1.4*u,.10),B=shoeFront(sign*1.85*(1-2*v),y+1.4*v,.10);cord(A,B,.19,black,.25);}
+ }
  }
  // Bodice with satin drape and peplum, visible lapels and chalkWhite lace front panel.
- part='bodice';layer=0;const bodRows=[[-34.2,6.1,6.3],[-30,13.3,8.1],[-25,15.3,10.0],[-17.2,13.4,10.0],[-9.4,10.1,8.4],[-4,10.8,8.8],[3,17.0,12.2],[8.2,23.1,14.2],[11.4,22.3,13.6]];
- function bod(a,t,lift=0){let[y,rx,rz]=interp(bodRows,t),b=.21*sin(7*a+3*t)+.12*cos(a*11-4*t)+lift;return[(rx+b)*sin(a),y+.35*sin(4*a)*sat((y+7)/18),.15+(rz+b)*cos(a),a/TAU,t,.97+.06*cos(8*a+2*t)]}
+ part='bodice';layer=0;const bodRows=[[-38.8,6.6,6.8],[-32.7,12.6,8.8],[-25.0,12.65,10.0],[-17.2,12.8,10.0],[-9.4,10.1,8.4],[-4.2,10.8,8.8],[2.5,18.7,12.6],[7.6,22.7,14.0],[10.35,22.4,13.8]];
+ function bod(a,t,lift=0){let[y,rx,rz]=interp(bodRows,t),b=.21*sin(7*a+3*t)+.12*cos(a*11-4*t)+lift;let xx=(rx+b)*sin(a),yy=y+.35*sin(4*a)*sat((y+7)/18);
+ // Raised curved front opening at the peplum, rather than a flat ring.
+ yy-=4.8*max(0,cos(a))**18*sat((y-1)/9);
+ return[xx,yy,.15+(rz+b)*cos(a),a/TAU,t,.97+.06*cos(8*a+2*t)]}
  grid(136,76,bod,mint,15,.49);
+ function front(x,y,lift=0){
+  let a=0,t=.35;
+  for(let k=0;k<3;k++){let lo=0,hi=1;for(let i=0;i<27;i++){let m=(lo+hi)/2;if(bod(a,m)[1]<y)lo=m;else hi=m;}t=(lo+hi)/2;lo=-1.55;hi=1.55;for(let i=0;i<27;i++){let m=(lo+hi)/2;if(bod(m,t)[0]<x)lo=m;else hi=m;}a=(lo+hi)/2;}
+  const p=bod(a,t);return [p[0],p[1],p[2]+lift];
+ }
  // A generous turned-back satin lapel, sharply tapering at the waist as shown in both exhibit photographs.
  for(const s of [-1,1]){
   function lap(a,t,lift=0){
-   const u=a/TAU-.5,x=s*(11.25*(1-t)+1.9*t)+u*(7.1*(1-t)+.5),y=-31.0+25.6*t+.60*sin(PI*t)*u;
-   const z=9.1+2.5*sin(PI*t)+.65*cos(PI*u)*sin(PI*t)+.21*cos(a)+lift;
-   return[x,y,z,a/TAU,t,1];
+   const u=a/TAU-.5,x=s*(9.4*(1-t)+1.55*t)+u*(10.0*(1-t)+1.1),y=-31.0+25.6*t+.60*sin(PI*t)*u;
+   const zlift=-.18+1.00*sin(PI*(u+.5))*.75+.70*sin(PI*t)*sin(PI*(u+.5))+lift;
+   return[...front(x,y,zlift),a/TAU,t,1];
   }
-  grid(58,64,(a,t)=>lap(a,t,.45),mintLight,15,.47);
-  grid(18,56,(a,t)=>lap(.05*TAU+.035*cos(a),t,.30),mintDark,15,.33);
-  grid(46,27,(u,t)=>{let a=.1+s*(.16+.87*u/TAU),q=.77+.22*t;return bod(a,q,.19+.31*sin(PI*t))},mintLight,15,.43);
+  grid(58,64,(a,t)=>lap(a,t,0),mintLight,15,.47);
+  // Tailored lapel edge is integral to the full continuous folded panel.
+  // Peplum highlight lies in the continuous tailored satin surface, with no unattached overlay.
  }
- part='bib';grid(70,42,(a,t)=>{let u=a/TAU-.5,x=u*(8.8*(1-t)+1.45),y=-32.0+23*t;return[x,y,8.75+2.0*sin(PI*t)-.12*x*x/16+.07*cos(34*a)*sin(PI*t),a/TAU,t,1]},chalkWhite,15,.26);
- // Subtle embroidered lace points on the chalkWhite panel.
- for(let row=0;row<10;row++)for(let k=-3;k<=3;k++){const t=(row+.6)/11,x=k*(.82-.52*t),y=-32+23*t;oval(x,y,8.85+2*sin(PI*t)-.12*x*x/16,.14,.16,.05,0xe8d9c6,.06,10)}
+ part='bib';
+ function bibPoint(u,t,lift=0){const y=-34.2+26.8*t,x=(u-.5)*(10.6*(1-t)+1.7);return front(x,y,lift);}
+ grid(76,56,(a,t)=>[...bibPoint(a/TAU,t,-.14+.31*max(0,sin(PI*a/TAU))**.30*max(0,sin(PI*t))**.22),a/TAU,t,1],chalkWhite,15,.24);
+ // Narrow lace front with embroidered points seated into the actual bib.
+ for(let row=0;row<10;row++)for(let side of [-1,1]){
+ const t=(row+.65)/11;let p=bibPoint(.5+side*.26,t,.12);oval(...p,.18,.19,.11,0xe8d9c6,.07,12);}
+ for(let k=0;k<7;k++){let p=bibPoint(.5,.16+k*.115,.14);oval(...p,.29,.29,.16,0xf7e8d5,.15,20);}
  // Broad white lace collar over the shoulder, scalloped visible front edge; rear is a conservative continuation.
  part='collar';
  function collar(a,t,raise=0){
-  const rX=4.55+9.2*t,rZ=4.65+6.6*t,sc=.31*cos(26*a)*t**7;
-  const y=-41.0+7.0*t+4.9*max(0,cos(a))*t+sc;
-  return[(rX+sc)*sin(a),y-raise,(rZ+sc*.5)*cos(a)+.3,a/TAU,t,1];
+  const rX=5.46+8.2*t,rZ=5.72+6.1*t,sc=.31*cos(26*a)*t**7;
+  const y=-40.8+7.8*t+4.6*max(0,cos(a))*t+sc;
+  let x=(rX+sc)*sin(a),z=(rZ+sc*.5)*cos(a)+.3;
+ if(y>=bodRows[0][0]){let lo=0,hi=.6;for(let k=0;k<13;k++){const m=(lo+hi)/2;if(bod(a,m)[1]<y)lo=m;else hi=m;}let v=bod(a,(lo+hi)/2),r=hypot(x,z-.15),need=hypot(v[0],v[2]-.15)+.22;if(r<need){x*=need/r;z=.15+(z-.15)*need/r;}}
+ return[x,y-raise,z,a/TAU,t,1];
  }
  grid(156,36,(a,t)=>collar(a,t),chalkWhite,15,.23);
- grid(156,8,(a,t)=>collar(a,.86+.14*t,.10),0xf7f0e4,15,.17);
- for(let k=0;k<52;k++){const a=k*TAU/52,p=collar(a,.91,.28);oval(p[0],p[1],p[2],.27,.14,.24,0xf0e8dc,.08,12);}
+ grid(156,8,(a,t)=>collar(a,.86+.14*t,-.13+.23*sin(PI*t)),0xf7f0e4,15,.17);
+ for(let k=0;k<52;k++){const a=k*TAU/52,p=collar(a,.91,.04);oval(p[0],p[1],p[2],.27,.14,.24,0xf0e8dc,.08,12);}
  // Coral bow tie and large green waist bow. Folded satin loops and asymmetric tails.
  function bow(cx,cy,cz,w,h,col,edge,tailH=0){
-  for(const s of [-1,1]){grid(70,40,(a,t)=>{const r=sin(PI*t)**.57,x=cx+s*(.42+w*t),y=cy+h*r*sin(a)*(1+.10*cos(3*a)),z=cz+1.8*r*cos(a)+.36*sin(3*a+6*t);return[x,y,z,a/TAU,t,.98+.05*cos(5*a)]},col,15,.52);if(tailH>0)grid(28,34,(a,t)=>{const u=a/TAU-.5;let x=cx+s*(.6+2.2*t)+u*3.8*(1-.24*t),y=cy+tailH*t+(.75-abs(u)*1.5)*sat((t-.85)/.15),z=cz+.48+1.15*sin(PI*t)+.16*cos(8*a);return[x,y,z,a/TAU,t,1]},col,15,.43);}
+  for(const s of [-1,1]){grid(70,40,(a,t)=>{const r=(.24+.76*t**.6)*sin(PI*t)**.14,x=cx+s*(.30+w*t),y=cy+h*r*sin(a)*(1+.10*cos(3*a)),z=cz+1.25*r*cos(a)+.30*sin(3*a+6*t);return[x,y,z,a/TAU,t,.98+.05*cos(5*a)]},col,15,.52);if(tailH>0)grid(28,34,(a,t)=>{const u=a/TAU-.5;let x=cx+s*(.6+2.2*t)+u*3.8*(1-.24*t),y=cy+tailH*t+(.75-abs(u)*1.5)*sat((t-.85)/.15),z=cz+.48+1.15*sin(PI*t)+.16*cos(8*a);return[x,y,z,a/TAU,t,1]},col,15,.43);}
   oval(cx,cy,cz+1.28,1.48,2.35,1.25,edge,.44,28);
  }
- part='tie';bow(0,-34.0,10.2,7.3,3.4,coral,coralDark,2.8);
- part='belt';bow(0,-5.4,12.7,8.7,4.10,mintLight,mintDark,11.4);
+ part='tie';bow(0,-34.0,10.2,8.0,4.0,coral,coralDark,4.2);oval(0,-34,8.72,1.10,1.55,1.75,coralDark,.32,24);
+ part='belt';bow(0,-5.4,11.55,9.6,4.30,mintLight,mintDark,10.6);oval(0,-5.4,10.18,1.1,1.6,2.16,mintDark,.32,24);
  // Dramatic pleated short puff sleeves. Angular folded fabric from photographed original.
  for(const s of [-1,1]){
- layer=4;part='sleeve';const slRows=[[-34.7,12.9,3.8,5.9],[-31.8,16.6,7.8,8.7],[-27,18.2,9.4,10.0],[-19.9,18.8,8.8,9.2],[-14.0,19.55,6.1,6.2],[-11.0,20.40,3.9,4.0]];
- function sl(a,t,lift=0){let[y,x,rx,rz]=interp(slRows,t);const lobes=(1.6*cos(4*a+.6*t)+.85*cos(8*a-2*t))*sin(PI*t)**.62,rad=lobes+lift;let yy=y+1.35*cos(3*a+.5*t)*sin(PI*t);return[s*x+(rx+rad)*Math.sign(sin(a))*pow(abs(sin(a)),.72),yy,.2+(rz+rad*.68)*Math.sign(cos(a))*pow(abs(cos(a)),.70),a/TAU,t,.94+.10*cos(4*a+.6*t)]}
+ layer=4;part='sleeve';const slRows=[[-36.25,16.4,.10,.14],[-35.9,16.4,4.2,5.1],[-32.1,17.4,7.7,8.5],[-27.0,18.6,8.7,9.3],[-19.9,18.8,8.4,8.9],[-14.0,19.55,6.1,6.2],[-11.0,20.40,4.25,4.3]];
+ function sl(a,t,lift=0){let[y,x,rx,rz]=interp(slRows,t);const lobes=(1.6*cos(4*a+.6*t)+.85*cos(8*a-2*t))*sin(PI*t)**.62,rad=lobes+lift;let yy=max(-36.25,y+1.35*cos(3*a+.5*t)*sin(PI*t)*sat((y+36.25)/4.5));let xx=s*x+(rx+rad)*Math.sign(sin(a))*pow(abs(sin(a)),.72);
+ // The photographed sleeve's shoulder is sewn to the inner bodice, but the
+ // upper inner fold must stay outside the fixed neck and arm.
+ xx=s*max(s*xx,8.60+1.9*sat((yy+30)/9));
+ return[xx,yy,.2+(rz+rad*.68)*Math.sign(cos(a))*pow(abs(cos(a)),.70),a/TAU,t,.94+.10*cos(4*a+.6*t)]}
  grid(128,68,(a,t)=>sl(a,t),mint,15,.51);
- grid(112,10,(a,t)=>sl(a,.94+.06*t,.32),mintDark,15,.44);
- for(let k=0;k<5;k++){let shift=k*TAU/5;grid(18,49,(a,t)=>sl(shift+.028*cos(a),.09+.82*t,.31),mintLight,15,.55);}
+ grid(112,10,(a,t)=>sl(a,.92+.08*t,-.13+.35*sin(PI*t)),mintDark,15,.44);
+  // Satin pleats are part of the curved sleeve shell, not floating contrast strips.
  layer=0;
  }
 
@@ -740,12 +782,12 @@ function makeCostume(lite){
  grid(118,40,(a,t)=>{const u=a/TAU,x=-7.7+15.4*u,y=-66.0+7.6*t+.17*cos(a*13)*t,z=8.5-.044*x*x+.55*sin(PI*t)+.08*cos(68*a);return[x,y,z,a/TAU,t,1]},hairC,5,.24);
  for(const s of [-1,1])grid(63,40,(a,t)=>{const r=1.25-.40*t;return[s*(7.55+.31*t)+r*sin(a),-63.5+13.6*t,-.8+.45*t+r*.84*cos(a),a/TAU,t,.96+.04*cos(36*a)]},hairC,5,.23);
  // Tied-back rear hair suggested by the visible front. Do not claim exact rear arrangement.
- oval(0,-52.2,-8.8,4.5,5.2,3.5,hairC,.20,38);
+ oval(0,-52.2,-8.8,4.5,5.2,3.5,hairC,.20,38);groups[groups.length-1].mode=5;
  part='hat';layer=1;
  const A=[4.8,-67.4,.8],D=norm([.39,-.91,-.06]);
  turned(A,D,[[0,.02],[.02,5.9],[.44,6.45],[.78,5.80],[.98,4.6],[1.1,.03]],mintLight,.45,0,76);
  turned(add(A,D,.50),D,[[0,3.82],[1.1,3.86],[4.6,3.72],[6.4,4.01],[7.25,3.93],[7.75,.05]],mint,.45,15,76);
- turned(add(A,D,1.0),D,[[0,4.02],[.28,4.06],[1.12,4.01],[1.38,3.88]],mintLight,.38,15,72);
+ turned(add(A,D,1.0),D,[[0,3.76],[.28,4.06],[1.12,4.01],[1.38,3.72]],mintLight,.38,15,72);
  const stemA=add(add(A,D,3.8),[2.5,0,.12]),stemB=add(stemA,[6.3,-7.8,.9]);cord(stemA,stemB,.22,0xc8b94f,.23);
  for(let j=0;j<6;j++){const t=j/6,B=add(stemA,sub(stemB,stemA),t),tail=add(B,[2.4*(1-t)+.25,-3.3*(1-t)-.5,.12*t]);grid(18,28,(a,u)=>{let r=.8*sin(PI*u)**.72,mid=add(B,sub(tail,B),u);return[mid[0]+r*sin(a),mid[1]+.7*r*cos(a),mid[2]+.20*r*cos(a),a/TAU,u,1]},j%2?0xead881:0xd5bf53,15,.27);}
  layer=0;

@@ -510,15 +510,7 @@
     },
     {
       "slug": "record-awards-2012-green-tuxedo",
-      "sleeveParts": [
-        "sleeve"
-      ],
-      "rootParts": [
-        "sleeve"
-      ],
-      "cuffY": -11.1,
-      "rendererSHA256": "cc9dbf53131211f0fed58f705ad161caee240103d27fb0ddcb01871fc955ecb1",
-      "source": "https://news.mynavi.jp/article/20130301-a111/images/008l.jpg",
+      "rendererSHA256": "33ca4e589cb64e07c4464f4361c2b37a5bc67d58776e8ffa2490dc384a9684c5",
       "angles": [
         0,
         32,
@@ -527,27 +519,36 @@
         270
       ],
       "wearComparison": true,
-      "visualEvidence": "2026-12-25 10:00 JST, three independent AI reviewers, full/lite native and common-scale five views against PON and approved wear/flat: Mint satin pleats and broad volume retained. Puff now descends toward sleeve opening around original arm.",
       "reviewers": [
         {
           "role": "AI 3D mesh and canonical anatomy reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-code.md",
-          "reviewSHA256": "e9aae211ed6a29719310d313cfe89de5194455c69fe3521aa640635f2bc7920f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0000-green-code.md",
+          "reviewSHA256": "44b12bbf848363a26e3bf933e6681cb5eba77abe8b6449f188a22eeec9755e05",
           "status": "pass"
         },
         {
           "role": "AI multi-angle rotation and connection reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-rotation.md",
-          "reviewSHA256": "e1d8abc5c64b40a24693c074bace9a4b8a4da4a1278ace8bf71afb6abcf48d7f",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0000-green-visual.md",
+          "reviewSHA256": "6c0e27aa60ca438aa90a87f9bb877a3a854d0ce6c6e85d5e55a6fc03186ea483",
           "status": "pass"
         },
         {
           "role": "AI garment design and style fidelity reviewer",
-          "reviewOutput": "tools/shoulder-reviews/20261225-1000-style.md",
-          "reviewSHA256": "d970247bf851c64390889bc7ecaabf51a991240fec8abf637d9d4f7725608bde",
+          "reviewOutput": "tools/shoulder-reviews/20261226-0000-green-style.md",
+          "reviewSHA256": "706e688c3df5f9e2bbbcc36fded3702a33cea12bcda8d713354e9eceaf3c8387",
           "status": "pass"
         }
-      ]
+      ],
+      "sleeveParts": [
+        "sleeve"
+      ],
+      "rootParts": [
+        "sleeve"
+      ],
+      "cuffY": -11.1,
+      "poseDegrees": 0,
+      "source": "https://news.mynavi.jp/article/20130301-a111/images/008l.jpg",
+      "visualEvidence": "Authentic exhibit front/side photograph 008l.jpg, approved wear and contemporary 2012-12-30 Sponichi article confirming emerald-green tuxedo. Exact PON pose0, real shoulder cap x16–20 at −36.25, matched and native compare. Source mint satin puff sleeves, pale bib, coral bow, mint waist bow, curved peplum and tapered trousers. Full/lite five views and attached hat/ornament, shoe/back details remain inferred."
     },
     {
       "slug": "toybox-honeycomb-2014",

@@ -68,7 +68,6 @@
     "kabuki-bukkaeri-2019": "ed0fe9412b9abb2637874266e0ce1dcf9d512131c4a0b4a0baf2800e7e4c8532",
     "kabuki-izumo-okuni-2019": "db3e62d1a65882b4c0ed3b7731a2965238a118cb74f015fdc8f29994ff37a6ed",
     "icenomi-junihitoe-2015": "ddcff20d05d94ca1ef014e9d61c9379aa3cd10eb6cb8ce192a9f381296980259",
-    "record-awards-2012-green-tuxedo": "cc9dbf53131211f0fed58f705ad161caee240103d27fb0ddcb01871fc955ecb1",
     "toybox-honeycomb-2014": "516172eb71f866565984d88e637f47966b0ed695b0a37924fb4de2ab728eecea",
     "aquos-ushiwakamaru-2016": "57ae4ba624c1cfd8f7ce5ba0e8f63f60807af64b141e141a93c5dd9f9d897591",
     "toybox-strawberry-2014": "a9f8dc9595331a429fbe26c87616ca3f2c8f3ee4527084e7e652ead8414cdaaa",
@@ -1352,6 +1351,111 @@
           "measure": "nativeCrestDelta",
           "min": 3.76,
           "max": 3.83,
+          "bilateral": true
+        }
+      ]
+    },
+    {
+      "slug": "record-awards-2012-green-tuxedo",
+      "rendererSHA256": "33ca4e589cb64e07c4464f4361c2b37a5bc67d58776e8ffa2490dc384a9684c5",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "nativeComparison": true,
+      "sameScaleComparison": true,
+      "wearReference": "assets/exhibition/record-awards-2012-green-tuxedo/wear.webp",
+      "realSource": "https://news.mynavi.jp/article/20130301-a111/images/008l.jpg",
+      "fitReason": "Keep the actual emerald mint satin tapered wide trousers, rounded puff sleeve, white lace blouse, coral neck bow, broad lapels, two bows and curved peplum. Restore canonical shoulders, waist and fit, eliminate cloth breakthrough, peplum rectangular patches and dark trouser seam. Exact PON body pose0. Native frame H192 dy−12.4 is smallest nonclipping with genuine/approved reconstruction tall hat, matched H188 dy−15.9 to check body. Back, hat/plume and shoes based on approved wear but documentary silhouette uncertain; do not claim exact. No wear/flat/title changes. Actual WebGL identified lapel and bib dark artifacts from low-precision bisection; final 27 iterations removes zero normals in these parts; 13 other mesh parts unchanged.",
+      "shoulderHeightEvidence": "True x16–20 sleeve crest−34.7→−36.25, matched actual projection94.305–94.318 vs PON94.981–95.253px at 380×426. Native104.54–104.56 vs94.98, H192 dy−12.4 for hat; bilateral native crest delta 2.35788..2.400853 pp. Fitted cuff Y−11.1 center X max.116716 Z max.313085 min positive margin.756952, roots402/439 full81/86 lite.",
+      "landmarks": [
+        "Exact canonical PON head neck arm hand legs XYZ pose0",
+        "Rounded sleeve cap, white standing blouse, coral bow and broad satin lapels, continuous cuff connection",
+        "Curved peplum, waist bow and tapered satin trousers clearance",
+        "Complete hat/hair and two shoes physically connected, source rear/hat/shoes remain inferred"
+      ],
+      "measures": [
+        {
+          "parts": [
+            "trousers"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "widthRatio",
+          "min": 0.83,
+          "max": 0.86
+        },
+        {
+          "parts": [
+            "trousers"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "hemDelta",
+          "min": 57.35,
+          "max": 57.39
+        },
+        {
+          "parts": [
+            "trousers"
+          ],
+          "refParts": [
+            "pants"
+          ],
+          "measure": "waistDelta",
+          "min": 0.1,
+          "max": 0.13
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "crestDelta",
+          "min": -0.1,
+          "max": 0.02,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "cuffDelta",
+          "min": 6.77,
+          "max": 6.83,
+          "bilateral": true
+        },
+        {
+          "parts": [
+            "bodice"
+          ],
+          "refParts": [
+            "chest"
+          ],
+          "measure": "necklineDelta",
+          "min": -0.26,
+          "max": -0.2
+        },
+        {
+          "parts": [
+            "sleeve"
+          ],
+          "refParts": [
+            "puff"
+          ],
+          "measure": "nativeCrestDelta",
+          "min": 2.34,
+          "max": 2.42,
           "bilateral": true
         }
       ]
