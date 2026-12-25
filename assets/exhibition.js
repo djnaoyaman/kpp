@@ -292,10 +292,13 @@ function render(){ctrl.set(mode);angleCtrl.set(angle);angleCtrl.group.hidden=mod
 zin.onclick=()=>{scale=Math.min(3,scale+.5);render()};zout.onclick=()=>{scale=Math.max(1,scale-.5);render()};figure.addEventListener('pointermove',e=>{if(scale<=1)return;const b=figure.getBoundingClientRect();img.style.transformOrigin=((e.clientX-b.left)/b.width*100)+'% '+((e.clientY-b.top)/b.height*100)+'%'});
 let touch=null;figure.addEventListener('pointerdown',e=>{touch=e.clientX});figure.addEventListener('pointerup',e=>{if(mode==='wear'&&scale===1&&touch!==null&&Math.abs(e.clientX-touch)>35){angle=(angle+(e.clientX>touch?3:1))%4;render()}touch=null});
 const tools=el('div','kx-ex-tools');tools.append(heading,ctrl.group,angleCtrl.group,palette,exportBtn,jump,note);panel.append(tools,visual,photoBox);if(exhibitPager)panel.append(exhibitPager());room.before(panel);render();
-if(location.hash==='#kx-exhibit'){
- const showExhibit=()=>requestAnimationFrame(()=>panel.scrollIntoView({block:'start',behavior:'instant'}));
- showExhibit();
- if(!css.sheet)css.addEventListener('load',showExhibit,{once:true});
+// These fragment targets do not exist (or move) until the async display is installed.
+const initialFragment=location.hash;
+const fragmentTarget=initialFragment==='#kx-exhibit'?panel:initialFragment==='#'+room.id?room:initialFragment==='#studio'?document.getElementById('studio'):null;
+if(fragmentTarget){
+ const showFragment=()=>requestAnimationFrame(()=>{if(location.hash===initialFragment)fragmentTarget.scrollIntoView({block:'start',behavior:'instant'})});
+ showFragment();
+ if(!css.sheet)css.addEventListener('load',showFragment,{once:true});
 }
 }
 run().catch(e=>console.warn('Exhibition unavailable',e));
