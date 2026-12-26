@@ -1382,6 +1382,13 @@ uint packetInk(uint col,float u,float t,int pattern){
  };
 }
 function run(){
+ // Fit the complete existing solo instruments by full/lite geometric bounds, preserving both parts and miniature crop clearance.
+ const kxOriginalFraming=framing;
+ framing=function(W,H,focus,item,only){
+  if(!(only&&item===1))return kxOriginalFraming(W,H,focus,item,only);
+  const shifts=[];shifts[1]=[-14.25758,-55.12713,-31.12664];
+  return {dy:0,scale:Math.min(H/180,W/102),shifts};
+ };
  const root=document.getElementById('ppp-study'),$=id=>root.querySelector('#'+id);
  const dress=$('dress'),studio=$('studio'),slider=$('angle'),play=$('play'),save=$('save'),catalog=$('catalog');
  const choices=[['水色','#d6ebfa'],['コーラル','#ffc0b4'],['ゴールド','#fff0ad'],['白','#ffffff'],['黒','#201e29'],['透明',null]];
