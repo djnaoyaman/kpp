@@ -106,7 +106,7 @@ function handle(e){
  if(action.startsWith('ask-')){confirmPending=action.slice(4);render();dialog.querySelector('[data-action=confirm-clear]')?.focus({preventScroll:true});return}
  if(action==='cancel-clear'){confirmPending=null;render();return}
  if(action==='confirm-clear'){const a=confirmPending;confirmPending=null;if(a)doAction(a);return}
- if(action==='more'){limit+=MAX_RESULTS;paintSearchResults(dialog.querySelector('.kga-search-results'));return}
+ if(action==='more'){const list=dialog.querySelector('.kga-search-results'),before=list.querySelectorAll('.kga-card-link').length;limit+=MAX_RESULTS;paintSearchResults(list);const firstNew=list.querySelectorAll('.kga-card-link')[before];firstNew?.focus();return}
  if(action==='open-compare'){open('compare');return}
  if(['favorite','compare','remove-history'].includes(action)){doAction(action,slug);return}
 }
