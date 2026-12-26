@@ -146,6 +146,9 @@ function installPager(rows,slug){
  const grid=el('div','kx-pager-bottom-grid');
  grid.append(direction(prev,true,true),direction(next,false,true));
  bottom.append(head);placeScope(bottom);bottom.append(grid);main.after(bottom);
+ // The old 32-look inline arrows disagree with the shared/current search order.
+ // Keep references, the special collection TOC, and related single looks intact.
+ for(const a of document.querySelectorAll('#links > a.other')){const small=a.querySelector('small');if(!small)continue;const label=small.cloneNode(true);label.querySelectorAll('rt,rp').forEach(x=>x.remove());if(/^(?:前の衣装|次の衣装|Previous|Next)$/.test(label.textContent.trim()))a.remove();}
  return ()=>{
    const nav=el('nav','kx-look-pager kx-pager-exhibit');
    nav.setAttribute('aria-label',t('展示から前後の衣装を見る','Browse nearby costume displays'));
