@@ -1513,6 +1513,13 @@ uint packetInk(uint col,float u,float t,int pattern){
  };
 }
 function run(){
+ // Fit the existing solo microphone by its full/lite geometric bounds; allow 6px crop at miniature top and bottom.
+ const kxOriginalFraming=framing;
+ framing=function(W,H,focus,item,only){
+  if(!(only&&item===1))return kxOriginalFraming(W,H,focus,item,only);
+  const shifts=[];shifts[1]=[-34.91364,-21.00093,-8.90714];
+  return {dy:0,scale:Math.min(H/22,W/6),shifts};
+ };
  const root=document.getElementById('ppp-study'),$=id=>root.querySelector('#'+id);
  const dress=$('dress'),studio=$('studio'),slider=$('angle'),play=$('play'),save=$('save'),catalog=$('catalog');
  const choices=[['ミストブルー','#dbe9f2'],['ピーチ','#fbd5e1'],['レモン','#fff0aa'],['白','#ffffff'],['黒','#201e29'],['透明',null]];
