@@ -223,7 +223,9 @@
   const chars=base.match(/\p{Script=Han}/gu)||[];
   return chars.length>0&&chars.every(c=>grade4Kanji.has(c))&&grade4Easy.has(base+':'+reading);
  }
+ const annotatedText=new WeakMap();
  function renderText(node){
+  if(annotatedText.get(node)===node.data)return;
   if(!node.parentElement||node.parentElement.closest(skip)||!han.test(node.data))return;
   let v=node.data,frag=document.createDocumentFragment();
   let changed=false;
@@ -252,6 +254,32 @@
    if(w==='年'&&/\d$/.test(left))r='ねん';
    if(w==='月'&&/\d$/.test(left))r='がつ';
    if(w==='日'&&/\d$/.test(left))r='にち';
+   // Context-specific kun readings; never apply an isolated kanji reading to the entire word.
+   if(w==='日間'&&/[0-9０-９]$/.test(left))r='';
+   if(w==='主'&&/^な/.test(right))r='おも';
+   if(w==='写'&&/^さ/.test(right))r='うつ';
+   if(w==='詳'&&/^し/.test(right))r='くわ';
+   if(w==='離'&&/^し/.test(right))r='はな';
+   if(w==='離れ'&&/を$/.test(left)&&/^[たて]/.test(right))r='はなれ';
+   if(w==='送'&&/^れ/.test(right))r='おく';
+   if(w==='帰'&&/^れ/.test(right))r='かえ';
+   if(w==='速'&&/^そう/.test(right))r='はや';
+   if(w==='押'&&/^せ/.test(right))r='お';
+   if(w==='待'&&/^た/.test(right))r='ま';
+   if(w==='畳'&&/^ん/.test(right))r='たた';
+   if(w==='降り'&&/(人力車を|雲から)$/.test(left)&&/^[たて]/.test(right))r='おり';
+   if(w==='黙'&&/^っ/.test(right))r='だま';
+   if(w==='踊'&&/^っ/.test(right))r='おど';
+   if(w==='沿'&&/^わ/.test(right))r='そ';
+   if(w==='散'&&/^りばめ/.test(right))r='ち';
+   if(w==='行'&&/^[いわ](?:まし|れ)/.test(right))r='おこな';
+   if(w==='込'&&/^め/.test(right))r='こ';
+   if(w==='舞'&&/^い/.test(right))r='ま';
+   if(w==='囲'&&/^ん/.test(right))r='かこ';
+   if(w==='開'&&/^かれ/.test(right))r='ひら';
+   if(w==='観'&&/^に来/.test(right))r='み';
+   if(w==='絞'&&/^られ/.test(right))r='しぼ';
+   if(w==='追'&&/^え/.test(right))r='お';
    // Resolve readings that depend on the following kana or numeric counter.
    // Brand name: only the last kanji in アイスの実 takes み, not じつ.
    if(w==='実'&&left.endsWith('アイスの'))r='み';
@@ -284,7 +312,9 @@
    if(!r||suppressEasyRuby(base,r,w,left)){frag.append(w);continue}
    const ruby=document.createElement('ruby'),rt=document.createElement('rt');ruby.append(base);rt.textContent=r;ruby.append(rt);frag.append(ruby,tail);changed=true;
   }
-  if(changed)node.replaceWith(frag)
+  // A later observer pass must not re-tokenize its own fragments without the original context.
+  annotatedText.set(node,node.data);
+  if(changed){for(const part of frag.childNodes||[]){if(part.nodeType===3)annotatedText.set(part,part.data)}node.replaceWith(frag)}
  }
  function walk(el){if(!el||el.nodeType!==1||el.closest(skip))return;const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let nodes=[],current;while(current=walker.nextNode())nodes.push(current);nodes.forEach(renderText)}
  function annotate(){walk(document.body)}

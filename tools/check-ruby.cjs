@@ -83,3 +83,23 @@ const displayCases=[
 ];
 for(const [base,reading,w,left,expected] of displayCases)assert.equal(policy(base,reading,w,left),expected,JSON.stringify({base,reading,w,left}));
 console.log('ruby display grade 1–4 policy cases passed:',displayCases.length+3);
+
+// Site-wide context audit: verbs and adjectives with separately tokenized okurigana.
+const contextReadingCases=[
+ ['主な資料','主','おも'],['演技を写さず','写','うつ'],['もう少し詳しく','詳','くわ'],
+ ['手を離した','離','はな'],['競技場を離れた','離れ','はなれ'],['振付を離れて','離れ','はなれ'],
+ ['現地へ送れなかった','送','おく'],['持って帰れそう','帰','かえ'],['足が速そう','速','はや'],
+ ['背面を押せば','押','お'],['待たずに','待','ま'],['羽を畳んでも','畳','たた'],
+ ['人力車を降りたら','降り','おり'],['白い雲から降りて','降り','おり'],['黙ってこちら','黙','だま'],
+ ['一番踊っていない','踊','おど'],['帯を沿わせた','沿','そ'],['胸元に散りばめた','散','ち'],
+ ['ライブを行いました','行','おこな'],['公演が行われた','行','おこな'],['願いを込めた','込','こ'],
+ ['舞い落ちる光','舞','ま'],['輪が囲んでいる','囲','かこ'],['劇場で開かれた','開','ひら'],
+ ['きゃりーを観に来た','観','み'],['腰で絞られる','絞','しぼ'],['衣装替えを追えます','追','お']
+];
+for(const [v,w,r] of contextReadingCases)assert(ctx.read(v).some(x=>x[0]===w&&x[1]===r),JSON.stringify({v,w,r,actual:ctx.read(v)}));
+// Arabic numerals and 日間 form a whole expression; never produce 2にっかん.
+// Suppress the partial erroneous annotation rather than duplicating the numeral.
+assert(!ctx.read('2日間かけて撮影').some(x=>x[0]==='日間'));
+assert(ctx.read('平らな写真').some(x=>x[0]==='平ら'&&x[1]==='たいら'));
+assert(ctx.read('お題').some(x=>x[0]==='題'&&x[1]==='だい'));
+console.log('context reading regression cases passed:',contextReadingCases.length+3);
