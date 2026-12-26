@@ -1703,6 +1703,51 @@
       "openingReason": "Actual red sequined elbow-height puff sleeves with wide band have positive four-sided clearance at Y−10≥1.865; keep source sleeve volume, not anatomy.",
       "source": "https://www.fashionsnap.com/article/2013-02-28/kyary-pamyupamyu-costume/#lg=1&slide=21",
       "visualEvidence": "FASHIONSNAP実衣装展・原MV静止画・実展示来訪写真および承認wear/flat/turn。巨大桃樹脂リボン、赤茶の長い三つ編み、赤スパンコールのセーラー襟・白三本線・赤ハート、桃青交互の樹脂花弁と桃インナー、桃ロングブーツ。原ポーズと既承認中立展示を区別。PON頭首脚5×両LODの該当3部XYZ0、腕手は同肩ピボットから6°剛体（4°full手16交差、6°full/lite0）、残差≤3.72e−6、身体寸法変更なし。旧ピンクイヤリングを人体headタグからheadAccessoryへ分離、旧lite head/neck LODのみ正規化。真パフ袖口Y−10は実衣装のゆったり短袖、min四方1.8653、center≤.565/.082、根≥149。赤白セーラー後襟と袖縁の接続、樹脂花弁のボリュームは保持、内裾だけ脚クリア。髪の根/首周り局所クリア、耳飾り左右独立1組ずつ、桃ブーツカラー開口と左右鏡像正規化、元の素材/ヒール/全体形保持。別展示のトーストは従来選択時のみ、初期item0。背面写真未確認、承認turn推定。"
+    },
+    {
+      "slug": "kabuki-bukkaeri-2019",
+      "rendererSHA256": "4b1f9b16f3cbd189602c5bd1ca0ff7ee0371f10810af4a23d8491340dcdc0c06",
+      "angles": [
+        0,
+        32,
+        90,
+        180,
+        270
+      ],
+      "wearComparison": true,
+      "reviewers": [
+        {
+          "role": "AI 3D mesh and canonical anatomy reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kabuki-bukkaeri-2019-code.md",
+          "reviewSHA256": "5b70fed91c36ffcb6d67a1dfd4c287f7838886fd9515cb1acf2334dcd7700742",
+          "status": "pass"
+        },
+        {
+          "role": "AI multi-angle rotation and connection reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kabuki-bukkaeri-2019-visual.md",
+          "reviewSHA256": "afe2985ce257459cc21f568faf184c5a76de5dd4f3124f8cc9f28a96affce7b3",
+          "status": "pass"
+        },
+        {
+          "role": "AI garment design and style fidelity reviewer",
+          "reviewOutput": "tools/shoulder-reviews/20261226-team-kabuki-bukkaeri-2019-style.md",
+          "reviewSHA256": "56273574dbdaa95eec8353c9ee3e89e09ca875633890169babfd32ccfd34326a",
+          "status": "pass"
+        }
+      ],
+      "sleeveParts": [
+        "ruff"
+      ],
+      "rootParts": [
+        "ruff"
+      ],
+      "cuffY": 14,
+      "poseDegrees": 0,
+      "poseReason": "PON exact neutral unchanged; source broad long bag sleeve/arm body contact corrected only hidden fabric.",
+      "openingType": "loose-drape",
+      "openingReason": "Actual wide draped bag kimono sleeve has long hanging volume; Y14 positive margins ≥4.538 and center errors within quarter-width. Root connection ≥313, do not narrow genuine drape.",
+      "source": "https://asobisystem.com/news/12557/",
+      "visualEvidence": "ASOBISYSTEM公式舞台静止写真 source5/6/7 赤状態、source8金状態同一衣装の比較（前状態は本文記録のみ、3D既存赤状態・花飾既定/着脱/solo/全操作を維持）。承認着用/平置き/回転、source5/8拡大 style-hair-shoes-crops。PON5×両LOD XYZ完全0で0°中立、人体・ポーズ変更なし。赤い金花意匠の広い垂れ袋袖・白い裏・金地の下裙・赤白段厚底・赤鼻緒・白足袋・髪花左右。袋袖の衣装上の量感と肩高さは維持し、腿側隠れ部分・手指端ごく小さな折れだけ交差回避、襟/肩根の内層布のみ。Y14広い袋袖は正規腕を四方4.538以上で囲み、中心dx≤4.616/z≤1.697（袖幅25%以内）、根≥313。赤/金裙・白裏を腰根で連結し衣装1。黒い直毛房、低い丸結髪、色花左右は静止赤5/金8比較、黄色リボン金状態のみなので追加しない。帽左右2実クリップ・花の根/花芯/垂飾/隠し支持連結、髪全体1。赤白段履物は承認形を保ち、足袋を正規脚に沿わせ鼻緒を甲曲面/底へ接続、足裏踵台内・左右鏡像。背面柄・後頭細部は承認資料推定。 V11は独立styleによる源5/承認の白襟の首元連続指摘に対応。白襟上端からV下端まで自然に接続、他11partの相対indexed geometry/materialは両LOD完全同一。"
     }
   ],
   "legacyUnreviewedSlugs": [
