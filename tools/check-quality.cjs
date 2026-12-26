@@ -25,7 +25,7 @@ for(const item of collection){
 
 }
 const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(d=>d.isDirectory()?walk(path.join(p,d.name)):[path.join(p,d.name)]);
-const htmls=walk(root).filter(x=>x.endsWith('.html'));let looks=0,videos=0,images=0,art=0;
+const htmls=walk(root).filter(x=>x.endsWith('.html'));let looks=0,videos=0,images=0,art=0;const lookSlugs=[];
 const sitemap=read('sitemap.xml'),dict=JSON.parse(read('assets/readings.js').replace(/^window.KPP_READINGS=/,'').replace(/;\s*$/,''));
 assert(Object.keys(dict).length>1000,'ruby dictionary incomplete');assert(read('assets/enhance.js').includes("AudioContext"));assert(read('assets/film22.js').includes('onAutoplayBlocked'));assert(read('assets/film22.js').includes('player.unMute()'));
 for(const file of htmls){const s=fs.readFileSync(file,'utf8'),name=path.relative(root,file);
@@ -35,9 +35,19 @@ for(const file of htmls){const s=fs.readFileSync(file,'utf8'),name=path.relative
  need(/<title>[^<]+<\/title>/.test(s),'title');need(/name="description" content="[^"]+"/.test(s),'description');
  for(const k of ['og:title','og:description','og:image','og:image:alt','og:image:width','og:image:height','twitter:card','twitter:image','twitter:image:alt'])need(new RegExp('(?:property|name)="'+k+'" content="[^"]+"').test(s),k);
  need(/rel="canonical"/.test(s),'canonical');need(/rel="apple-touch-icon"/.test(s),'touch icon');need(/rel="icon"/.test(s),'favicon');need(/assets\/readings\.js\?v=3[12345]/.test(s),'readings');need(/assets\/enhance\.js\?v=3[2345]/.test(s),'enhance');
- if(s.includes('id="lookEnglish"')){looks++;need(s.includes('きゃりーぱみゅぱみゅ「'),'artist in title');need(/class="costume-photo"><img src="https:\/\/djnaoyaman.github.io\/kpp\/[^"]+" alt="きゃりーぱみゅぱみゅ/.test(s),'research image');const pic=s.match(/class="costume-photo"><img src="([^"]+)"/)[1];need(sitemap.includes('<image:loc>'+pic+'</image:loc>'),'image sitemap');images++;
+ if(s.includes('id="lookEnglish"')){looks++;const parts=name.split(path.sep);need(parts.length===2&&parts[1]==='index.html'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(parts[0]),'costume page path');lookSlugs.push(parts[0]);need(s.includes('きゃりーぱみゅぱみゅ「'),'artist in title');need(/class="costume-photo"><img src="https:\/\/djnaoyaman.github.io\/kpp\/[^"]+" alt="きゃりーぱみゅぱみゅ/.test(s),'research image');const pic=s.match(/class="costume-photo"><img src="([^"]+)"/)[1];need(sitemap.includes('<image:loc>'+pic+'</image:loc>'),'image sitemap');images++;
   need(/class="songMark"[\s\S]*?<img[^>]+width="\d+" height="\d+"/.test(s),'title art dimensions');art++;need(s.includes('"@type":"ImageObject"'),'image schema')}
  if(/id="movie"/.test(s)&&/<iframe/.test(s)){videos++;need(/film22\.js\?v=32/.test(s),'audio player');need(/id="filmSound"/.test(s),'gesture fallback')}
 }
-assert.equal(looks,95);assert.equal(images,95);assert.equal(art,95);console.log({pages:htmls.length,looks,images,art,videos,readings:Object.keys(dict).length});
+// New costumes must pass the same gates without a manual frozen-count edit.
+function checkLookCoverage(collection, lookSlugs, looks, images, art){
+ const expected=collection.map(r=>r.slug);
+ assert(expected.length>=95,'existing costume collection unexpectedly shrank');
+ assert(expected.every(s=>typeof s==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s)),'invalid manifest slug');
+ assert.equal(new Set(expected).size,expected.length,'duplicate manifest slug');
+ assert.equal(new Set(lookSlugs).size,lookSlugs.length,'duplicate costume page slug');
+ assert.deepEqual([...lookSlugs].sort(),[...expected].sort(),'costume pages must exactly match manifest');
+ for(const [label,n] of [['looks',looks],['images',images],['title art',art]])assert.equal(n,expected.length,label+' coverage');
+}
+checkLookCoverage(collection,lookSlugs,looks,images,art);console.log({pages:htmls.length,looks,images,art,videos,readings:Object.keys(dict).length});
 
