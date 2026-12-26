@@ -7,7 +7,8 @@ assert(source.includes('navigator.canShare({files:[file]})')&&source.includes('n
 assert(source.includes('navigator.userActivation.isActive')&&source.includes("ev.target!==direct||ev.isTrusted||!isTouchDevice()"));
 assert(source.includes("new File([bytes],name,{type:'image/png'})"));
 assert(source.includes("record.method")||source.includes("x.method==='reviewed-alpha'"));
-assert(/exhibition\.js\?v=8/.test(enhance));assert(/exhibition\.css\?v=7/.test(source));
+// Verify cache-versioned asset loading without pinning unrelated save checks to old releases.
+assert(/exhibition\.js\?v=[1-9]\d*['"]/.test(enhance));assert(/exhibition\.css\?v=[1-9]\d*['"]/.test(source));
 assert(style.includes('kx-photo-preview:not([hidden])')&&style.includes('max-width:360px'));
 for(const row of rows){
  const html=read(row.slug+'/index.html');
