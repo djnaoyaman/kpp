@@ -254,7 +254,7 @@ const panel=el('section','kx-ex-panel plain');panel.id='kx-exhibit';panel.setAtt
 const visual=el('div','kx-ex-visual'),figure=el('div','kx-ex-figure'),img=el('img','kx-ex-img');img.decoding='async';figure.append(img);visual.append(figure);const zoom=el('div','kx-ex-zoom');const zin=el('button','','＋'),zout=el('button','','−');zin.type=zout.type='button';zin.setAttribute('aria-label',t('拡大','Zoom in'));zout.setAttribute('aria-label',t('縮小','Zoom out'));zoom.append(zout,zin);visual.append(zoom);
 let mode=pick(modeKey),angle=0,scale=1;
 
-let background='original',alphaPath='',exportURL='',fileForShare=null;
+let background='original',alphaPath='',exportURL='',fileForShare=null,selectionIdentity='';
 const colors=[['original',t('元の背景','Original'),''],['soda',t('ソーダ','Soda'),'#98e9fb'],['peach',t('ピーチ','Peach'),'#ffb8d8'],['lemon',t('レモン','Lemon'),'#fff08d'],['white',t('白','White'),'#ffffff'],['black',t('黒','Black'),'#201e29'],['clear',t('透明','Transparent'),null]];
 const palette=el('div','kx-photo-palette'),paletteTitle=el('div','kx-photo-palette-title',t('背景','Background')),swatches=el('div','kx-photo-swatches');swatches.setAttribute('role','group');swatches.setAttribute('aria-label',t('衣装展示の背景を選ぶ','Costume display background'));
 const paletteNote=el('p','kx-photo-status');paletteNote.setAttribute('aria-live','polite');palette.append(paletteTitle,swatches,paletteNote);
@@ -263,7 +263,13 @@ const photoBox=el('section','kx-photo-preview');photoBox.hidden=true;photoBox.se
 const photoHeader=el('div','kx-photo-header'),photoTitle=el('strong','',t('保存用の画像','Image to save')),close=el('button','kx-photo-close',t('閉じる','Close'));close.type='button';photoHeader.append(photoTitle,close);
 const photoStatus=el('p','kx-photo-status',t('共有メニューで「画像を保存」を選択。画像を長押ししても保存できます。','Choose Save Image in the share sheet, or touch and hold the image.'));photoStatus.setAttribute('role','status');
 const photoImg=el('img','kx-photo-output');photoImg.alt=t('保存用の衣装画像','Costume image to save');const photoShare=el('button','kx-photo-share',t('写真に保存・共有','Save to Photos / share'));photoShare.type='button';photoShare.prepend(photoIcon());const photoDownload=el('a','kx-photo-download',t('PNGをダウンロード','Download PNG'));photoBox.append(photoHeader,photoStatus,photoShare,photoDownload,photoImg);
-close.onclick=()=>{photoBox.hidden=true;exportBtn.focus({preventScroll:true})};
+// Never leave a prior angle/background's PNG available after a selection change or failed export.
+function clearPreview(){
+ fileForShare=null;if(exportURL)URL.revokeObjectURL(exportURL);exportURL='';
+ photoImg.removeAttribute('src');photoDownload.removeAttribute('href');photoDownload.removeAttribute('download');
+ for(const e of [photoShare,photoDownload,photoImg])e.style.display='none';
+}
+close.onclick=()=>{photoBox.hidden=true;clearPreview();exportBtn.focus({preventScroll:true})};
 photoShare.onclick=()=>{if(fileForShare)shareFile(fileForShare,photoStatus)};
 const canReplace=()=>mode==='wear'&&angle===0&&!!alphaPath;
 function chosen(){return colors.find(c=>c[0]===background)||colors[0]}
@@ -289,7 +295,7 @@ fetch('/kpp/tools/thumbnail-standard.json',{cache:'no-cache'}).then(r=>r.ok?r.js
  }
 }).catch(()=>{});
 function exportDisplay(){
- if(!img.complete||!img.naturalWidth){photoStatus.textContent=t('画像を読み込んでいます。もう一度お試しください。','Image loading. Please try again.');photoBox.hidden=false;return}
+ if(!img.complete||!img.naturalWidth||img.currentSrc!==img.src){photoStatus.textContent=t('画像を読み込んでいます。もう一度お試しください。','Image loading. Please try again.');photoBox.hidden=false;return}
  const color=chosen(),turning=mode==='wear'&&angle>0;
  const sw=turning?img.naturalWidth/3:img.naturalWidth,sh=img.naturalHeight,sx=turning?sw*(angle-1):0;
  const edge=Math.min(2560,Math.max(1600,Math.round(Math.max(sw,sh)))),pic=document.createElement('canvas');pic.width=pic.height=edge;
@@ -298,11 +304,11 @@ function exportDisplay(){
  const scale=Math.min(edge*(1-2*margin)/sw,edge*(1-2*margin)/sh),dw=sw*scale,dh=sh*scale;
  ctx.drawImage(img,sx,0,sw,sh,(edge-dw)/2,(edge-dh)/2,dw,dh);
  const url=pic.toDataURL('image/png'),name=slug+'-'+(mode==='flat'?'flat':['front','side-a','back','side-b'][angle])+'-'+background+'.png';
- fileForShare=pngFile(url,name);if(exportURL)URL.revokeObjectURL(exportURL);exportURL=URL.createObjectURL(fileForShare);photoImg.src=url;photoDownload.href=exportURL;photoDownload.download=name;photoBox.hidden=false;photoStatus.textContent=t(edge+' × '+edge+' px　共有メニューで「画像を保存」を選ぶか、画像を長押ししてください。',edge+' × '+edge+' px · Choose Save Image in the share sheet, or hold the image.');
+ fileForShare=pngFile(url,name);exportURL=URL.createObjectURL(fileForShare);photoImg.src=url;photoDownload.href=exportURL;photoDownload.download=name;for(const e of [photoShare,photoDownload,photoImg])e.style.removeProperty('display');photoBox.hidden=false;photoStatus.textContent=t(edge+' × '+edge+' px　共有メニューで「画像を保存」を選ぶか、画像を長押ししてください。',edge+' × '+edge+' px · Choose Save Image in the share sheet, or hold the image.');
  if(isTouchDevice())shareFile(fileForShare,photoStatus);else photoDownload.click();
  photoBox.scrollIntoView({block:'nearest',behavior:'instant'});
 }
-exportBtn.onclick=()=>{try{exportDisplay()}catch{photoBox.hidden=false;photoStatus.textContent=t('画像を準備できませんでした。再読み込みしてお試しください。','Could not prepare the image. Reload and try again.')}};
+exportBtn.onclick=()=>{clearPreview();try{exportDisplay()}catch{clearPreview();photoBox.hidden=false;photoStatus.textContent=t('画像を準備できませんでした。再読み込みしてお試しください。','Could not prepare the image. Reload and try again.')}};
 
 const ctrl=controls(modeOptions,m=>{mode=m;save(modeKey,m);angle=0;scale=1;render()});
 const angleCtrl=controls([[0,t('正面','Front')],[1,t('横 A','Side A')],[2,t('背面','Back')],[3,row.mirroredSide?t('横 B（推定）','Side B (estimated)'):t('横 B','Side B')]],a=>{angle=a;scale=1;render()});
@@ -325,7 +331,7 @@ if(upper){const toc=el('nav','kx-detail-toc');toc.setAttribute('aria-label',t('�
 
 // The turn strip is three panels wide; anchor each zoom inside its selected panel.
 function zoomOrigin(x=.5,y=.5){const turning=mode==='wear'&&angle>0;img.style.transformOrigin=(turning?(angle-1+x)/3:x)*100+'% '+y*100+'%'}
-function render(){ctrl.set(mode);angleCtrl.set(angle);angleCtrl.group.hidden=mode==='flat';const turning=mode==='wear'&&angle>0;figure.classList.toggle('kx-ex-turn',turning);figure.style.setProperty('--kx-angle',angle-1);figure.style.setProperty('--kx-ratio',row.turnRatio||2/3);updatePalette();img.src=canReplace()&&background!=='original'?alphaPath:root+slug+'/'+(turning?'turn':mode)+'.webp';img.alt=(lang&&row.titleEn?row.titleEn:row.title)+' '+(lang&&row.lookEn?row.lookEn:row.look)+' '+(mode==='flat'?t('平置き展示','Flat lay'):t('着用展示','Worn display'));if(scale===1)zoomOrigin();img.style.transform='scale('+scale+')';zout.disabled=scale<=1;zin.disabled=scale>=3;}
+function render(){ctrl.set(mode);angleCtrl.set(angle);angleCtrl.group.hidden=mode==='flat';const turning=mode==='wear'&&angle>0;figure.classList.toggle('kx-ex-turn',turning);figure.style.setProperty('--kx-angle',angle-1);figure.style.setProperty('--kx-ratio',row.turnRatio||2/3);updatePalette();const source=canReplace()&&background!=='original'?alphaPath:root+slug+'/'+(turning?'turn':mode)+'.webp';const identity=JSON.stringify([mode,angle,background,source]);if(selectionIdentity!==identity){selectionIdentity=identity;photoBox.hidden=true;clearPreview()}if(img.getAttribute('src')!==source)img.src=source;img.alt=(lang&&row.titleEn?row.titleEn:row.title)+' '+(lang&&row.lookEn?row.lookEn:row.look)+' '+(mode==='flat'?t('平置き展示','Flat lay'):t('着用展示','Worn display'));if(scale===1)zoomOrigin();img.style.transform='scale('+scale+')';zout.disabled=scale<=1;zin.disabled=scale>=3;}
 zin.onclick=()=>{scale=Math.min(3,scale+.5);render()};zout.onclick=()=>{scale=Math.max(1,scale-.5);render()};figure.addEventListener('pointermove',e=>{if(scale<=1)return;const b=figure.getBoundingClientRect();zoomOrigin(Math.max(0,Math.min(1,(e.clientX-b.left)/b.width)),Math.max(0,Math.min(1,(e.clientY-b.top)/b.height)))});
 let touch=null;figure.addEventListener('pointerdown',e=>{touch=e.clientX});figure.addEventListener('pointerup',e=>{if(mode==='wear'&&scale===1&&touch!==null&&Math.abs(e.clientX-touch)>35){angle=(angle+(e.clientX>touch?3:1))%4;render()}touch=null});
 const tools=el('div','kx-ex-tools');tools.append(heading,ctrl.group,angleCtrl.group,palette,exportBtn,jump,note);panel.append(tools,visual,photoBox);if(exhibitPager)panel.append(exhibitPager());room.before(panel);render();
