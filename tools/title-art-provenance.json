@@ -143,11 +143,32 @@
     },
     {
       "slug": "mondai-girl",
-      "asset": "assets/titles23/mondai-girl.webp",
-      "artSHA256": "b91f3ae755b07ec4d4ea05fedbc0257593b886dee806651aef2d34177f5292e7",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/mondai-girl-wmg-regular.svg",
+      "artSHA256": "d6db9004031dc19a6ac52902e71b5e7ea43bb26ddb6851a0ee2c47273e1e40f4",
+      "status": "approved-related",
+      "sourcePage": "https://wmg.jp/kyary/discography/14221",
+      "sourceImage": "https://prod-v2-assets.wmg.jp/uploads/wpcl000012062_LLL_64459d51df.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン",
+      "edition": "2015年3月18日 通常盤 WPCL-12062（関連シングル）",
+      "position": "通常盤640×640の青い縦題字（x389–441, y24–338）、赤い弧状のアーティスト名（x162–339, y253–362）",
+      "observed": "青7字の斜め縦書き「もんだいガール」、赤10字の弧状の「きゃりーぱみゅぱみゅ」。筆端、濁点、半濁点、角度と行組を維持。写真・背景・緑のクレジットは除外。初回限定盤にも共通の字形を確認したが通常盤のみを位置の根拠にした。",
+      "reason": "MV固有のタイトル画面は静止一次資料で未特定。通常盤の実在題字を関連資料として使用する。",
+      "referenceSHA256": "dcec7b56483a679c41141cff1b0f275ab938a578c72feb817989811e9d2a0245",
+      "reviewedAt": "2026-12-27T18:08:18+09:00",
+      "reviewer": "KPP編集・制作担当・独立出典担当・独立範囲担当・独立視覚担当（5人）",
+      "nonOfficialNotice": "2015年3月18日通常盤の実在題字を根拠にした非公式の再現。MV固有の題字ではありません。",
+      "comparison": "同寸比較で17文字、濁点・半濁点穴と筆端を3独立検品。原図由来640px、透明ベクター2352×2800の独立再現。独立視覚判定は原図1px許容で青precision .9840/recall .9934、赤precision .9863/recall .9920。別担当も青 .994/.990、赤 .992/.982。原図そのもの・画素完全一致ではない。",
+      "relatedScope": "同曲2015年通常盤。実在の題字ではあるがMV映像内の題字と断定しない。",
+      "visualReview": "JA/EN PC1440/SP390/320全6画面、台紙なしのミント背景、原図配置・比率、青/赤の可読性、既存説明と文字各領域の重なりなし、alt、出典リンク、非公式性を確認。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "crazy-party-night",
