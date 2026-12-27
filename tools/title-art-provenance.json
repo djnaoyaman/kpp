@@ -810,11 +810,32 @@
     },
     {
       "slug": "kuru-kuru-harajuku-mv-2026",
-      "asset": "assets/titles23/kuru-kuru-harajuku.webp",
-      "artSHA256": "9fc21542ffdf2b8a275b5186e6d73dd73ce13277352f1213cf942187a96f556e",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/kuru-kuru-harajuku-mv-2026-official.svg",
+      "artSHA256": "73eb5663091b38b1ebe24db64382648762cc095e8abebf6916873ddcff353213",
+      "status": "approved-exact",
+      "visualReview": "2026-12-27 17:00 公式静止画像と同寸1500×615、3独立担当＋統合確認。PC1440・SP390/320、日英6画面の題字・色・余白・altを確認。",
+      "auditPriority": "P2 当該MV公式題字確認・再制作検品済",
+      "sourcePage": "https://prtimes.com/main/html/rd/p/000000836.000017258.html",
+      "sourceImage": "https://prcdn.freetls.fastly.net/release_image/17258/836/17258-836-f495a99a821a97bcf524aff0b6cb579f-1080x608.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "sourceOwner": "アソビシステム株式会社（公式プレスリリース）",
+      "edition": "2026年7月24日 18:00公開 公式MV告知の静止画（2025年ライブ版とは別）",
+      "position": "参照表示1000×563の中央上部 x258–742 / y157–344",
+      "referenceSHA256": "e00e838cbc96911589f8f8e86727302006008a080b43663fb4cd3526f5f62b6f",
+      "reason": "同曲2025年ライブ用の旧共用題字から区別し、2026年MVの実在題字に基づく独立ベクターに変更。",
+      "observed": "金黄16字の上下2段。幅の異なるKURU KURU、HARAJUKUの幾何学・階段・曲線・台形、15字の小さいアーティスト名。元の背景写真は使用しない。",
+      "comparison": "1000×563公式掲載画像のWeb表示PNG（原JPEGのバイトではない）を参照し、31文字を手作業の独立したパスとして2944×1166 SVG化。金黄の形状・字間・曲線・内側空白を同寸で照合、3独立担当が忠実な再現として合格。小さい文字の輪郭は原画像のぼけで微差が残り、原版や厳密なピクセル同一とは断定しない。薄水色上で低コントラストのためページ固有の濃色背景を題字の外側に設定。SVG自体は透明。",
+      "reviewer": "KPP資料照合、版・字形照合、独立視覚検品（3担当）＋統合",
+      "reviewedAt": "2026-12-27T17:02:00+09:00",
+      "nonOfficialNotice": "該当2026年公式MVの静止題字を資料にした非公式再現（実物／原版ではない）。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "izumo-otohime-2019",
