@@ -347,11 +347,32 @@
     },
     {
       "slug": "oedoedo",
-      "asset": "assets/titles23/oedoedo.webp",
-      "artSHA256": "b011eff80ae0fad8265064cf681c57d319dd38220a5f43b7e1f1b092cfa0de2c",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/oedoedo-columbia-promo.svg",
+      "artSHA256": "ca6cd8b7594833ebca1ce4f765b581013cf32d2792aee68a84f15ecde82a3c74",
+      "status": "approved-related",
+      "sourcePage": "https://columbia.jp/artist-info/kyary/",
+      "sourceImage": "https://columbia.jp/artist-info/title/kyary_title06.jpg",
+      "sourceOwner": "日本コロムビア",
+      "edition": "2024年4月12日配信 COKM-44897 発売告知バナー（正立版）",
+      "position": "公式アーティストページ掲載1440×576バナー右の二段題字（濃桃・淡桃領域x927–1264/y203–377）。",
+      "observed": "上段OEDO・下段EDO。白い文字と濃桃の輪郭、淡桃色の一体的な外周。正立版で、斜めのジャケット版から混用・推測補完しない。人物・広告背景・他の文字やロゴを含めない。",
+      "reason": "2024年5月12日のごぶごぶフェス曲順で披露確認。公演固有題字は静止資料で未確認。公式アーティストページの完全な発売告知題字を関連Bとして独立制作。",
+      "referenceSHA256": "f378bc15975d8d47de81cf591e674064bfeb129c75784bc5ed2f05435ceed821",
+      "reviewedAt": "2026-12-28T03:06:32.773157+09:00",
+      "reviewer": "KPP制作・独立資料／版・視覚・表示・統合検品（5名合格）",
+      "nonOfficialNotice": "公式発売告知バナー正立題字に基づく非公式再現。ごぶごぶフェス固有題字ではない。",
+      "comparison": "原図1440×576バナーの題字部分355×190を測定し、独立手描きベジェSVG 3195×1710へ。濃桃#f85d86、淡桃#eea4b8は原図の中央値。白い細縁は原図で確認し、淡桃を侵食しないよう背面へ一度修正。原図の内外輪郭を維持、写真や背景・赤暖簾なし。制作側原寸1px許容（外周）P .999731/R .999513、濃桃P 1/R .998772、2px全1。",
+      "visualReview": "5名が原図同寸・拡大の7字、色・縁、透明背景を実見。独立閾値R-G35/55/100/125で原寸1px許容P .999722–1/R .999306–1、色中央値一致、四隅alpha0。別検品で外輪郭25/35/50/65の1px P .99960–.99984/R .99876–.99972、2px全1を確認。日英PC/SP実表示16+16、着用平置き6切替、初期読込と安定表示を区別して合格。",
+      "relatedScope": "同曲配信発売告知。公演固有題字ではない。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "kuru-kuru-harajuku",
