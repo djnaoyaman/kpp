@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2688" height="1908" viewBox="482 20 672 477" role="img" aria-label="良すた">
+<title>良すた</title>
+<defs>
+  <clipPath id="good-diagonal"><path d="M 512 310 L 644 215.9 V 249 L 512 343 Z"/></clipPath>
+  <clipPath id="good-inner"><circle cx="564.8" cy="145.2" r="52.2"/></clipPath>
+</defs>
+<g fill="#9e5fa6">
+  <!-- 良: diagonal rises behind red crossed diagonal; circle overlays the vertical stem. -->
+  <path d="M 512 310 L 644 215.9 V 249 L 512 343 Z"/>
+  <path d="M 484.8 145.2 H 512.3 V 342.8 H 485.4 Z" fill="#ea4f6f"/>
+  <path d="M 487.7 179.8 L 531.5 179.8 L 649.4 342.8 H 605.1 Z" fill="white" clip-path="url(#good-diagonal)"/>
+  <path d="M 493.5 179.8 L 525.9 179.8 L 643.9 342.8 H 610.9 Z" fill="#ea4f6f"/>
+  <path d="M 485.1 145.6 a 79.7 79.7 0 1 0 159.4 0 a 79.7 79.7 0 1 0 -159.4 0 Z M 512.6 145.2 a 52.2 52.2 0 1 1 104.4 0 a 52.2 52.2 0 1 1 -104.4 0 Z" fill-rule="evenodd"/>
+  <g clip-path="url(#good-inner)">
+    <rect x="512.6" y="131.5" width="104.4" height="27" fill="white"/>
+    <rect x="519.5" y="131.5" width="91" height="27" fill="#ea4f6f"/>
+  </g>
+  <rect x="551.4" y="35.2" width="27" height="26.7" fill="#ea4f6f"/>
+  <!-- す: continuous red stroke, purple left and right crossbar, ring, U-tail. -->
+  <rect x="761.5" y="62.4" width="155.8" height="27.5" fill="white"/>
+  <rect x="761.5" y="62.4" width="61.8" height="27.5"/>
+  <rect x="859.8" y="62.4" width="57.5" height="27.5"/>
+  <rect x="827.5" y="22.6" width="27.5" height="261.8" fill="#ea4f6f"/>
+  <path d="M 761.2 184.6 a46.8 46.8 0 1 0 93.6 0 a46.8 46.8 0 1 0 -93.6 0 Z M 788.2 184.6 a19.8 19.8 0 1 1 39.6 0 a19.8 19.8 0 1 1 -39.6 0 Z" fill-rule="evenodd"/>
+  <rect x="827.5" y="279.4" width="27.5" height="5.2" fill="white"/>
+  <path d="M761.5 284.2 A46.8 46.8 0 0 0 855.1 284.2 L827.7 284.2 A19.4 19.4 0 0 1 788.9 284.2 Z"/>
+  <!-- た: slender stem, detached upper semicircle, lower quarter with white seam. -->
+  <rect x="990.7" y="225.5" width="106.7" height="27.5" fill="white"/>
+  <rect x="990.7" y="225.5" width="34.8" height="27.5"/>
+  <rect x="1062.5" y="225.5" width="34.9" height="27.5"/>
+  <rect x="1030.5" y="186.6" width="27.1" height="307.3" fill="#ea4f6f"/>
+  <path d="M1057.7 362 A46.8 46.8 0 0 1 1151.3 362 H1123.9 A19.4 19.4 0 0 0 1085.1 362 Z"/>
+  <path d="M1057.7 447.5 H1085.1 A19.3 19.3 0 0 0 1104.4 466.8 V494.2 A46.7 46.7 0 0 1 1057.7 447.5 Z"/>
+  <rect x="1104.4" y="466.8" width="5.3" height="27.4" fill="white"/>
+  <rect x="1109.7" y="467.5" width="41.6" height="26.7" fill="#ea4f6f"/>
+</g>
+</svg>

@@ -238,11 +238,32 @@
     },
     {
       "slug": "easta",
-      "asset": "assets/titles23/easta.webp",
-      "artSHA256": "abac185ee5af9aa42333c500c388d6e40e89e6116b139bf581f2b3747bd95ecc",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/easta-wmg-regular.svg",
+      "artSHA256": "2fceaa3b9bc4913d2e2a0c19d37d1668dd43b569dfc35037c9ce58541e276c83",
+      "status": "approved-related",
+      "sourcePage": "https://kyary.asobisystem.com/discography/detail/4756/",
+      "sourceImage": "https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/discography/1555/d664a49e97ba93f29e9da3ada2231e9e.jpeg",
+      "sourceOwner": "KPP CLUB／ワーナーミュージック・ジャパン",
+      "edition": "2017年4月5日 通常盤 WPCL-12610（B）",
+      "position": "1200×1184通常盤の上部から右下へ段差のある紫赤の「良」「す」「た」の3字のみ。",
+      "observed": "幾何学字形、紫・赤色と実在の白い分節線、異なる高さと相対配置。青赤のアーティスト文字、別のプロデュース表記、写真背景は別。",
+      "reason": "公式通常盤の同一図版を二つの公式出典から確認、MV固有題字ではなく同曲の通常盤B。",
+      "referenceSHA256": "19b28d893913241b7751e9a22ac7c03046eaf3b0df8d7b241a2d9e3d93d4e661",
+      "reviewedAt": "2026-12-28T05:09:00.376380+09:00",
+      "reviewer": "制作・出典・視覚・実ブラウザ・統括の5名／うち独立3名",
+      "nonOfficialNotice": "公式通常盤の題字に基づく非公式再現。MV固有題字ではない。",
+      "comparison": "真正KPP CLUB通常盤1200×1184の座標482,20–1154,497から手描きベクター2688×1908。初稿の良交差の白線と内環の赤のはみ出しを一度だけ補正。制作1px P.99351–.99958/R.99894–1、独立Inkscape色閾値35/45 1px紫P.99656–.99862/R.99897–.99952、赤P.99628–.99799/R1、白10構成要素・両斜線分節保持。",
+      "visualReview": "公式通常盤高精細・原図比較・白分節・相対配置・同時期MV静止資料（別題字）・非公式B区別を独立審査。透明背景、既存展示領域全体の紙色を使用し後付け題字台紙なし。紫4.35:1、赤3.45:1、本文色13.83:1。日英16画面を根元確認、独立32画面と6切替を最終確認。",
+      "relatedScope": "同曲2017年通常盤。MV固有題字ではない。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "kimi-no-mikata",
