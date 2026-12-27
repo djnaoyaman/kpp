@@ -373,11 +373,32 @@
     },
     {
       "slug": "maybe-baby",
-      "asset": "assets/titles23/maybe-baby.webp",
-      "artSHA256": "94ffdd0cc859fb1c113f5a54f67271b46d4dc34ea7dc95ee703b9244223ed5c3",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/maybe-baby-columbia-release.svg",
+      "artSHA256": "009315cae452191cddf3c2623308a174438f2d3dccbcbf5b07164cfd08b0d060",
+      "status": "approved-related",
+      "sourcePage": "https://columbia.jp/artist-info/kyary/info/77997.html",
+      "sourceImage": "https://columbia.jp/artist-info/title/kyary_title04.jpg",
+      "sourceOwner": "日本コロムビア／KRK LAB",
+      "edition": "2022年1月8日配信発売告知（B）",
+      "position": "1440×576告知画像の右中央、赤細字一行「メイビーベイビー」の括弧を含む題字のみ。",
+      "observed": "赤い細いかなの字形と濁点、長音、字間、元の鉤括弧。別の歌手名、アニメ番組紹介、制作・発売日・ロゴと写真背景は題字に含めない。",
+      "reason": "公式発売告知画像の印刷日付とHTTP最終更新時刻（発売日JST）、公式配信情報を照合。当該LA公演で同曲を米国初披露したことは公式報告で確認したが、公演固有の題字は未確認。",
+      "referenceSHA256": "0ba632be7d89e76764a67dc52aad61363681b7fe83ee89acd47ba3db63e90475",
+      "reviewedAt": "2026-12-28T06:03:50.521886+09:00",
+      "reviewer": "制作・出典・視覚・実ブラウザ・統括の5名／うち独立3名",
+      "nonOfficialNotice": "公式発売告知の題字に基づく非公式再現。LA公演固有の題字ではない。",
+      "comparison": "真正発売告知1440×576の座標855,220–1381,285から手描き透明SVG3156×390（8文字＋括弧、同一240px反復）。独立Inkscape native 全字1px P/R1 at R-G100; R-G60–160 P.99677–1/R.99905–1、2px全P/R1。色#d8193fは原図コア中央値との差1RGB以内。初稿5名承認済みのSHAを維持。",
+      "visualReview": "公式発売告知の画像・日付・字形・赤色と括弧、日付と公演範囲を独立照合。発売告知静止画像Last-Modified 2022-01-07 16:35:22 GMT（発売日JST）。題字台紙なし、既存展示全体の紙色#fff9ef、赤4.85:1、本文13.66:1。日英16画面を統括が確認、独立32画面と6切替・18画像実描画。",
+      "relatedScope": "同曲2022年1月8日発売告知。4月18日LA公演固有の題字でない。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "isshindoutai",
