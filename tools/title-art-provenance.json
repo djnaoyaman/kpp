@@ -135,11 +135,32 @@
     },
     {
       "slug": "kira-kira-killer",
-      "asset": "assets/titles23/kira-kira-killer.webp",
-      "artSHA256": "b45d6adaa65b2c8b4bb37f12db1d3061c4056aca18011c0703268acee93bba53",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/kira-kira-killer-wmg-single.svg",
+      "artSHA256": "0ca53972133805795b0276f1304fcb36d2a268e452cc82fa325fe93b8f5124e0",
+      "status": "approved-related",
+      "sourcePage": "https://wmg.jp/kyary/discography/12372",
+      "sourceImage": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/63/ee/07/63ee07f6-172f-9679-a246-f3da767eab0a/825646258253.jpg/3500x3500bb.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン／Apple Music 正規配信",
+      "edition": "2014年6月11日 CD付き限定アイテム WPZL-30858/9 同一ジャケット配信盤（B）",
+      "position": "1500×1500盤の上部の黄色三群「きら」「きら」「キラー」、左中右の高さ・傾き・距離も保持。",
+      "observed": "黄文字3群の字形の傾き・高さ・配置が異なる。別個の青いアーティスト名、人物や髪、青背景と散在光粒は題字造形に含めない。",
+      "reason": "同曲の公式限定盤と制作者本人が公開した制作資料から同一文字組確認。MV固有題字は未確認、公式盤B。",
+      "referenceSHA256": "aab576eda507ee73569d8b68e4272a652528fded0922e352161d7a59d9a76f8b",
+      "reviewedAt": "2026-12-28T04:08:48.044953+09:00",
+      "reviewer": "KPP制作・独立資料／版・視覚・表示・統合検品（5名合格）",
+      "nonOfficialNotice": "公式CD付き限定盤の題字に基づく非公式再現。MV固有題字ではない。",
+      "comparison": "公式WMG640とApple1500の同一版、Steve Nakamura本人のラフ・完成図も確認し、三群を原図の1280×240枠内の絶対位置を保つ12の手描きベジェ形状で3840×720透明SVGへ再構成。黄色 #fbef28 は原図のほぼ中央値、青背景と独立光粒・人物・別アーティスト文字は含めない。制作1px許容 P .994623–.996004/R .997662–.998428、2px P .999408/R 1（閾値100）、独立1px P .99349–.99665/R .99517–.99793、2px P .99901–.99946/R .99985–1。",
+      "visualReview": "5名が原図同寸・拡大の三群の位置、傾き、黄色、字形・透明背景を検品。独立版確認B115で原寸1px P .99659/R .99694、2px .99946/.99995、三群・色中央値差約1。四隅完全透明。日英PC/SP16+16画面、着用平置き6切替。統合展示部は既存濃紫#302443で黄11.98:1/白14.39:1、題字台紙なし。",
+      "relatedScope": "同曲2014年限定盤と同一配信盤。MV固有題字ではない。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "mondai-girl",
