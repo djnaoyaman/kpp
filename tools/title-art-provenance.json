@@ -323,11 +323,32 @@
     },
     {
       "slug": "gum-gum-girl",
-      "asset": "assets/titles23/gum-gum-girl.webp",
-      "artSHA256": "c194b29b7123d409b757cfec95e0e37d4316a0b90ec204c0c46a9a38cc19c87f",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/gum-gum-girl-official-mv.svg",
+      "artSHA256": "e70ba142b8a76c37cdee7efbc8f3ff223ad4f6180204e927a5a7af1fa2623d7c",
+      "status": "approved-exact",
+      "sourcePage": "https://kyary.asobisystem.com/news/detail/40544",
+      "sourceImage": "https://i.ytimg.com/vi/64OJ1mQkUro/maxresdefault.jpg",
+      "sourceOwner": "KPP CLUB／ASOBISYSTEM・公式MV",
+      "edition": "2021年1月29日公式MV告知画像（A）",
+      "position": "1280×720公式MV告知画像の中央、x108–1175／y238–483、蛍光黄の一行ガムガムガール。",
+      "observed": "蛍光黄の縦長7字、角度の強い筆画、3対の濁点、長音、相対字間、14独立要素を保全。括弧なし。写真・人物・黒帯は除外。",
+      "reason": "公式KPP CLUB一覧に静止画像URL、楽曲名、2021年1月29日の日付が揃い、個別記事のMV IDが一致。白衣装の場面だが同一MV固有題字。別版の公式盤やゲームコラボ題字は混用しない。",
+      "referenceSHA256": "8aef202848a235f7bd4a103383f26fbb97c64107e566756af4de3e48b62fea7e",
+      "reviewedAt": "2026-12-28T07:04:21.030108+09:00",
+      "reviewer": "制作担当・出典担当・独立字形検品担当・実画面担当・編集責任者（5名）",
+      "nonOfficialNotice": "公式MV告知画像の題字に基づく非公式再現。白い忍者衣装の場面の告知画像であり展示衣装とは異なる。",
+      "comparison": "公式静止画像の1084×258原寸比較枠（x100,y232）から、14要素の手描き独立透明SVG 3252×774へ再構成。制作者1px閾値105でP≥.99993/R≥.9999、独立字形70〜120でP≥.999870679/R≥.999480513、独立出典75〜125各字P≥.99941/R≥.99811。原図内部中央値RGB211,254,53、#d3fe35。",
+      "visualReview": "字形・色・透明素材の実寸比較、日英PC/SP表示、展示全体の濃紺背景、題字台紙なし。衣装素材・展示の操作は不変。",
+      "relatedScope": "同一MVの公式告知画像（白い忍者衣装の場面）。展示はオレンジ衣装。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "genten-kaihi",
