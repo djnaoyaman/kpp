@@ -180,11 +180,32 @@
     },
     {
       "slug": "sai-and-kou",
-      "asset": "assets/titles23/sai-and-kou.webp",
-      "artSHA256": "c2919e909222098870fec5a01afd50e12c910537276c970979f23db5ab0184c4",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/sai-and-kou-wmg-regular.svg",
+      "artSHA256": "527d504051642c19ecade84352e2e27cf31d1984f1c4088f8cd18a410f4464d6",
+      "status": "approved-related",
+      "sourcePage": "https://wmg.jp/discography/16639",
+      "sourceImage": "https://prod-v2-assets.wmg.jp/uploads/wpcl000012338_LLL_398559a7d0.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン",
+      "edition": "2016年4月20日発売 12thシングル通常盤 WPCL-12338（関連盤）",
+      "position": "通常盤640×640の左上から右下へ段違いに配した3文字（x227–419/y395–594）。原図の文字間隔、形状・配列を維持。",
+      "observed": "黒灰の「最」「&」「高」の三字を左上→右下へ段違いに配置。通常盤と異なる初回限定盤の赤・桃字形と配置は混在させない。別個のアーティスト名と5周年風船、人物・写真背景を含めない。",
+      "reason": "MV制作会社の場面静止画には題字がなく、青円は舞台背景の装飾。MV固有題字の静止資料を確認できないため、通常盤を関連Bとして忠実に再現。",
+      "referenceSHA256": "0fa73c251522d9df7f85e7d8cbcaaea69976fa143958f081a81b1fe91184172b",
+      "reviewedAt": "2026-12-28T02:09:10.738539+09:00",
+      "reviewer": "KPP制作・独立資料／版・視覚・表示・統合検品（5名合格）",
+      "nonOfficialNotice": "公式通常盤題字に基づく非公式再現。MV固有の題字ではない。",
+      "comparison": "原図640pxの3文字を測り、直線と手描きベジェで独立透明SVG 2364×2448に再構成。元の写真を切り抜かず、写真や背景青円は含めない。通常盤3文字の位置関係を保全。制作原図同寸の画素1px許容 P .999263/R .99646、2px許容 P 1.0/R .999814（閾値110）。一度の色調補正で原資料の中央値に合う墨色#313130。1000px輪郭と透明余白を実見。",
+      "visualReview": "5名が通常盤、候補の手描き輪郭・字間・色・透明背景を同寸および1000px表示で確認し合格。独立閾値65/85/100/125で1px許容P .99851–.99981/R .99634–.99828。制作と独立計32日英PC/SP画面、6画面の着用・平置き切替も合格。",
+      "relatedScope": "同曲通常盤。MV映像に出る固有ロゴと断定せず、通常盤の文字のみ。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "harajuku-iyahoi",
