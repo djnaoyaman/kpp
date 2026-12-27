@@ -1163,12 +1163,32 @@
     },
     {
       "slug": "aquos-kimono-ballroom-2015",
-      "asset": "assets/letters26/aquos-kimono-ballroom-2015.svg",
-      "artSHA256": "8373db2caf42b7b5c78cd8f82d796058d3deedea3456ada9fc0faed409c456f9",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P1 現物照合を優先",
-      "visualConcern": "広告・公演名の独自装飾または衣装モチーフがある。出典の現物字形と照合するまで合格としない。"
+      "asset": "assets/letters26/aquos-premium-4k-june-2015.svg",
+      "artSHA256": "e18a90adfeb5c1abfabbbf026690d72e0ec740047bc2c3733a8bd4682d6891eb",
+      "status": "approved-exact",
+      "visualReview": "2026-12-27 23時台：同日発表会の公開静止写真・当時の取扱説明書の文字形状と、同寸対照で5名検品。PC/SP日英の実ブラウザ表示を確認。",
+      "auditPriority": "P2 2015年6月実在広告題字再制作・検品済",
+      "sourcePage": "https://av.watch.impress.co.jp/docs/news/706037.html",
+      "sourceImage": "https://asset.watch.impress.co.jp/img/avw/docs/706/037/s01.jpg",
+      "sourceOwner": "シャープ（2015年6月9日発表会掲出の広告題字）、AV Watch（同日撮影資料）",
+      "edition": "2015年6月9日・AQUOS 4Kプロモーション第1弾、6月26日から放映する舞踏会篇の発表会。11月21日からのオーケストラ篇・2016年の広告とは別。",
+      "position": "800×533静止写真内モニター、青AQUOSと金PREMIUM 4Kは左下寄り x55–500 / y175–259。上部の別コピーは題字に含めない。",
+      "observed": "AQUOS青ローマン字形5字（Aの末端・Qの下部の長い尾・Uの非対称縦画・OとS）、金の矩形グラデーションに黒の広い字間のPREMIUMと太い斜体4K。4K NEXTではない。",
+      "referenceSHA256": "19b4f2277544e0e63f5f237ca24adea55ce6c24bde393767d8afc1eef255e736",
+      "reason": "2015年6月の実在広告ロックアップと同じ衣装・時期の現物に基づく題字に修正。従来の金襴装飾・架空の手描き文字を廃止。",
+      "reviewedAt": "2026-12-27T23:08:04.273214+09:00",
+      "reviewer": "KPP制作、資料・版照合、視覚照合、範囲と実ブラウザ検品（3独立担当）＋統合",
+      "nonOfficialNotice": "2015年6月9日の発表会実物題字をもとにした本サイトの非公式再現。元広告の写真・テレビの画面そのものを掲載したものではない。",
+      "comparison": "同時期シャープU30取扱説明書表紙（公式PDF 2015年6月、SHA f1933c6165a52574dacaa38dc40ac7d164b87a729a228bf7edccf50ea958b5c9）にある5字の曲線座標と、実物青文字・配置を照合。座標を新規SVGに再構成し、金色矩形・PREMIUM・4Kは写真を同寸で参照して手描きベクター化、s01の赤金色から明金色の対角色調を反映。s16・s22・FASHIONSNAP008/009・2014年メーカー資料も確認。透視・露出による小差を許容するが写真そのものは使わない。2768×520透過SVG、実画面の白い表示面は別の局所CSS。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "coca-cola-halloween-pumpkin-2015",
