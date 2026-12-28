@@ -1,57 +1,8 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/aquos-kimono-ballroom-2015/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>きゃりーぱみゅぱみゅ「AQUOS 4K」の衣装｜金襴と虹色の舞踏会ドレス｜KPP衣装研究</title>
@@ -464,7 +415,7 @@
 <p class="opening">マリー・アントワネットを思わせる形に、和の布を重ねたドレス。水色と桃色の太い縞が今風の軽快さを出す一方、襟と帯のリボンは着物のように細密だ。金色の丸い文様の外スカートの下から、虹色の前スカートと赤い花の裏地がのぞく。</p><p>2015年6月9日、シャープのAQUOS 4Kの新CM発表会で、きゃりーぱみゅぱみゅは舞踏会をモチーフとしたこの衣装を着た。11月7日の「もしもしにっぽんフェスティバル2015」の新CM発表会でも、同じ模様と形の衣装に指揮棒を持って登場し、楽曲「完全形態」を披露した。6月は「おしえてダンスフロア」、11月は一人でオーケストラを演じる広告。今回確認した指揮者の衣装を、別々の二着とせず一着の着用記録として収録する。</p><p>両日の全身写真と斜めからの写真を照合し、和洋折衷の色と布の構造を再現した。手まりの細かな糸模様、着物地の織り、背面の正確な位置や内側の縫製は写真だけで分からないため推定を含む。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="32" data-en="Temari-ball headpiece">手まりの頭飾り</button><button type="button" aria-controls="studio" data-show="1" data-yaw="0" data-en="Collar and obi">襟と帯</button><button type="button" aria-controls="studio" data-show="2" data-yaw="18" data-en="Skirt">スカート</button></div></div>
   </div>
 </article>
-<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/aquos-kimono-ballroom-2015.webp" alt="きゃりーぱみゅぱみゅ「AQUOS 4K」の衣装（金襴と虹色の舞踏会ドレス）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>AQUOS 4K・金襴と虹色の舞踏会ドレス の3D再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>2015年6月9日と11月7日の発表会写真を照合し、水色と桃色の太い縞、珊瑚色の花柄の立ち襟、着物地の大きな帯リボン、金色の丸い文様の外スカート、虹色の前スカート、赤い花柄の裏地、黒い長手袋と金模様の黒いタイツ、黒い厚底靴、金髪ボブと手まりの頭飾りが両日に共通することを確認しました。発表会では11月に指揮棒を持ちましたが、衣装の基本形は一着として扱います。背面全体、織物の細かな柄・素材、装飾の正確な数や縫製は推定を含みます。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2015年6月9日／11月7日</dd><dt>どこで</dt><dd>AQUOS 4K記者発表会／東京体育館</dd><dt>場面</dt><dd>「おしえてダンスフロア」舞踏会篇／「完全形態」一人オーケストラ篇・指揮者</dd></dl></div><div><p class="artRef" data-title-reference-en="Unofficial reproduction of the blue AQUOS and gold PREMIUM 4K lettering shown with this dress at Sharp’s June 9, 2015 campaign announcement. The separately printed slogan belongs to the campaign, not the lettering itself. The later orchestral and 2016 advertising variants are distinct. References:">2015年6月9日のシャープの記者発表会で、この衣装とともに掲出された青いAQUOSと金色のPREMIUM 4Kの題字をもとにした非公式の再現です。キャッチコピー「美は、細部に宿る。」は題字とは別の広告文です。11月のオーケストラ編、2016年の広告とは区別しています。<br><a target="_blank" rel="noopener noreferrer" href="https://cgi.jp.sharp/corporate/news/150609-a.html?print=printcss">シャープ｜2015年6月9日公式発表</a><br><a target="_blank" rel="noopener noreferrer" href="https://av.watch.impress.co.jp/docs/news/706037.html">AV Watch｜記者発表会の静止写真（同日）</a><br><a target="_blank" rel="noopener noreferrer" href="https://www.fashionsnap.com/article/2015-06-09/aquos/">FASHIONSNAP｜同日発表会の静止写真</a><br><a target="_blank" rel="noopener noreferrer" href="https://jp.sharp/support/aquos/doc/lc58_40u30_mn.pdf">シャープ｜2015年U30取扱説明書 表紙のAQUOS字形資料</a></p><ul><li><a href="https://corporate.jp.sharp/news/150609-a.html" target="_blank" rel="noopener noreferrer">シャープ｜2015年6月9日の公式発表</a></li><li><a href="https://storage.mainichikirei.jp/images/2015/11/07/20151107dog00m100010000c/002_size10.jpg" target="_blank" rel="noopener noreferrer">着用写真 1</a></li><li><a href="https://ascii.jp/img/2015/06/09/445290/l/e561dcaa6a404595.jpg" target="_blank" rel="noopener noreferrer">着用写真 2</a></li><li><a href="https://storage.mainichikirei.jp/images/2015/11/07/20151107dog00m100010000c/005_size10.jpg" target="_blank" rel="noopener noreferrer">着用写真 3</a></li><li><a href="https://ascii.jp/elem/000/001/016/1016662/" target="_blank" rel="noopener noreferrer">着用写真 4</a></li><li><a href="https://corporate.jp.sharp/news/151106-a.html" target="_blank" rel="noopener noreferrer">着用写真 5</a></li><li><a href="https://mainichikirei.jp/article/20151107dog00m100010000c.html" target="_blank" rel="noopener noreferrer">着用写真 6</a></li><li><a href="https://ascii.jp/elem/000/001/075/1075144/" target="_blank" rel="noopener noreferrer">着用写真 7</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8CAQUOS+4K%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Faquos-kimono-ballroom-2015%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Faquos-kimono-ballroom-2015%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/aquos-kimono-ballroom-2015.webp" alt="きゃりーぱみゅぱみゅ「AQUOS 4K」の衣装（金襴と虹色の舞踏会ドレス）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>AQUOS 4K・金襴と虹色の舞踏会ドレス の3D再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>2015年6月9日と11月7日の発表会写真を照合し、水色と桃色の太い縞、珊瑚色の花柄の立ち襟、着物地の大きな帯リボン、金色の丸い文様の外スカート、虹色の前スカート、赤い花柄の裏地、黒い長手袋と金模様の黒いタイツ、黒い厚底靴、金髪ボブと手まりの頭飾りが両日に共通することを確認しました。発表会では11月に指揮棒を持ちましたが、衣装の基本形は一着として扱います。背面全体、織物の細かな柄・素材、装飾の正確な数や縫製は推定を含みます。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2015年6月9日／11月7日</dd><dt>どこで</dt><dd>AQUOS 4K記者発表会／東京体育館</dd><dt>場面</dt><dd>「おしえてダンスフロア」舞踏会篇／「完全形態」一人オーケストラ篇・指揮者</dd></dl></div><div><p class="artRef" data-title-reference-en="Unofficial reproduction of the blue AQUOS and gold PREMIUM 4K lettering shown with this dress at Sharp’s June 9, 2015 campaign announcement. The separately printed slogan belongs to the campaign, not the lettering itself. The later orchestral and 2016 advertising variants are distinct. References:">2015年6月9日のシャープの記者発表会で、この衣装とともに掲出された青いAQUOSと金色のPREMIUM 4Kの題字をもとにした非公式の再現です。キャッチコピー「美は、細部に宿る。」は題字とは別の広告文です。11月のオーケストラ編、2016年の広告とは区別しています。<br><a target="_blank" rel="noopener noreferrer" href="https://cgi.jp.sharp/corporate/news/150609-a.html?print=printcss">シャープ｜2015年6月9日公式発表</a><br><a target="_blank" rel="noopener noreferrer" href="https://av.watch.impress.co.jp/docs/news/706037.html">AV Watch｜記者発表会の静止写真（同日）</a><br><a target="_blank" rel="noopener noreferrer" href="https://www.fashionsnap.com/article/2015-06-09/aquos/">FASHIONSNAP｜同日発表会の静止写真</a><br><a target="_blank" rel="noopener noreferrer" href="https://jp.sharp/support/aquos/doc/lc58_40u30_mn.pdf">シャープ｜2015年U30取扱説明書 表紙のAQUOS字形資料</a></p><ul><li><a href="https://corporate.jp.sharp/news/150609-a.html" target="_blank" rel="noopener noreferrer">シャープ｜2015年6月9日の公式発表</a></li><li><a href="https://storage.mainichikirei.jp/images/2015/11/07/20151107dog00m100010000c/002_size10.jpg" target="_blank" rel="noopener noreferrer">着用写真 1</a></li><li><a href="https://ascii.jp/img/2015/06/09/445290/l/e561dcaa6a404595.jpg" target="_blank" rel="noopener noreferrer">着用写真 2</a></li><li><a href="https://storage.mainichikirei.jp/images/2015/11/07/20151107dog00m100010000c/005_size10.jpg" target="_blank" rel="noopener noreferrer">着用写真 3</a></li><li><a href="https://ascii.jp/elem/000/001/016/1016662/" target="_blank" rel="noopener noreferrer">着用写真 4</a></li><li><a href="https://corporate.jp.sharp/news/151106-a.html" target="_blank" rel="noopener noreferrer">着用写真 5</a></li><li><a href="https://mainichikirei.jp/article/20151107dog00m100010000c.html" target="_blank" rel="noopener noreferrer">着用写真 6</a></li><li><a href="https://ascii.jp/elem/000/001/075/1075144/" target="_blank" rel="noopener noreferrer">着用写真 7</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8CAQUOS+4K%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Faquos-kimono-ballroom-2015%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Faquos-kimono-ballroom-2015%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a><div data-mina-consent></div></footer>
 </div>
 </div>
 <script defer src="../assets/3d-lazy.js?v=1"></script><script>(()=>{

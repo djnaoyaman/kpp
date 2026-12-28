@@ -1,57 +1,8 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/record-awards-2012-green-tuxedo/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>きゃりーぱみゅぱみゅ「第54回日本レコード大賞」の衣装｜エメラルドグリーンのタキシード｜KPP衣装研究</title>
@@ -460,7 +411,7 @@
 <p class="opening">緑の光沢で仕立てたタキシードの肩には、折り重なる大きなパフ袖。白い襟と胸元に桃橙色の蝶ネクタイが付き、腰の生地と同じ緑色のリボンが上着を引き締める。裾は左右に広がり、パンツは腰からふくらんで足首へ細くなる。</p><p>2012年12月30日、東京・新国立劇場で開かれた第54回日本レコード大賞で特別賞を受賞。「つけまつける」「CANDY CANDY」「ファッションモンスター」のメドレーを披露した。当日の取材記事では緑色のタキシードと紹介されている。</p><p>翌年の「きゃりーぱみゅぱみゅーじあむ」の展示では、白と黒の厚底靴まで写真に収められている。当時の舞台写真として投稿された補助資料には、茶色の前髪と羽根状の飾りを添えた緑の小型帽子が見える。背面の仕立てや髪は未確認で、撮影者が分からない写真は転載しない。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="32" data-en="Miniature green top hat">緑の小型シルクハット</button><button type="button" aria-controls="studio" data-show="1" data-yaw="0" data-en="Bodice and sleeves">胸と袖</button><button type="button" aria-controls="studio" data-show="2" data-yaw="18" data-en="Skirt">スカート</button></div></div>
   </div>
 </article>
-<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/record-awards-2012-green-tuxedo.webp" alt="きゃりーぱみゅぱみゅ「第54回日本レコード大賞」の衣装（エメラルドグリーンのタキシード）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>第54回日本レコード大賞・エメラルドグリーンのタキシード の着用再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>日本作曲家協会の受賞記録とTBS番組資料で日付・会場・特別賞・メドレーを確認。同時代のスポーツニッポンの記事は緑のタキシードと明記。翌年の衣装展のマイナビニュースの写真とFASHIONSNAPの斜め・正面・足元の写真で、光沢のある緑色の上着とパンツ、立体的なパフ袖、左右の襟、白い襟と胸当て、桃橙の蝶ネクタイ、前腰の緑の結びリボン、腰で広がり裾へ細くなるパンツ、白黒のウィングチップ風厚底靴、黒いひもと白い縫い目を確認できる。当時の報道記事のスレッドに投稿された同一意匠の舞台写真2点で、茶色のまっすぐな前髪と斜めに着けた緑の小型シルクハット、黄色系の羽根状の飾りも補助確認した（撮影者・原掲載媒体未確認、転載しない）。背面の髪・縫製、正確な素材・寸法、照明による色差は未確認。展示写真の顔出しパネルを演者の頭飾りとは扱わない。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2012年12月30日</dd><dt>どこで</dt><dd>東京・新国立劇場</dd><dt>場面</dt><dd>特別賞のステージ、スペシャルメドレー</dd></dl></div><div><p class="artRef" data-title-reference-en="Unofficial reconstruction based on the TBS Channel rebroadcast artwork for the 54th Japan Record Awards (2012), not an original event poster.">TBSチャンネルの第54回（2012年）公式放送案内にある題字を参考にした非公式の再現です。当日のポスターそのものではありません。<a href="https://www.tbs.co.jp/tbs-ch/item/o1487/" target="_blank" rel="noopener noreferrer">参照資料</a></p><ul><li><a href="https://www.jacompa.or.jp/record/54.php" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜公式公演レポート</a></li><li><a href="https://www.tbs.co.jp/tbs-ch/item/o1487/" target="_blank" rel="noopener noreferrer">参考資料 1</a></li><li><a href="https://news.mynavi.jp/article/20130301-a111/" target="_blank" rel="noopener noreferrer">参考資料 2</a></li><li><a href="https://news.mynavi.jp/article/20130301-a111/images/008l.jpg" target="_blank" rel="noopener noreferrer">参考資料 3</a></li><li><a href="https://www.fashionsnap.com/article/2013-02-28/kyary-pamyupamyu-costume/" target="_blank" rel="noopener noreferrer">参考資料 4</a></li><li><a href="https://fashionsnap-assets.com/asset/format=auto,width=1200/article/images/carry_costume_20130228_017.JPG" target="_blank" rel="noopener noreferrer">参考資料 5</a></li><li><a href="https://fashionsnap-assets.com/asset/format=auto,width=1200/article/images/carry_costume_20130228_018.JPG" target="_blank" rel="noopener noreferrer">参考資料 6</a></li><li><a href="https://fashionsnap-assets.com/asset/format=auto,width=1200/article/images/carry_costume_20130228_021.JPG" target="_blank" rel="noopener noreferrer">参考資料 7</a></li><li><a href="https://www.sponichi.co.jp/entertainment/news/2012/12/30/kiji/K20121230004884360.html" target="_blank" rel="noopener noreferrer">参考資料 8</a></li><li><a href="https://girlschannel.net/topics/3478/" target="_blank" rel="noopener noreferrer">参考資料 9</a></li><li><a href="https://up.gc-img.net/post_img/2012/12/X7ISeSx1wFYbAqY_pydLn_2.jpeg" target="_blank" rel="noopener noreferrer">参考資料 10</a></li><li><a href="https://up.gc-img.net/post_img/2012/12/X7ISeSx1wFYbAqY_Z88vl_9.jpeg" target="_blank" rel="noopener noreferrer">参考資料 11</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E7%AC%AC54%E5%9B%9E%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Frecord-awards-2012-green-tuxedo%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Frecord-awards-2012-green-tuxedo%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/record-awards-2012-green-tuxedo.webp" alt="きゃりーぱみゅぱみゅ「第54回日本レコード大賞」の衣装（エメラルドグリーンのタキシード）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>第54回日本レコード大賞・エメラルドグリーンのタキシード の着用再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>日本作曲家協会の受賞記録とTBS番組資料で日付・会場・特別賞・メドレーを確認。同時代のスポーツニッポンの記事は緑のタキシードと明記。翌年の衣装展のマイナビニュースの写真とFASHIONSNAPの斜め・正面・足元の写真で、光沢のある緑色の上着とパンツ、立体的なパフ袖、左右の襟、白い襟と胸当て、桃橙の蝶ネクタイ、前腰の緑の結びリボン、腰で広がり裾へ細くなるパンツ、白黒のウィングチップ風厚底靴、黒いひもと白い縫い目を確認できる。当時の報道記事のスレッドに投稿された同一意匠の舞台写真2点で、茶色のまっすぐな前髪と斜めに着けた緑の小型シルクハット、黄色系の羽根状の飾りも補助確認した（撮影者・原掲載媒体未確認、転載しない）。背面の髪・縫製、正確な素材・寸法、照明による色差は未確認。展示写真の顔出しパネルを演者の頭飾りとは扱わない。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2012年12月30日</dd><dt>どこで</dt><dd>東京・新国立劇場</dd><dt>場面</dt><dd>特別賞のステージ、スペシャルメドレー</dd></dl></div><div><p class="artRef" data-title-reference-en="Unofficial reconstruction based on the TBS Channel rebroadcast artwork for the 54th Japan Record Awards (2012), not an original event poster.">TBSチャンネルの第54回（2012年）公式放送案内にある題字を参考にした非公式の再現です。当日のポスターそのものではありません。<a href="https://www.tbs.co.jp/tbs-ch/item/o1487/" target="_blank" rel="noopener noreferrer">参照資料</a></p><ul><li><a href="https://www.jacompa.or.jp/record/54.php" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜公式公演レポート</a></li><li><a href="https://www.tbs.co.jp/tbs-ch/item/o1487/" target="_blank" rel="noopener noreferrer">参考資料 1</a></li><li><a href="https://news.mynavi.jp/article/20130301-a111/" target="_blank" rel="noopener noreferrer">参考資料 2</a></li><li><a href="https://news.mynavi.jp/article/20130301-a111/images/008l.jpg" target="_blank" rel="noopener noreferrer">参考資料 3</a></li><li><a href="https://www.fashionsnap.com/article/2013-02-28/kyary-pamyupamyu-costume/" target="_blank" rel="noopener noreferrer">参考資料 4</a></li><li><a href="https://fashionsnap-assets.com/asset/format=auto,width=1200/article/images/carry_costume_20130228_017.JPG" target="_blank" rel="noopener noreferrer">参考資料 5</a></li><li><a href="https://fashionsnap-assets.com/asset/format=auto,width=1200/article/images/carry_costume_20130228_018.JPG" target="_blank" rel="noopener noreferrer">参考資料 6</a></li><li><a href="https://fashionsnap-assets.com/asset/format=auto,width=1200/article/images/carry_costume_20130228_021.JPG" target="_blank" rel="noopener noreferrer">参考資料 7</a></li><li><a href="https://www.sponichi.co.jp/entertainment/news/2012/12/30/kiji/K20121230004884360.html" target="_blank" rel="noopener noreferrer">参考資料 8</a></li><li><a href="https://girlschannel.net/topics/3478/" target="_blank" rel="noopener noreferrer">参考資料 9</a></li><li><a href="https://up.gc-img.net/post_img/2012/12/X7ISeSx1wFYbAqY_pydLn_2.jpeg" target="_blank" rel="noopener noreferrer">参考資料 10</a></li><li><a href="https://up.gc-img.net/post_img/2012/12/X7ISeSx1wFYbAqY_Z88vl_9.jpeg" target="_blank" rel="noopener noreferrer">参考資料 11</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E7%AC%AC54%E5%9B%9E%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Frecord-awards-2012-green-tuxedo%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Frecord-awards-2012-green-tuxedo%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a><div data-mina-consent></div></footer>
 </div>
 </div>
 <script defer src="../assets/3d-lazy.js?v=1"></script><script>(()=>{

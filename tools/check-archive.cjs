@@ -10,7 +10,9 @@ for(const f of docs){
  const key=f.replace(/index\.html$/,'')
  const url='https://djnaoyaman.github.io/kpp/'+key
  if(!h.includes('<link rel="canonical" href="'+url+'"')&&!h.includes('href="'+url+'" rel="canonical"'))out.push('canonical '+f)
- if((h.match(/GTM-N5K5HVPC/g)||[]).length!==1)out.push('tag '+f)
+ if((h.match(/src="\/kpp\/assets\/mina-measure.js"/g)||[]).length!==1 ||
+    (h.match(/data-mina-consent/g)||[]).length!==1 ||
+    /googletagmanager\.com|GTM-N5K5HVPC|G-Y4716BD9BE|\bgtag\s*\(/i.test(h))out.push('tag '+f)
  for(const [,attrs,code] of h.matchAll(/<script\b([^>]*?)>([\s\S]*?)<\/script>/g)){
   if(/json/.test(attrs)) {JSON.parse(code);json++}
   else if(!attrs.includes('src=')){new vm.Script(code,{filename:f});js++}

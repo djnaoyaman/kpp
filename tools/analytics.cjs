@@ -1,82 +1,63 @@
-
 'use strict';
-// node tools/analytics.cjs [--check]  — 対象はこのリポジトリの一般公開HTML
-const fs=require('node:fs'),path=require('node:path');
-const root=path.resolve(__dirname,'..'),check=process.argv.includes('--check');
-const visit=(dir)=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{
- if(entry.name.startsWith('.')||entry.name==='node_modules'||entry.isSymbolicLink())return [];
- const f=path.join(dir,entry.name);
- return entry.isDirectory()?visit(f):/\.html?$/i.test(entry.name)?[f]:[];
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+
+const root = path.resolve(__dirname,'..');
+const check = process.argv.includes('--check');
+function visit(dir) {
+  return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{
+    if (entry.name.startsWith('.') || entry.name === 'node_modules' || entry.isSymbolicLink()) return [];
+    const file = path.join(dir,entry.name);
+    return entry.isDirectory() ? visit(file) : /\.html?$/i.test(entry.name) ? [file] : [];
+  });
+}
+const site = 'https://djnaoyaman.github.io';
+const sitemap = fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+const routes = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => {
+  const u = new URL(m[1]);
+  assert.equal(u.origin,site);
+  assert.match(u.pathname,/^\/kpp\/(?:[a-z0-9-]+\/)*$/);
+  assert(!u.search && !u.hash);
+  return u.pathname;
 });
-function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
+const expected = new Set(routes);
+assert(expected.size > 0 && expected.size === routes.length,'サイトマップの公開URLを確認');
+const template = fs.readFileSync(path.join(root,'tools/mina-measure.in.js'),'utf8');
+assert(template.includes('/* PUBLIC_PATHS */[]'));
+const changes = [];
+function stage(file,before,after) {
+  if (before !== after) changes.push({file,after});
 }
-const begin='<!-- KPP:Google Tag Manager -->',end='<!-- /KPP:Google Tag Manager -->';
-const changes=[];
-let total=0;
-for(const file of visit(root)){
- const rel=path.relative(root,file).split(path.sep).join('/');
- const html=fs.readFileSync(file,'utf8');
- if(/^google[a-f0-9]+\.html$/.test(rel)&&html.trim()==='google-site-verification: '+rel)continue;
- const clean=html.replace(/\n?<!-- KPP:Google Tag Manager -->[\s\S]*?<!-- \/KPP:Google Tag Manager -->\n?/g,'');
- if(/googletagmanager\.com\/(?:gtm\.js|gtag\/js)|\bgtag\s*\(|GTM-[A-Z0-9]+|KPP:Google Tag Manager/i.test(clean))throw Error('別のタグまたは閉じ忘れを確認してください '+rel);
- const anchor=clean.match(/<head\b[^>]*>\s*(?:<meta\b[^>]*charset\s*=[^>]*>)?/i);
- if(!anchor)throw Error('head がありません '+rel);
- const urlPath='/kpp/'+rel.split('/').map(encodeURIComponent).join('/').replace(/(^|\/)index\.html$/,'$1');
- const block=begin+'\n<script data-kpp-analytics>\n('+installKppTag.toString()+')('+JSON.stringify(urlPath)+');\n</script>\n'+end;
- const result=clean.replace(anchor[0],()=>anchor[0]+'\n'+block+'\n');
- if((result.match(/GTM-N5K5HVPC/g)||[]).length!==1)throw Error('タグの数が不正です '+rel);
- if(result!==html)changes.push([file,result]);
- total++;
+const output = path.join(root,'assets/mina-measure.js');
+stage(output,fs.existsSync(output)?fs.readFileSync(output,'utf8'):'',template.replace('/* PUBLIC_PATHS */[]',JSON.stringify(routes)));
+const marker = '<!-- KPP:MINA analytics -->';
+const slot = '<div data-mina-consent></div>';
+const block = marker+'\n<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>\n<!-- /KPP:MINA analytics -->';
+const seen = new Set();
+for (const file of visit(root)) {
+  const rel = path.relative(root,file).split(path.sep).join('/');
+  const before = fs.readFileSync(file,'utf8');
+  if (/^google[a-f0-9]+\.html$/.test(rel) && before.trim() === 'google-site-verification: '+rel) continue;
+  const canonical = '/kpp/'+rel.split('/').map(encodeURIComponent).join('/').replace(/(^|\/)index\.html$/,'$1');
+  const clean = before.replace(/\n?<!-- KPP:Google Tag Manager -->[\s\S]*?<!-- \/KPP:Google Tag Manager -->\n?/g,'')
+    .replace(/\n?<!-- KPP:MINA analytics -->[\s\S]*?<!-- \/KPP:MINA analytics -->\n?/g,'')
+    .replaceAll(slot,'');
+  assert(!/googletagmanager\.com\/(?:gtm\.js|gtag\/js)|\bgtag\s*\(|GTM-[A-Z0-9]+|KPP:Google Tag Manager/i.test(clean),rel+' のタグ重複を確認');
+  if (!expected.has(canonical)) {
+    stage(file,before,clean);
+    continue;
+  }
+  assert(clean.includes('href="'+site+canonical+'"'),rel+' の正規URLを確認');
+  assert(!/<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(clean),rel+' は検索対象外');
+  assert.equal(clean.split('</footer>').length,2,rel+' のフッターを確認');
+  const anchor = clean.match(/<head\b[^>]*>\s*(?:<meta\b[^>]*charset\s*=[^>]*>)?/i);
+  assert(anchor,rel+' の head を確認');
+  const after = clean.replace(anchor[0],()=>anchor[0]+'\n'+block+'\n').replace('</footer>',slot+'</footer>');
+  stage(file,before,after);
+  seen.add(canonical);
 }
-if(!total)throw Error('No HTML pages');
-if(check&&changes.length)throw Error('要更新 '+changes.map(([f])=>path.relative(root,f)).join(', '));
-if(!check)for(const [file,result] of changes)fs.writeFileSync(file,result);
-console.log('KPP HTML',total,'changed',changes.length);
-
-
+assert.deepEqual(seen,expected,'計測対象と公開サイトマップの一致');
+if (check && changes.length) throw Error('更新が必要なファイル '+changes.map(c=>path.relative(root,c.file)).join(', '));
+if (!check) for (const item of changes) fs.writeFileSync(item.file,item.after);
+console.log('KPP 公開対象',seen.size,'更新',changes.length);

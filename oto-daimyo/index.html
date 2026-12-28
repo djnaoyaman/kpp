@@ -1,56 +1,7 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/oto-daimyo/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>きゃりーぱみゅぱみゅ「音ノ国」の衣装｜参勤交代｜KPP衣装研究</title>
@@ -462,7 +413,7 @@
   </div>
 </article>
 <section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/oto-daimyo.webp" alt="きゃりーぱみゅぱみゅ「音ノ国」の衣装（参勤交代）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>音ノ国・参勤交代 の3D再現（実物写真ではありません）</figcaption></figure><h2>大名が立つとき、座るとき</h2><p>監督の作品ページで、きゃりーが演じる大名の立ち姿と座り姿を見比べられます。立つと足元まで届く黄色い蛇腹が、座ると縮み、縞のパンツがのぞきます。橙色の袖は両脇に垂れ、白いシャツの袖から手が出ています。右手の軍配は金文字で、右の列に「天下」、左に「泰平」。</p><p><b>3Dで補ったところ</b>　足元と軍配は座った姿を手がかりにしました。白地に青い帯が入った足袋のように見える場面と、つま先が黒く見える場面があり、立ち姿の履物は推定です。背中の飾りの留め方や蛇腹の内側もわかっていません。</p><section class="when24" aria-label="着用の記録"><dl><dt>いつ</dt><dd>2019年1月1日（MV公開を伝えた記事の日付）</dd><dt>どこで</dt><dd>「音ノ国」のMV。緑の背景に大名が何人も立ち並ぶ場面</dd><dt>場面</dt><dd>参勤交代を表す大名役。黒い軍配を手に、お姫様と一揆の踊り手と並びます。</dd></dl><a href="https://lp.p.pia.jp/article/news/30418/index.html" target="_blank" rel="noopener noreferrer">元日の公開記事と監督のコメント｜ぴあ音楽</a></section><p class="artRef">見出しは<a href="https://asobisystem.com/news/9850/" target="_blank" rel="noopener noreferrer">当時の資料</a>を参考にした当サイトの作字です。</p></div><ul><li><a href="#movie">公式MV「音ノ国」</a></li><li><a href="https://asobisystem.com/news/9850/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜1月7日掲載の本人コメントと宣材写真</a></li><li><a href="https://www.fantasistautamaro.com/kyary-pamyu-pamyu/" target="_blank" rel="noopener noreferrer">Fantasista Utamaro｜監督の作品集、宣材とMVの静止画</a></li><li><a href="https://nexusstudios.com/work/oto-no-kuni/" target="_blank" rel="noopener noreferrer">Nexus Studios｜三役の記述と場面写真</a></li></ul></section>
-<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E9%9F%B3%E3%83%8E%E5%9B%BD%E3%80%80%E5%8F%82%E5%8B%A4%E4%BA%A4%E4%BB%A3%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Foto-daimyo%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Foto-daimyo%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E9%9F%B3%E3%83%8E%E5%9B%BD%E3%80%80%E5%8F%82%E5%8B%A4%E4%BA%A4%E4%BB%A3%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Foto-daimyo%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Foto-daimyo%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a><div data-mina-consent></div></footer>
 </div>
 </div>
 <script defer src="../assets/3d-lazy.js?v=1"></script><script>

@@ -1,57 +1,8 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/toybox-honeycomb-2014/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>きゃりーぱみゅぱみゅ「からふるぱにっくTOY BOX」の衣装｜紙飾りと鞠のおもちゃ箱｜KPP衣装研究</title>
@@ -460,7 +411,7 @@
 <p class="opening">おもちゃ箱の中身を、そのまま一着にしたような衣装。髪の上にも肩にも、桃、青、緑、黄色の紙の鞠が重なる。縦縞の胴には、二つの飴玉のような渦巻き。</p><p>スカートには、大小の紙の球とプレゼント箱。濃い赤に白い水玉の内側が覗く。赤い靴下と黒い厚底の濃い赤の紐靴は、同日の全身写真でも確かめられる。</p><p>2014年11月9日、代々木でのアリーナツアー最終日に登場した衣装。背面や紙飾りの固定方法は資料から確かめられないため、見える部分をもとに再現した。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="32" data-en="Paper-sphere headpiece">紙の鞠の頭飾り</button><button type="button" aria-controls="studio" data-show="1" data-yaw="0" data-en="Bodice and sleeves">胸と袖</button><button type="button" aria-controls="studio" data-show="2" data-yaw="18" data-en="Skirt">スカート</button></div></div>
   </div>
 </article>
-<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/toybox-honeycomb-2014.webp" alt="きゃりーぱみゅぱみゅ「からふるぱにっくTOY BOX」の衣装（紙飾りと鞠のおもちゃ箱）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>からふるぱにっくTOY BOX・紙飾りと鞠のおもちゃ箱 の着用再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>同日の公演報道と音楽ナタリー掲載の公演写真を照合。桃色のボブ、蜂の巣のような紙の球の頭飾り、黄と桃の肩飾り、桃と水色の縦縞、白桃色と黄緑色の渦巻き模様、色とりどりの鞠と箱を配した短いスカート、濃い赤紫に白い水玉の裏地、赤い靴下、濃い赤の紐靴と黒い厚底を確認できる。背面全体、ヒールの細部、飾りの固定方法や実際の素材は資料で確認できず、推定を含む。2012年のスポンジ衣装や同日の早替わり衣装とは別の意匠。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2014年11月9日</dd><dt>どこで</dt><dd>国立代々木競技場第一体育館、東京</dd><dt>場面</dt><dd>アリーナツアー最終公演・2着目の衣装</dd></dl></div><div><p class="artRef" data-title-reference-en="Official 2015 DVD jacket of the 2014 Japan Arena Tour finale.">2014年アリーナツアー最終公演を収録した2015年公式DVDの題字。 <a href="https://wmg.jp/unborde/discography/15283" target="_blank" rel="noopener noreferrer">参照資料</a></p><ul><li><a href="https://www.billboard-japan.com/d_news/detail/23756/2" target="_blank" rel="noopener noreferrer">当時の資料</a></li><li><a href="https://natalie.mu/music/gallery/news/130840/301915" target="_blank" rel="noopener noreferrer">参考資料 1</a></li><li><a href="https://natalie.mu/music/gallery/news/130840/301916" target="_blank" rel="noopener noreferrer">参考資料 2</a></li><li><a href="https://rockinon.com/live/detail/113194" target="_blank" rel="noopener noreferrer">参考資料 3</a></li><li><a href="https://wmg.jp/unborde/discography/15283" target="_blank" rel="noopener noreferrer">参考資料 4</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%81%8B%E3%82%89%E3%81%B5%E3%82%8B%E3%81%B1%E3%81%AB%E3%81%A3%E3%81%8FTOY+BOX%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ftoybox-honeycomb-2014%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ftoybox-honeycomb-2014%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/toybox-honeycomb-2014.webp" alt="きゃりーぱみゅぱみゅ「からふるぱにっくTOY BOX」の衣装（紙飾りと鞠のおもちゃ箱）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>からふるぱにっくTOY BOX・紙飾りと鞠のおもちゃ箱 の着用再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>同日の公演報道と音楽ナタリー掲載の公演写真を照合。桃色のボブ、蜂の巣のような紙の球の頭飾り、黄と桃の肩飾り、桃と水色の縦縞、白桃色と黄緑色の渦巻き模様、色とりどりの鞠と箱を配した短いスカート、濃い赤紫に白い水玉の裏地、赤い靴下、濃い赤の紐靴と黒い厚底を確認できる。背面全体、ヒールの細部、飾りの固定方法や実際の素材は資料で確認できず、推定を含む。2012年のスポンジ衣装や同日の早替わり衣装とは別の意匠。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2014年11月9日</dd><dt>どこで</dt><dd>国立代々木競技場第一体育館、東京</dd><dt>場面</dt><dd>アリーナツアー最終公演・2着目の衣装</dd></dl></div><div><p class="artRef" data-title-reference-en="Official 2015 DVD jacket of the 2014 Japan Arena Tour finale.">2014年アリーナツアー最終公演を収録した2015年公式DVDの題字。 <a href="https://wmg.jp/unborde/discography/15283" target="_blank" rel="noopener noreferrer">参照資料</a></p><ul><li><a href="https://www.billboard-japan.com/d_news/detail/23756/2" target="_blank" rel="noopener noreferrer">当時の資料</a></li><li><a href="https://natalie.mu/music/gallery/news/130840/301915" target="_blank" rel="noopener noreferrer">参考資料 1</a></li><li><a href="https://natalie.mu/music/gallery/news/130840/301916" target="_blank" rel="noopener noreferrer">参考資料 2</a></li><li><a href="https://rockinon.com/live/detail/113194" target="_blank" rel="noopener noreferrer">参考資料 3</a></li><li><a href="https://wmg.jp/unborde/discography/15283" target="_blank" rel="noopener noreferrer">参考資料 4</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%81%8B%E3%82%89%E3%81%B5%E3%82%8B%E3%81%B1%E3%81%AB%E3%81%A3%E3%81%8FTOY+BOX%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ftoybox-honeycomb-2014%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Ftoybox-honeycomb-2014%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a><div data-mina-consent></div></footer>
 </div>
 </div>
 <script defer src="../assets/3d-lazy.js?v=1"></script><script>(()=>{

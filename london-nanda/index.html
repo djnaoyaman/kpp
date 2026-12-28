@@ -1,56 +1,7 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/london-nanda/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>きゃりーぱみゅぱみゅ「なんだこれくしょん ロンドン公演」の衣装｜おなかのモンスター｜KPP衣装研究</title>
@@ -461,7 +412,7 @@
     </div>
   </div>
 </article>
-<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/london-nanda.png" alt="きゃりーぱみゅぱみゅ「なんだこれくしょん ロンドン公演」の衣装（おなかのモンスター）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>なんだこれくしょん ロンドン公演・おなかのモンスター の3D再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>現地で撮影された写真では、向かって左の袖は淡いピンク、右の袖は紫。胸には星のついた黄緑の飾りと黒い爪、腰には毛に埋もれた目と水玉の舌が見えます。裾にも大きな目と黄色い爪。足元は横縞のソックスに、底の黒いショートブーツです。</p><p><b>推定・未確認の部分</b>　写真で見えない背中の毛並み、飾りの留め方、裾の内側は推定です。照明で変わって見える靴の色は赤紫に寄せました。靴の細かな柄と毛の色の混ざり方は簡略化しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2014年4月29日</dd><dt>どこで</dt><dd>シェパーズ・ブッシュ・エンパイア（英国・ロンドン）</dd><dt>場面</dt><dd>NANDA COLLECTION WORLD TOUR 2014。開演時のピンクの衣装で、左手にマイクを持って歌う姿です。</dd></dl></section><p class="artRef" data-title-reference-en="2013 first-edition album Nanda Collection; not the London show’s own logo.">2013年初回盤『なんだこれくしょん』。2014年ロンドン公演専用のロゴではありません。 <a href="https://wmg.jp/kyary/discography/10090" target="_blank" rel="noopener noreferrer">参照資料</a>。</p></div><ul><li><a href="https://www.thelineofbestfit.com/features/photos/kyary-pamyu-pamyu-at-londons-shepherds-bush-empire1" target="_blank" rel="noopener noreferrer">The Line of Best Fit｜Sara Amroussi-Gilissen撮影のロンドン公演の全身と歌唱写真</a></li><li><a href="https://www.jpopgo.co.uk/kyary-pamyu-pamyu-in-london-2014/" target="_blank" rel="noopener noreferrer">J-POP GO｜登場時の衣装、ステージと衣装替え</a></li><li><a href="https://www.tbs.co.jp/tbs-ch/item/o1537/" target="_blank" rel="noopener noreferrer">TBSチャンネル｜ロンドン公演のライブ番組</a></li><li><a href="https://wmg.jp/unborde/discography/15284" target="_blank" rel="noopener noreferrer">ワーナーミュージック・ジャパン｜ロンドン公演を収録した映像作品</a></li></ul></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%81%AA%E3%82%93%E3%81%A0%E3%81%93%E3%82%8C%E3%81%8F%E3%81%97%E3%82%87%E3%82%93%20%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E5%85%AC%E6%BC%94%E3%80%80%E3%81%8A%E3%81%AA%E3%81%8B%E3%81%AE%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Flondon-nanda%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Flondon-nanda%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/london-nanda.png" alt="きゃりーぱみゅぱみゅ「なんだこれくしょん ロンドン公演」の衣装（おなかのモンスター）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>なんだこれくしょん ロンドン公演・おなかのモンスター の3D再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>現地で撮影された写真では、向かって左の袖は淡いピンク、右の袖は紫。胸には星のついた黄緑の飾りと黒い爪、腰には毛に埋もれた目と水玉の舌が見えます。裾にも大きな目と黄色い爪。足元は横縞のソックスに、底の黒いショートブーツです。</p><p><b>推定・未確認の部分</b>　写真で見えない背中の毛並み、飾りの留め方、裾の内側は推定です。照明で変わって見える靴の色は赤紫に寄せました。靴の細かな柄と毛の色の混ざり方は簡略化しています。</p><section class="when24"><dl><dt>いつ</dt><dd>2014年4月29日</dd><dt>どこで</dt><dd>シェパーズ・ブッシュ・エンパイア（英国・ロンドン）</dd><dt>場面</dt><dd>NANDA COLLECTION WORLD TOUR 2014。開演時のピンクの衣装で、左手にマイクを持って歌う姿です。</dd></dl></section><p class="artRef" data-title-reference-en="2013 first-edition album Nanda Collection; not the London show’s own logo.">2013年初回盤『なんだこれくしょん』。2014年ロンドン公演専用のロゴではありません。 <a href="https://wmg.jp/kyary/discography/10090" target="_blank" rel="noopener noreferrer">参照資料</a>。</p></div><ul><li><a href="https://www.thelineofbestfit.com/features/photos/kyary-pamyu-pamyu-at-londons-shepherds-bush-empire1" target="_blank" rel="noopener noreferrer">The Line of Best Fit｜Sara Amroussi-Gilissen撮影のロンドン公演の全身と歌唱写真</a></li><li><a href="https://www.jpopgo.co.uk/kyary-pamyu-pamyu-in-london-2014/" target="_blank" rel="noopener noreferrer">J-POP GO｜登場時の衣装、ステージと衣装替え</a></li><li><a href="https://www.tbs.co.jp/tbs-ch/item/o1537/" target="_blank" rel="noopener noreferrer">TBSチャンネル｜ロンドン公演のライブ番組</a></li><li><a href="https://wmg.jp/unborde/discography/15284" target="_blank" rel="noopener noreferrer">ワーナーミュージック・ジャパン｜ロンドン公演を収録した映像作品</a></li></ul></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%81%AA%E3%82%93%E3%81%A0%E3%81%93%E3%82%8C%E3%81%8F%E3%81%97%E3%82%87%E3%82%93%20%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E5%85%AC%E6%BC%94%E3%80%80%E3%81%8A%E3%81%AA%E3%81%8B%E3%81%AE%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Flondon-nanda%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Flondon-nanda%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a><div data-mina-consent></div></footer>
 </div>
 </div>
 <script defer src="../assets/3d-lazy.js?v=1"></script><script>(()=>{

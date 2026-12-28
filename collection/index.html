@@ -1,56 +1,7 @@
 <!doctype html><html lang="ja"><head><meta charset="UTF-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/collection/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>衣装別冊｜きゃりーぱみゅぱみゅ衣装研究</title><link rel="canonical" href="https://djnaoyaman.github.io/kpp/collection/"><meta name="description" content="きゃりーぱみゅぱみゅがMVで演じた別の役、武道館の早替わり、授賞式の装い。63の場面を着用時期と場所、写真資料からたどります。63着を360°の3Dでご覧いただけます。"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#fdb8d6">
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -293,4 +244,4 @@ body.kx-collection-compact main .rows article .open h3{
 <article id="look89" style="--tint:#18288c;--wash:#e8e6fa;--motif:url(../assets/decor/gu-fashion-invader-2013.svg)"><a class="open" href="../gu-fashion-invader-2013/" aria-label="GU おしゃれインベーダー｜銀髪の宇宙人と縦縞パンツの3D展示を見る"><span class="window"><i aria-hidden="true"></i><i aria-hidden="true"></i><img class="kx-collection-cutout-hq" data-cutout-quality="alpha" src="../assets/collection-cutouts-hq/gu-fashion-invader-2013-2k.webp" alt="GU おしゃれインベーダー｜銀髪の宇宙人と縦縞パンツの再現展示" loading="lazy" decoding="async" width="1712" height="2560"></span><span class="ticket"><small>2013　/　広告</small><span class="call">360°で見る</span></span><span class="title">GU おしゃれインベーダー</span><h3>銀髪の宇宙人と縦縞パンツ</h3></a><p>2013年GUの新ロゴ・春夏キャンペーン発表会。銀髪のボブととがった耳、金色の文字の白Tシャツ、紺白の縦縞パンツ、金色の厚底靴。</p><dl><dt>いつ</dt><dd>2013年3月5日</dd><dt>どこで</dt><dd>恵比寿ガーデンホール（東京）</dd></dl><details><summary>着用の資料</summary><a target="_blank" rel="noopener noreferrer" href="https://news.mynavi.jp/article/20130306-GU/">発表会資料</a>　<a target="_blank" rel="noopener noreferrer" href="https://news.mynavi.jp/article/20130306-GU/images/011l.jpg">着用資料</a></details></article>
 </div><a href="#chapters" class="return">場面を選び直す</a></section>
 <aside>全63着を、正面からも背中からも。撮影地がわからない映像では、画面に映る舞台を記しました。写真は「着用の資料」から掲載元でご覧ください。</aside></main>
-<footer><a href="../">シングル編へ</a><span>衣装研究 / 非公式</span><a href="#">先頭へ</a></footer></body></html>
+<footer><a href="../">シングル編へ</a><span>衣装研究 / 非公式</span><a href="#">先頭へ</a><div data-mina-consent></div></footer></body></html>
