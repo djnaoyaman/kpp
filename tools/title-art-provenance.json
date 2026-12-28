@@ -523,11 +523,32 @@
     },
     {
       "slug": "kuru-kuru-harajuku",
-      "asset": "assets/titles23/kuru-kuru-harajuku.webp",
-      "artSHA256": "9fc21542ffdf2b8a275b5186e6d73dd73ce13277352f1213cf942187a96f556e",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/kuru-kuru-harajuku-release-2025.svg",
+      "artSHA256": "e5ad62772a3aec95f756d333d5699a9db3bd23690cce40c5fb9cec9300c20501",
+      "status": "approved-related",
+      "sourcePage": "https://asobisystem.com/news/58942/",
+      "sourceImage": "https://asobisystem.com/wp-content/uploads/2025/07/KURKURUHARAJUKU_jacket.jpg",
+      "sourceOwner": "ASOBISYSTEM（公式）／Steve Nakamura（Art Direction）",
+      "edition": "2025年7月18日公式デジタルシングル（B、同時期関連公式配信盤）",
+      "position": "公式原図1280²最上部。Apple Music公式3000²の補助照合 x855–2138 y72–159",
+      "observed": "桃色の幾何16英字 KURU KURU HARAJUKU を一列に連ねる。文字間、傾き、内側のR/A穴、接触位置を保持。写真背景なし。",
+      "reason": "7/18同曲公式配信盤を公式KPP CLUB https://kyary.asobisystem.com/discography/detail/5542/ とApple Music https://music.apple.com/us/album/kuru-kuru-harajuku-single/1825097342 3000² https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/12/cf/5e12cfb2-4d4a-097f-4079-b3a5c9bc306a/199538140422.jpg/3000x3000bb.jpg SHA256 2806ec31afe385485f2341f13a05fcab1beee96a5228a80bed32ca8ff270e256 で照合。ASOBISYSTEM公演公式 https://asobisystem.com/news/59160/ で7/20初披露を確認、写真撮影曲は未確認。翌2026MV金2行題字の別版を混用しない。",
+      "referenceSHA256": "f098bd75d0d047663518491bee1315e84637ad066ef43e3d990a7cf8d191c2cf",
+      "reviewedAt": "2026-12-28T22:09:52.512658+09:00",
+      "reviewer": "真正資料・制作担当、独立造形/出典/視覚3担当、統合編集責任者（5人）",
+      "nonOfficialNotice": "2025年公式単曲配信盤題字の非公式再現。公演固有題字・2026年MVとは区別。",
+      "relatedScope": "2025年7月18日同曲公式配信盤。ASOBIEXPOで初披露された同曲の同時期資料であり当該公演固有題字ではない。",
+      "comparison": "透明独立ベクター2574×180。同寸原図の1287×90全16字（文字同士実接触で10連結、内部R×3/A×2の意味ある穴5個）形状を復元。制作IoU .993043、面積50269→50284、中央値RGB242,134,168 #f286a8一致。独立Inkscape/Sharp等実レンダーでIoU .993043、1px許容P/R 1.0、10連結、穴面積88/84/89/86/83→85/84/88/85/84、四隅alpha0、原図/1000pxを照合。原写真背景は除外、前後の版差を保持。2025年当時公式告知との一致、2026年MV金題字と別。",
+      "visualReview": "日英PC1440/SP390/320/280・他幅/DPR1/3 実32画面、着用/平置き6往復18描画、衣装画像サイズ全32一致、外側パステル地・衣装スタジオ/3D/サムネイル・共通CSS・操作不変。全展示部に高彩度の鮮やかな青紫#3000b8を使用、原図桃色#f286a8とのcontrast4.81398:1、白副題維持、専用台紙なし。実画面で鮮やかなピンク衣装と水色小物に調和。日英出典と写真撮影曲未確認を維持。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "dreamin-dreamin",
