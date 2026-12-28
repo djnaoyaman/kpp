@@ -3,11 +3,32 @@
   "items": [
     {
       "slug": "ponponpon",
-      "asset": "assets/titles23/ponponpon.webp",
-      "artSHA256": "c96a8723ac9d4bf40852cd53977ebcae06da90fce8e256e110c38e1a56d3caa9",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/ponponpon-release-2011.svg",
+      "artSHA256": "2a439a808db8f64c334ab466787310ebbf285d63532f86f4a8739033bfd152f4",
+      "status": "approved-related",
+      "sourcePage": "https://music.apple.com/jp/album/ponponpon-single/448331123",
+      "sourceImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/b2/3e/07/mzi.dahcwwle.jpg/3000x3000bb.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン／Apple Music公式配信盤",
+      "edition": "2011年7月20日発売公式デジタル単曲 PONPONPON（B、関連単曲ジャケット）",
+      "position": "実1425×1425の原図 x479–939、y389–434。髪の上の白い一行題字。",
+      "observed": "白いサンセリフ9英字PON PON PON、2スペース。元の髪・人物・テディベア写真は除外。",
+      "reason": "ワーナーミュージック・ジャパン当時の公式配信告知 https://wmg.jp/kyary/news/35230 と公式配信導線 https://lnk.to/PONPONPON で2011/7/20単曲版を確認。MV制作監督・田向潤所属CONNECTION公式作品 https://cnct.work/work/ponponpon/ の2400×1350静止画 https://cnct.work/wp-content/uploads/PONPONPON.jpg （SHA256 e1b71c86bcf08756f3263a68a113c2c830a47abd0f4125661d43aea7c215d1b0）に題字なし。OTOTOY https://ototoy.jp/_/default/p/128333 の640²単曲ジャケットも同じ白題字を独立照合。MV固有題字は未確認であり、ジャケット版を区別。",
+      "referenceSHA256": "7dbd0a84b3c7dd337ea3a5bac9221fc6ad404d3955756fbe740cf5626ffdb203",
+      "reviewedAt": "2026-12-28T21:09:00.630692+09:00",
+      "reviewer": "制作担当・独立出典/字形担当2名・独立実画面担当・統合編集責任者（5人）",
+      "nonOfficialNotice": "2011年単曲公式配信ジャケット題字の非公式再現。MV固有の題字とはしない。",
+      "relatedScope": "2011年7月20日同一曲の公式デジタル単曲ジャケット。MV固有タイトル・衣装の写真とは異なる。",
+      "comparison": "独立透明2340×265SVG、白#fefefc。原図9文字を直線ポリゴンN・3次ベジェP/Oで実形状にフィット。同寸実レンダー minRGB200 IoU .964892、P1=1/R1=.999902、全9字P1=1/R1最小 .999192。独立blue200 IoU .96528/P1 1/R1 .99990、9字R2すべて1、別視覚閾値190–210 IoU .961739–.964892、P1=1/R1 .999328–1、P2/R2=1。左右同寸、1000px表示、P/O内孔・N斜線と3語2空白を照合、写真背景や原図にない色面・装飾は除外。",
+      "visualReview": "日英32画面（PC1440・SP390/320/280・各breakpoint・DPR1/3）と6着用/平置き往復18実描画確認。展示部は既存サイトの鮮やかな#d1297a、題字白とのコントラスト4.826:1、上部既存パステル点柄維持。台紙なし。着用マスターSHA d057be1f4377e5bde6e769313959f0169d8d4b3cc42ed2df57b728c1ebfd377d、3D/平置き/サムネイル/共通CSS変更0。日英の実画像サイズ全32同一、画素の微小位置丸めを除き同衣装、操作保全。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "tsukematsukeru",
