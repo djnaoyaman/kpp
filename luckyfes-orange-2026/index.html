@@ -1,57 +1,8 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/luckyfes-orange-2026/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>きゃりーぱみゅぱみゅ「LuckyFes’26」の衣装｜オレンジの大きな帽子と花のフリル｜KPP衣装研究</title>
@@ -460,7 +411,7 @@
 <p class="opening">2026年8月8日。国営ひたち海浜公園のLuckyFesの初日、きゃりーは大きなオレンジの帽子をかぶって登場した。</p><p>透ける大きな袖とクリーム色の胸元を、オレンジがかった茶色の太いベルトで締めている。白い腰布には花の文様、裾には何段にも重なるオレンジのフリル。日差しの強い野外ステージで、動くたびに布がふわりと広がる。</p><p>舞台写真で白い靴下と黒い厚底靴まで確認した。衣装と、途中で手に持つ演出用の布は区別した。背面や素材、装飾や仕立ての詳細には推定を含む。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="32" data-en="Wide-brimmed orange hat">オレンジのつばの広い帽子</button><button type="button" aria-controls="studio" data-show="1" data-yaw="0" data-en="Bodice and sleeves">胸と袖</button><button type="button" aria-controls="studio" data-show="2" data-yaw="18" data-en="Apron and ruffles">花文様と裾</button></div></div>
   </div>
 </article>
-<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/luckyfes-orange-2026.webp" alt="きゃりーぱみゅぱみゅ「LuckyFes’26」の衣装（オレンジの大きな帽子と花のフリル）を再現した衣装展示。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>LuckyFes’26・オレンジの大きな帽子と花のフリル の着用再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>同日のBARKSの舞台写真で、幅広いつばのオレンジの帽子、褐色の三つ編みと淡いリボン、クリーム色の胸元、透ける大きなオレンジのパフ袖、二列の金属穴を持つオレンジがかった茶色のベルト、桃色を帯びた白い花文様の腰布、オレンジの段フリルを確認。台上の全身写真で白い網模様の靴下と黒い厚底靴、斜め写真で足首・甲のストラップを確認した。背面、素材、靴の型番、縫製細部は推定。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2026年8月8日</dd><dt>どこで</dt><dd>国営ひたち海浜公園（茨城県ひたちなか市）</dd><dt>場面</dt><dd>RAINBOW STAGE・初日の出演</dd></dl></div><div><p class="artRef" data-title-reference-en="Unofficial reconstruction based on the organizer’s official LuckyFes 2026 fifth-anniversary poster.">LuckyFes’26の主催者公式告知ポスターに掲載された5周年記念題字を参考にした非公式の再現。 <a href="https://barks.jp/special_page/1081762/" target="_blank" rel="noopener noreferrer">参照資料</a></p><ul><li><a href="https://barks.jp/news/1082041" target="_blank" rel="noopener noreferrer">当時の資料</a></li><li><a href="https://new-img.barks.jp/wp-content/uploads/2026/08/08194333/01_20260808_%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85_0623s-2048x1371.jpg" target="_blank" rel="noopener noreferrer">参考資料 1</a></li><li><a href="https://new-img.barks.jp/wp-content/uploads/2026/08/08194414/01_20260808_%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85_0870s-2048x1365.jpg" target="_blank" rel="noopener noreferrer">参考資料 2</a></li><li><a href="https://new-img.barks.jp/wp-content/uploads/2026/08/08193930/01_20260808_%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85_1796s-2048x1365.jpg" target="_blank" rel="noopener noreferrer">参考資料 3</a></li><li><a href="https://luckyfes.com/lineup" target="_blank" rel="noopener noreferrer">参考資料 4</a></li><li><a href="https://www.livefans.jp/report/63763" target="_blank" rel="noopener noreferrer">参考資料 5</a></li><li><a href="https://barks.jp/special_page/1081762/" target="_blank" rel="noopener noreferrer">参考資料 6</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8CLuckyFes%E2%80%9926%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fluckyfes-orange-2026%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fluckyfes-orange-2026%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/luckyfes-orange-2026.webp" alt="きゃりーぱみゅぱみゅ「LuckyFes’26」の衣装（オレンジの大きな帽子と花のフリル）を再現した衣装展示。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>LuckyFes’26・オレンジの大きな帽子と花のフリル の着用再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>同日のBARKSの舞台写真で、幅広いつばのオレンジの帽子、褐色の三つ編みと淡いリボン、クリーム色の胸元、透ける大きなオレンジのパフ袖、二列の金属穴を持つオレンジがかった茶色のベルト、桃色を帯びた白い花文様の腰布、オレンジの段フリルを確認。台上の全身写真で白い網模様の靴下と黒い厚底靴、斜め写真で足首・甲のストラップを確認した。背面、素材、靴の型番、縫製細部は推定。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2026年8月8日</dd><dt>どこで</dt><dd>国営ひたち海浜公園（茨城県ひたちなか市）</dd><dt>場面</dt><dd>RAINBOW STAGE・初日の出演</dd></dl></div><div><p class="artRef" data-title-reference-en="Unofficial reconstruction based on the organizer’s official LuckyFes 2026 fifth-anniversary poster.">LuckyFes’26の主催者公式告知ポスターに掲載された5周年記念題字を参考にした非公式の再現。 <a href="https://barks.jp/special_page/1081762/" target="_blank" rel="noopener noreferrer">参照資料</a></p><ul><li><a href="https://barks.jp/news/1082041" target="_blank" rel="noopener noreferrer">当時の資料</a></li><li><a href="https://new-img.barks.jp/wp-content/uploads/2026/08/08194333/01_20260808_%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85_0623s-2048x1371.jpg" target="_blank" rel="noopener noreferrer">参考資料 1</a></li><li><a href="https://new-img.barks.jp/wp-content/uploads/2026/08/08194414/01_20260808_%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85_0870s-2048x1365.jpg" target="_blank" rel="noopener noreferrer">参考資料 2</a></li><li><a href="https://new-img.barks.jp/wp-content/uploads/2026/08/08193930/01_20260808_%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85_1796s-2048x1365.jpg" target="_blank" rel="noopener noreferrer">参考資料 3</a></li><li><a href="https://luckyfes.com/lineup" target="_blank" rel="noopener noreferrer">参考資料 4</a></li><li><a href="https://www.livefans.jp/report/63763" target="_blank" rel="noopener noreferrer">参考資料 5</a></li><li><a href="https://barks.jp/special_page/1081762/" target="_blank" rel="noopener noreferrer">参考資料 6</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8CLuckyFes%E2%80%9926%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fluckyfes-orange-2026%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fluckyfes-orange-2026%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a><div data-mina-consent></div></footer>
 </div>
 </div>
 <script defer src="../assets/3d-lazy.js?v=1"></script><script>(()=>{

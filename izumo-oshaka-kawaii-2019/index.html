@@ -1,57 +1,8 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/izumo-oshaka-kawaii-2019/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>きゃりーぱみゅぱみゅ「まぼろしのユートピア」の衣装｜おしゃかカワイイ・薄桃色の和装｜KPP衣装研究</title>
@@ -460,7 +411,7 @@
 <p class="opening">肩から落ちる布と、斜めに重なる襟。腰から広がる薄桃色のスカートは、着物のような襟元を持ちながら、踊るための衣装の輪郭をつくっている。</p><p>2019年3月30日、出雲大社の「まぼろしのユートピア」。物語の途中で、本人が「おしゃかカワイイ」と名付けた衣装の姿で登場し、パステルカラーの雲の上から「にんじゃりばんばん」を披露した。冒頭の白と金の音姫ドレスとは別衣装である。</p><p>写真は照明の影響を強く受けているため、公式レポートの薄桃色という説明と合わせて推定した。足元や素材、背面の細かい形は確認できない。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="32" data-en="Hair ornament">髪飾り</button><button type="button" aria-controls="studio" data-show="1" data-yaw="0" data-en="Bodice and sleeves">胸と袖</button><button type="button" aria-controls="studio" data-show="2" data-yaw="18" data-en="Skirt">スカート</button></div></div>
   </div>
 </article>
-<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/izumo-oshaka-kawaii-2019.webp" alt="きゃりーぱみゅぱみゅ「まぼろしのユートピア」の衣装（おしゃかカワイイ・薄桃色の和装）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>まぼろしのユートピア・おしゃかカワイイ・薄桃色の和装 の3D再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>公式公演レポートは薄ピンクの和装テイストと説明しています。写真で交差する襟、短い外袖と長い淡色の内袖、柄のある帯、ふわりと広がる膝丈付近のスカートと重ね布、髪飾りが確認できます。舞台照明で色が変わって見える部分、素材、背面、雲の演出に隠れた靴と足元は未確認。靴は仮の形です。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2019年3月30日</dd><dt>どこで</dt><dd>島根県・出雲大社</dd><dt>場面</dt><dd>和装の姿で「にんじゃりばんばん」を歌唱</dd></dl></div><div><p class="artRef" data-title-reference-en="2019 concert poster.">2019年公演告知ポスター。 <a href="https://asobisystem.com/news/11884/" target="_blank" rel="noopener noreferrer">参照資料</a>。</p><ul><li><a href="https://asobisystem.com/news/11884/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜公式公演レポート</a></li><li><a href="https://asobisystem.com/wp-content/uploads/2019/03/c-029.jpg" target="_blank" rel="noopener noreferrer">公演写真 1</a></li><li><a href="https://asobisystem.com/wp-content/uploads/2019/03/c-027.jpg" target="_blank" rel="noopener noreferrer">公演写真 2</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%81%BE%E3%81%BC%E3%82%8D%E3%81%97%E3%81%AE%E3%83%A6%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fizumo-oshaka-kawaii-2019%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fizumo-oshaka-kawaii-2019%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/izumo-oshaka-kawaii-2019.webp" alt="きゃりーぱみゅぱみゅ「まぼろしのユートピア」の衣装（おしゃかカワイイ・薄桃色の和装）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>まぼろしのユートピア・おしゃかカワイイ・薄桃色の和装 の3D再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>公式公演レポートは薄ピンクの和装テイストと説明しています。写真で交差する襟、短い外袖と長い淡色の内袖、柄のある帯、ふわりと広がる膝丈付近のスカートと重ね布、髪飾りが確認できます。舞台照明で色が変わって見える部分、素材、背面、雲の演出に隠れた靴と足元は未確認。靴は仮の形です。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2019年3月30日</dd><dt>どこで</dt><dd>島根県・出雲大社</dd><dt>場面</dt><dd>和装の姿で「にんじゃりばんばん」を歌唱</dd></dl></div><div><p class="artRef" data-title-reference-en="2019 concert poster.">2019年公演告知ポスター。 <a href="https://asobisystem.com/news/11884/" target="_blank" rel="noopener noreferrer">参照資料</a>。</p><ul><li><a href="https://asobisystem.com/news/11884/" target="_blank" rel="noopener noreferrer">ASOBISYSTEM｜公式公演レポート</a></li><li><a href="https://asobisystem.com/wp-content/uploads/2019/03/c-029.jpg" target="_blank" rel="noopener noreferrer">公演写真 1</a></li><li><a href="https://asobisystem.com/wp-content/uploads/2019/03/c-027.jpg" target="_blank" rel="noopener noreferrer">公演写真 2</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%81%BE%E3%81%BC%E3%82%8D%E3%81%97%E3%81%AE%E3%83%A6%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fizumo-oshaka-kawaii-2019%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fizumo-oshaka-kawaii-2019%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a><div data-mina-consent></div></footer>
 </div>
 </div>
 <script defer src="../assets/3d-lazy.js?v=1"></script><script>(()=>{

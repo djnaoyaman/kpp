@@ -1,56 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/en/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>Kyary Pamyu Pamyu Costume Archive | 95 costumes in 360°</title>
 <meta name="description" content="An independent guide to Kyary Pamyu Pamyu’s music videos, concerts and public appearances. Explore 3D costumes, English essays and original sources."><link rel="canonical" href="https://djnaoyaman.github.io/kpp/en/">
@@ -161,4 +112,4 @@
 <li data-group="extra" data-source="live" data-year="2021" data-name="2021 COUNTDOWN JAPAN 21/22 赤いレザードレスと猫耳ヘッドフォン 幕張メッセ（千葉県千葉市） EARTH STAGE・2日目の出演 COUNTDOWN JAPAN 21/22 Red leather dress and cat-ear headphones live"><a href="/kpp/countdown-japan-2122-red/?lang=en"><img loading="lazy" decoding="async" alt="Kyary Pamyu Pamyu COUNTDOWN JAPAN 21/22 — Red leather dress and cat-ear headphones (reconstruction)" width="480" height="480" src="/kpp/countdown-japan-2122-red.webp"><div><span>2021　Live · Special</span><b>COUNTDOWN JAPAN 21/22</b><span class="kx-look">Red leather dress and cat-ear headphones</span></div><i aria-hidden="true" class="kx-arrow"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13 13 3M5 3h8v8"/></svg></i></a></li>
 <li data-group="extra" data-source="live" data-year="2022" data-name="2022 COUNTDOWN JAPAN 22/23 赤白ギンガムのワンピース 幕張メッセ（千葉県千葉市） GALAXY STAGE・最終日の出演 COUNTDOWN JAPAN 22/23 Red and ivory gingham dress live"><a href="/kpp/countdown-japan-2223-gingham/?lang=en"><img loading="lazy" decoding="async" alt="Kyary Pamyu Pamyu COUNTDOWN JAPAN 22/23 — Red and ivory gingham dress (reconstruction)" width="480" height="480" src="/kpp/countdown-japan-2223-gingham.webp"><div><span>2022　Live · Special</span><b>COUNTDOWN JAPAN 22/23</b><span class="kx-look">Red and ivory gingham dress</span></div><i aria-hidden="true" class="kx-arrow"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13 13 3M5 3h8v8"/></svg></i></a></li>
 </ul>
-<p id="nothing" hidden>No matches. Try a shorter title or clear the filter. <button type="button">Reset search</button></p></section></main><footer class="kx-footer"><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><nav class="kx-ja"><a href="/kpp/">トップへ</a><a href="/kpp/features/">企画展示</a><a href="/kpp/#indexPane">衣装一覧</a></nav><nav class="kx-en"><a href="/kpp/en/">Home</a><a href="/kpp/features/#english">Features</a></nav></footer></body></html>
+<p id="nothing" hidden>No matches. Try a shorter title or clear the filter. <button type="button">Reset search</button></p></section></main><footer class="kx-footer"><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><nav class="kx-ja"><a href="/kpp/">トップへ</a><a href="/kpp/features/">企画展示</a><a href="/kpp/#indexPane">衣装一覧</a></nav><nav class="kx-en"><a href="/kpp/en/">Home</a><a href="/kpp/features/#english">Features</a></nav><div data-mina-consent></div></footer></body></html>

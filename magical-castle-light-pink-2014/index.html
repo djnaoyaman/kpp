@@ -1,57 +1,8 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
-<!-- KPP:Google Tag Manager -->
-<script data-kpp-analytics>
-(function installKppTag(expectedPath) {
-  'use strict';
-  if (location.origin !== 'https://djnaoyaman.github.io' ||
-      location.pathname.replace(/\/index\.html$/, '/') !== expectedPath) return;
-  const params = new URLSearchParams(location.search);
-  const mark = params.get('mina_internal') === '1';
-  const unmark = params.get('mina_internal') === '0';
-  try {
-    if (mark || unmark) {
-      if (mark) localStorage.setItem('mina.kpp.internal', '1');
-      else localStorage.removeItem('mina.kpp.internal');
-      document.cookie = 'kpp_internal=' + (mark ? '1' : '') + '; Path=/kpp/; Max-Age=' + (mark ? '34560000' : '0') + '; Secure; SameSite=Lax';
-      params.delete('mina_internal');
-      const query = params.toString();
-      history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
-      return;
-    }
-    if (localStorage.getItem('mina.kpp.internal') === '1' ||
-        localStorage.getItem('mina_internal') === '1' ||
-        localStorage.getItem('mina_analytics_disabled') === '1' ||
-        localStorage.getItem('analytics_consent') === 'denied' ||
-        /(?:^|;\s*)(?:(?:kpp_internal|mina_internal|mina_analytics_disabled)=1|analytics_consent=denied)(?:;|$)/.test(document.cookie)) return;
-  } catch (_) { return; }
-  if (navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent) ||
-      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
-      params.has('preview') || params.has('gtm_debug') || params.has('mina_preview') ||
-      window['ga-disable-G-PT03XG7KQR'] || window.__kppTagStarted || window.gtag ||
-      document.querySelector('script[src*="googletagmanager.com/gtm.js"],script[src*="googletagmanager.com/gtag/js"]')) return;
-  if (window.dataLayer && !Array.isArray(window.dataLayer)) return;
-  window.__kppTagStarted = true;
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = gtag;
-  const context = {
-    site_id: 'kpp',
-    content_group: expectedPath.startsWith('/kpp/features/') ? 'feature' : ['/kpp/','/kpp/collection/','/kpp/en/'].includes(expectedPath) ? 'index' : 'costume',
-    page_location: location.origin + expectedPath,
-    page_referrer: ''
-  };
-  try { if (document.referrer) context.page_referrer = new URL(document.referrer).origin + '/'; } catch (_) {}
-  window.dataLayer.push(context);
-  gtag('set', context);
-  gtag('js', new Date());
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-N5K5HVPC';
-  document.head.appendChild(script);
-})("/kpp/magical-castle-light-pink-2014/");
-</script>
-<!-- /KPP:Google Tag Manager -->
+<!-- KPP:MINA analytics -->
+<link rel="stylesheet" href="/kpp/assets/mina-consent.css"><script defer src="/kpp/assets/mina-measure.js"></script>
+<!-- /KPP:MINA analytics -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>きゃりーぱみゅぱみゅ「きゃりーぱみゅぱみゅのマジカルワンダーキャッスル」の衣装｜光をまとう桃色のドレス｜KPP衣装研究</title>
@@ -460,7 +411,7 @@
 <p class="opening">光を受けて輝くだけではなく、自ら光の筋をまとうドレス。胸の二つの渦と、腰から裾へ広がる細い帯。桃色の布の下には黒褐色の花柄がのぞく。</p><p>横浜アリーナの舞台では、金色の大きな屏風を背負った姿も見られた。屏風は衣装とは別の装身具として扱い、ここでは外したドレス本体を展示する。</p><p>当時の舞台写真をもとに再現した。背面の仕立て、電飾の内部構造、裏地の全体の柄と靴の留め方までは確認できないため、推定を含む。</p><div class="detailLinks" role="group" aria-labelledby="notePrompt"><span id="notePrompt" class="notePrompt" data-en="See these details in 3D">気になるところを3Dで見る</span><button type="button" aria-controls="studio" data-show="3" data-yaw="32" data-en="Pink pointed headpiece">尖りのある桃色の頭飾り</button><button type="button" aria-controls="studio" data-show="1" data-yaw="0" data-en="Bodice and sleeves">胸と袖</button><button type="button" aria-controls="studio" data-show="2" data-yaw="18" data-en="Skirt">スカート</button></div></div>
   </div>
 </article>
-<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/magical-castle-light-pink-2014.webp" alt="きゃりーぱみゅぱみゅ「きゃりーぱみゅぱみゅのマジカルワンダーキャッスル」の衣装（光をまとう桃色のドレス）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>きゃりーぱみゅぱみゅのマジカルワンダーキャッスル・光をまとう桃色のドレス の着用再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>2014年1月18日・19日の公演写真で、桃色の光沢布、銀色の帯を沿わせた大きなパフ袖、胸の二つの渦、裾へ向かう電飾の帯、黒褐色のバラ柄の裏地、二つの尖りを持つ頭飾り、桃色の厚底靴と足首の細い帯を確認。金色の屏風を背負う場面と、外した状態の両方がある。展示は屏風を外した衣装本体で、背面、電飾の配線、裏地の厳密な柄、屏風の固定具、靴の留め方は推定を含む。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2014年1月18日・19日</dd><dt>どこで</dt><dd>横浜アリーナ（神奈川）</dd><dt>場面</dt><dd>本編終盤、第3の衣装</dd></dl></div><div><p class="artRef" data-title-reference-en="Unofficial reconstruction based on the title printed on the official 2014 concert DVD.">2014年1月の公演を収録した公式DVDの題字をもとにした非公式の再現。 <a href="https://wmg.jp/kyary/discography/12373" target="_blank" rel="noopener noreferrer">参照資料</a></p><ul><li><a href="https://barks.jp/news/712050/" target="_blank" rel="noopener noreferrer">当時の資料</a></li><li><a href="https://music.fanplus.co.jp/datas/article/3407/lp_6__SG_5234_590.jpg" target="_blank" rel="noopener noreferrer">参考資料 1</a></li><li><a href="https://music.fanplus.co.jp/datas/article/3407/lp_7__VG_5471_590.jpg" target="_blank" rel="noopener noreferrer">参考資料 2</a></li><li><a href="https://ro69-bucket.s3.amazonaws.com/uploads/text_image/image/125997/width%3A750/resize_image.jpg" target="_blank" rel="noopener noreferrer">参考資料 3</a></li><li><a href="https://rockinon.com/live/detail/95800" target="_blank" rel="noopener noreferrer">参考資料 4</a></li><li><a href="https://music.fanplus.co.jp/news/20140103407dab490" target="_blank" rel="noopener noreferrer">参考資料 5</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E3%81%AE%E3%83%9E%E3%82%B8%E3%82%AB%E3%83%AB%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B9%E3%83%AB%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmagical-castle-light-pink-2014%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmagical-castle-light-pink-2014%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a></footer>
+<section id="sources"><div><figure class="costume-photo"><img src="https://djnaoyaman.github.io/kpp/magical-castle-light-pink-2014.webp" alt="きゃりーぱみゅぱみゅ「きゃりーぱみゅぱみゅのマジカルワンダーキャッスル」の衣装（光をまとう桃色のドレス）を再現した展示用3Dマネキン。実物写真ではありません。" width="480" height="480" loading="lazy" decoding="async"><figcaption>きゃりーぱみゅぱみゅのマジカルワンダーキャッスル・光をまとう桃色のドレス の着用再現（実物写真ではありません）</figcaption></figure><h2>写真と見比べると</h2><p>2014年1月18日・19日の公演写真で、桃色の光沢布、銀色の帯を沿わせた大きなパフ袖、胸の二つの渦、裾へ向かう電飾の帯、黒褐色のバラ柄の裏地、二つの尖りを持つ頭飾り、桃色の厚底靴と足首の細い帯を確認。金色の屏風を背負う場面と、外した状態の両方がある。展示は屏風を外した衣装本体で、背面、電飾の配線、裏地の厳密な柄、屏風の固定具、靴の留め方は推定を含む。</p><dl class="when24" aria-label="着用の記録"><dt>いつ</dt><dd>2014年1月18日・19日</dd><dt>どこで</dt><dd>横浜アリーナ（神奈川）</dd><dt>場面</dt><dd>本編終盤、第3の衣装</dd></dl></div><div><p class="artRef" data-title-reference-en="Unofficial reconstruction based on the title printed on the official 2014 concert DVD.">2014年1月の公演を収録した公式DVDの題字をもとにした非公式の再現。 <a href="https://wmg.jp/kyary/discography/12373" target="_blank" rel="noopener noreferrer">参照資料</a></p><ul><li><a href="https://barks.jp/news/712050/" target="_blank" rel="noopener noreferrer">当時の資料</a></li><li><a href="https://music.fanplus.co.jp/datas/article/3407/lp_6__SG_5234_590.jpg" target="_blank" rel="noopener noreferrer">参考資料 1</a></li><li><a href="https://music.fanplus.co.jp/datas/article/3407/lp_7__VG_5471_590.jpg" target="_blank" rel="noopener noreferrer">参考資料 2</a></li><li><a href="https://ro69-bucket.s3.amazonaws.com/uploads/text_image/image/125997/width%3A750/resize_image.jpg" target="_blank" rel="noopener noreferrer">参考資料 3</a></li><li><a href="https://rockinon.com/live/detail/95800" target="_blank" rel="noopener noreferrer">参考資料 4</a></li><li><a href="https://music.fanplus.co.jp/news/20140103407dab490" target="_blank" rel="noopener noreferrer">参考資料 5</a></li></ul></div></section><div class="kx-menu"><a class="kx-ja" href="/kpp/#indexPane">衣装一覧を開く</a><a class="kx-en" lang="en" href="/kpp/en/#indexPane">Browse all looks</a><a class="kx-ja" href="/kpp/features/">企画展示</a><a class="kx-en" lang="en" href="/kpp/features/#english">Features</a><a class="kx-ja" href="/kpp/#news">新着衣装</a><a class="kx-en" lang="en" href="/kpp/en/#news">New looks</a></div><section class="send" aria-label="SNSでシェア"><b>この衣装をシェア</b><a href="https://twitter.com/intent/tweet?text=%E3%80%8C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E3%81%AE%E3%83%9E%E3%82%B8%E3%82%AB%E3%83%AB%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B9%E3%83%AB%E3%80%8D%E3%81%AE%E8%A1%A3%E8%A3%85%EF%BD%9C%E3%81%8D%E3%82%83%E3%82%8A%E3%83%BC%E3%81%B1%E3%81%BF%E3%82%85%E3%81%B1%E3%81%BF%E3%82%85%E8%A1%A3%E8%A3%85%E7%A0%94%E7%A9%B6&amp;url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmagical-castle-light-pink-2014%2F" target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">𝕏</a><a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdjnaoyaman.github.io%2Fkpp%2Fmagical-castle-light-pink-2014%2F" target="_blank" rel="noopener noreferrer" aria-label="LINEでシェア">LINE</a><button type="button" data-copy>URLをコピー</button><button type="button" data-native hidden>共有する</button><span role="status"></span></section><footer><a href="https://djnaoyaman.github.io/#project-kpp">MINA</a><b>きゃりーぱみゅぱみゅ衣装研究　/　非公式</b><a href="#ppp-study">ページの先頭へ</a><div data-mina-consent></div></footer>
 </div>
 </div>
 <script defer src="../assets/3d-lazy.js?v=1"></script><script>(()=>{
