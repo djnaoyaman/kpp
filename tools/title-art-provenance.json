@@ -59,11 +59,32 @@
     },
     {
       "slug": "invader-invader",
-      "asset": "assets/titles23/invader-invader.webp",
-      "artSHA256": "de0df309adc35dd980ecf6493d056edfb92bf593a2cca41bacd8bb12286c0157",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/invader-invader-release-2013.svg",
+      "artSHA256": "d36af5e0a6e2110ba1c55a20d7c3ca70e5ffd28e153871d7d54ea1546502dead",
+      "status": "approved-related",
+      "sourcePage": "https://wmg.jp/kyary/discography/9862",
+      "sourceImage": "https://prod-v2-assets.wmg.jp/uploads/wpcl000011418_LLL_6f8d90afbb.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン／KPP CLUB",
+      "edition": "2013年5月15日発売の通常盤 WPCL-11418（B、関連公式盤）",
+      "position": "通常盤640×640の上部、黄色の「インベーダーインベーダー」。Apple公式配信1442×1425の高精細画像 x22–1409／y14–371 で輪郭を補助照合。",
+      "observed": "一行の黄色の角形かな、左右のベ・ダの各濁点、中央の巨大な弧を含む長音、両端の不均等な曲線・斜線、独立した22構成を保全。写真背景、別の白いアーティスト名、青の限定盤、Apple版の小さな四角（通常盤と公式アーティストサイトの図版にない）は除外。",
+      "reason": "2013年通常盤をWMG、KPP CLUB https://kyary.asobisystem.com/discography/detail/4773/ 、公式配信画像 https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/01/21/72/012172ef-6774-3471-4fa5-988b7b27e6b4/825646447381.jpg/3500x3500bb.jpg （SHA256 704d66902a7c61e84c1c9e71010f85845c17626cc69f2ad8076a2f02a20cd1d7）で照合。公式MV情報 https://kyary.asobisystem.com/news/detail/40558 と2013年5月7日CINRAの静止資料 https://www.cinra.net/news/2013-05-07-105905-php には同衣装固有の完全な題字なし。限定盤は混用しない。",
+      "referenceSHA256": "727e4ec2153bb3abcda2e86adce9d413a26b7165104c2e9b8b29896725789e08",
+      "reviewedAt": "2026-12-28T13:10:10.805269+09:00",
+      "reviewer": "制作担当・出典担当・独立字形検品担当・実画面担当・編集責任者（5名）",
+      "nonOfficialNotice": "同曲2013年通常盤の題字に基づく非公式再現。MVの展示衣装固有題字ではない。",
+      "comparison": "独立手描き22パス、透明SVG 4161×1071、色 #fef200。Apple補助資料の小四角を除外した原寸比較、制作 G−B100 の1px P.999398/R.999757。独立出典 105/120/150 で1px P.999333/.998504/.992700、R.999741/.999819/.999983、2px全構成 P/R1（120）。独立視覚50/80/100/130/160で1px P.998163/.998163/.998098/.996797/.988701 R.998644/.999671/.999868/.999949/.999982。通常盤の小四角不在も独立照合。",
+      "visualReview": "原図対照、透明、文字の固有色、題字単体の台紙なし、展示全体の濃紺 #252a40。日英PC/SP・全32画面、着用/平置き/着用6往復18描画を独立検品。衣装・3D・計測資産保全。",
+      "relatedScope": "2013年通常盤の同曲題字。MV固有題字・衣装とは異なる。公式配信画像は輪郭の補助照合にのみ利用。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "mottai-nightland",
