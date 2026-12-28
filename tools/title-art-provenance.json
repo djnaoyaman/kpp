@@ -526,11 +526,31 @@
     },
     {
       "slug": "focus-focus",
-      "asset": "assets/titles23/focus-focus.webp",
-      "artSHA256": "b9c8f125ea107e12bc508e93cec1be4c0e8f5a0c68e0cb48249952ce1f04a134",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/focus-focus-mv-2026.svg",
+      "artSHA256": "b47de0cd66753ec429ef30744769778b919d1386108ab839febb3df79b39a474",
+      "status": "approved-exact",
+      "sourcePage": "https://prtimes.jp/main/html/rd/p/000000810.000017258.html",
+      "sourceImage": "https://prcdn.freetls.fastly.net/release_image/17258/810/17258-810-91c99cfa9815f0d6f5a05206708df5f0-1080x1081.jpg",
+      "sourceOwner": "ASOBISYSTEM",
+      "edition": "2026年6月29日公式MV公開告知、ツインテール姿の視力検査表ビジュアル（A、当該MV）",
+      "position": "ビジュアル上部、x414–687、y30–95付近。白〜淡い銀色の「FOCUS²」題字。",
+      "observed": "独立したFOCUS²の大文字と上付き2。文字固有の淡い陰影・立体表現を保持し、写真、検査表、MUSIC VIDEO、アーティスト名は除外。",
+      "reason": "MV制作会社P.I.C.S.の公式制作資料 https://www.pics.tokyo/works/kpp_focus-focus/ および https://www.pics.tokyo/manage/wp-content/uploads/2026/08/kpp_focusfocus_006.jpg （SHA256 d8a7907d8109de7753594448b8c16d4c4e70173dbd0bb79c9bda4ec83c8b0fde）にある別ビジュアルの同一題字を補助照合。別グラフィックは混用しない。",
+      "referenceSHA256": "abce56a8e6c7d8a058506646660d6be7a3d92454db919035da9f46c5b2a65fd2",
+      "reviewedAt": "2026-12-28T18:04:18.477571+09:00",
+      "reviewer": "制作担当・独立出典担当・独立視覚担当・レイアウト検品担当・統括担当（5名、同一最終SHA）",
+      "nonOfficialNotice": "当該MVの公式告知にある題字の非公式再現。",
+      "comparison": "制作：実物PR原図の文字を独立ベジェ形状へ再現、輪郭閾値0.35〜0.65で1px許容precision 0.99940〜1.00000、recall 0.99680〜0.99985。独立出典：PRとP.I.C.S. 006を同寸・1000pxで照合し字形、上付き2、淡い固有陰影と色を確認。独立視覚：ネイティブと拡大アルファ・ベリー背景で同じ6文字成分、写真・検査表・別文字の残りなし。統括：ネイティブ独立R228/G232で1px許容precision 0.99835〜0.99969、recall 0.99826〜0.99842、alpha閾値1〜240で6成分、原図と1000px視認合格。固有淡色面の最小コントラスト5.26:1、透明独立SVG 2780×700。",
+      "visualReview": "日英32画面（280,320,390,640,641,760,761,1440px × DPR1/3）で見出し・読み・出典リンク・輪郭・余白・実際の衣装と色調を目視、横溢れ・重なりなし。展示全体を既存の鮮やかなベリー#c1196dにし、通常の白文字と題字淡色面の可読性維持、題字台紙なし。PC444.41×111.89／SP390 320.14×80.61／SP320 262.69×66.14px表示。着用→平置き→着用の6往復18実描画で既存画像と操作を保全。静的検査105頁/95衣装/10503リンク0件異常、品質検査・MINA105公開経路22除外・計測差分0件。衣装素材・3D・一覧・計測・OGP変更なし。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "tsukihime",
