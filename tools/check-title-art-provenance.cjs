@@ -6,17 +6,22 @@ assert.equal(audit.policyVersion,2);const map=new Map(audit.items.map(x=>[x.slug
 const gates=['workAndEdition','text','glyphs','colorAndDecor','proportions','desktopMobile','nonOfficial'];
 const selected=process.argv[2]==='--slug'?process.argv[3]:null;
 function titleAsset(slug){const html=read(slug+'/index.html');const mark=html.match(/<div\s+class="songMark"[^>]*>[\s\S]*?<img\b[^>]*src="([^"]+)"/);assert(mark,slug+' title image not found');return path.posix.normalize(path.posix.join(slug,mark[1].replace(/^\/kpp\//,'../'))).replace(/^\.\//,'')}
-// A title's actual colours must not be altered to fit a display. Detect dark/muddy solid
-// section overrides before publication; the visual gate still covers gradients and CSS cascade.
+// The user's established exhibition palette is the existing patterned .world.
+ // A title's genuine colours and integral details must remain in the artwork;
+ // never recolor the entire section just to make a wordmark more contrasty.
+ // Two original paper sections are intentional and remain unchanged.
 function checkExhibitPalette(slug){
  const html=read(slug+'/index.html'),before=html.split('class="songMark"')[0];
- const sections=[...before.matchAll(/<section\s+id="([\w-]+)"/g)];
+ const sections=[...before.matchAll(/<section\s+id="([\w-]+)"[^>]*>/g)];
  if(!sections.length)return;
- const section=sections.at(-1)[1],re=new RegExp('#ppp-study\\s+#'+section+'\\s*\\{[^{}]*?background(?:-color)?\\s*:\\s*#([0-9a-f]{6}|[0-9a-f]{3})\\b','gi');
- for(const match of html.matchAll(re)){
-  const hex=match[1].length===3?[...match[1]].map(c=>c+c).join(''):match[1];
-  const rgb=hex.match(/../g).map(c=>parseInt(c,16)/255),max=Math.max(...rgb),min=Math.min(...rgb),l=(max+min)/2,s=max===min?0:(max-min)/(1-Math.abs(2*l-1));
-  assert(l>=.35&&(l>=.48||s>=.55),slug+' dark/desaturated exhibition background #'+hex+' breaks KPP tone; choose a vivid site palette with legibility, not a title backing');
+ const section=sections.at(-1),id=section[1],re=new RegExp('#ppp-study\\s+#'+id+'\\s*\\{([^{}]*)\\}','gi');
+ const rules=[...html.matchAll(re)].map(m=>m[1]);
+ const inline=section[0].match(/\bstyle="([^"]*)"/i);
+ if(inline)rules.push(inline[1]);
+ for(const rule of rules)for(const m of rule.matchAll(/(?:^|;)\s*background(?:-color|-image)?\s*:\s*([^;}]+)/gi)){
+  const val=m[1].trim().replace(/\s*!important$/i,'').trim().toLowerCase();
+  const legacyPaper=(slug==='easta'||slug==='maybe-baby')&&val==='var(--paper)';
+  assert(legacyPaper||val==='transparent'||val==='none',slug+' full-exhibition background '+val+' breaks inherited KPP tone; keep the original .world presentation and inspect the exact title separately');
  }
 }
 function validate(row){checkExhibitPalette(row.slug);const x=map.get(row.slug);assert(x,row.slug+' missing provenance record');assert.equal(x.asset,titleAsset(row.slug),row.slug+' title path changed');assert.equal(x.artSHA256,digest(x.asset),row.slug+' title changed without a new audit');
