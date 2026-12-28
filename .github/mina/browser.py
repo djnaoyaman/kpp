@@ -41,14 +41,20 @@ with sync_playwright() as pw:
         page=ctx.new_page()
         errors=[]
         page.on('pageerror',lambda err:errors.append(str(err)))
-        for p in sorted(pages):
+        for p in sorted(pages,key=lambda x:(x not in cfg["samples"] and x!="index.html",x)):
+            print(engine.name,p,flush=True)
             url=prefix+quote(p.removesuffix('index.html') if Path(p).name=='index.html' else p)
             response=page.goto(url,wait_until='load',timeout=20000)
             assert response and response.ok,(p,response)
             if p==cfg['control'][0]:controls(page)
             if p=='ponponpon/index.html':
-                assert page.locator('#lookLang').get_attribute('href')=='?lang=en'
-                page.goto(url+'?lang=en',wait_until='load')
+                from urllib.parse import urljoin,parse_qs
+                link=page.locator('#lookLang')
+                dest=urlsplit(urljoin(page.url,link.get_attribute('href')))
+                assert dest.scheme==site.scheme and dest.netloc==site.netloc and dest.path==urlsplit(url).path,dest
+                assert parse_qs(dest.query).get('lang')==['en'],dest
+                link.click(timeout=6000)
+                page.wait_for_url(dest.geturl(),timeout=9000)
                 page.wait_for_function("document.documentElement.lang==='en'",timeout=5000)
             assert page.title().strip() and page.locator('body').count(),p
             if p=='index.html' or p in cfg['samples']:
