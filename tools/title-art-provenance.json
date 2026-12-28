@@ -214,11 +214,32 @@
     },
     {
       "slug": "crazy-party-night",
-      "asset": "assets/titles23/crazy-party-night.webp",
-      "artSHA256": "cf7466ac49d8b0553cbde21edbe8ca08583f7449d29f78ee6d4ac7c89ea537f4",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/crazy-party-night-release-2015.svg",
+      "artSHA256": "7b8d7a68e3aececbf6f0463e98d4ef0739dc67f467184b81787a3b6e3e420040",
+      "status": "approved-related",
+      "sourcePage": "https://wmg.jp/kyary/discography/15741",
+      "sourceImage": "https://prod-v2-assets.wmg.jp/uploads/wpzl000031085_LLL_d511124dfb.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン",
+      "edition": "2015年9月2日発売の初回限定盤 WPZL-31085/6（B、関連公式盤）",
+      "position": "初回限定盤右端の白い縦長題字。Apple公式配信2500×2500の右側縦帯 x2125–2450、y54–2445。90°反時計回りに回転した水平読みを採用。",
+      "observed": "白い縦長の角形英字CRAZY PARTY NIGHT、小さな角形の日本語「～ぱんぷきんの逆襲～」を同じ向きに配列。左側の別のアーティスト名や中田ヤスタカ名、写真背景を除外。",
+      "reason": "公式初回限定盤と通常盤 WPCL-12231 https://wmg.jp/kyary/discography/15742（SHA256 dc46ba4b6caf0b7e63e6f7960b61b87456873f17f8071abb067430e681645f0e）を照合。Apple公式配信2500×2500 https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/05/d7/2d05d741-5f35-2750-4626-0fe0afc9757e/825646026241.jpg/3500x3500bb.jpg（SHA256 bd1b4a4158af0f4f28f53be25ddc727535dfbfef6c44c7e0e18dba9e3779d677）を細部の根拠に使用。",
+      "referenceSHA256": "27eeb654db2838345a02ba51c5752247381d2dc8bd62dd408575a22b8f337133",
+      "reviewedAt": "2026-12-28T16:02:51.146308+09:00",
+      "reviewer": "制作担当・出典担当・独立字形検品担当・実画面担当・編集責任者（5名）",
+      "nonOfficialNotice": "同曲2015年初回限定盤の題字の非公式再現。MV固有題字ではない。",
+      "comparison": "独立透明ベクター4786×652、白 #fff、最終SHA256 7b8d7a68e3aececbf6f0463e98d4ef0739dc67f467184b81787a3b6e3e420040。制作 threshold200 P1 .999967/R1 1.0、独立出典 threshold200 P1 .999850/R1 1.0、36構成R1 1。独立視覚 threshold180 P1 .999867/R1 .999933、逆・襲修正と透明を確認。編集責任者 threshold100–240 P1 .999746–.999971/R1 .999825–1.0、原図同寸・1000px表示合格。通常・限定盤同一造形を照合。",
+      "visualReview": "原図対照、透明、文字固有の白と背景除外。題字単体台紙なし、展示全体#252a40とのコントラスト14.15:1。日英PC/SP全32画面（DPR1/3）、着用・平置き・着用の6往復18描画、衣装・3D・共通計測・通常の副題表示を保全。技術・目視合格。",
+      "relatedScope": "2015年初回限定盤の同曲題字。MV固有題字・衣装とは異なる。公式配信画像は輪郭の補助照合にのみ利用。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "sai-and-kou",
