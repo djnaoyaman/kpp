@@ -420,11 +420,32 @@
     },
     {
       "slug": "ninjari-steve-aoki-remix",
-      "asset": "assets/titles23/ninjari-steve-aoki-remix.webp",
-      "artSHA256": "2df9fa95c058982c7df5c63d60a29ec7b5004a7a5eb31313997df177420fee1b",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/ninjari-steve-aoki-remix-release-2020.svg",
+      "artSHA256": "d49ff86ec3cbeed086b616963b4c04a2f027cf0cc3b82db99842bd3d54c0fb2a",
+      "status": "approved-related",
+      "sourcePage": "https://asobisystem.com/news/18992/",
+      "sourceImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/12/8e/7d/128e7dcf-ba85-c3f5-90da-2852909e9109/4582467322391.png/3000x3000bb.jpg",
+      "sourceOwner": "ASOBIMUSIC／ASOBISYSTEM・Steve Nakamura（公式ジャケット）、Apple Music公式配信盤",
+      "referenceSHA256": "91600ad5695f6bddad463644e247b81c2cc6bbc0d4a1e50c594035e53ab62710",
+      "reviewedAt": "2026-12-29T02:06:49.331275+09:00",
+      "reviewer": "制作・独立出典・独立造形・独立実画面・統合編集責任者",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      },
+      "edition": "2020年6月25日国内発売の公式単曲 Ninja Re Bang Bang Steve Aoki Remix（B、2021年5月2日JAPAN JAM告知・ステージ固有題字ではない）",
+      "position": "公式3000×3000原図 x735–2265／y110–524の上部3行。黒い人物イラストはy575以降。",
+      "observed": "上段青 Kyary Pamyu Pamyu、中段黒 Ninja Re Bang Bang、下段赤 Steve Aoki Remix。原色#53bcfe/#000000/#fe0000、同心の行組、独特の極太サンセリフ字体・iの点・カウンター。白紙地と下の人物イラストは別要素。",
+      "reason": "制作前に所属事務所の公式発売記事と900²静止画像 https://asobisystem.com/wp-content/uploads/2020/06/kyary_ninjala_jk.jpg SHA7ee21c4c0c00304b0746c0dcdced2446ce1038bfe80e358db956b176d3039225、本人公式ディスコグラフィ https://kyary.asobisystem.com/discography/detail/4752/?lang=en 1280²静止画像 https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/discography/1555/93cfbc7a3d54bc2d18ba547fd165e64d.jpeg SHAa7548b309373c548788c1af0bd937c11f159fa075dd6ae0de2886d42e5ab8913、GungHo公式告知 https://www.gungho.co.jp/jp/news/uoiv2k0000001zgl-att/20200625_pr.pdf#page=3、公式Apple https://music.apple.com/jp/album/1517344709 の同一三行ロックアップを照合。Steve Nakamuraの制作者明記。主催系公式レポート https://rockinon.com/quick/japanjam2021/detail/198598 で2021/5/2 12:45 SKY STAGE公演第6曲を確認。公演固有題字は未確認、2013原曲の題字は別作品のため不採用。関連する正式2020盤の最高解像度静止画を採用した。音源・映像は未取得。",
+      "relatedScope": "2020年同一リミックス公式単曲の三行一体題字。2021年JAPAN JAM公演固有ロゴではない。",
+      "nonOfficialNotice": "2020年6月25日発売の公式リミックス盤（アートワーク：Steve Nakamura）の題字を非公式に再現。2021年JAPAN JAM公演固有のロゴではありません。",
+      "comparison": "独立透明1531×415 SVG、3つの色別ベジェpath、47連結成分・22穴一致。独立Inkscape同寸IoU 青99.0329%／黒98.9432%／赤98.5984%、P99.7411/99.1730/99.9109%、R99.2882/99.7664/98.6851%、bbox誤差±1px、未分類不透明0、原色完全一致。公式900²でも色・行組一致。1000px同寸原図比較、透過輪郭と内孔、文字・行間・目視PASS。元写真の貼付けなし。",
+      "visualReview": "PC1440／SP390・320の日英実画面で着用・平置き往復、元淡いベージュ#f2e1ca水玉／濃色本文・衣装表示寸法・衣装アセット維持。幅280/320/390/640/641/670/671/760/761/1440×日英×DPR1/3の40状態を元版と比較、横溢れなし。三行に一体化したため重複の別組Steve Aoki Remixだけ削除。青の作家名は原色維持、黒主題16.40:1、赤補助表記・青作家名も実視認可能。台紙・人工輪郭なし。独立出典・造形・実画面PASSの確定SHAを凍結。"
     },
     {
       "slug": "gum-gum-girl",
