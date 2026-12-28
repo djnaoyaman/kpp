@@ -181,11 +181,32 @@
     },
     {
       "slug": "yume-no-hajima-ring-ring",
-      "asset": "assets/titles23/yume-no-hajima-ring-ring.webp",
-      "artSHA256": "79163ca1d6aa3b48e15674ed41a48cef3c0486465c12621887c24c4e673e1bf1",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P2 同一曲の公式版と照合"
+      "asset": "assets/letters26/yume-no-hajima-ring-ring-release-2014.svg",
+      "artSHA256": "dc87cb4ca0aec097769e84cb69d91389fab2505b693d01389ff1feb6190232be",
+      "status": "approved-related",
+      "sourcePage": "https://wmg.jp/kyary/discography/11656",
+      "sourceImage": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/b1/ed/03/b1ed03ae-6102-c6cc-be0c-40b6db7ee389/825646321209.jpg/3000x3000bb.jpg",
+      "sourceOwner": "ワーナーミュージック・ジャパン／Apple Music公式配信盤",
+      "referenceSHA256": "febadbfdeeae0f974d4bcb1b080395913ddfa8c30d907d60f9d248d5b5563e26",
+      "reviewedAt": "2026-12-29T02:16:05.222658+09:00",
+      "reviewer": "制作・独立出典・独立造形・独立実画面・統合編集責任者",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      },
+      "edition": "2014年2月26日発売の公式8thシングル通常盤 WPCL-11710 / 初回 WPZL-30787/8（B、MV固有題字ではない）",
+      "position": "公式1700×1700原図 x24–1676、y25–483。上部虹色題字と右下の白い作者名が同一の白筆で物理的につながる。",
+      "observed": "ゆめのはじまりんりんの5色の手書き筆跡（珊瑚#ff828a／桃#ff9ab0／紫#eba5fe／黄#fff450／白#ffffff）。白い筆が右下のきゃりーぱみゅぱみゅ署名に連続し一体のため保持する。筆の固有のかすれと色の継ぎ目、透明な内側の抜けを維持。写真の人物・空・衣服の色は除外。",
+      "reason": "制作前に通常盤 WPCL-11710 https://wmg.jp/kyary/discography/11656 公式640²静止画像 https://prod-v2-assets.wmg.jp/uploads/wpcl000011710_LLL_d9857603a9.jpg SHAe868ea24343de73c319a27f8495318fce56b6b24bbda3d36f6da19ad89dabafb、初回盤 WPZL-30787/8 https://wmg.jp/kyary/discography/11655 公式640²静止画像 https://prod-v2-assets.wmg.jp/uploads/wpzl000030787_LLL_830b618284.jpg SHA14f41d83cb785afaa9f4ab80c532d1e75bcf620fa5349f321ea436a971f0f7b5、公式Apple https://music.apple.com/jp/album/818674356 の実1700²を実見。異なる写真の上に同一の筆形、右下署名との接続、白部と地色の境界を照合した。本人公式初回/通常 https://kyary.asobisystem.com/discography/detail/4768/ と https://kyary.asobisystem.com/discography/detail/4769/ は200/216pxで補助。高解像度の別写真版は未確保。公式MV一覧 https://wmg.jp/kyary/mv/page2 の静止サムネ320×180 https://i.ytimg.com/vi/nwWm3om-gSw/mqdefault.jpg に題字なし、MV固有題字未確認。衣装は別途公演資料と照合。MV固有性を推測せずBを採用。映像・音源未取得。",
+      "relatedScope": "2014年同一シングル公式ジャケット虹色筆題字とそれに連結した白い作者名。MV固有題字ではない。",
+      "nonOfficialNotice": "2014年2月26日発売の公式シングル通常盤・初回限定盤の題字と一体の筆文字を非公式に再現。ミュージックビデオ固有の題字ではありません。",
+      "comparison": "独立透明1653×459 SVG、5つの原色ベジェpath、制作マスク同寸IoU97.19%、5色各96.28–97.68%。独立Inkscape再描画・三版共通の厳格色領域recall珊瑚99.9679%、桃99.9262%、紫99.9610%、黄・白100%、収縮core全色100%。原図連結白形の署名と筆のかすれ保持。写真背景の布色を誤取得しないよう版比較と目視補正。1000px超の原図比較で欠け・写真汚染なし。",
+      "visualReview": "PC1440/SP390/320日英6実画面＋着用平置き往復、幅280/320/390/640/641/670/671/760/761/1440×日英×DPR1/3の40状態で元淡ミント#d4f5e8水玉、濃色本文、衣装表示寸法・同一衣装アセット、横溢れなし。白黄筆跡が淡地に沈むため実画面のみに0.3px半透明インク色輪郭を採用（原題字SVG原色不変、白板・背景変更なし）。独立実画面でも衣装画像実読み込み確認。独立出典・造形・実画面PASSの確定SHAを凍結。"
     },
     {
       "slug": "family-party",
