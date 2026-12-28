@@ -1,0 +1,102 @@
+{
+  "version": "2.3.0",
+  "public_root": ".",
+  "site_url": "https://djnaoyaman.github.io/kpp/",
+  "analytics_mode": "consent",
+  "source_mode": "generated",
+  "authority": "Each costume index.html is its editorial source. Reviewed images, approved title lettering, thumbnail bytes, provenance and 3D evidence stay authoritative. Do not redraw them during release. The sitemap and tools/mina-measure.in.js supply routes and the original consent policy to tools/analytics.cjs.",
+  "source": [
+    "sitemap.xml",
+    "tools/analytics.cjs",
+    "tools/mina-measure.in.js",
+    "assets/exhibition/manifest.json",
+    "tools/thumbnail-standard.json",
+    "tools/title-art-provenance.json"
+  ],
+  "loader": "assets/mina-measure.js",
+  "samples": [
+    "en/index.html",
+    "collection/index.html",
+    "features/index.html",
+    "ponponpon/index.html",
+    "family-party/index.html",
+    "kuru-kuru-harajuku/index.html"
+  ],
+  "control": [
+    "index.html"
+  ],
+  "exclude": [
+    "tools"
+  ],
+  "live_samples": [
+    "en/index.html",
+    "collection/index.html",
+    "features/index.html",
+    "ponponpon/index.html",
+    "family-party/index.html",
+    "kuru-kuru-harajuku/index.html",
+    "assets/kpp-01.png",
+    "assets/mina-crown.svg",
+    "assets/mina-measure.js",
+    "assets/mina-consent.css",
+    "assets/catalogue.js",
+    "assets/exhibition.js",
+    "assets/exhibition/manifest.json",
+    "assets/exhibition/ponponpon/wear.webp",
+    "assets/exhibition/ponponpon/turn.webp",
+    "assets/exhibition/ponponpon/flat.webp",
+    "assets/letters26/ponponpon-release-2011.svg",
+    "llms.txt",
+    "pon.webp"
+  ],
+  "build_commands": [
+    [
+      "node",
+      "tools/analytics.cjs"
+    ],
+    [
+      "node",
+      "tools/analytics.cjs",
+      "--check"
+    ]
+  ],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "en/index.html",
+    "collection/index.html",
+    "features/index.html",
+    "ponponpon/index.html",
+    "family-party/index.html",
+    "kuru-kuru-harajuku/index.html",
+    "assets/kpp-01.png",
+    "assets/mina-crown.svg",
+    "assets/mina-measure.js",
+    "assets/mina-consent.css",
+    "assets/catalogue.js",
+    "assets/exhibition.js",
+    "assets/exhibition/manifest.json",
+    "assets/exhibition/ponponpon/wear.webp",
+    "assets/exhibition/ponponpon/turn.webp",
+    "assets/exhibition/ponponpon/flat.webp",
+    "assets/letters26/ponponpon-release-2011.svg",
+    "llms.txt",
+    "pon.webp"
+  ],
+  "required_repo_files": [
+    "sitemap.xml",
+    "tools/analytics.cjs",
+    "tools/mina-measure.in.js",
+    "assets/exhibition/manifest.json",
+    "tools/thumbnail-standard.json",
+    "tools/title-art-provenance.json",
+    ".github/workflows/mina-measurement.yml",
+    "tools/check-mina.cjs",
+    "tools/check-archive.cjs",
+    "tools/check-quality.cjs",
+    "tools/check-thumbnails.cjs",
+    "tools/check-title-art-provenance.cjs",
+    "tools/check-shoulder-fit.cjs",
+    "tools/check-framing.cjs"
+  ]
+}
