@@ -1134,12 +1134,31 @@
     },
     {
       "slug": "midnight-sun-2023",
-      "asset": "assets/letters26/midnight-sun-2023.svg",
-      "artSHA256": "f7aa118cf191a30ea1a1a2e5d76d64f7a63c2173917e85f57daf66865491f476",
-      "status": "reference-unverified",
-      "visualReview": "2026-12-25 同寸全84着の現行題字一覧を目視",
-      "auditPriority": "P1 現物照合を優先",
-      "visualConcern": "広告・公演名の独自装飾または衣装モチーフがある。出典の現物字形と照合するまで合格としない。"
+      "asset": "assets/letters26/midnight-sun-2023-ribbon.svg",
+      "artSHA256": "aa2ba2147291667d91317062af93aaf68b391f8fee8f2a9eb1a4c93e008b79de",
+      "status": "approved-exact",
+      "sourcePage": "https://yenter.jp/works/1419.html",
+      "sourceImage": "https://yenter.jp/wp350lfk4/wp-content/uploads/2023/05/kpp_yaon_square_mojinashi.jpg",
+      "sourceOwner": "高山優子／YENTER（AD・Logo Design・Illustration）",
+      "edition": "2023年7月15日 日比谷野音100周年記念公演 KYARY PAMYU PAMYU SPECIAL LIVE 2023 ~Midnight Sun~ の原公演図案（A、主題字リボンのみ）",
+      "position": "原図1920×1921の下部、x110–1810、y1387–1819付近。",
+      "observed": "黒い曲線リボン、左右の尾と折り返し、固有の白い切線・ハッチ、桃色の斜体 ~Midnight Sun~。紙地・外枠・上部弧文字・花と手の周囲イラストを除外。",
+      "reason": "ASOBISYSTEM公式公演ポスター https://asobisystem.com/schedule/44091/ ／ https://asobisystem.com/wp-content/uploads/2023/04/Fv6NXzoacAAgcql.jpeg SHA256 f720457fb34bd39170a9e3e9f10adbec28d49cc91d585d6d5635e3d253cc6eab で同じ図案を照合。公式公演レポート https://asobisystem.com/news/45494/ で7/15同公演の該当白ドレスを照合。日本コロムビア8/16公式関連アーカイブ告知は別版 https://prtimes.jp/main/html/rd/p/000003264.000019470.html なので混用しない。",
+      "referenceSHA256": "cc7c7dae0027db407d93243d4d8db12ac076d3bb70053a95b4854e5fdeb852a9",
+      "reviewedAt": "2026-12-28T20:14:00.526289+09:00",
+      "reviewer": "制作・独立出典・独立造形/視覚・第二出典/史料と統合実画面検品（5人チーム）",
+      "nonOfficialNotice": "原公演図案にある主題字リボンだけの非公式再現。",
+      "comparison": "実作者1920×1921原図と公式当時ポスター676×1200。同寸比較・全13文字記号（i点2、gの内孔と下降部分、左右波記号）とリボン尾部・折返し白版ずれ/細ハッチ・印刷粒子を照合。3412×872の独立透明SVG、輪郭IoU .993835、桃P1 .999863/R1 .999857、黒P1 1/R1 .999585。独立検品でも全13字のP2 .999896/R2 .999928、公式ポスター同bbox黒＋alpha IoU .978865/P1 .996948/R1 1（初稿形状から変更0）。主桃を原図領域中央値#e7849cへ色だけ補正、黒#393937とのコントラスト4.50749:1。白版ずれ白単独P1 .979706/R1 .954726（粒子の階調・混合ピクセルの差も記録）。背景紙・外枠・周辺図案なし、画像埋込なし、原図そのものを転載しない。",
+      "visualReview": "1000px・同寸・日英32画面（PC1440/390/320/280ほかDPR1/3）、着用と平置き切替6往復18描画、背景既存明るい水色#d4e9f9・既存衣装画像維持、余分な台紙なし、配置と日英出典を確認。",
+      "checks": {
+        "workAndEdition": true,
+        "text": true,
+        "glyphs": true,
+        "colorAndDecor": true,
+        "proportions": true,
+        "desktopMobile": true,
+        "nonOfficial": true
+      }
     },
     {
       "slug": "dreamin-dreamin-apron-2025",
