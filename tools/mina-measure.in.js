@@ -16,7 +16,7 @@
   window.__minaOfficial = true;
   const consent = 'mina:consent:' + site + ':v1';
   const disable = 'ga-disable-' + measurement;
-  const internal = ['mina:production','mina:opt-out','mina_internal','mina_analytics_disabled',
+  const internal = ['mina:production','mina:preview','mina:opt-out','mina_internal','mina_analytics_disabled',
                     'mina.kpp.internal','kpp_internal','mina.kikizake.internal','buncho.analytics.qa'];
   const item = path.slice('/kpp/'.length).replace(/\/$/,'').replace(/\//g,'_') || 'index';
   const contentGroup = path.startsWith('/kpp/features/') ? 'feature' : (['/kpp/','/kpp/en/','/kpp/collection/'].includes(path) ? 'index' : 'costume');
@@ -24,22 +24,52 @@
     site_id: site, site_category: category, content_group: contentGroup, content_id: item,
     page_location: host + path, page_title: 'きゃりーぱみゅぱみゅ衣装研究' + ' | ' + item, page_referrer: ''
   });
-  let started = false, stopped = false, failed = false;
-  const on = value => value === '1' || value === 'true';
+  let started = false, stopped = false, failed = false, locked = false;
+  const on = value => /^(?:1|true|yes|on)$/i.test(String(value ?? '').trim());
+  const productionKeys = ['mina:production','mina:preview','mina_internal','mina.kpp.internal',
+                          'kpp_internal','mina.kikizake.internal','buncho.analytics.qa'];
+  const marker = k => /^(?:(?:qa|debug|preview|test|analytics|release|mina_preview|mina_internal)(?:$|[_-])|gtm_)/i.test(k);
+  const key = raw => { try { return decodeURIComponent(raw); } catch { return raw; } };
+  const explicitProduction = params => [...params].some(([k,v]) =>
+    (marker(k) && !(/^mina_internal$/i.test(k) && v === '0')) || (/^via$/i.test(k) && /^test$/i.test(v)));
+  function shareProduction() {
+    locked = true;
+    sessionStorage.setItem('mina:preview','1');
+    sessionStorage.setItem('mina:production','1');
+  }
+  function observeProduction(query) {
+    // Inspect structural markers, not an ordinary decoded parameter value.
+    const raw = location.hash.slice(1).replace(/^\/+/, '');
+    let fragment = raw;
+    if (!/[?=&]/.test(raw)) fragment = key(raw).replace(/^\/+/, '');
+    const q = fragment.indexOf('?'), sep = fragment.search(/[=&]/);
+    const fragmentParams = q >= 0 && (sep < 0 || q < sep) ? fragment.slice(q + 1) : fragment;
+    const first = key(fragment.split(/[?=&]/,1)[0]);
+    if (window.__MINA_INTERNAL__ || explicitProduction(query) ||
+        explicitProduction(new URLSearchParams(fragmentParams)) ||
+        (marker(first) && first.toLowerCase() !== 'mina_internal')) shareProduction();
+  }
+  function observeStoredProduction() {
+    if (productionKeys.some(k => on(localStorage.getItem(k)) || on(sessionStorage.getItem(k))) ||
+        /(?:^|;\s*)(?:mina_internal|kpp_internal|mina:production|mina:preview)=(?:1|true|yes|on)(?:;|$)/i.test(document.cookie)) shareProduction();
+  }
   function choice() {
     try {
       const query = new URLSearchParams(location.search);
+      if (query.get('mina_no_track') === '1' || query.get('mina_internal') === '1') {
+        localStorage.setItem('mina:production','1');
+        shareProduction();
+        return 'blocked';
+      }
+      observeProduction(query);
       if (query.get('mina_internal') === '0') {
         // Keep the old explicit KPP-only reset without changing the global refusal.
         localStorage.removeItem('mina.kpp.internal');
         document.cookie = 'kpp_internal=1; Path=/kpp/; Max-Age=0; Secure; SameSite=Lax';
         return 'blocked';
       }
-      if (query.has('q') || query.has('search')) return 'blocked';
-      if (query.get('mina_no_track') === '1' || query.get('mina_internal') === '1') {
-        localStorage.setItem('mina:production','1');
-        return 'blocked';
-      }
+      observeStoredProduction();
+      if (locked || query.has('q') || query.has('search')) return 'blocked';
       if (location.origin !== host || normalize() !== path || navigator.webdriver || /CodexBrowser|HeadlessChrome/i.test(navigator.userAgent || '') ||
           navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1' ||
           window.minaOptOut || window.__MINA_INTERNAL__ || window['ga-disable-G-PT03XG7KQR'] ||
@@ -47,7 +77,7 @@
           Object.keys(window).some(k => k.startsWith('ga-disable-') && k !== disable && window[k]) ||
           internal.some(k => on(localStorage.getItem(k)) || on(sessionStorage.getItem(k))) ||
           localStorage.getItem('analytics_consent') === 'denied' ||
-          /(?:^|;\s*)(?:(?:mina_internal|mina_analytics_disabled|kpp_internal|mina:production|mina:opt-out)=(?:1|true)|analytics_consent=denied)(?:;|$)/.test(document.cookie) ||
+          /(?:^|;\s*)(?:(?:mina_internal|mina_analytics_disabled|kpp_internal|mina:production|mina:preview|mina:opt-out)=(?:1|true)|analytics_consent=denied)(?:;|$)/.test(document.cookie) ||
           [...query.keys()].some(k => /^(?:(?:qa|debug|preview|test|analytics|release|mina_preview|mina_internal|mina_no_track)(?:$|[_-])|gtm_)/i.test(k)) ||
           query.get('via') === 'test' || /^#(?:preview|debug|qa|test|gtm_)/i.test(location.hash)) return 'blocked';
       return localStorage.getItem(consent) === 'granted' ? 'granted' : 'denied';

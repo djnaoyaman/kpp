@@ -7,7 +7,7 @@ const read=f=>readFileSync(join(__dirname, '../',f),'utf8');
 const loader=read('assets/mina-measure.js');
 const host='https://djnaoyaman.github.io',consent='mina:consent:kpp:v1';
 function target(){return {listeners:{},addEventListener(e,fn){(this.listeners[e]??=[]).push(fn)},fire(e,arg={}){(this.listeners[e]||[]).forEach(fn=>fn(arg))},append(...xs){(this.elements??=[]).push(...xs)},setAttribute(k,v){this[k]=v},focus(){},textContent:''}}
-function store(entries={}){return {entries,getItem(k){return this.entries[k]??null},setItem(k,v){this.entries[k]=v}}}
+function store(entries={}){return {entries,getItem(k){return this.entries[k]??null},setItem(k,v){this.entries[k]=v},removeItem(k){delete this.entries[k]}}}
 function mock(path,config={}){
  const location=new URL(path,host);
  const panel=target(),tags=[],doc=Object.assign(target(),{cookie:'',prerendering:false,head:{appendChild(s){tags.push(s)}},querySelector(x){return x==='[data-mina-consent]'?panel:null},createElement(tag){return Object.assign(target(),{tag})}});
@@ -60,6 +60,9 @@ const blocked=[
   [root,{localStorage:store({[consent]:'granted','mina.kpp.internal':'1'})}],
   [root,{localStorage:store({[consent]:'granted',analytics_consent:'denied'})}],
   [root,{sessionStorage:store({mina_internal:'1'})}],
+  [root,{sessionStorage:store({'mina:preview':'1'})}],
+  [root,{sessionStorage:store({'mina:production':'1'})}],
+  [root,{localStorage:store({[consent]:'granted','mina:preview':'true'})}],
   [root,{localStorage:{getItem(){throw Error('disabled')}}}]
 ];
 for(const [path,extra] of blocked){
@@ -67,6 +70,29 @@ for(const [path,extra] of blocked){
   assert.equal(s.events().length,0,path);
   assert.equal(s.tags.length,0,path);
 }
+// Production markers persist after URL cleanup and when a later document inherits this storage.
+for (const suffix of ['?PREVIEW=1','?gtm_preview=1','?via=test','#art-stars%3Ftest%3D1','#/collection?qa=1','#%70review?x=1','?preview=1#%broken']) {
+  const ss=store();
+  const fresh=mock(root+suffix,{sessionStorage:ss});
+  assert.equal(fresh.tags.length,0,suffix);
+  assert.equal(ss.getItem('mina:production'),'1',suffix);
+  assert.equal(ss.getItem('mina:preview'),'1',suffix);
+  fresh.env.location.search='';fresh.env.location.hash='';
+  fresh.env.fire('popstate');
+  assert.equal(fresh.tags.length,0,suffix);assert.equal(fresh.events().length,0,suffix);
+  assert.equal(mock(root,{sessionStorage:ss}).tags.length,0,suffix);
+}
+for (const suffix of ['?tag=foo%26preview%3D1','#q=foo%26preview%3D1','#q=foo?preview=1','#/collection?q=foo%26preview%3D1']) {
+  const ss=store(), normal=mock(root+suffix,{sessionStorage:ss});
+  assert.equal(normal.tags.length,1,suffix);
+  assert.equal(ss.getItem('mina:preview'),null,suffix);
+  assert.equal(ss.getItem('mina:production'),null,suffix);
+}
+const globalStop=store({[consent]:'granted','mina:production':'1','mina.kpp.internal':'1'});
+assert.equal(mock(root+'?mina_internal=0',{localStorage:globalStop}).tags.length,0);
+assert.equal(globalStop.getItem('mina:production'),'1');
+assert.equal(globalStop.getItem('mina.kpp.internal'),null);
+assert.equal(mock(root,{localStorage:globalStop}).tags.length,0);
 const s=mock(root,{localStorage:store()});
 s.panel.elements[0].fire('click');
 const buttons=s.panel.elements[1].elements.filter(x=>x.tag==='button');
