@@ -41,6 +41,24 @@ with sync_playwright() as pw:
         page=ctx.new_page()
         errors=[]
         page.on('pageerror',lambda err:errors.append(str(err)))
+        # Delayed fetches can still be reading the register when load fires.
+        register = prefix + 'tools/thumbnail-standard.json'
+        expected = (root/'tools/thumbnail-standard.json').read_bytes()
+        assert json.loads(expected)['items'], 'empty thumbnail register'
+        started, finished = [], []
+        def check_register(request):
+            if request.url == register:
+                response = request.response()
+                if not response or response.status != 200 or response.body() != expected:
+                    errors.append(('thumbnail response mismatch', request.url))
+                finished.append(request)
+        page.on('request', lambda r: started.append(r) if r.url == register else None)
+        page.on('requestfinished', check_register)
+        page.on('requestfailed', lambda r: errors.append((r.url, r.failure)) if r.url == register else None)
+        def settle(label):
+            page.wait_for_load_state('networkidle', timeout=20000)
+            assert len(started) == len(finished), (label, len(started), len(finished))
+            assert not errors, (label, errors)
         for p in sorted(pages,key=lambda x:(x not in cfg["samples"] and x!="index.html",x)):
             print(engine.name,p,flush=True)
             url=prefix+quote(p.removesuffix('index.html') if Path(p).name=='index.html' else p)
@@ -53,6 +71,7 @@ with sync_playwright() as pw:
                 dest=urlsplit(urljoin(page.url,link.get_attribute('href')))
                 assert dest.scheme==site.scheme and dest.netloc==site.netloc and dest.path==urlsplit(url).path,dest
                 assert parse_qs(dest.query).get('lang')==['en'],dest
+                settle(p)
                 link.click(timeout=6000)
                 page.wait_for_url(dest.geturl(),timeout=9000)
                 page.wait_for_function("document.documentElement.lang==='en'",timeout=5000)
@@ -60,6 +79,9 @@ with sync_playwright() as pw:
             if p=='index.html' or p in cfg['samples']:
                 assert page.locator('body').inner_text().strip(),p
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2'),('overflow',width,p)
+            settle(p)
             assert not errors,(p,errors)
+        assert started and len(started)==len(finished), 'thumbnail checks did not run'
+        print(engine.name,'thumbnail register',len(finished),'verified',flush=True)
         print(engine.name,width,len(pages),'OK',flush=True)
         browser.close()
